@@ -44,3 +44,9 @@ opencode.json*.bak
 
 # Agent tools local state
 .agentic-tools-mcp/
+
+# OpenCode session goals (runtime state)
+.opencode/goals/
+
+# OpenCode config backup variants (timestamped)
+opencode.json*.bak-*
