@@ -1,6 +1,7 @@
 ---
 import { t } from '@/i18n/ui';
 import { BASE_PATH, LOCALES } from '@/constants';
+import { routes } from '@/utils/routes';
 import SearchModal from '@/components/search/SearchModal';
 import LanguageSwitch from '@/components/LanguageSwitch.astro';
 import '@/styles/global.css';
@@ -16,16 +17,25 @@ const titles = Object.fromEntries(LOCALES.map((lang) => [lang, t('404.title', la
     <meta name="robots" content="noindex, follow" />
     <title>404</title>
     <link rel="icon" href={`${BASE_PATH}/favicon.ico`} />
-    <script is:inline define:vars={{ base: BASE_PATH, titles }}>
+    <script is:inline define:vars={{ base: BASE_PATH, titles, routes }}>
       // На статическом хостинге один файл 404.html обслуживает все языки.
       const path = location.pathname;
       const relative = path.startsWith(base + '/') ? path.slice(base.length) : path;
       const code = relative.split('/')[1];
       const locale = Object.hasOwn(titles, code) ? code : 'ru';
+      // На GitVerse адрес каталога с параметрами попадает сюда, а index.html открывается.
+      // Делаем один переход только для известных страниц сайта. Сохраняем параметры и якорь.
+      if (location.search && routes.some(route => path === base + '/' + locale + '/' + route)) {
+        const target = new URL(location.href);
+        target.pathname += 'index.html';
+        location.replace(target.href);
+      }
       document.documentElement.lang = locale;
       document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
       document.title = '404 · ' + titles[locale];
-      if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+      try {
+        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch { /* Цвет по умолчанию работает и при запрете хранилища. */ }
     </script>
   </head>
   <body>

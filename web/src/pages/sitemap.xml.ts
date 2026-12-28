@@ -1,16 +1,9 @@
 import type { APIRoute } from 'astro';
 import { BASE_PATH, LOCALES, SITE_URL } from '@/constants';
-import { modules } from '@/i18n/modules';
-import { paths } from '@/i18n/paths';
+import { routes } from '@/utils/routes';
 
 export const GET: APIRoute = ({ site }) => {
   const base = `${site?.origin ?? SITE_URL}${BASE_PATH}`;
-  const routes = [
-    '', 'start/', 'project/', 'treatise/', 'map/', 'manifesto/', 'glossary/', 'questions/', 'community/', 'contact/', 'simulator/',
-    ...modules.map((mod) => `modules/${mod.slug}/`),
-    ...paths.map((path) => `paths/${path.id}/`),
-  ];
-
   const entries = routes.flatMap((route) => {
     const alternatives = LOCALES.map((lang) =>
       `    <xhtml:link rel="alternate" hreflang="${lang}" href="${base}/${lang}/${route}" />`
