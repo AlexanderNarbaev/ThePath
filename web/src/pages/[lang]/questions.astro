@@ -18,7 +18,7 @@ const faqs = [
 ];
 ---
 
-<BaseLayout lang={lang} title={t('faq.title', lang)}>
+<BaseLayout lang={lang} title={t('faq.title', lang)} description={t('faq.description', lang)}>
   <div class="content">
     <h1>{t('faq.title', lang)}</h1>
     <p class="faq-desc">{t('faq.description', lang)}</p>
@@ -26,7 +26,7 @@ const faqs = [
       {faqs.map((item) => (
         <details class="faq-item">
           <summary>{item.q}</summary>
-          <div class="faq-answer" set:html={item.a.replace(/\n/g, '<br/>')} />
+          <div class="faq-answer">{item.a}</div>
         </details>
       ))}
     </div>
@@ -35,7 +35,7 @@ const faqs = [
 
 <style>
   .content { max-width: var(--max-width-content); margin: 0 auto; padding: 3rem 1.5rem; }
-  .faq-desc { color: var(--color-cosmic-text-secondary); font-size: 0.95rem; margin-bottom: 2rem; line-height: 1.7; }
+  .faq-desc { color: var(--color-text-secondary); font-size: 0.95rem; margin-bottom: 2rem; line-height: 1.7; }
   .faq-list { display: flex; flex-direction: column; gap: 0.75rem; }
   .faq-item {
     background: var(--color-card-bg);
@@ -50,7 +50,7 @@ const faqs = [
   .faq-item summary {
     font-weight: 500;
     font-size: 1rem;
-    color: var(--color-cosmic-text);
+    color: var(--color-text-primary);
     list-style: none;
   }
   .faq-item summary::-webkit-details-marker { display: none; }
@@ -69,9 +69,11 @@ const faqs = [
     content: '−';
   }
   .faq-answer {
+    white-space: pre-line;
+    cursor: text;
     padding: 0.75rem 0 0.25rem 1.75rem;
     font-size: 0.9rem;
     line-height: 1.75;
-    color: var(--color-cosmic-text-secondary);
+    color: var(--color-text-secondary);
   }
 </style>

@@ -6,96 +6,78 @@ subtitle: "Model of the Ethical State"
 version: "1.1"
 ---
 
-## For legislators, statespersons, community coordinators, and all who design institutions on the principles of the "Spiral of Consciousness"
+## Limits on government power
 
----
+Suppose parliament overrides a veto by the Council of the Future with a two-thirds vote. Could it bring back the death penalty that way? Under the Spiral's model the law would still be unconstitutional. A vote can challenge the Council's findings. It cannot set aside the first prohibition.
 
-### Introduction
+The Ethical State is a proposal for organising government. The articles, time limits and safeguards below describe that proposal. The laws of any particular country may differ considerably.
 
-The "Spiral of Consciousness" begins with the daily practice of a single person and the voluntary association of several people into a community. But its principles — the Three Absolute Prohibitions, the Four Principles of Flourishing, subsidiarity, transparency, long-term thinking — can and must be scaled to the level of state institutions. Not to create a "Spiral state," but to offer any state a system of ethical coordinates, departure from which is destructive for the state itself and for humanity.
+### Related modules
 
-This module is a **vision and a set of criteria**, not a ready-made constitution and not an immediate plan of action. It describes the model of the **Ethical State** — not a utopia, but a direction for the evolution of existing institutions toward greater justice, resilience, and respect for consciousness. It also provides answers to the most difficult questions: how the Ethical State defends its borders, how it applies coercion, what the role of the army and police is, and how to prevent a slide into tyranny or the sacralization of power.
+- Module 0 (The Canon) - axioms, prohibitions, principles, section "The Spiral and the State."
+- Module 2 (Ethics) - the ethics of power and force, the dirty hands dilemma, disputed questions.
+- Module 4 (Resilience) - antifragility, the community under a repressive state.
+- Module 5 (Conflicts) - Reconciliation Circles, interaction with the state judicial system.
+- Module 6 (Technology) - AI in the military sphere, digital sovereignty.
+- Module 7 (Economics) - long-term sovereign funds, cooperative sector, the 30-hour work week.
+- Module 8 (Politics) - sociocracy, citizens' assemblies, the fourth ethical branch of power, procedure in case of schism.
+- Module 11 (Global Synthesis) - Council of Civilizations at the UN, protocols for inter-state dialogue.
 
-**The Spiral does not serve any state.** It is neither a state ideology nor an anti-state force. It is a supra-state moral compass, setting ethical boundaries for any power.
+## Section 1. The Ethical State
 
-**References:**
-- Module 0 (The Canon) — axioms, prohibitions, principles, section "The Spiral and the State."
-- Module 2 (Ethics) — the ethics of power and force, the dirty hands dilemma, disputed questions.
-- Module 4 (Resilience) — antifragility, the community under a repressive state.
-- Module 5 (Conflicts) — Circles of Reconciliation, interaction with the state judicial system.
-- Module 6 (Technology) — AI in the military sphere, digital sovereignty.
-- Module 7 (Economics) — long-term sovereign funds, cooperative sector, the 30-hour work week.
-- Module 8 (Politics) — sociocracy, citizens' assemblies, the fourth ethical branch of power, procedure in case of schism.
-- Module 11 (Global Synthesis) — Council of Civilizations at the UN, protocols for inter-state dialogue.
+The model gives the state five commitments.
 
----
+1. Enshrine the three prohibitions in the constitution. No law, decree or order can excuse a breach.
+2. Follow the four principles of Flourishing and assess the effects of decisions at least a century ahead.
+3. Leave decisions to the level closest to the problem that can handle it. Publish budgets and limit terms in office.
+4. Establish an independent Council of the Future to assess decisions by all branches of government.
+5. Guarantee citizens the freedom to leave the country and give regions a lawful path to peaceful secession once obligations are settled.
 
-## Section 1. Definition of the Ethical State
+## Section 2. Constitutional prohibitions and policy goals
 
-**The Ethical State** is a state that:
-
-1.  **Has embedded the Three Absolute Prohibitions in its constitution** as supreme, irrevocable norms. No law, no decree, no order may permit torture, extrajudicial killing, or enslavement.
-2.  **Has recognized the Four Principles of Flourishing as guidelines of state policy**: the development of human potential, the encouragement of creation and mutual aid, the obligation of long-term planning (100+ years), the protection of citizens' attention and consciousness from degradation.
-3.  **Has organized its power on the basis of subsidiarity, transparency, and rotation**. Decisions are made at the lowest effective level. Citizens have access to information about budgets, laws, and decisions. No one holds top positions for life.
-4.  **Has established an independent ethical branch of power** (the Council of the Future), capable of evaluating the decisions of all branches of power for alignment with the long-term interests of humanity and the Three Prohibitions.
-5.  **Guarantees the right of exit** — citizens may freely leave the country; regions may secede from the state through a lawful, peaceful procedure (subject to the settlement of obligations).
-
-The Ethical State is not a "Spiral state" in the sense of a state religion or ideology. The Spiral does not govern it. It merely provides the ethical framework that the state has voluntarily adopted.
-
----
-
-## Section 2. Constitutional Foundations: The Three Prohibitions and Four Principles as Highest Law
-
-### 2.1. The Three Prohibitions in the Constitution
+### 2.1. Three prohibitions in the constitution
 
 The constitution of the Ethical State contains the following provisions, which cannot be amended even by referendum (since the repeal of these norms would signify the cessation of the Ethical State as such):
 
-1.  **Article on the Prohibition of Killing:** "No one may be intentionally deprived of life, except in cases of a direct, imminent, proven threat to life, confirmed by a subsequent independent public review. The death penalty is prohibited. The state does not conduct or commission extrajudicial killings."
-2.  **Article on the Prohibition of Torture:** "Torture and inhuman or degrading treatment are prohibited absolutely. No circumstances — war, threat to national security, state of emergency — may serve as justification for torture. Evidence obtained under torture has no legal force."
-3.  **Article on the Prohibition of Enslavement:** "Slavery, servitude, forced labor, and human trafficking are prohibited. No one may be compelled to labor except by a court sentence that has entered into legal force, and only in forms that do not degrade human dignity. Debt bondage and any forms of economic coercion that deprive a person of autonomy are prohibited."
+1. **Article on the Prohibition of Killing:** "No one may be intentionally deprived of life, except in cases of a direct, imminent, proven threat to life, confirmed by a subsequent independent public review. The death penalty is prohibited. The state does not conduct or commission extrajudicial killings."
+2. **Torture.** "Torture and inhuman or degrading treatment are prohibited in all circumstances, including war and emergencies. A statement obtained by torture is inadmissible as evidence except against a person accused of torture to establish that the statement was made."
+3. **Enslavement.** "Slavery, servitude, forced labor, human trafficking and debt bondage are prohibited. A criminal sentence cannot set aside this prohibition."
 
-Violation of these articles by any official or organ of power is a most serious crime and has no statute of limitations.
+The proposal treats an official's breach of any of these prohibitions as a grave crime with no statute of limitations.
 
-### 2.2. The Four Principles as State Guidelines
+### 2.2. Four principles for public policy
 
-They are not norms of direct action but obligate the state to take them into account when shaping policy:
+The government must explain how it takes each principle into account. Individuals face no penalty for declining to follow these guidelines.
 
 - **Develop yourself:** the state guarantees access to education, healthcare, and cultural development.
 - **Create and help:** legislation encourages volunteering, cooperatives, social entrepreneurship.
-- **Think on the long-term future:** consideration of the interests of future generations is mandatory when adopting laws and budgets.
+- **Think long-term:** consideration of the interests of future generations is mandatory when adopting laws and budgets.
 - **Preserve and multiply consciousness:** the state protects citizens from manipulative digital technologies, encourages digital hygiene, and limits the destructive impact of algorithms.
 
----
+## Section 3. The Council of the Future as a fourth branch of government
 
-## Section 3. The Fourth Ethical Branch of Power: The Council of the Future
+The constitution establishes a permanent Council and limits its powers. Module 8, Section 4 describes how it works.
 
-(Here, expand the section, as in Module 8, but with emphasis on constitutional status and powers, possibly with greater detail.)
+- The Council has 21 experts. Each serves a single 12-year term. One third of the members rotate every four years.
+- Universities, academies and civic organizations nominate candidates. Parliament elects them with approval from a citizens' assembly.
+- The constitution reserves a share of the budget for the Council. Only an independent tribunal can remove a member before their term ends, and only for a proven violation of law.
+- The Council can veto a bill that breaches any of the three prohibitions, threatens human survival or irreversibly harms future generations. Parliament needs a two-thirds vote and a public explanation to override a veto.
+- The annual *State of the Future* report assesses the effects of decisions over 50, 100 and 500 years. Topics include climate, AI, space exploration and genetic engineering.
 
-- Composition: 21 experts, term 12 years, rotation by one-third every 4 years.
-- Nominated by universities, academies, civic organizations.
-- Independence from parliament and government.
-- Veto power over legislative bills that threaten the survival of humanity or irreversibly harm future generations, with the possibility of override by a 2/3 parliamentary majority.
-- Annual report "The State of the Future."
-- Monitoring the alignment of state policy with long-term goals (climate, AI, space, genetic engineering).
+## Section 4. Long-term planning as a constitutional duty
 
----
-
-## Section 4. Long-Term Planning as a Constitutional Duty
-
-(Development of ideas from Module 7 on sovereign funds and from Module 8.)
+The state takes responsibility for the long-term funds proposed in Module 7. A fifty-year plan sets milestones. The assessment of consequences looks further ahead.
 
 - The state is obligated to adopt a "50-Year Development Strategy," updated every 5 years.
-- The budget must contain a section "Investments in the Future" — no less than 10% of expenditures is directed to long-term projects (climate, space, science, genetic bank).
+- The budget must contain a section "Investments in the Future" - no less than 10% of expenditures is directed to long-term projects (climate, space, science, genetic bank).
 - Independent long-term funds (climate, space, genetic) are created, whose resources cannot be withdrawn by the government for current needs.
 - Every significant state decision is accompanied by an "Impact Assessment on Future Generations" (analogous to environmental impact assessment, but expanded).
 
----
+## Section 5. Ethical limits on defence and security
 
-## Section 5. Defense and Security: Ethical Boundaries
+### 5.1. Duties of the armed forces and police
 
-### 5.1. The Army and Police: Protection, Not Suppression
-
-The Ethical State maintains armed forces and police for the protection of citizens from external aggression and internal violence. Their existence does not contradict the principles of the Spiral, as long as they function within the framework of the Three Prohibitions.
+The three prohibitions apply to actions taken in the line of duty.
 
 **Functions of the Army:**
 - Defense of sovereignty and territorial integrity.
@@ -107,95 +89,75 @@ The Ethical State maintains armed forces and police for the protection of citize
 - Protection of the life and property of citizens.
 - Maintenance of public order.
 
-### 5.2. Prohibition on Aggressive War
+### 5.2. The ban on wars of aggression
 
-The Ethical State does not initiate wars. The use of military force is permissible only in two cases:
-1.  **Self-defense:** a direct armed attack on the territory of the state.
-2.  **Humanitarian intervention:** the prevention of genocide or mass killings, sanctioned by the international community (the UN Security Council or, in the absence of its functionality, by a regional organization with subsequent international audit).
+The proposed state rejects aggressive war. It would consider military force only in two circumstances, subject to the UN Charter.
 
-Any use of force beyond these frameworks is a violation of the First Prohibition and a crime against peace.
+1. Self-defense in response to an armed attack.
+2. Prevention of genocide or mass killing under a UN Security Council mandate authorizing force.
 
-### 5.3. Total Prohibition on Lethal Autonomous Weapons Systems (LAWS)
+Even with a mandate, each use of lethal force requires separate scrutiny under the Canon. Was there a direct, imminent and proven threat to life? An independent public review must follow.
+
+### 5.3. The ban on lethal autonomous weapons systems (LAWS)
 
 The Ethical State does not develop, produce, procure, or employ weapons systems capable of making a decision to take human life without the participation of a human operator.
 
 **Imperative:** the decision to kill, even within the framework of self-defense, may be taken only by a human being who bears the full weight of ethical and legal responsibility for it. An algorithm is not a moral subject.
 
-### 5.4. Criminal Orders and the Duty to Refuse
+### 5.4. Criminal orders and the duty to refuse
 
-Service members and police officers are obliged to obey the orders of commanders and superiors, with the exception of orders that explicitly require the commission of acts violating the Three Prohibitions (killing without a direct threat, torture, enslavement) or other grave crimes.
+Under the Canon, service members and police officers must refuse orders that would breach any of the three prohibitions or require another grave crime.
 
-**Such an order is criminal and manifestly void.**
+The proposal protects those who refuse such orders from prosecution, disciplinary action and discrimination for refusing. Actual legal protections vary by country.
 
-A service member or police officer not only has the right but is **obliged to refuse to carry it out**. Refusal of a criminal order is not a violation of chain of command and does not entail criminal or disciplinary liability. On the contrary, the execution of a criminal order is a crime.
+## Section 6. Sovereignty and borders
 
-The state guarantees the protection of a person who refused a criminal order from persecution and discrimination.
+The state defends its borders and respects peoples' right to self-determination. Sovereignty cannot excuse breaches of the three prohibitions. Other countries can condemn abuses publicly and pursue lawful sanctions.
 
----
+The state has further responsibilities at its borders.
 
-## Section 6. Sovereignty and Borders
-
-The Ethical State possesses sovereignty over its territory and defends its borders. The Spiral recognizes the right of peoples to self-determination and political autonomy.
-
-However, **sovereignty is not absolute and cannot serve as justification for the violation of the Three Prohibitions within the country**. A state that tortures, kills, or enslaves its own citizens loses ethical legitimacy, and the principle of non-interference in internal affairs cannot be used to defend such a regime from international condemnation and sanctions.
-
-The defense of borders is ethical if the state:
 - Ensures a dignified life for its citizens and respects their rights.
 - Does not use borders to isolate citizens from the outside world and information.
 - Grants asylum to those fleeing persecution and torture in other countries.
 
 Border control must not turn into an instrument of enslavement or inhuman treatment.
 
----
+## Section 7. One reform scenario over 50-100 years
 
-## Section 7. Roadmap of Reforms: An Evolutionary Path Over 50–100 Years
-
-The Spiral rejects violent revolutions, which almost always lead to dictatorship and chaos. The transition to the Ethical State is a process of gradual, voluntary, and conscious reforms. Presented below is not a rigid plan but an indicative trajectory that may be adapted to specific historical and cultural conditions.
+The Spiral rejects violent seizures of power. The timelines are illustrative. Citizens may support one proposal, turn down another or change the order of reforms.
 
 | Stage | Approximate Timeline | Key Steps |
 |-------|----------------------|-----------|
-| **I. The Emergence of Ethical Consciousness** | 0–10 years | Creation of a network of Spiral communities, training of mentors, pilot projects in ecology and local self-governance. Introduction of optional courses on ethics and critical thinking in educational institutions. Public dialogue on the Three Prohibitions. |
-| **II. Institutional Pilots** | 10–25 years | Introduction of participatory budgeting in a number of municipalities. Creation of experimental citizens' assemblies at the local level. Adoption of laws on the mandatory publication of budgets and officials' declarations. Launch of the first cooperative banks and funds. Legislative prohibition of autonomous weapons and the death penalty (if not yet abolished). |
-| **III. Constitutional Changes** | 25–40 years | Enshrinement of the Three Prohibitions in the constitution as irrevocable norms. Establishment of the Council of the Future with the right of ethical veto. Transition to mandatory assessment of laws for long-term consequences. Reduction of the working week to 30 hours in pilot sectors. |
-| **IV. The Formation of the Ethical State** | 40–60 years | Full functioning of the fourth ethical branch of power. Decentralization and subsidiarity enshrined at all levels. Sovereign wealth funds of the future operating and protected from political interference. Education oriented toward the development of critical thinking and ethical awareness. |
-| **V. Global Coordination** | 60–100 years | The Ethical State actively participates in the work of the Council of Civilizations at the UN. International treaties concluded on the total prohibition of autonomous weapons, on digital sovereignty, on the protection of genetic heritage. Humanity enters the Era of Flourishing as a planetary civilization moving toward the stars. |
+| **I. The Emergence of Ethical Consciousness** | 0-10 years | Creation of a network of Spiral communities, training of mentors, pilot projects in ecology and local self-governance. Introduction of optional courses on ethics and critical thinking in educational institutions. Public dialogue on the Three Prohibitions. |
+| **II. Institutional Pilots** | 10-25 years | Introduction of participatory budgeting in a number of municipalities. Creation of experimental citizens' assemblies at the local level. Adoption of laws on the mandatory publication of budgets and officials' declarations. Launch of the first cooperative banks and funds. Legislative prohibition of autonomous weapons and the death penalty (if not yet abolished). |
+| **III. Constitutional Changes** | 25-40 years | Enshrinement of the Three Prohibitions in the constitution as irrevocable norms. Establishment of the Council of the Future with the right of ethical veto. Transition to mandatory assessment of laws for long-term consequences. Reduction of the working week to 30 hours in pilot sectors. |
+| **IV. The Formation of the Ethical State** | 40-60 years | Full functioning of the fourth ethical branch of power. Decentralization and subsidiarity enshrined at all levels. Sovereign wealth funds of the future operating and protected from political interference. Education oriented toward the development of critical thinking and ethical awareness. |
+| V. Global coordination | 60-100 years | Work with the proposed UN Council of Civilizations if established. Negotiate treaties on lethal autonomous weapons, digital sovereignty and protection of genetic heritage. |
 
-Each stage is realized only where there is sufficient public support and under no circumstances is imposed by force.
-
----
-
-## Section 8. Warning: The Spiral Is Not a State Ideology
-
-**The Spiral of Consciousness must not become a state religion or ideology.** It preserves full autonomy from any power.
+## Section 8. Community independence from government
 
 - No state may declare the Spiral its official doctrine.
 - Spiral communities may not receive state funding that places them in dependence on the authorities.
-- State officials who share the principles of the Spiral act as citizens and professionals, not as agents of the Spiral within the state apparatus.
+- Officials act within the limits of their office. Community membership confers no special powers.
 
-If any state attempts to use the symbolism and principles of the Spiral to justify aggression, repression, or the sacralization of power, this will be a perversion of the spirit of the system. The Spiral is a moral compass, not a sword and not a throne.
-
-Spiral communities in any country must preserve the ability to critique the state and to refuse cooperation if the state systematically violates the Three Prohibitions. Their loyalty is only to the Canon, not to a flag or a leader.
-
----
-
-*This document is part of the "Spiral of Consciousness" system. When distributing, be sure to include a link to the full set of modules.*
-
----
+Communities remain free to criticize the authorities and end cooperation if the state systematically breaches the prohibitions. Using Spiral symbols to justify repression or aggression is unacceptable.
 
 ## Frequently Asked Questions
 
 ### 1. "Isn't the Ethical State a hidden theocracy of the Spiral?"
 
-No, and the distinction is fundamental. Theocracy presupposes that power emanates from a deity and is exercised by its representatives on earth — priests or clergy. The Ethical State has no deity, no priesthood, no sacred scripture. The Three Prohibitions and the Four Principles are ethical norms, not articles of faith; they are rationally grounded and may be discussed publicly. The Council of the Future consists of experts (scientists, ecologists, lawyers), not clergy. The Spiral explicitly warns in Section 8: the state must not declare the Spiral its official ideology; Spiral communities must not receive state funding that renders them dependent. If any state attempts to use the Spiral to sacralise its power — that will be a perversion of the system's spirit. The Ethical State is a state that has consciously bound itself by ethics, not a state subordinated to a religious doctrine.
+Communities have no authority to appoint rulers or demand loyalty to the Spiral. Requiring a candidate for public office to recite the Words of Choice would violate Section 8.
 
 ### 2. "What about nuclear weapons? Can one possess them without violating the prohibitions?"
 
-This is a borderline question touching upon the First Prohibition. The mere possession of nuclear weapons is not killing — it is an act of deterrence. But their use would, with high probability, violate the First Prohibition: a nuclear strike is indiscriminate, strikes civilians on a mass scale, and makes a meaningful distinction between combatants and non-combatants impossible. The Spiral views nuclear weapons as an ethically limiting situation. In the ideal horizon, the Ethical State strives for complete nuclear disarmament — but not unilaterally, rather within the framework of verifiable international treaties. In the transitional phase, a doctrine of minimum deterrence (possession of a minimal arsenal solely to prevent attack) may be compatible with the ethical position, if accompanied by: a) a public commitment of no-first-use, b) a renunciation of tactical nuclear weapons that blur the line between conventional and nuclear war, c) active participation in the disarmament negotiation process. Nuclear weapons are not a solution, but a temporary insurance policy on the path to a world where they become unthinkable.
+Deterrence poses a dilemma. Can a state threaten to do something that would endanger civilians if carried out? The Spiral advocates complete disarmament through verifiable international agreements. In the meantime, it accepts minimal deterrence subject to a public pledge of no first use, renunciation of tactical nuclear weapons and participation in disarmament talks. Those conditions leave the dilemma unresolved and create no exception to the first prohibition.
 
 ### 3. "Does this work in multi-national federations?"
 
-Yes, and moreover — the principle of subsidiarity and the right of exit (Section 5) are specifically designed for complex, composite societies. In a multi-national federation, each nation or region may form its own institutions taking account of cultural specificity, so long as they do not violate the Three Prohibitions and do not infringe the rights of minorities within themselves. Subsidiarity does not require uniformity — it requires that each level of power do what cannot be effectively done at a lower level. The right of a region to peaceful exit (Section 1, point 5), upon settlement of obligations, reduces secessionist tensions: if exit is legal and does not entail war, the very incentive for forcible retention disappears. Switzerland is an example of a multilingual federation with strong subsidiarity and elements of direct democracy. The Ethical State does not require a "melting pot" that obliterates identities. On the contrary, it views diversity as a resource for resilience — provided that all parts recognise the supremacy of the Three Prohibitions.
+Regions could organize schools and local government differently. Each would still have to protect its own minorities. A peaceful exit procedure (Section 1, item 5) would require advance agreement on debts and shared services.
 
 ### 4. "What to do with current politicians who violate the prohibitions?"
 
-The Ethical State cannot be built by those who systematically violate its foundation. The concrete answer depends on the stage. If the country is only moving toward the Ethical State — the work proceeds through civil society: documentation of crimes, international pressure, support for independent media, refusal to cooperate with the repressive apparatus. If the Ethical State already exists — its constitution directly declares violation of the Three Prohibitions a most serious crime without statute of limitations. A politician who gave the order for torture or extrajudicial killing is subject to criminal prosecution regardless of position. This is precisely why the fourth ethical branch of power is needed — the Council of the Future, which evaluates the decisions of all branches of power and initiates public hearings upon suspicion of violation of the prohibitions. There is no compromise here: political expediency cannot cover up murder or torture. If the state is incapable of holding its own leadership accountable for violating the prohibitions — it has not yet become the Ethical State.
+Under the proposal, holding office offers no immunity. The Council of the Future can open hearings. An independent court decides guilt. Where these safeguards are missing, independent media and civic groups have a particular role. Public disclosure must take account of risks to survivors and witnesses.
+
+*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

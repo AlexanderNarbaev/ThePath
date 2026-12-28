@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'preact/hooks';
 import { paths } from '../../i18n/paths';
-import { modules, type ModuleMeta } from '../../i18n/modules';
+import { modules } from '../../i18n/modules';
 import { t, type Lang } from '../../i18n/ui';
 import { BASE_PATH } from '../../constants';
 
@@ -12,21 +12,8 @@ export default function PathTracker({ lang }: Props) {
 
   useEffect(() => {
     const data = JSON.parse(localStorage.getItem('spiral-progress') || '{}');
-    const p: Record<string, number> = {};
-    for (const key of Object.keys(data)) {
-      if (key.startsWith('progress-')) {
-        p[key] = data[key];
-      }
-    }
-    setProgress(p);
+    setProgress(data);
   }, []);
-
-  function getModuleProgress(modNum: number): number {
-    for (const [key, val] of Object.entries(progress)) {
-      if (key.includes(`-${modNum}`) && key.includes(lang)) return val as number;
-    }
-    return 0;
-  }
 
   const currentPath = paths.find((p) => p.id === activePath);
   if (!currentPath) return null;
@@ -39,6 +26,7 @@ export default function PathTracker({ lang }: Props) {
         {paths.map((p) => (
           <button
             class={`path-tab ${activePath === p.id ? 'active' : ''}`}
+            aria-pressed={activePath === p.id}
             onClick={() => setActivePath(p.id)}
           >
             {p.name[lang]}
@@ -46,10 +34,18 @@ export default function PathTracker({ lang }: Props) {
         ))}
       </div>
       <div class="path-modules">
-        <h4>{currentPath.name[lang]} — {currentPath.time[lang]}</h4>
+        <h4>{currentPath.name[lang]} · {currentPath.time[lang]}</h4>
+        {currentPath.id === 'quickstart' && (
+          <a href={`${BASE_PATH}/${lang}/manifesto`} class="path-module">
+            <span class="pm-num" aria-hidden="true">§</span>
+            <span class="pm-title">{t('nav.manifesto', lang)}
+              <small style="display:block;color:var(--color-text-secondary)">{t('paths.manifesto_note', lang)}</small>
+            </span>
+          </a>
+        )}
         {allModules.map((num) => {
           const mod = modules.find((m) => m.number === num);
-          const pct = getModuleProgress(num);
+          const pct = progress[`progress-${lang}-${num}`] ?? 0;
           const done = pct >= 80;
           if (!mod) return null;
           return (

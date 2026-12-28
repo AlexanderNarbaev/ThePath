@@ -1,0 +1,145 @@
+---
+import { BASE_PATH, type Lang } from '@/constants';
+import { home } from '@/i18n/home';
+import DailyChecklist from '@/components/interactive/DailyChecklist';
+
+const { lang } = Astro.props as { lang: Lang };
+const copy = home[lang];
+---
+
+<section id="practices" aria-labelledby="practice-title">
+  <h2 id="practice-title">{copy.practice}</h2>
+  <p>{copy.guide}</p>
+  <div class="practice-layout">
+    <minute-practice>
+      <div hidden class="moments" role="group" aria-labelledby="practice-title">
+        {copy.moments.map(([label], index) => (
+          <button type="button" data-step={index} aria-pressed={index === 0 ? 'true' : 'false'}>{label}</button>
+        ))}
+      </div>
+      {copy.moments.map(([moment, question, tip]) => (
+        <article>
+          <span class="meta-label">{moment}</span>
+          <h3>{question}</h3>
+          <p>{tip}</p>
+        </article>
+      ))}
+      <div hidden class="controls">
+        <span class="clock" role="timer">1:00</span>
+        <button type="button" class="btn-primary" data-pause={copy.pause} data-resume={copy.resume}>{copy.play}</button>
+        <button type="button" class="reset">{copy.reset}</button>
+        <label><input type="checkbox" /> {copy.sound}</label>
+        <audio preload="none" src={BASE_PATH + '/media/bell.mp3'}></audio>
+      </div>
+      <p role="status" data-end={copy.finished} data-error={copy.noSound}></p>
+    </minute-practice>
+    <aside>
+      <DailyChecklist lang={lang} client:load />
+      <small>{copy.privacy}</small>
+    </aside>
+  </div>
+</section>
+
+<script>
+  // Время отсчитываем по часам, даже если браузер замедляет вкладку в фоне.
+  class MinutePractice extends HTMLElement {
+    private timer?: number;
+
+    disconnectedCallback() {
+      window.clearInterval(this.timer);
+    }
+
+    connectedCallback() {
+      const controls = this.querySelector<HTMLElement>('.controls')!;
+      const moments = this.querySelector<HTMLElement>('.moments')!;
+      const items = this.querySelectorAll('article');
+      const buttons = moments.querySelectorAll('button');
+      const play = controls.querySelector('button')!;
+      const start = play.textContent;
+      const reset = controls.querySelector<HTMLButtonElement>('.reset')!;
+      const clock = controls.querySelector<HTMLElement>('.clock')!;
+      const sound = controls.querySelector('input')!;
+      const bell = controls.querySelector('audio')!;
+      const status = this.querySelector<HTMLElement>('[role=status]')!;
+      let remaining = 60000;
+      let deadline = 0;
+
+      const stop = () => {
+        window.clearInterval(this.timer);
+        this.timer = undefined;
+      };
+      const restart = () => {
+        stop();
+        bell.pause();
+        remaining = 60000;
+        clock.textContent = '1:00';
+        status.textContent = '';
+        play.textContent = start;
+        reset.disabled = true;
+      };
+      const tick = () => {
+        remaining = Math.max(0, deadline - Date.now());
+        const seconds = Math.ceil(remaining / 1000);
+        clock.textContent = seconds >= 60 ? '1:00' : '0:' + String(seconds).padStart(2, '0');
+        if (remaining > 0) return;
+        stop();
+        play.textContent = start;
+        status.textContent = status.dataset.end!;
+        if (sound.checked) {
+          bell.currentTime = 0;
+          bell.play().catch(() => {
+            if (remaining === 0) status.textContent += ' ' + status.dataset.error;
+          });
+        }
+      };
+
+      play.onclick = () => {
+        if (this.timer !== undefined) {
+          tick();
+          stop();
+          if (remaining) play.textContent = play.dataset.resume!;
+          return;
+        }
+        if (!remaining) restart();
+        deadline = Date.now() + remaining;
+        this.timer = window.setInterval(tick, 200);
+        play.textContent = play.dataset.pause!;
+        reset.disabled = false;
+      };
+      reset.onclick = restart;
+      sound.onchange = () => sound.checked ? bell.load() : bell.pause();
+      const select = (index: number) => {
+        restart();
+        items.forEach((article, i) => { article.hidden = i !== index; });
+        buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+      };
+      buttons.forEach((button, i) => {
+        button.onclick = () => { if (items[i].hidden) select(i); };
+      });
+      select(0);
+      moments.hidden = controls.hidden = false;
+    }
+  }
+  customElements.define('minute-practice', MinutePractice);
+</script>
+
+<style>
+  #practices { border-block: 1px solid var(--color-border); padding: 2.25rem 0; }
+  .practice-layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 6%; margin-top: 1.8rem; }
+  .controls:not([hidden]), .moments:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.1rem; }
+  .moments:not([hidden]) ~ article span { display: none; }
+  .moments button { color: var(--color-text-secondary); border-bottom: 2px solid transparent; }
+  button { min-height: 44px; cursor: pointer; font-size: .95rem; }
+  button[aria-pressed="true"] { color: var(--color-gold); border-color: currentColor; }
+  h3 { font-size: 1.28rem; margin: 1.1rem 0 .5rem; font-weight: 500; }
+  p { color: var(--color-text-secondary); line-height: 1.65; }
+  article { margin-bottom: 1.25rem; }
+  .clock { font: 1.6rem var(--font-mono); font-variant-numeric: tabular-nums; }
+  [role="status"]:not(:empty) { margin-top: .65rem; color: var(--color-gold); }
+  .reset { color: var(--color-gold); }
+  button:disabled { color: var(--color-text-secondary); cursor: default; }
+  label { display: flex; align-items: center; gap: .5rem; cursor: pointer; font-size: .9rem; }
+  input { accent-color: var(--color-gold); width: 1rem; height: 1rem; }
+  small { color: var(--color-text-secondary); display: block; text-align: center; margin-top: .6rem; }
+  @media (max-width: 790px) { .practice-layout { grid-template-columns: 1fr; gap: 1.5rem; } }
+</style>

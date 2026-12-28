@@ -21,7 +21,7 @@ const base = BASE_PATH;
       {modules.map(m => (
         <li class:list={['sidebar-item', { active: currentModule === m.number }]}>
           <a href={`${base}/${lang}/modules/${m.slug}`}>
-            <span class="sidebar-num">{m.number}</span>
+            <span class="sidebar-num">{m.number < 15 ? m.number : '§'}</span>
             <span class="sidebar-module-title">{m.title[lang]}</span>
           </a>
         </li>
@@ -51,7 +51,7 @@ const base = BASE_PATH;
   .sidebar-item { margin-bottom: 0.125rem; }
   .sidebar-item a { display: flex; align-items: baseline; gap: 0.5rem; padding: 0.4rem 0.75rem; border-radius: 6px; font-size: 0.85rem; text-decoration: none; color: var(--color-text-secondary); transition: all 0.15s; }
   .sidebar-item a:hover { background: var(--color-card-bg); color: var(--color-text-primary); }
-  .sidebar-item.active a { background: var(--color-accent); color: white; font-weight: 500; }
+  .sidebar-item.active a { background: var(--color-accent); color: var(--color-bg-primary); font-weight: 500; }
   .sidebar-num { font-size: 0.7rem; opacity: 0.6; min-width: 1.2em; text-align: right; }
   .sidebar-module-title { flex: 1; }
   @media (max-width: 768px) {
