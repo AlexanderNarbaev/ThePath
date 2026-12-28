@@ -46,7 +46,7 @@ Na oficina comunitária, você pode pegar uma ferramenta emprestada e aprender a
 1. Encontre um espaço adequado e verifique quais trabalhos são seguros e permitidos no local.
 2. Descubra quem pode emprestar ferramentas por um tempo.
 3. Use doações voluntárias ou o fundo da comunidade para comprar ferramentas que faltam.
-4. Combinem as regras de caução. Anotem no registro quem pegou a ferramenta e quando vai devolvê-la.
+4. Combinem as regras de caução. Com o consentimento de quem pega a ferramenta, anotem o nome e a data prevista de devolução.
 5. Orientem todos sobre segurança antes do primeiro uso. Uma pessoa com formação adequada deve se responsabilizar pelo trabalho com máquinas e ferramentas elétricas.
 
 Escolha o equipamento que melhor se adapte aos projetos e habilidades do grupo.
@@ -103,7 +103,7 @@ Para cascas de vegetais, capim e folhas secas, é útil ter três compartimentos
 
 O banco guarda sementes de variedades locais e informações sobre os lugares onde elas cresceram bem.
 
-- Etiquete cada pacote com a variedade, local e ano de coleta. Registre quem pegou as sementes e quem as devolveu.
+- Anotem a variedade, o ano e o local da coleta. Peçam autorização para registrar o nome de quem retira e devolve sementes. Só publiquem as coordenadas exatas com a permissão das pessoas afetadas.
 - Após a colheita, se possível, devolva uma quantidade de sementes igual ou superior à que pegou.
 - Para preservar uma variedade, evite guardar sementes de híbridos de primeira geração (F1). Seus descendentes podem diferir consideravelmente das plantas-mãe.
 
@@ -150,14 +150,14 @@ Se uma enchente isolar um povoado de seus fornecedores, a oficina só poderá co
 **A ideia:** rotulagem voluntária de bens e serviços que se alinham com os princípios da economia regenerativa e os padrões éticos da Espiral.
 
 **Critérios de Certificação (Rascunho):**
-1. **Produção:** a empresa é uma cooperativa ou atende aos critérios de remuneração justa do trabalho e participação dos trabalhadores na gestão.
+1. **Produção.** Em qualquer empresa, inclusive nas cooperativas, os auditores verificam se os trabalhadores recebem remuneração justa e participam da gestão.
 2. **Materiais.** Usam-se materiais reciclados ou renováveis. Substâncias tóxicas são eliminadas ou reduzidas ao mínimo.
 3. **Durabilidade:** o bem é projetado para uma longa vida útil e é reparável.
 4. **Embalagem.** Mínima, reutilizável ou compostável.
 5. **Transparência:** o produtor publica informações sobre a cadeia de abastecimento e o impacto ambiental.
-6. **Proibições.** O produto não está ligado à violação de nenhuma das três proibições. Não há trabalho forçado, testes cruéis em animais nem fabricação de instrumentos de tortura ou escravização.
+6. **Proibições.** A produção respeita as três proibições. Excluem-se o trabalho forçado e a fabricação de instrumentos de tortura ou escravização. O selo também exige que não sejam feitos testes cruéis em animais.
 
-Na proposta, auditores independentes concedem o selo. O Estado pode levar os resultados em conta nas compras públicas. A falta do selo voluntário, por si só, não deve impedir o acesso ao mercado.
+Na proposta, auditores independentes concedem o selo. Nas compras públicas, contam as características comprovadas do produto. É possível comprová-las sem o selo. Sua ausência, por si só, não impede o acesso ao mercado.
 
 ## Seção 6. Educação e transmissão de habilidades
 
@@ -172,7 +172,7 @@ Na proposta, auditores independentes concedem o selo. O Estado pode levar os res
 
 ### 6.2. Mentoria e intercâmbio de competências
 
-A troca segue a ideia de que “você me ensina inglês e eu ensino marcenaria a você”. Mantenham uma tabela simples com três colunas, o nome de cada pessoa, o que sabe fazer e o que quer aprender.
+A troca segue a ideia de que “você me ensina inglês e eu ensino marcenaria a você”. Mantenham uma tabela simples com três colunas, o nome de cada pessoa, o que sabe fazer e o que quer aprender. Peçam autorização a cada pessoa antes de incluí-la na tabela.
 
 ### 6.3. Aulas para crianças
 
@@ -187,7 +187,7 @@ Revise o plano antes do lançamento e retorne à lista durante o período de ava
 - [ ] Auditoria de recursos realizada (terra, edifícios, ferramentas, competências dos membros).
 - [ ] Grupo de trabalho formado (3-5 pessoas).
 - [ ] Plano elaborado (objetivos, etapas, orçamento, fontes de financiamento, cronograma).
-- [ ] Reunião geral realizada (aprovação do plano, distribuição de papéis).
+- [ ] A assembleia geral aprovou o plano e cada pessoa aceitou sua função.
 - [ ] Forma jurídica registrada (se necessário).
 - [ ] Começou um projeto-piloto com duração de 3 a 6 meses.
 - [ ] Reflexão regular (o que funciona, o que não funciona) - a cada 2 semanas no grupo de trabalho, a cada 3 meses na assembleia geral.
@@ -205,7 +205,7 @@ ESTATUTO DA OFICINA COMUNITÁRIA “NOME”
 3. Direitos — pegar ferramentas emprestadas por até 7 dias, com registro no livro de empréstimos.
 4. Deveres — devolver as ferramentas limpas e comunicar qualquer avaria.
 5. Financiamento — contribuições voluntárias (sugestão de US$ 1 por uso) e financiamento coletivo.
-6. Caução para ferramentas caras, a critério do coordenador.
+6. A assembleia define o valor da caução para ferramentas caras e as condições de reembolso. A coordenação aplica as regras acordadas.
 7. Segurança — orientação antes do primeiro uso.
 ```
 

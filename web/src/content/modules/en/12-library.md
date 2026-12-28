@@ -28,7 +28,7 @@ In Suvorov’s The Science of Victory, consider the importance of understanding 
 
 - **Immanuel Kant. Groundwork of the Metaphysics of Morals**. Why treating someone merely as a means is wrong. *Modules 0, 2.*
 
-- **John Stuart Mill. Utilitarianism**. How to weigh the consequences of a decision when seeking the greatest good for the greatest number. *Module 2.*
+- **John Stuart Mill. Utilitarianism**. How can we weigh the consequences for everyone affected? In Chapter 4 of the treatise, the Spiral sets a limit to that calculation. Even the greatest overall benefit cannot override the prohibitions. *Module 2.*
 
 - **Friedrich Nietzsche. Beyond Good and Evil**. A critique of traditional morality and an exploration of the will to power. Compare the assumptions of different moral systems. *Module 11.*
 
@@ -122,7 +122,7 @@ In Suvorov’s The Science of Victory, consider the importance of understanding 
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. How a group reaches consent when it has resolved reasoned objections. *Module 8.*
 
-- **James Surowiecki. The Wisdom of Crowds**. Why collective decisions often surpass the decisions of experts. *Module 8.*
+- **James Surowiecki. The Wisdom of Crowds**. When might a group’s judgement be more accurate than an expert’s? Consider what changes when people are afraid to challenge the majority. *Module 8.*
 
 - **Clay Shirky. Here Comes Everybody**. How people organise collective action online. *Modules 4, 8.*
 
@@ -262,7 +262,7 @@ Bring one idea you disagree with to the meeting, along with the page where other
 
 ### 1. "Why so many books? Is it enough just to read the Canon?"
 
-Module 0 introduces the axioms, prohibitions and principles. Community membership requires no examination on this reading list.
+Module 0 introduces the axioms, prohibitions and principles. Community membership requires no examination on this reading list. Reading every book here still wouldn’t qualify you to lead a Reconciliation Circle on your own. That requires training, practice and the community council’s approval (Module 5, Section 15).
 
 ### 2. "How do I choose what to read if I have little time?"
 

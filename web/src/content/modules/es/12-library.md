@@ -28,7 +28,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 - **Immanuel Kant. Fundamentación de la metafísica de las costumbres.** Por qué es moralmente inadmisible tratar a una persona como un simple medio. *Módulos 0 y 2.*
 
-- **John Stuart Mill. El utilitarismo.** El principio del mayor bien para el mayor número de personas ofrece un criterio para evaluar las consecuencias de una decisión difícil. *Módulo 2.*
+- **John Stuart Mill. El utilitarismo.** ¿Cómo comparar las consecuencias para todas las personas afectadas? En el capítulo 4 del tratado, la Espiral pone un límite a ese cálculo. Ni el mayor beneficio conjunto anula las prohibiciones. *Módulo 2.*
 
 - **Friedrich Nietzsche. Más allá del bien y del mal.** Su crítica a la moral tradicional y su idea de la voluntad de poder invitan a comparar distintos sistemas morales. *Módulo 11.*
 
@@ -122,7 +122,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making.** Cómo alcanza un grupo el consentimiento una vez resueltas las objeciones razonadas. *Módulo 8.*
 
-- **James Surowiecki. La sabiduría de los grupos.** Por qué una decisión colectiva puede superar a la de los expertos. *Módulo 8.*
+- **James Surowiecki. La sabiduría de los grupos.** ¿En qué condiciones puede acertar más un grupo que un experto? Piensa qué cambia si los participantes temen discrepar de la mayoría. *Módulo 8.*
 
 - **Clay Shirky. Here Comes Everybody.** Cómo se organiza la gente en internet para actuar en común. *Módulos 4 y 8.*
 
@@ -262,7 +262,7 @@ Lleva a la reunión una idea con la que discrepes y anota la página donde los d
 
 ### 1. ¿Por qué hay tantos libros? ¿Basta con leer el Canon?
 
-El módulo 0 presenta los axiomas, las prohibiciones y los principios. Para formar parte de la comunidad no tienes que pasar un examen sobre estas lecturas.
+El módulo 0 presenta los axiomas, las prohibiciones y los principios. Para formar parte de la comunidad no tienes que pasar un examen sobre estas lecturas. Ni siquiera leer todos estos libros te habilita para dirigir un Círculo de reconciliación por tu cuenta. Necesitas formación, práctica y la autorización del consejo de la comunidad (módulo 5, sección 15).
 
 ### 2. ¿Cómo elijo qué leer si tengo poco tiempo?
 

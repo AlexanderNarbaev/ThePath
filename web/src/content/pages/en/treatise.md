@@ -34,13 +34,13 @@ By development we mean a real gain in our ability to understand the world, make 
 
 In an early Buddhist discourse (SN 22.59), the Buddha cautions against identifying even with one’s own consciousness. Spiritual growth itself can become an endless preoccupation with who I’ve become and how far ahead of others I am.
 
-Suppose the boy stops counting his neat stitches and notices how tired Grandma is. The Spiral has good reason to value that kind of attention. We have yet to agree on what multiplying consciousness would mean or why we should do it.
+The boy stops counting the stitches he got right and notices how tired his grandmother is. Now he can ask if it’s time to stop. This is what [expanding consciousness in daily life](/en/modules/0-canon/#canon-growth) means to us. We have no scale for deciding which of them has more of it.
 
 </details>
 
 ## 2. Where does duty come from?
 
-The [Canon](/en/modules/0-canon/) says our actions have consequences and the future is not predetermined. Those are two distinct claims. Someone who believes in predestination may still think the harvest depends on sowing the seed. We can go out into the field together while disagreeing about the second axiom.
+Section 1 of the [Canon](/en/modules/0-canon/) puts two claims side by side. Our actions have consequences. The future is not predetermined. Someone who believes in predestination may still think the harvest depends on whether they sow the seed. We can go out into the field together while disagreeing about the second axiom.
 
 These premises alone do not oblige me to protect anyone else’s life. A cunning tyrant can foresee consequences too. Here we make a moral choice. **Someone else’s pain matters to the person who feels it. The mere fact that it is theirs gives me no reason to discount it.**
 
@@ -51,7 +51,7 @@ These premises alone do not oblige me to protect anyone else’s life. A cunning
 
 The Qur’an (81:28–29) speaks both of the human will to follow the straight path and of its dependence on God’s will. A Muslim may sincerely claim a choice as their own while regarding the very ability to choose as a gift from God.
 
-Whether they accept the Canon’s second axiom is for them to decide. If joining the Spiral would mean professing a belief they do not hold, they have good reason to stay outside the community. Their share of the harvest they helped grow remains the same.
+When considering membership, they decide for themselves whether they are ready to take responsibility for the consequences of their choices. [The practical meaning of the axioms](/en/modules/0-canon/#canon-choice) leaves room for differing views on predestination. If they decide against joining, they still get their full share of the harvest they helped grow.
 
 </details>
 
@@ -82,12 +82,12 @@ The [three prohibitions](/en/modules/2-ethics/) bind the victor and the majority
 
 **Suppose torture is certain to save a city.** Let’s accept the premise of the thought experiment in full. Refusing to torture would carry a terrible price. Even so, we would give no one the right to torture another person. This is a boundary of our ethics. Someone committed to maximising total welfare may disagree. In a real city there is a further question. Who gets the power to declare a guess a certainty, and how can a prisoner challenge them?
 
-The Canon says that all our other duties follow from the three prohibitions. Try it with a promise. I told my neighbour I would come at seven to water her plants. I changed my mind and never told her. I haven’t killed, tortured or enslaved anyone. The plants survived the heat. Why do I owe her an apology? I gave her reason to count on me. To say that deceit kills trust captures something of how it feels to be let down. A metaphor cannot derive a duty to keep promises from a ban on killing.
+The answers to common questions at the end of the Canon’s core include [an argument that the three prohibitions suffice](/en/modules/0-canon/#canon-limits). Try it with a promise. I told my neighbour I would come at seven to water her flowers. I changed my mind and didn’t let her know. I didn’t kill, torture or enslave anyone. The flowers survived the heat. Why do I owe her an apology? I gave her reason to count on me. To say that deceit kills trust captures something of how it feels to be let down. But we cannot use that metaphor to derive the duty to keep a promise from the prohibition on killing.
 
 <details class="objection" id="objection-4">
 <summary>What if oppressors cooperate very well?</summary>
 
-Human traffickers can trust each other for years, keep their word and split the profits. The Canon says that violating the prohibitions makes lasting cooperation impossible. Whose cooperation do we mean?
+Human traffickers can trust each other for years, keep their word and split the profits. Section 2 of the core says that violating the prohibitions makes lasting cooperation impossible. Whose cooperation do we mean?
 
 If we mean the traffickers’ own enterprise, we have a counterexample. If we mean the free cooperation of everyone affected, we have already recognised the captive’s right to decide whether to take part. We defend that right even at the cost of bringing down a stable order. The benefits of cooperation alone cannot establish it.
 
@@ -200,9 +200,9 @@ One reading of the southern African idea of [Ubuntu](https://www.scielo.org.za/j
 <details class="objection" id="objection-11">
 <summary>What if the people we must report to are the torturers?</summary>
 
-The Canon requires us to refer the case to law enforcement and forbids torture. Section 9 of Module 5 requires us to report what happened immediately and to seek a safe way to do so. Suppose officers at the only police station we can reach torture detainees. For now there is no safe way to report the case.
+The Canon requires us to refer the case to law enforcement and forbids torture. Module 5, section 9 requires us to report the case as soon as we can do so safely and lawfully. Suppose officers at the only police station we can reach torture detainees. For now there is no safe way to report the case.
 
-In this thought experiment, protecting people from torture takes priority over reporting the case immediately. We protect the person harmed, preserve the evidence and work with an independent lawyer to find a safe, lawful way to report what happened. The duty to report remains. We must also answer for the delay and the risk of further harm. None of this excuses taking the law into our own hands.
+We act at once to protect the person harmed, preserve evidence and work with an independent lawyer to find a safe, lawful way to report. We record why we had to delay the report and who is responsible for making it. An independent person reassesses the risk whenever circumstances change and at least once a day. We fulfil [the duty to report](/en/modules/0-canon/#canon-report) at the first safe, lawful opportunity. We must also answer for the delay and the risk of further harm.
 
 </details>
 
@@ -307,7 +307,7 @@ Another time we may manage more. In your own words, name one thing you’re will
 
 The Canon forbids turning the Spiral into a state ideology. Under the proposal in Module 13, the government must explain how it takes each of the four principles into account. Citizens face no penalty for declining to follow them. Yet we all share one budget. In the spirit of John Rawls’s political liberalism, how do we justify exercising power over citizens who reject our teachings?
 
-Module 13 reserves at least a tenth of the budget for long-term projects. Why that particular share when a hospital is closing a ward today? We must show what different allocations would achieve and who would suffer in each case. If we cannot justify that threshold to our fellow citizens, we must revise our proposal even when we have the votes to pass it.
+Module 13 proposes spending at least a tenth of the budget on long-term projects. Why that much if the hospital is closing a ward today? We need to show what each allocation would achieve and who would bear the cost. If we cannot justify the threshold to our fellow citizens, we must [revise or reject the proposal](/en/modules/0-canon/#canon-state), even if we have enough votes to pass it.
 
 </details>
 

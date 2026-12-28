@@ -9,7 +9,7 @@ subtitle: "Qué podemos comprobar y dónde empieza la decisión ética"
 
 Si desactivas las notificaciones, ¿puedes terminar un capítulo sin perder el hilo? Puedes probarlo. Pero si un amigo espera tu llamada, te toca decidir si quieres dedicar la noche a leer.
 
-El Canon parte de dos axiomas. Nuestros actos como seres conscientes tienen consecuencias reales y nuestras decisiones pueden cambiar el futuro. Preservar la conciencia es uno de los cuatro principios de la Espiral. La experiencia puede indicar si un ejercicio nos ayuda a vivir de acuerdo con ese principio. Si estorba, podemos cambiarlo.
+El Canon parte de dos axiomas. Nuestros actos tienen consecuencias reales. El futuro está abierto y depende de nuestras decisiones. El segundo axioma no se deduce del primero. En la práctica, aceptar el segundo significa comprometerse a tener en cuenta lo que cambiará con nuestra elección. Podemos discrepar sobre la predestinación y decidir juntos cuándo sembrar. Nadie tiene que renunciar a su fe ni a sus convicciones filosóficas. Preservar y ampliar la conciencia es uno de los cuatro principios de la Espiral. La experiencia nos permite valorar si un ejercicio nos ayuda a vivir de acuerdo con esa elección. Si nos lo impide, conviene revisarlo.
 
 ## 1. La segunda ley de la termodinámica y la neguentropía
 
@@ -45,7 +45,7 @@ En una sola ronda del dilema del prisionero, a cada jugador le conviene traicion
 
 La estrategia *Tit for Tat* ganó los torneos que Robert Axelrod describe en *La evolución de la cooperación* (1984). El jugador empieza cooperando y en cada ronda posterior repite la jugada anterior del otro. El resultado depende de las reglas y de quién más participe. Un solo error puede dejar a dos jugadores que usen esta estrategia intercambiando represalias durante muchas rondas.
 
-Alguien puede contar con que le perdonen una traición. Quien recibe una amenaza puede obedecer. Observar cómo actúa la gente no basta para determinar qué tenemos derecho a hacer. La Espiral rechaza matar, torturar y esclavizar por razones éticas. El apartado 2 del Canon precisa el alcance de las prohibiciones.
+Un jugador puede contar con que su compañero le perdone una traición. Una persona amenazada puede obedecer. Hasta los traficantes de personas pueden cooperar durante años. Observar cómo actúa la gente no basta para saber qué tiene derecho a hacer. Las prohibiciones del apartado 2 del Canon expresan una elección ética. La tortura y la esclavización están prohibidas sin excepción. Solo se permite matar intencionadamente para defender la vida propia o ajena ante una amenaza directa, inminente y comprobada. Todo uso de fuerza letal exige una revisión pública posterior.
 
 ## 4. Pensamiento sistémico y decisiones a largo plazo
 
@@ -56,7 +56,7 @@ Puede ser un indicio del sesgo del presente. Un modelo llamado descuento hiperb�
 Una ciudad afronta un problema parecido cuando debe reparar una tubería rota y renovar una conducción antigua. La Espiral propone dos formas de tener en cuenta los costes futuros.
 
 - Un fondo para las generaciones futuras reserva parte de los ingresos actuales para necesidades a largo plazo (módulo 7).
-- El Consejo del Futuro publica su valoración de los proyectos de ley. En la versión completa del modelo, puede vetar una propuesta. El Parlamento puede levantar el veto con dos tercios de los votos y una explicación pública (módulos 8 y 13).
+- El Consejo del Futuro publica su valoración de los proyectos de ley. En la versión completa del modelo, puede vetar una propuesta. El Parlamento puede levantar el veto con dos tercios de los votos y una explicación pública (módulos 8 y 13). Sea cual sea el resultado de la votación, las prohibiciones constitucionales siguen vigentes.
 
 Nick Bostrom y Toby Ord han escrito sobre los riesgos para el futuro de la humanidad. Ord los analiza en *El precipicio* (2020). William MacAskill estudia nuestras obligaciones hacia generaciones lejanas en *Lo que le debemos al futuro* (2022). La mirada a largo plazo es uno de los cuatro principios de la Espiral. Por muchas vidas que un proyecto prometa salvar en el futuro, no justifica torturar a alguien hoy.
 

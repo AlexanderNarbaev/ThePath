@@ -37,7 +37,7 @@ Achte darauf, ob der Schüler Tatsachen von Vermutungen unterscheidet, die Folge
 Pro Woche finden zwei Termine von je 2–3 Stunden statt, insgesamt also 16–24 Stunden. Den größten Teil der Zeit spielen die Teilnehmer Situationen durch und üben, selbst Unterricht zu geben. Die Kursmodule sind unabhängig von den Modulen der Spirale nummeriert.
 
 ### Modul 1. Philosophie und Ethik der Spirale (Woche 1)
-Ihr vertieft die Axiome, Verbote und Prinzipien aus Modul 0 sowie das Verhältnis zum Staat und besprecht konkrete Fälle.
+Ihr vertieft die Axiome, Verbote und Prinzipien aus Modul 0 sowie das Verhältnis zum Staat und besprecht konkrete Fälle. Ein Schüler glaubt an Vorherbestimmung und entscheidet trotzdem, wann er sät. Was würde sich ändern, wenn er eine Woche später säte? Ihr könnt prüfen, wie er die Folgen seiner Wahl abwägt, ohne von ihm zu verlangen, seine Überzeugungen aufzugeben.
 
 ### Modul 2. Gespräche moderieren und aktiv zuhören (Woche 1)
 Grundsätze der gewaltfreien Kommunikation nach Rosenberg. Rollenspiel „Ein schwieriges Gespräch“.
@@ -91,7 +91,7 @@ Auch wenn die Dienstleitung das Treffen vorgeschlagen hat, kann jeder Beschäfti
 ## Abschnitt 4. Programme für Kinder und Jugendliche
 
 ### 4.1. 5–8 Jahre (Märchen, Ausmalbilder und einfache Regeln)
-Erzähl die Geschichte vom Ersten Knoten. In seiner warmen Höhle hört ein Igel den Schlaf rufen. „Schlaf ein, löse dich auf, nichts wird wehtun.“ Der Igel entscheidet sich, hinauszugehen. Klein und stachelig, aber ganz er selbst. Frag die Kinder, wann der Igel Angst hatte und was ihm bei der Entscheidung geholfen hat. Lade sie ein, ihre eigene Spirale zu malen und eine Regel für die Woche zu wählen, etwa „Ich frage, bevor ich etwas nehme, das anderen gehört.“ Plane höchstens 30 Minuten ein.
+Erzähl die Geschichte vom Ersten Knoten. In seiner warmen Höhle hört ein Igel den Schlaf rufen. „Schlaf ein, löse dich auf, nichts wird wehtun.“ Der Igel entscheidet sich, hinauszugehen. Klein und stachelig, aber ganz er selbst. Frag die Kinder, wann der Igel Angst hatte und was ihm bei der Entscheidung geholfen hat. Lade sie ein, ihre eigene Spirale zu malen und eine Regel für die Woche zu wählen, etwa „Ich frage, bevor ich etwas nehme, das anderen gehört.“ Plane höchstens 30 Minuten ein. Wenn die Kinder finden, der Igel sollte sich ausschlafen, darf die Geschichte so enden.
 
 ### 4.2. 9–12 Jahre (Comics, Heldengeschichten und erste ethische Dilemmata)
 Die Kinder zeichnen einen Comic über den Ersten Knoten und die Kräfte des Verfalls oder erzählen von Streitschlichtern an der Schule. Schlag ihnen für ein Spiel ein Dilemma vor. „Ihr findet eine Geldbörse. Niemand ist in der Nähe. Was tut ihr und warum?“ Hör dir verschiedene Antworten an. Dann könnt ihr mit einem erfundenen Streit einen kurzen Versöhnungskreis üben. Ein Erwachsener achtet auf die Regeln und beendet das Spiel, wenn sich jemand unwohl fühlt.
@@ -136,7 +136,7 @@ Die Teilnahme ist freiwillig. Der weltliche Kurs kann in einer Arbeitsgemeinscha
 
 ### 4.4. Das Ritual des Erwachsenwerdens als freiwilliger bürgerschaftlicher Akt
 
-Mit 16–18 Jahren können Jugendliche am Ritual des Erwachsenwerdens teilnehmen (Modul 3). Gemeinschaft und Familie respektieren sowohl die Teilnahme als auch die Entscheidung dagegen.
+Mit 16–18 Jahren können Jugendliche am Ritual des Erwachsenwerdens teilnehmen (Modul 3). Gemeinschaft und Familie respektieren sowohl die Teilnahme als auch die Entscheidung dagegen. Die Feier allein macht Jugendliche nicht zu Mitgliedern der Gemeinschaft.
 
 ## Abschnitt 5. Bewertung und Zertifizierung ohne Indoktrination
 
@@ -152,15 +152,15 @@ Mit 16–18 Jahren können Jugendliche am Ritual des Erwachsenwerdens teilnehmen
 - **Portfolio.** Die Schüler wählen ihre Arbeiten selbst aus. Persönliche Geschichten anderer und Protokolle aus Kreisen bleiben vertraulich.
 - **Selbsteinschätzung.** Jeder Schüler beurteilt seine Fortschritte selbst.
 - **Rückmeldungen von Gleichaltrigen.** Konstruktive Hinweise ohne Noten.
-- **Praktischer Nachweis.** Die Teilnehmer zeigen ihre Fähigkeiten, indem sie ein Seminar, einen Versöhnungskreis oder eine ethische Beratung leiten.
+- **Praktischer Nachweis.** Die Teilnehmer zeigen ihre Fähigkeiten, indem sie ein Seminar, einen Versöhnungskreis oder eine ethische Beratung leiten. Spielt für die Prüfung erfundene Fälle durch.
 
 ### 5.3. Zertifizierung von Mentoren
 
-Das Basiszertifikat bestätigt die Vorbereitung auf den Unterricht mit Kindern und Erwachsenen in der Gemeinschaft. Für die eigenständige Leitung von Versöhnungskreisen gilt ein eigenes Verfahren (Modul 5, Abschnitt 15). Dazu gehören mindestens acht Stunden Ausbildung, die Beobachtung von zwei Kreisen, die gemeinsame Leitung eines dritten mit einem erfahrenen Kollegen und ein Beschluss des Gemeinschaftsrats.
+Praktizierende dürfen Neulingen die Übungen zeigen. Die goldene Spirale ersetzt keine Ausbildung für die Arbeit mit Kindern, Menschen in Krisen oder Konfliktparteien. Das Basiszertifikat bestätigt die Vorbereitung auf den Unterricht mit Kindern und Erwachsenen in der Gemeinschaft. Für die eigenständige Leitung von Versöhnungskreisen gilt ein eigenes Verfahren (Modul 5, Abschnitt 15). Dazu gehören mindestens acht Stunden Ausbildung, die Beobachtung von zwei Kreisen, die gemeinsame Leitung eines dritten mit einem erfahrenen Kollegen und ein Beschluss des Gemeinschaftsrats.
 
 Die Spezialisierung für staatliche Einrichtungen bescheinigt die Ausbildung in Ethikberatung. Über die Zulassung zur Arbeit entscheidet die jeweilige Einrichtung selbst.
 
-Die Zertifikate gelten zwei Jahre. Danach muss die Qualifikation erneut nachgewiesen werden. Die Zertifikate verleihen kein Recht, Befehle zu erteilen oder Teilnehmer auszuschließen.
+Die Zertifikate gelten zwei Jahre. Danach muss die Qualifikation erneut nachgewiesen werden. Die Zertifikate verleihen kein Recht, Befehle zu erteilen oder Teilnehmer auszuschließen. Wer mit einem Hilfsmittel kommuniziert, braucht Zeit für die Antwort. Prüft bei allen, ob sie Gefahr erkennen und die Sitzung abbrechen können.
 
 ## Abschnitt 6. Checkliste für ein Bildungsprogramm in der Gemeinschaft
 
@@ -221,6 +221,6 @@ Schau, was nach einem Nein passiert. Wird ein Schüler nicht mehr zu anderen Tre
 
 ### 4. „Brauchen Mentoren ein Zertifikat? Entsteht dadurch eine Hierarchie?“
 
-Frag nach, bei wem du dich über einen Mentor selbst beschweren kannst. In der Gemeinschaft ist der Mentorenkreis für seine Arbeit verantwortlich. Für Beschwerden über die Leitung eines Versöhnungskreises gilt das Verfahren in Modul 5.
+Der Mentorenkreis ist für die Arbeit der Mentoren verantwortlich. Nennt den Lernenden auch eine unabhängige Ansprechperson, an die sie sich direkt wenden können, besonders wenn der ganze Kreis vom Mentor abhängig ist. Niemand prüft eine Beschwerde über das eigene Verhalten. Wer sich beschwert, darf deshalb weder vom Unterricht ausgeschlossen werden noch Hilfe verlieren. Für Beschwerden über die Leitung eines Versöhnungskreises gilt das Verfahren in Modul 5.
 
 *Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

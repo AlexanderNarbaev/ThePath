@@ -37,7 +37,7 @@ Observez si l’élève distingue les faits des suppositions, envisage les cons�
 Deux séances de 2 à 3 heures par semaine représentent au total 16 à 24 heures. Les participants passent le plus clair de ce temps à jouer des situations et à s’exercer à animer des séances. La numérotation du cours est distincte de celle des modules de la Spirale.
 
 ### Module 1. Philosophie et éthique de la Spirale (semaine 1)
-Étude approfondie des axiomes, des interdits, des principes et du rapport à l’État dans le module 0. Analyse de cas.
+Étude approfondie des axiomes, des interdits, des principes et du rapport à l’État dans le module 0. Analyse de cas. Un élève croit à la prédestination et décide pourtant du moment où il sème. Que changerait une semaine de retard dans les semis ? On peut évaluer sa capacité à envisager les conséquences de son choix sans lui demander de renier ses convictions.
 
 ### Module 2. Guider le dialogue et écouter activement (semaine 1)
 Principes de la communication non violente (Rosenberg). Jeu de rôle « Une conversation difficile ».
@@ -91,7 +91,7 @@ Même si la hiérarchie propose la rencontre, chacun peut la refuser. Le mentor 
 ## Section 4. Programmes pour les enfants et les adolescents
 
 ### 4.1. De 5 à 8 ans (contes, coloriages et règles simples)
-Racontez l’histoire du Premier Nœud. Un hérisson bien au chaud dans son terrier entend le sommeil l’appeler. « Endors-toi, fonds-toi dans le sommeil, tu n’auras plus mal. » Il choisit de sortir, petit, tout hérissé de piquants, mais toujours lui-même. Demandez aux enfants quand le hérisson a eu peur et ce qui l’a aidé à se décider. Proposez-leur de dessiner leur propre spirale et de choisir une règle pour la semaine, par exemple « Je demande avant de prendre ce qui appartient à quelqu’un d’autre ». Limitez la rencontre à 30 minutes.
+Racontez l’histoire du Premier Nœud. Un hérisson bien au chaud dans son terrier entend le sommeil l’appeler. « Endors-toi, fonds-toi dans le sommeil, tu n’auras plus mal. » Il choisit de sortir, petit, tout hérissé de piquants, mais toujours lui-même. Demandez aux enfants quand le hérisson a eu peur et ce qui l’a aidé à se décider. Proposez-leur de dessiner leur propre spirale et de choisir une règle pour la semaine, par exemple « Je demande avant de prendre ce qui appartient à quelqu’un d’autre ». Limitez la rencontre à 30 minutes. Si les enfants pensent que le hérisson a besoin d’une bonne nuit de sommeil, laissez l’histoire se terminer ainsi.
 
 ### 4.2. De 9 à 12 ans (bandes dessinées, histoires de héros et premiers dilemmes éthiques)
 Les enfants dessinent une bande dessinée sur le Premier Nœud et les forces de dégradation ou racontent des histoires de médiateurs scolaires. Pour jouer, proposez un dilemme. Vous trouvez un portefeuille. Il n’y a personne autour. Que faites-vous et pourquoi ? Écoutez les différentes réponses. Vous pouvez ensuite simuler un bref cercle à partir d’une dispute inventée. L’adulte veille au respect des règles et arrête le jeu si quelqu’un se sent mal à l’aise.
@@ -136,7 +136,7 @@ La participation est volontaire. Un club ou une classe d’études sociales, d�
 
 ### 4.4. Le rite du passage à l’âge adulte, un acte citoyen volontaire
 
-De 16 à 18 ans, un adolescent peut prendre part au rite du passage à l’âge adulte (module 3). La communauté et la famille respectent sa décision, qu’il accepte ou qu’il refuse.
+De 16 à 18 ans, un adolescent peut prendre part au rite du passage à l’âge adulte (module 3). La communauté et la famille respectent sa décision, qu’il accepte ou qu’il refuse. La célébration à elle seule ne fait pas de l’adolescent un membre de la communauté.
 
 ## Section 5. Évaluation et certification sans endoctrinement
 
@@ -152,15 +152,15 @@ De 16 à 18 ans, un adolescent peut prendre part au rite du passage à l’âge 
 - **Portfolio.** L’élève choisit lui-même les travaux à y inclure. Les récits personnels d’autrui et les procès-verbaux des cercles restent confidentiels.
 - **Autoévaluation.** L’élève évalue ses propres progrès.
 - **Retours des autres élèves.** Des remarques constructives, sans notes.
-- **Validation par la pratique.** Animer un séminaire, un cercle de réconciliation ou une consultation éthique.
+- **Validation par la pratique.** Animer un séminaire, un cercle de réconciliation ou une consultation éthique. Pour l’évaluation, mettez en scène des situations fictives.
 
 ### 5.3. Certification des mentors
 
-Le certificat de base atteste que le mentor a été formé à animer des séances pour enfants et adultes dans la communauté. L’animation autonome des cercles de réconciliation relève d’une procédure distincte (module 5, section 15). Elle comprend au moins huit heures de formation, l’observation de deux cercles, la coanimation d’un cercle et une décision du conseil de la communauté.
+Un Pratiquant peut guider un débutant dans les exercices. La spirale d’or ne remplace pas la formation nécessaire pour travailler avec des enfants, des personnes en crise ou les parties à un conflit. Le certificat de base atteste que le mentor a été formé à animer des séances pour enfants et adultes dans la communauté. L’animation autonome des cercles de réconciliation relève d’une procédure distincte (module 5, section 15). Elle comprend au moins huit heures de formation, l’observation de deux cercles, la coanimation d’un cercle et une décision du conseil de la communauté.
 
 La spécialisation pour les institutions publiques atteste d’une formation à la consultation éthique. L’institution elle-même décide qui elle autorise à y travailler.
 
-Les certificats sont valables deux ans. Il faut ensuite faire confirmer ses qualifications. Ces certificats ne donnent le droit ni de commander ni d’exclure un participant.
+Les certificats sont valables deux ans. Il faut ensuite faire confirmer ses qualifications. Ces certificats ne donnent le droit ni de commander ni d’exclure un participant. Si une personne utilise un appareil pour communiquer, laissez-lui le temps de répondre. Vérifiez que chacun sait reconnaître un danger et interrompre la séance.
 
 ## Section 6. Liste de contrôle pour un programme d’éducation communautaire
 
@@ -221,6 +221,6 @@ Regardez ce qui se passe après un refus. Si l’élève n’est plus invité au
 
 ### 4. « Les mentors devraient-ils être certifiés, et cela ne créera-t-il pas une hiérarchie ? »
 
-Demandez à qui on peut adresser une plainte concernant le mentor lui-même. Dans la communauté, le cercle des mentors répond de son travail. Les plaintes sur l’animation d’un cercle de réconciliation sont examinées selon les règles du module 5.
+Le cercle des mentors répond du travail de ses membres. Indiquez aux élèves une personne indépendante à qui ils peuvent s’adresser directement, surtout si tout le cercle dépend du mentor. Nul ne traite une plainte qui vise sa propre conduite. On ne peut priver un élève de cours ou d’aide parce qu’il a déposé une plainte. Les plaintes sur l’animation d’un cercle de réconciliation suivent les règles du module 5.
 
 *Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

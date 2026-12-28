@@ -75,7 +75,7 @@ Restoring a river can take decades. To keep the project going across elections, 
 |-----------|-------------|
 | **Independence** | The fund is governed by a board of trustees comprising experts (scientists, economists, ecologists, ethicists) and representatives of civil society. Board members are appointed for a long term (10-15 years) and cannot be dismissed by the government. |
 | Capital protection | The proposal would bar withdrawals for current expenses by law and enshrine the rule in the constitution. |
-| Long-term investment | Trustees spread investments across assets over 20-50 years and disclose risks. Losses are possible |
+| Long-term investment | Trustees invest across different assets for 20–50 years, consider consequences at least 100 years ahead and disclose the risks, including possible losses |
 | **Transparency** | Annual public audit and report to parliament and citizens. |
 | **Targeted Spending** | The fund's income (but not the capital itself) is directed strictly toward projects aligned with the fund's purpose. |
 
@@ -93,7 +93,7 @@ Communities set aside money for water, food, medicines and backup power. A sover
 
 ## Section 4. Participatory budgeting
 
-Participatory budgeting lets residents decide how to spend part of a shared budget. The Spiral suggests a target of 10-20% at community, municipal or national level.
+Participatory budgeting lets residents decide how to spend part of a shared budget. The Spiral suggests a target of 10–20% at community, municipal or national level. This share concerns who decides. Module 13 asks how much to spend on long-term projects. If residents choose to restore a river, the same expense can count towards both shares. You can’t simply add the percentages together.
 
 A national process might work as follows.
 
@@ -103,7 +103,7 @@ A national process might work as follows.
 4. Residents choose projects by secret ballot, on paper or electronically.
 5. Citizens’ assemblies monitor delivery.
 
-After the vote, publish the estimate, actual spending and completion date for each project. If the promised park never opens, residents deserve an explanation.
+Before the vote, publish cost estimates and the arguments for and against each project. Afterwards, explain how to challenge the decision and report actual spending and completion dates. If the promised park never opens, residents deserve an explanation.
 
 ## Section 5. Moving to a 30-hour working week
 
@@ -116,7 +116,7 @@ If a machine lets workers finish an order a shift early, they could take some of
 - **Stages.** Move from 40 hours to 36, then to 32 and finally to 30. Allow 3–5 years at each stage and track the economic effects.
 - **Automation tax.** Companies cutting jobs through automation would pay a higher tax to fund retraining and income support.
 - **Small businesses.** They can choose to take part when ready.
-- **Checking results.** Compare weekly output, quality, pay and actual hours, including overtime. If people finish the work at home without pay, the trial has failed.
+- **Checking results.** Compare weekly output, quality, pay and actual hours, including overtime. If people finish the work at home without pay, the trial has failed. Check whether another shift has had to take on extra work without its consent.
 
 ### 5.3. How cooperatives can test shorter hours
 
@@ -138,13 +138,13 @@ Cooperative members can choose a trial schedule and a review date. The state cou
 
 The fund draws on voluntary contributions, partner donations, income from community property and a share of cooperative profits approved by members.
 
-Trustees rotate regularly (Module 4). Each quarter they publish accounts without naming aid recipients. Spending above the agreed limit requires two signatures.
+Trustees rotate regularly (Module 4). Each quarter they publish accounts without naming aid recipients. Spending above the limit needs general assembly approval and two signatures. Agree on an emergency spending limit in advance.
 
 1. **Reserves.** Set aside emergency supplies first (Module 4, Section 2.3).
 2. **Mutual aid.** The fund can make interest-free loans for treatment or urgent repairs. Record the amount and a repayment schedule the family can afford.
 3. **Grants.** Organisers report to the assembly on spending for a garden, workshop or course.
 
-The fund supplements public welfare. Obligations such as taxes and child support come before contributions.
+The fund supplements public welfare. Obligations such as taxes and child support come before contributions. Aid must never depend on joining, contributing money or agreeing with the community’s decisions.
 
 ## Section 8. Community financial readiness checklist
 

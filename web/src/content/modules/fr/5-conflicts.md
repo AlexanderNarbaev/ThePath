@@ -50,7 +50,7 @@ Même dans un litige qui ne porte que sur des objets, vérifiez d’abord que le
 
 ### 2.2. Situations qui exigent d’autres mesures
 
-- **Violation d’un des trois interdits.** Suivez les sections 8 et 9. Un cercle commun ne peut avoir lieu qu’après une décision de justice, à l’initiative de la personne lésée, avec le consentement de toutes les parties et si la loi le permet.
+- **Violation ou tentative de violation de l’un des trois interdits.** Appliquez immédiatement la section 9. La question de l’adhésion se règle séparément selon la section 8. Un cercle commun ne peut avoir lieu qu’après une décision de justice, à l’initiative de la personne lésée, avec le consentement de toutes les parties et si la loi le permet. En cas de violences sexuelles, aucune rencontre commune n’est organisée, même après le jugement.
 - **Violences sexuelles.** N’organisez pas de rencontre avec l’auteur des violences. Proposez à la victime une aide médicale et juridique et, si elle le souhaite, un cercle de soutien séparé. La section 9.1 précise la marche à suivre pour prévenir la police.
 - **Absence de consentement libre.** Des menaces, la dépendance envers l’autre partie ou l’impossibilité de comprendre les conditions de la rencontre peuvent priver une personne de sa liberté de choix. Dans ce cas, le cercle n’a pas lieu.
 
@@ -113,7 +113,7 @@ N’organisez la rencontre qu’après avoir obtenu l’accord explicite des deu
 
 ## Section 5. Le cercle de réconciliation commun, étape par étape
 
-**Durée totale.** 1 h 30 à 2 h 30.
+**Comptez 95 à 125 minutes pour les sept étapes et jusqu’à deux heures et demie avec les pauses.** Interrompez la rencontre si la sécurité n’est plus assurée.
 
 ### 5.1. Ouverture (10 minutes)
 - L’animateur accueille les participants et allume la bougie si elle a été choisie comme symbole de la rencontre.
@@ -181,33 +181,37 @@ Chaque partie peut contester le déroulement ou l’issue de la rencontre si ell
 Marche à suivre
 
 1. **Dépôt de la plainte.** Dans les 14 jours suivant le cercle, adressez au conseil de la communauté une plainte écrite et motivée.
-2. **Examen par le conseil.** Le conseil dispose de 7 jours pour examiner la plainte. Il peut demander des explications à l’animateur et aux participants.
+2. **Examen par le conseil.** Le conseil dispose de 7 jours pour examiner la plainte. Il peut demander des explications à l’animateur et aux participants. Si la plainte vise un mentor dont dépend le conseil, confiez son examen, dans le même délai, à une personne indépendante extérieure au conseil.
 3. Si la plainte est fondée, le conseil invite un médiateur extérieur. Une nouvelle rencontre exige le consentement des parties. Les questions internes relatives aux statuts peuvent être soumises à l’arbitrage.
-4. Le réexamen interne s’achève ici. Chacun peut saisir la justice indépendamment de la procédure de la communauté.
+4. Le réexamen interne s’achève ici. Chacun peut saisir la justice indépendamment de la procédure de la communauté. Ces délais ne concernent que le recours relatif au cercle. La protection et le signalement prévus à la section 9 ne peuvent attendre son issue.
 
 ## Section 8. Procédure commune d’exclusion d’un membre
 
-L’exclusion est une mesure de dernier recours. Elle met fin à l’adhésion et à tous les droits qui y sont liés. La communauté ne recourt à aucune violence et ne met pas la personne en danger.
+L’exclusion met fin à l’adhésion et aux droits qui y sont liés. Déposer une plainte ne justifie jamais une exclusion. La plainte seule ne prouve pas le manquement. Chacun répond de ses propres actes. La communauté ne recourt pas à la violence et ne met personne en danger. Si le conseil dépend du mentor visé par une plainte, son examen doit être indépendant et confié à une personne extérieure au conseil.
 
 ### 8.1. Motifs d’exclusion
 
-1. La violation d’au moins un interdit est établie (niveau 4 du module 2). L’exclusion prend effet immédiatement.
+1. Dès que la procédure de la section 8.2 établit que le membre a enfreint l’un des trois interdits (niveau 4 du module 2), l’exclusion prend effet.
 2. Un membre cause de façon répétée un préjudice grave en enfreignant les statuts (niveau 3) et les autres mesures ont échoué. Un désaccord sur l’interprétation des principes ne suffit pas à motiver une exclusion.
 
 ### 8.2. Procédure accélérée en cas de violation d’un interdit
 
-1. Dès que vous disposez d’informations fiables, prévenez le conseil. Le signalement aux forces de l’ordre ne dépend pas du résultat du vote (section 9).
-2. Le conseil, composé de 3 à 5 membres, se réunit dans les 24 heures. Il examine les preuves et entend la personne visée par la plainte. Même si les preuves sont claires ou si la personne reconnaît les faits, au moins deux tiers des membres du conseil doivent confirmer qu’un interdit a été enfreint.
-3. Si des doutes subsistent, l’assemblée générale est convoquée dans les trois jours. Elle entend les témoignages et les arguments en faveur du membre. Pour établir la violation, il faut les deux tiers des voix des membres présents.
+1. Dès que vous disposez d’informations fiables sur une violation ou une tentative de violation d’un interdit, protégez les personnes et prévenez aussitôt les forces de l’ordre selon la section 9. Informez le conseil en même temps. N’attendez pas le vote.
+2. Le conseil, composé de 3 à 5 membres, se réunit dans les 24 heures suivant la réception du signalement. Il examine les preuves et entend la personne visée par la plainte. Même si les preuves sont claires ou si la personne reconnaît les faits, au moins deux tiers des membres du conseil doivent confirmer qu’un interdit a été enfreint.
+3. Si des doutes subsistent ou si une récusation empêche le conseil de décider, l’assemblée générale se réunit dans les trois jours qui suivent la réunion du conseil. Elle entend les témoignages et les arguments de la défense. Au moins deux tiers des membres présents ayant le droit de voter sur cette affaire doivent confirmer la violation.
 4. Aux deux étapes, le membre peut choisir une personne de la communauté pour le défendre. Il peut contester la décision devant l’assemblée citoyenne, si elle existe, ou recourir à un arbitrage extérieur.
 
-En attendant la vérification des faits, on peut prévoir des horaires séparés et limiter temporairement l’accès au lieu où le danger s’est manifesté. Fixez une échéance et désignez la personne chargée du réexamen. Ni l’auteur de la plainte ni les parties au litige ne décident de l’issue de l’affaire. Les deux tiers des voix servent à établir la violation. Une fois les faits confirmés, l’exclusion prend immédiatement effet, sans second vote sur les mérites du membre. Si les preuves sont insuffisantes, précisez par écrit ce qui n’a pu être établi. En cas d’annulation d’une décision erronée, rétablissez les droits de la personne et faites rectifier le dossier auprès de tous ceux qui ont reçu le premier avis.
+En attendant la vérification des faits, on peut prévoir des horaires séparés et limiter temporairement l’accès au lieu où le danger s’est manifesté. Fixez une échéance et désignez la personne chargée du réexamen. Ni l’auteur de la plainte ni les parties au litige ne décident de l’issue de l’affaire.
+
+Les deux tiers des voix servent à établir la violation. Une fois les faits confirmés, l’exclusion prend immédiatement effet, sans second vote sur les mérites du membre. Si les preuves sont insuffisantes, précisez par écrit ce qui n’a pu être établi. En cas d’annulation d’une décision erronée, rétablissez les droits de la personne et faites rectifier le dossier auprès de tous ceux qui ont reçu le premier avis.
+
+Aux niveaux 3 et 4, une majorité des deux tiers est requise. Les statuts fixent le quorum. La règle de récusation vaut aux deux niveaux.
 
 ### 8.3. Procédure d’exclusion pour d’autres motifs
 
 1. **Initiative.** La proposition peut émaner du conseil de la communauté, du coordinateur du cercle ou d’un groupe réunissant au moins 10 % des membres.
 2. **Examen.** Dans les 14 jours, le conseil ou l’assemblée générale se réunit. Le membre prend la parole et présente ses témoins.
-3. **Vote.** L’exclusion exige 2/3 des voix du conseil ou, si celui-ci en décide ainsi, de l’assemblée générale.
+3. **Vote.** Au niveau 3, l’exclusion exige le vote favorable d’au moins deux tiers des membres du conseil. Si le conseil saisit l’assemblée générale, il faut le vote favorable d’au moins deux tiers des membres présents ayant le droit de voter sur cette affaire.
 4. **Recours.** Le membre exclu peut saisir l’assemblée citoyenne ou un arbitre extérieur.
 
 ## Section 9. Relations avec la justice de l’État
@@ -216,8 +220,8 @@ Le Canon reconnaît à l’État le droit de recourir à la contrainte légale d
 
 ### 9.1. Quand signaler les faits
 
-- En cas de danger immédiat, appelez les secours. Les règles de la Spirale imposent de signaler sans délai aux forces de l’ordre toute violation ou tentative de violation de l’un des interdits.
-- Dans les autres cas, y compris les violences sexuelles, demandez à un juriste local qui est légalement tenu de signaler quoi. Si le signalement est obligatoire, expliquez-le à la personne lésée et aidez-la à obtenir une protection. En l’absence d’obligation, la décision lui appartient.
+- En cas de danger immédiat, appelez les secours. Si quelqu’un enfreint ou tente d’enfreindre l’un des trois interdits, protégez les personnes et signalez aussitôt les faits aux forces de l’ordre. N’attendez pas le vote. Si les autorités elles-mêmes représentent une menace, suivez la section 9.3.
+- Le premier point vaut aussi pour les violences sexuelles qui constituent une violation ou une tentative de violation d’un interdit. Dans les autres cas, demandez à un juriste local qui est légalement tenu de signaler quoi. Si le signalement est obligatoire, expliquez-le à la personne lésée et aidez-la à obtenir une protection. En l’absence d’obligation, la décision lui appartient.
 - Ne subordonnez jamais votre aide à l’acceptation d’une rencontre ou au dépôt d’une plainte à la police.
 
 ### 9.2. Ce qu’on peut faire en parallèle
@@ -226,17 +230,19 @@ Vous pouvez proposer immédiatement un cercle de soutien séparé. Dans un litig
 
 ### 9.3. Si les autorités elles-mêmes menacent les personnes
 
-Si le fait de s’adresser à certains agents de l’État risque d’entraîner des tortures ou des représailles, faites passer la sécurité des personnes en premier. Avec l’aide d’un juriste indépendant, cherchez un moyen sûr et légal de signaler les faits (module 4).
+Si le signalement à certains agents de l’État expose quelqu’un à un risque concret de torture ou de représailles violentes, empruntez aussitôt une autre voie sûre et légale (module 4). Si toutes les voies disponibles présentent actuellement ce risque, protégez immédiatement les personnes, conservez les preuves et cherchez avec un juriste indépendant un moyen sûr et légal de signaler les faits.
+
+Notez la nature précise du risque et le nom de la personne chargée du signalement. Une personne indépendante des parties au litige réévalue le risque au moins une fois toutes les 24 heures et à chaque changement de situation. Signalez les faits dès que vous pouvez le faire en sécurité et dans le respect de la loi, sans attendre le prochain examen. Les obligations légales restent en vigueur. Il est interdit de dissimuler les faits ou de retarder le signalement pour préserver la réputation de la communauté.
 
 ## Section 10. La médiation comme étape intermédiaire
 
-Si les parties veulent discuter du différend sans témoins, proposez une médiation. Avec l’accord des deux parties, un intermédiaire neutre écoute chacune d’elles, les aide à cerner le désaccord et à consigner la solution par écrit. Si elles en conviennent, il peut transmettre leurs propositions sans les réunir en personne.
+Si les parties veulent discuter du différend sans témoins, proposez une médiation. Avec l’accord des deux parties, un intermédiaire neutre écoute chacune d’elles, les aide à cerner le désaccord et à consigner la solution par écrit. Si elles en conviennent, il peut transmettre leurs propositions sans les réunir en personne. La médiation ne lève ni les restrictions de la section 2.2 ni les obligations de la section 9.
 
 ## Section 11. Arbitrage interne
 
 Si un différend portant sur les statuts ou la sécurité reste sans solution, il peut être soumis à une commission de trois membres de la communauté étrangers au conflit. Elle entend les parties, pose des questions et annonce dans les trois jours sa décision prise à la majorité des voix.
 
-Dans les limites des statuts, la commission peut restreindre temporairement l’accès aux ressources communes, proposer une réparation ou saisir les instances chargées d’examiner une exclusion selon la section 8. Elle ne peut imposer ni travail, ni excuses, ni réconciliation. Un recours interne contre sa décision est possible en cas de vice de procédure.
+Dans les limites des statuts, la commission peut restreindre temporairement l’accès aux ressources communes, proposer une réparation ou saisir les instances chargées d’examiner une exclusion selon la section 8. Elle ne peut imposer ni travail, ni excuses, ni réconciliation. Un recours interne contre sa décision est possible en cas de vice de procédure. Chacun doit conserver l’accès à la nourriture et à l’aide indispensable pendant le litige et après son départ de la communauté.
 
 ## Section 12. Après une scission ou une perte de confiance
 

@@ -190,6 +190,8 @@ Las autoridades pueden considerar a la comunidad una amenaza y prohibir reunione
 
 La Espiral sostiene que un Estado que vulnera sistemáticamente las prohibiciones del Canon pierde su legitimidad ética. Las prohibiciones siguen vigentes para quienes se oponen a ese Estado. Entre las formas de resistencia pacífica figuran la defensa por la vía legal, el testimonio público y la desobediencia civil. Cada persona decide qué riesgos está dispuesta a asumir.
 
+Cada persona decide si da testimonio público. Si se infringe una de las tres prohibiciones o se intenta hacerlo, protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley. No esperes a que se vote. Si todas las vías de denuncia disponibles suponen un riesgo concreto de tortura o represalias violentas, garantiza la protección de inmediato, conserva las pruebas y busca con un abogado independiente una vía segura y legal. Informa en cuanto sea posible por esa vía. La sección 9.3 del módulo 5 indica cómo dejar constancia del motivo de la demora, designar a un responsable y encargar una evaluación independiente del riesgo al menos cada 24 horas y cada vez que cambien las circunstancias.
+
 ## Parte 7. Ayuda mutua entre vecinos en caso de emergencia
 
 En caso de incendio, inundación o accidente, sigue las indicaciones de los servicios de emergencia. Avísalos de inmediato si hay vidas en peligro. Mantente fuera de la zona de riesgo.

@@ -75,7 +75,7 @@ Die Renaturierung eines Flusses kann Jahrzehnte dauern. Damit das Projekt nicht 
 |-----------|-------------|
 | **Unabhängigkeit** | Ein Kuratorium aus Fachleuten (Wissenschaft, Wirtschaft, Ökologie, Ethik) und Vertretern der Zivilgesellschaft leitet den Fonds. Die Amtszeit beträgt 10–15 Jahre. Die Regierung darf die Mitglieder nicht abberufen. |
 | **Kapitalschutz** | Ein gesetzliches, in der Verfassung verankertes Verbot schützt das Fondsvermögen vor Entnahmen für laufende Ausgaben. |
-| **Langfristige Anlage** | Das Kuratorium verteilt das Geld für 20–50 Jahre auf verschiedene Anlageklassen und legt die Risiken offen. Verluste sind möglich. |
+| **Langfristige Anlage** | Das Kuratorium investiert für 20 bis 50 Jahre in verschiedene Anlageklassen, schätzt die Folgen mindestens 100 Jahre im Voraus ab und legt die Risiken einschließlich möglicher Verluste offen. |
 | **Transparenz** | Jährliche öffentliche Prüfung und Bericht an das Parlament und die Bürger. |
 | **Zweckbindung** | Die Erträge dienen ausschließlich dem Fondszweck. Das Kapital selbst bleibt unangetastet. |
 
@@ -93,7 +93,7 @@ Die Gemeinschaft legt gesondert Geld für Vorräte an Wasser, Lebensmitteln und 
 
 ## Abschnitt 4. Bürgerbeteiligung am Haushalt auf allen Ebenen
 
-Bei der partizipativen Haushaltsplanung entscheiden die Einwohner selbst, wofür ein Teil des gemeinsamen Budgets ausgegeben wird. Als Richtwert schlägt die Spirale 10–20 % vor, ob in der Gemeinschaft, in der Kommune oder im Staat.
+Bei der partizipativen Haushaltsplanung entscheiden die Einwohner selbst, wofür ein Teil des gemeinsamen Budgets ausgegeben wird. Als Richtwert schlägt die Spirale 10–20 % vor, ob in der Gemeinschaft, in der Kommune oder im Staat. Hier geht es darum, wer entscheidet. Modul 13 behandelt den Anteil für langfristige Vorhaben. Entscheiden sich die Einwohner für die Renaturierung eines Flusses, kann dieselbe Ausgabe unter beide Anteile fallen. Die Prozentsätze lassen sich daher nicht einfach addieren.
 
 Auf staatlicher Ebene wäre dieser Ablauf denkbar.
 
@@ -103,7 +103,7 @@ Auf staatlicher Ebene wäre dieser Ablauf denkbar.
 4. Die Bewohner wählen Projekte in geheimer Abstimmung, auf Papier oder elektronisch.
 5. Bürgerversammlungen überwachen die Umsetzung.
 
-Veröffentlicht nach der Abstimmung für jedes Projekt den Kostenvoranschlag, die tatsächlichen Ausgaben und den Fertigstellungstermin. Bleibt der versprochene Park geschlossen, haben die Einwohner eine Erklärung verdient.
+Veröffentlicht vor der Abstimmung die Kostenvoranschläge und die Argumente für und gegen jedes Projekt. Erklärt danach, wie man die Entscheidung anfechten kann, und berichtet über Ausgaben und Termine. Öffnet der versprochene Park nie, verdienen die Einwohner eine Erklärung.
 
 ## Abschnitt 5. Übergang zu einer 30-Stunden-Woche
 
@@ -116,7 +116,7 @@ Lässt sich ein Auftrag dank einer Maschine eine Schicht früher abschließen, k
 - **Etappen.** Von 40 auf 36 Stunden, dann auf 32 und schließlich auf 30. Jede Etappe dauert 3–5 Jahre. Dabei werden die wirtschaftlichen Folgen beobachtet.
 - **Automatisierungssteuer.** Unternehmen, die durch den Einsatz von Robotern Stellen abbauen, zahlen eine höhere Steuer. Die Einnahmen finanzieren Umschulungen und Einkommenshilfen.
 - **Freiwilligkeit für kleine Unternehmen:** Kleine Unternehmen können auf eine kürzere Woche umstellen, wenn sie bereit sind.
-- **Ergebnis prüfen.** Vergleicht die wöchentliche Produktion, die Qualität, den Verdienst und die tatsächlichen Arbeitsstunden einschließlich Überstunden. Müssen die Beschäftigten die Arbeit zu Hause unbezahlt fertigstellen, ist der Versuch gescheitert.
+- **Ergebnis prüfen.** Vergleicht die wöchentliche Produktion, die Qualität, den Verdienst und die tatsächlichen Arbeitsstunden einschließlich Überstunden. Müssen die Beschäftigten die Arbeit zu Hause unbezahlt fertigstellen, ist der Versuch gescheitert. Prüft, ob eine andere Schicht ohne ihre Zustimmung zusätzliche Arbeit übernehmen musste.
 
 ### 5.3. Wie Genossenschaften kürzere Arbeitszeiten testen können
 
@@ -138,13 +138,13 @@ Die Beschäftigten einer Genossenschaft können selbst einen Arbeitszeitplan auf
 
 Der Fonds wird aus freiwilligen Beiträgen, Partnerspenden, Einkünften aus Gemeinschaftseigentum und einem von den Mitgliedern genehmigten Anteil am Genossenschaftsgewinn finanziert.
 
-Die Zusammensetzung des Fondsrats wechselt regelmäßig (Modul 4). Der Rat veröffentlicht vierteljährlich einen Bericht, ohne die Namen der Empfänger zu nennen. Ausgaben über der vereinbarten Grenze erfordern zwei Unterschriften.
+Die Zusammensetzung des Fondsrats wechselt regelmäßig (Modul 4). Der Rat veröffentlicht vierteljährlich einen Bericht, ohne die Namen der Empfänger zu nennen. Ausgaben über der Grenze erfordern die Zustimmung der Mitgliederversammlung und zwei Unterschriften. Legt für Notfälle vorab eine Ausgabengrenze fest.
 
 1. **Rücklagen.** Sichert zuerst die Vorräte für Versorgungsengpässe (Modul 4, Abschnitt 2.3).
 2. **Hilfskasse.** Für eine Behandlung oder eine dringende Reparatur kann die Kasse ein zinsloses Darlehen gewähren. Haltet den Betrag und einen für die Familie tragbaren Rückzahlungsplan schriftlich fest.
 3. **Zuschüsse.** Wer Geld für einen Garten, eine Werkstatt oder einen Kurs erhält, legt der Versammlung Rechenschaft über die Ausgaben ab.
 
-Der Fonds ergänzt die staatliche Sozialhilfe. Pflichtzahlungen wie Steuern und Unterhalt gehen freiwilligen Beiträgen vor.
+Der Fonds ergänzt die staatliche Sozialhilfe. Pflichtzahlungen wie Steuern und Unterhalt gehen freiwilligen Beiträgen vor. Hilfe darf weder von einer Mitgliedschaft noch von Beiträgen oder der Zustimmung zu Beschlüssen der Gemeinschaft abhängen.
 
 ## Abschnitt 8. Checkliste zur wirtschaftlichen Vorsorge der Gemeinschaft
 

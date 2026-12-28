@@ -35,15 +35,15 @@ Para uma experiência breve, escolham uma tarefa e combinem de antemão como cad
 
 ## Uma primeira reunião de duas horas
 
-O encontro de apresentação e a cerimônia de adesão duram duas horas cada. São encontros diferentes. Quem vem como convidado pode ouvir a todos, recusar as práticas e sair. Para se tornar Seguidor, a pessoa conhece em separado seus direitos e deveres, faz perguntas e pronuncia as Palavras de Escolha por vontade própria. Se houver dúvidas, deem tempo a ela. Nem o silêncio, nem a participação no trabalho, nem o recebimento de ajuda tornam alguém membro da comunidade.
+O encontro de apresentação e a cerimônia simples de adesão como Seguidor duram duas horas cada. São encontros diferentes. Quem vem como convidado pode ouvir a todos, recusar as práticas e sair. Para se tornar Seguidor, a pessoa conhece em separado seus direitos e deveres, faz perguntas e expressa as Palavras de Escolha por vontade própria, por um meio que lhe seja acessível. Se houver dúvidas, deem tempo a ela. Nem o silêncio, nem a participação no trabalho, nem o recebimento de ajuda tornam alguém membro da comunidade.
 
-Ao fim da reunião, decidam se querem se encontrar de novo. O primeiro encontro não cria obrigação de entrar na comunidade. A cerimônia simples de adesão do Seguidor ocorre em separado (módulo 0).
+Antes de ir embora, decidam se querem se encontrar de novo. Ninguém tem obrigação de entrar na comunidade. O Simpatizante aceita os dois axiomas em seu sentido prático e as três proibições. Os três minutos de prática diária são opcionais. Tornar-se Praticante é outra escolha voluntária. Envolve um rito aprofundado de 48 horas e os quatro compromissos da seção 5 do Cânone (módulo 0).
 
 ### Modelo de pauta
 
 **1. Roda de apresentações (20 minutos)**
 
-Cada participante (incluindo o iniciador) fala — sem interrupção — sobre três coisas:
+Convidem todos, inclusive quem organizou o encontro, a falar sobre três questões. Ouçam sem interromper.
 - Por que estou aqui? O que me trouxe para a Espiral — experiência pessoal, não raciocínio abstrato.
 - O que eu espero? O que eu quero da comunidade – apoio, projetos conjuntos, práticas, significado?
 - O que me preocupa? Quem quiser pode falar de seus receios, dúvidas e medos.
@@ -66,7 +66,7 @@ Se faltar tempo para responder, registrem a questão em aberto para o próximo e
 
 **4. Três Práticas (10 minutos)**
 
-Façam juntos as três práticas do módulo 3, com pequenas adaptações.
+Quem quiser pode experimentar em grupo três exercícios do módulo 3.
 - Intenção da Manhã (“Que intenção trago para esta comunidade?”)
 - Escudo Digital (um minuto de silêncio sem celulares)
 - Reflexão da Noite (“O que levo deste encontro?”)
@@ -101,7 +101,7 @@ Se forem duas pessoas, uma pode conduzir a reunião e a outra registrar as decis
 | **Responsável pelos registros** | Anota os acordos e envia um breve resumo | 1 a 2 meses, depois passa a função a outra pessoa |
 | Pessoa de contato | Gerencia o chat e envia lembretes | 3 a 6 meses |
 
-Esses prazos valem para o trabalho nos encontros. Qualquer pessoa pode experimentar uma função e desistir dela.
+Esses prazos valem para o trabalho nos encontros. Qualquer pessoa pode experimentar uma função e desistir dela. Conduzir uma rodada de apresentações e conduzir um Círculo de Reconciliação são tarefas diferentes. A segunda exige autorização específica (módulo 5, seção 15).
 
 ### Chegar a um acordo
 
@@ -109,7 +109,7 @@ Anotem a proposta, deem espaço para as perguntas de todos e escutem as objeçõ
 
 ### Quando você precisa de uma assembleia e um conselho
 
-Em uma comunidade estabelecida, a assembleia geral admite novos membros, aprova o orçamento, elege o conselho e pode destituir seus integrantes. Costuma se reunir uma vez por mês. Um terço dos participantes pode exigir uma reunião extraordinária. Para alterar o estatuto, é preciso um quórum de dois terços dos membros.
+Em uma comunidade já constituída, a assembleia geral formaliza a admissão de novos membros. Se ainda não houver assembleia, as primeiras pessoas a ingressar realizam elas mesmas uma assembleia de fundação. A assembleia geral aprova o orçamento, elege o conselho e pode destituir seus integrantes. Costuma se reunir uma vez por mês. Um terço dos membros pode exigir uma reunião extraordinária. Para alterar o estatuto, é preciso um quórum de dois terços dos membros. Cada Seguidor e cada Praticante tem um voto, salvo se seu direito de votar estiver suspenso segundo as regras do módulo 2. Todos mantêm o direito de contestar, ser ouvidos, se defender e recorrer da decisão. Num encontro aberto, mesmo quem não tem distintivo pode discutir as regras. Os mentores não têm poder de veto.
 
 O conselho tem de 3 a 5 pessoas. Os mandatos duram de 1 a 2 anos e não é permitido cumprir dois mandatos seguidos. Entre as assembleias, o conselho cuida dos assuntos da comunidade dentro dos limites do orçamento aprovado (módulo 8, seção 9). Exclusões e recursos seguem o procedimento específico da seção 8 do módulo 5.
 
@@ -167,10 +167,10 @@ Comecem com reuniões em casa. Custam pouco, têm um clima de proximidade e disp
 
 ### Recursos compartilhados
 
-Não há mensalidade nem taxa de adesão. Você pode emprestar um objeto para uso de todos, oferecer seu tempo ou contribuir voluntariamente para o aluguel.
+Não há contribuições obrigatórias. Se quiser, empreste um objeto, ofereça seu tempo ou ajude no aluguel com o que puder. Você também pode não pagar nada.
 - **Biblioteca** — os participantes trazem seus livros de filosofia, ciência e ética e pegam emprestados os dos outros.
 - **Kit de prática** — velas, tapetes, temporizador, papel, canetas para círculos.
-- **Fundo de emergência.** Ajuda em situações difíceis. Aprovem de antemão um limite para os gastos urgentes e combinem quem prestará contas à assembleia.
+- **Fundo de emergência.** Ajuda em situações difíceis. Aprovem de antemão um limite para os gastos urgentes e combinem quem prestará contas à assembleia. Ofereçam ajuda de acordo com a necessidade, sem exigir filiação, distintivo ou contribuição.
 - **Ferramentas** para projetos coletivos de conserto, limpeza e construção.
 
 ### Ferramentas digitais
@@ -189,12 +189,12 @@ Nos primeiros seis meses, um chat, calendário e notas podem ser tudo o que voc�
 
 | Problema | Como ele aparece | O que fazer |
 |---------|----------------|------------|
-| **Esgotamento dos mais ativos** | “Faço tudo sozinho”, ressentimento, saída do grupo | Rodízio de funções, política de não culpabilização e descanso obrigatório |
+| **Esgotamento dos mais ativos** | “Faço tudo sozinho”, ressentimento, saída do grupo | Façam rodízio de funções e planejem o descanso e as substituições sem culpar quem precisa de uma pausa |
 | **Divergências de rumo** | Discussões sobre “para onde vamos” | Reunião da Razão com facilitador e decisão por consentimento |
 | Conflito pessoal | Duas pessoas não conseguem ficar na mesma sala | Conversar com cada uma em separado e verificar a segurança do encontro (módulo 5) |
 | **“O eterno convidado”** | A pessoa comparece, mas não se envolve | Aceitar a pessoa como ela é, sem pressionar. A participação é voluntária. |
 | **Queda na frequência** | Antes vinham 10 pessoas, agora vêm 3 | É normal. Sem alarme, perguntar a quem saiu o motivo, sem cobranças. |
-| **Domínio da conversa** | Uma voz sempre se impõe | O facilitador equilibra o tempo de fala e garante que ninguém interrompa os outros |
+| **Domínio da conversa** | Uma voz sempre se impõe | Deixem cada pessoa concluir sua fala. Garantam uma análise independente de queixas contra quem conduz o encontro e protejam de pressões quem apresentou a queixa |
 | Decepção | “Pensei que seria diferente” | Conversar abertamente sobre a diferença entre a realidade e as expectativas |
 
 ### Círculos de Reconciliação
@@ -206,8 +206,8 @@ Se houver acordo, registrem quem vai reparar o dano e quando. Marquem uma verifi
 ### Prevenção do esgotamento
 
 - Revezem-se na condução das reuniões.
-- Qualquer pessoa pode tirar um mês de folga sem explicar o porquê.
-- Pergunte às pessoas que saem se elas querem ficar em contato.
+- Qualquer pessoa pode tirar um mês de folga sem explicar o porquê. Você também pode sair da comunidade hoje mesmo, sem pedir autorização nem pagar multa. Se a comunidade administra o único refeitório, o acesso às refeições deve continuar durante uma disputa e depois da saída. Depois da saída, permanecem o direito de receber ajuda, apresentar uma queixa e obter reparação, assim como a responsabilidade pelo dano que você causou.
+- Pergunte às pessoas que saem se elas querem ficar em contato. Elas podem recusar sem dar explicações. Se alguém prometeu cuidar de uma criança, combinem uma forma segura de passar esse cuidado a outra pessoa.
 - Comemorem juntos o décimo encontro ou a conclusão de um módulo.
 
 ### Se as reuniões pararem

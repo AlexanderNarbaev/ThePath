@@ -28,7 +28,7 @@ The Ethical State is a proposal for organizing government. The articles, time li
 In this model the state makes five commitments.
 
 1. Enshrine the three prohibitions in the constitution. No law, decree or order can excuse a breach.
-2. Follow the four principles of Flourishing and assess the effects of decisions at least a century ahead.
+2. Use the four principles of Flourishing to guide policy and assess the consequences of decisions at least a century ahead.
 3. Leave decisions to the level closest to the problem that can handle it. Publish budgets and limit terms in office.
 4. Establish an independent Council of the Future to assess decisions by all branches of government.
 5. Guarantee citizens the freedom to leave the country and give regions a lawful path to peaceful secession once obligations are settled.
@@ -39,7 +39,7 @@ In this model the state makes five commitments.
 
 Even a referendum cannot change these provisions. Repealing any of them would end the Ethical State as defined here.
 
-1. **Article on the Prohibition of Killing:** "No one may be intentionally deprived of life, except in cases of a direct, imminent, proven threat to life, confirmed by a subsequent independent public review. The death penalty is prohibited. The state does not conduct or commission extrajudicial killings."
+1. **Prohibition on intentional killing.** “No one may intentionally take a life except to defend their own life or another person’s against a direct, imminent and proven threat. After each use of lethal force, an independent public review must establish whether such a threat existed. The death penalty is prohibited. The state neither carries out nor commissions extrajudicial killings.”
 2. **Torture.** "Torture and inhuman or degrading treatment are prohibited in all circumstances, including war and emergencies. A statement obtained by torture is inadmissible as evidence except against a person accused of torture to establish that the statement was made."
 3. **Enslavement.** "Slavery, servitude, forced labor, human trafficking and debt bondage are prohibited. A criminal sentence cannot set aside this prohibition."
 
@@ -47,7 +47,7 @@ The proposal treats an official's breach of any of these prohibitions as a grave
 
 ### 2.2. Four principles for public policy
 
-The government must explain how it takes each principle into account. Individuals face no penalty for declining to follow these guidelines.
+The government must explain how it considered each principle and why it chose a particular measure. Even those who reject the Spiral must be able to scrutinize its reasons. The state may neither impose the teaching nor punish people for declining to follow these guidelines.
 
 - **Develop yourself:** the state guarantees access to education, healthcare, and cultural development.
 - **Create and help:** legislation encourages volunteering, cooperatives, social entrepreneurship.
@@ -61,15 +61,15 @@ The constitution establishes a permanent Council and limits its powers. Module 8
 - The Council has 21 experts. Each serves a single 12-year term. One third of the members rotate every four years.
 - Universities, academies and civic organizations nominate candidates. Parliament elects them with approval from a citizens' assembly.
 - The constitution reserves a share of the budget for the Council. Only an independent tribunal can remove a member before their term ends, and only for a proven violation of law.
-- The Council can veto a bill that breaches any of the three prohibitions, threatens human survival or irreversibly harms future generations. Parliament needs a two-thirds vote and a public explanation to override a veto.
+- The Council can veto a bill that breaches any of the three prohibitions, threatens human survival or irreversibly harms future generations. Parliament needs a two-thirds vote and a public explanation to override a veto. Citizens can challenge decisions by either the majority or the Council and obtain an independent review.
 - The annual *State of the Future* report assesses the effects of decisions over 50, 100 and 500 years. Topics include climate, AI, space exploration and genetic engineering.
 
 ## Section 4. Long-term planning as a constitutional duty
 
-The state takes responsibility for the long-term funds proposed in Module 7. A fifty-year plan sets milestones. The assessment of consequences looks further ahead.
+The state safeguards the independence of the funds in Module 7. Their trustees manage the money. The plan schedules work for 50 years. Assessments look at least 100 years ahead.
 
 - The state must adopt a 50-year development strategy and update it every five years.
-- Under “Investments in the Future,” the budget allocates at least 10% of all spending to long-term projects in climate, space exploration, science and the conservation of genetic resources in a gene bank.
+- Under “Investments in the Future,” we propose spending at least 10% of the budget on long-term projects in climate, space, science and genetic conservation. Compare alternatives in public. What would each share achieve, and what would be cut today? Revise or reject the minimum if it cannot be justified to citizens. The share residents allocate themselves is a separate question (Module 7).
 - Independent funds support long-term work on climate, space and genetic conservation. The government cannot draw on them to pay current expenses.
 - Every major public decision requires an assessment of its impact on future generations. The assessment covers environmental damage and all other forms of long-term harm.
 
@@ -102,7 +102,7 @@ Even with a mandate, each use of lethal force requires separate scrutiny under t
 
 The Ethical State does not develop, produce, procure, or employ weapons systems capable of making a decision to take human life without the participation of a human operator.
 
-Even in self-defense, only a human being may decide to take a life and must bear full ethical and legal responsibility for that decision. An algorithm has no moral agency.
+Even in self-defense, only a person can decide to use lethal force. They need time, information and authority to stop the action. They bear full ethical and legal responsibility for the decision and cannot shift it to an algorithm.
 
 ### 5.4. Criminal orders and the duty to refuse
 
@@ -129,7 +129,7 @@ The Spiral rejects violent seizures of power. The timelines are illustrative. Re
 | Stage | Approximate Timeline | Key Steps |
 |-------|----------------------|-----------|
 | **I. The Emergence of Ethical Consciousness** | 0-10 years | Creation of a network of Spiral communities, training of mentors, pilot projects in ecology and local self-governance. Introduction of optional courses on ethics and critical thinking in educational institutions. Public dialogue on the Three Prohibitions. |
-| **II. Institutional Pilots** | 10-25 years | Introduction of participatory budgeting in a number of municipalities. Creation of experimental citizens' assemblies at the local level. Adoption of laws on the mandatory publication of budgets and officials' declarations. Launch of the first cooperative banks and funds. Legislative prohibition of autonomous weapons and the death penalty (if not yet abolished). |
+| **II. Institutional Pilots** | 10-25 years | Introduction of participatory budgeting in a number of municipalities. Creation of experimental citizens' assemblies at the local level. Adoption of laws on the mandatory publication of budgets and officials' declarations. Launch of the first cooperative banks and funds. Legislative prohibition of lethal autonomous weapons and the death penalty (if not yet abolished). |
 | **III. Constitutional Changes** | 25-40 years | Enshrinement of the Three Prohibitions in the constitution as irrevocable norms. Establishment of the Council of the Future with the right of ethical veto. Transition to mandatory assessment of laws for long-term consequences. Reduction of the working week to 30 hours in pilot sectors. |
 | **IV. The Formation of the Ethical State** | 40-60 years | Full functioning of the fourth ethical branch of power. Decentralization and subsidiarity enshrined at all levels. Sovereign wealth funds of the future operating and protected from political interference. Education oriented toward the development of critical thinking and ethical awareness. |
 | V. Global coordination | 60-100 years | Work with the proposed UN Council of Civilizations if established. Negotiate treaties on a ban on lethal autonomous weapons, digital sovereignty and protection of genetic heritage. |

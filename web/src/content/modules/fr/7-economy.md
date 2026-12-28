@@ -75,7 +75,7 @@ Restaurer une rivière peut prendre des décennies. Pour éviter de devoir tout 
 |-----------|-------------|
 | **Indépendance** | Un conseil d’administration réunit des experts (scientifiques, économistes, écologues, spécialistes de l’éthique) et des représentants de la société civile. Leur mandat dure 10 à 15 ans. Le gouvernement ne peut pas les révoquer. |
 | **Protection du capital** | La loi interdit tout prélèvement sur le fonds pour les besoins courants. Cette interdiction est inscrite dans la Constitution. |
-| **Investissement à long terme** | Le conseil diversifie les actifs sur un horizon de 20 à 50 ans et rend les risques publics. Des pertes sont possibles. |
+| **Investissement à long terme** | Le conseil diversifie les placements sur 20 à 50 ans et en évalue les effets sur au moins 100 ans. Il rend publics les risques, y compris celui de pertes. |
 | **Transparence** | Audit public annuel et rapport au Parlement et aux citoyens. |
 | **Affectation des revenus** | Les revenus du fonds sont exclusivement consacrés à ses objectifs. Le capital reste intact. |
 
@@ -93,7 +93,7 @@ La communauté met de côté un budget distinct pour ses réserves d’eau, de n
 
 ## Section 4. Le budget participatif à tous les niveaux
 
-Avec un budget participatif, les habitants décident eux-mêmes de l’usage d’une partie du budget commun. La Spirale propose comme ordre de grandeur 10 à 20 % du budget de la communauté, de la commune ou de l’État.
+Avec un budget participatif, les habitants décident eux-mêmes de l’usage d’une partie du budget commun. La Spirale propose comme ordre de grandeur 10 à 20 % du budget de la communauté, de la commune ou de l’État. Ici, la question est de savoir qui décide. Le module 13 porte sur la part consacrée aux projets à long terme. Si les habitants choisissent de restaurer une rivière, la même dépense peut relever des deux catégories. On ne peut donc pas simplement additionner les pourcentages.
 
 Un processus national pourrait fonctionner comme suit.
 
@@ -103,7 +103,7 @@ Un processus national pourrait fonctionner comme suit.
 4. Les résidents choisissent les projets par vote secret, sur papier ou par voie électronique.
 5. Les assemblées citoyennes contrôlent la mise en œuvre.
 
-Après le vote, publiez l’estimation, les dépenses réelles et la date d’achèvement de chaque projet. Si le parc promis n’ouvre jamais, les résidents méritent une explication.
+Avant le vote, publiez les devis et les arguments pour et contre chaque projet. Ensuite, indiquez comment contester la décision et rendez compte des dépenses réelles et des délais. Si le parc promis n’ouvre jamais, les habitants méritent une explication.
 
 ## Section 5. Passage à une semaine de travail de 30 heures
 
@@ -116,7 +116,7 @@ Si une machine permet de terminer une commande avec une avance égale à la dur�
 - **Réduction par étapes.** Passer de 40 à 36 heures, puis à 32 et enfin à 30. Chaque étape dure 3 à 5 ans, avec un suivi des conséquences économiques.
 - **Taxe sur l’automatisation.** Les entreprises qui suppriment des emplois du fait de la robotisation paient une taxe majorée destinée à la reconversion et au soutien des revenus.
 - **Libre choix des petites entreprises.** Elles réduisent les horaires quand elles sont prêtes.
-- **Vérification des résultats.** Comparez la production hebdomadaire, la qualité, la rémunération et les heures réelles, y compris les heures supplémentaires. Si les gens finissent le travail à la maison sans être payés, l’essai a échoué.
+- **Vérification des résultats.** Comparez la production hebdomadaire, la qualité, la rémunération et les heures réelles, y compris les heures supplémentaires. Si les gens finissent le travail à la maison sans être payés, l’essai a échoué. Vérifiez si une autre équipe a dû assumer une charge supplémentaire sans son accord.
 
 ### 5.3. Comment les coopératives peuvent tester des horaires plus courts
 
@@ -138,13 +138,13 @@ Les membres de la coopérative peuvent choisir les horaires à essayer et fixer 
 
 Le fonds est alimenté par des contributions volontaires, des dons de partenaires, des revenus provenant de biens communautaires et une part des bénéfices de la coopérative approuvée par les membres.
 
-La composition du conseil du fonds est régulièrement renouvelée (module 4). Chaque trimestre, il publie un rapport sans nommer les bénéficiaires de l’aide. Les dépenses qui dépassent la limite convenue exigent deux signatures.
+La composition du conseil du fonds est régulièrement renouvelée (module 4). Chaque trimestre, il publie un rapport sans nommer les bénéficiaires de l’aide. Au-delà du plafond, toute dépense exige l’accord de l’assemblée générale et deux signatures. Fixez d’avance un plafond pour les urgences.
 
 1. **Réserves.** Constituez d’abord des réserves en cas de rupture d’approvisionnement (module 4, section 2.3).
 2. **Caisse d’entraide.** Un prêt sans intérêt peut couvrir des soins ou des réparations urgentes. Notez la somme prêtée et un calendrier de remboursement à la portée de la famille.
 3. **Subventions.** Les organisateurs rendent compte à l’assemblée des dépenses pour un jardin, un atelier ou un cours.
 
-Le fonds complète l’aide sociale de l’État. Les paiements obligatoires, notamment les impôts et les pensions alimentaires, passent avant les contributions.
+Le fonds complète l’aide sociale de l’État. Les paiements obligatoires, notamment les impôts et les pensions alimentaires, passent avant les contributions. Nul ne doit avoir à adhérer, à cotiser ou à approuver les décisions de la communauté pour recevoir de l’aide.
 
 ## Section 8. La communauté est-elle prête sur le plan économique ?
 

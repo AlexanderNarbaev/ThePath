@@ -6,7 +6,7 @@ lang: pt
 version: "1.1"
 ---
 
-*No Cânone, esta história ocupa poucos parágrafos. Aqui a Entropia e o Primeiro Nó ganham voz. Na Noite da Espiral (módulo 3), vocês podem dividir os papéis e ler as falas em voz alta.*
+*No Cânone, esta história ocupa poucos parágrafos. Aqui a Entropia e o Primeiro Nó ganham voz. Na Noite da Espiral (módulo 3), vocês podem dividir os papéis e ler as falas em voz alta. Você pode entrar na comunidade sem aceitar o mito nem as datas que ele atribui a cada era.*
 
 ### Prólogo. O Silêncio Infinito
 
@@ -184,7 +184,7 @@ Com uma criança de menos de sete anos, experimente inventar uma história sobre
 
 **“E onde fica a alegria?”**
 
-Lembre o que o Primeiro Nó sentiu quando conseguiu fazer algo pela primeira vez. Uma noite de refeição compartilhada, as piadas à mesa e o prazer de trabalhar no jardim também fazem parte desta história. Há espaço para o descanso.
+Lembre o que o Primeiro Nó sentiu quando conseguiu fazer algo pela primeira vez. Um jantar em companhia de amigos, as piadas à mesa e o prazer de trabalhar no jardim também fazem parte desta história. Ninguém precisa conquistar o direito de descansar. No dia em que não aprende nada e precisa que cuidem de você, sua dignidade continua intacta.
 
 ### Epílogo
 

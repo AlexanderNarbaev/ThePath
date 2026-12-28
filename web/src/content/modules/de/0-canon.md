@@ -358,3 +358,98 @@ In drei Situationen lohnt es sich, die Worte im Voraus zu wählen.
 **Jemanden einladen.** „Hier ist der Kanon. Du kannst ihn in zehn Minuten lesen. Hier sind drei Minuten Praxis. Probier sie eine Woche lang aus und entscheide dann selbst.“
 
 Die Sätze sind bewusst einfach gehalten. In schwierigen Gesprächen helfen kurze Sätze.
+
+
+<span id="canon-reading" aria-hidden="true"></span>
+
+## Den Kanon anwenden
+
+Ein Satz kann ein Versprechen enthalten und zugleich einen Grund dafür nennen. Der Grund kann sich als falsch erweisen. Das Versprechen gilt weiter. Die folgenden Klarstellungen zu unseren Verpflichtungen haben in allen Modulen Vorrang vor abweichenden früheren Erläuterungen. Sie schaffen keine neuen Ausnahmen von den Verboten.
+
+<span id="canon-choice" aria-hidden="true"></span>
+
+### Was wir unter einer offenen Zukunft verstehen
+
+Die Aussaat beeinflusst die Ernte. Wer die beiden Axiome in der Praxis annimmt, erkennt an, dass das eigene Handeln Folgen hat und dass die eigenen Entscheidungen den Lauf der Dinge beeinflussen können. Wer sich auf das Schicksal beruft, bleibt verantwortlich. Die Aussage zur Vorherbestimmung drückt auch eine philosophische Position aus. Niemand muss ihr beim Beitritt zustimmen oder seinem Glauben abschwören. Auch wer die Axiome ablehnt, kann mitarbeiten und Hilfe erhalten.
+
+[Kann ich aufrichtig sagen „Das ist meine Entscheidung“?](/de/treatise/#objection-2)
+
+<span id="canon-limits" aria-hidden="true"></span>
+
+### Was die drei Verbote nicht beweisen
+
+Sie schützen Leben, Unversehrtheit und Freiheit jedes Menschen, auch wenn es uns nützen würde, ihn zum Schweigen zu bringen. Unterdrücker können jahrelang zusammenarbeiten. Wenn wir sagen, Zusammenarbeit sei unmöglich, meinen wir die freiwillige Mitwirkung aller Betroffenen, auch der Gefangenen.
+
+Die Aufzählung der Verbote in Abschnitt 10 ist vollständig. Wer sie beachtet, hat damit noch nicht alle Pflichten erfüllt. Die Pflichten, Wort zu halten, für andere zu sorgen und Schaden wiedergutzumachen, brauchen eigene Gründe. Täuschung kann Vertrauen töten. Aus diesem Bild folgt nicht, dass jede Lüge eine Tötung ist. Es gibt uns auch nicht das Recht, jemanden wegen einer Lüge auszuschließen, als hätte er vorsätzlich getötet.
+
+Auch der Vergleich von Diebstahl mit Versklavung oder von Demütigung mit Folter entscheidet keinen Fall. Welcher Schaden ist entstanden? Was lässt sich wiedergutmachen? Ein sofortiger Ausschluss setzt voraus, dass ein Verstoß der betreffenden Person gegen ein Verbot aus Abschnitt 2 festgestellt wurde.
+
+[Was, wenn die Unterdrücker bestens zusammenarbeiten?](/de/treatise/#objection-4)
+
+<span id="canon-life" aria-hidden="true"></span>
+
+### Was bedeutet die Kurzform „Nicht töten“?
+
+In allen Fassungen, auch in den Worten der Entscheidung, gilt das Verbot, vorsätzlich zu töten. Es gilt auch im Krieg. Die einzige Ausnahme ist der Schutz des eigenen oder eines fremden Lebens vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr. Jeder Einsatz tödlicher Gewalt muss öffentlich überprüft werden. Legt die Gründe und Ergebnisse offen und schützt die Identität aller, die durch die Veröffentlichung gefährdet wären. Ein Befehl oder ein militärisches Ziel allein reicht nicht aus. Folter und Versklavung sind ausnahmslos verboten. Weder Vertrag noch Vormundschaft noch Gerichtsurteil können sie rechtfertigen.
+
+[Ethik und Tugenden](/de/modules/2-ethics/)
+
+<span id="canon-growth" aria-hidden="true"></span>
+
+### Was wächst, wenn wir uns entwickeln?
+
+Das Bewusstsein zu erweitern heißt im Alltag, uns und anderen mehr Möglichkeiten zu geben, etwas zu verstehen, wahrzunehmen, zu wählen und Fehler zu berichtigen. Wer nicht antworten kann oder ständig Pflege braucht, behält seine Würde. Ruhe muss sich niemand verdienen. Dass etwas schwerfällt, beweist für sich genommen nichts. Der Erste Knoten, die Entropie als Bild des Verfalls und die Zeitangaben der Epochen gehören zum Mythos. Du kannst ihn beiseitelassen.
+
+[Wozu „das Bewusstsein erweitern“, wenn ich schon so sehr an mir selbst hänge?](/de/treatise/#objection-1)
+
+<span id="canon-join" aria-hidden="true"></span>
+
+### Wann eine Verpflichtung beginnt
+
+Das Kennenlernen und die zweistündige Aufnahme sind zwei verschiedene Treffen. Die Mitgliederversammlung nimmt neue Mitglieder auf. Jeder bringt die Worte der Entscheidung freiwillig und in einer ihm zugänglichen Form zum Ausdruck. Die vier Prinzipien geben Orientierung. Beim Beitritt muss niemand Fortschritte nachweisen. Die drei Minuten täglich und der Wochenrhythmus erleichtern den Einstieg. Wer einen Tag aussetzt oder darüber schweigt, hat keine Strafe zu erwarten.
+
+Nur bei der 48-stündigen vertieften Aufnahme übernimmt ein Praktizierender die vier zusätzlichen Verpflichtungen aus Abschnitt 5. Du kannst auf diese Verpflichtungen verzichten und Anhänger bleiben. Du kannst jederzeit ohne Erlaubnis oder Wartezeit austreten. Dein Recht auf Hilfe, Beschwerde und Wiedergutmachung bleibt bestehen, ebenso deine Verantwortung für verursachten Schaden.
+
+[Praktiken und Rituale](/de/modules/3-practices/)
+
+<span id="canon-voice" aria-hidden="true"></span>
+
+### Wer einem Mentor widersprechen darf
+
+Jeder darf Regeln zur Diskussion stellen und auf Schäden hinweisen. Stimmberechtigte Anhänger und Praktizierende haben je eine Stimme. Eine vorübergehende Einschränkung des Stimmrechts nach Modul 2 berührt weder das Recht auf Gehör noch das Recht auf Verteidigung oder Einspruch. Ein Abzeichen verleiht kein Vetorecht. Die Arbeit mit Kindern und mit Menschen in Krisen erfordert eine eigene Ausbildung. Hängt der Rat vom Mentor ab, prüft eine unabhängige Stelle außerhalb des Rats die Beschwerde. Essen und notwendige Hilfe dürfen niemals von Loyalität abhängen.
+
+[Verleiht die goldene Spirale wirklich keine Macht?](/de/treatise/#objection-8)
+
+<span id="canon-judgment" aria-hidden="true"></span>
+
+### Für wessen Handeln wir einstehen
+
+Schützt die Betroffenen sofort. Eine Beschwerde allein beweist keine Schuld. Der Ausschluss wegen eines Verbotsverstoßes gilt, sobald dieser nach Abschnitt 8 von Modul 5 bestätigt ist. Gegen die Entscheidung ist Einspruch möglich. Verliert eine Gemeinschaft die Anerkennung, entfällt die Teilnahme am Netzwerk über diese Gemeinschaft. Über das Verhalten und den Status jeder Person wird gesondert entschieden. Alle haben das Recht, sich zu verteidigen. War die Entscheidung falsch, stellt die Rechte der Betroffenen wieder her und berichtigt den Eintrag.
+
+[Konfliktlösung](/de/modules/5-conflicts/)
+
+<span id="canon-report" aria-hidden="true"></span>
+
+### Wenn die Meldung selbst Menschen gefährdet
+
+Meldet den Strafverfolgungsbehörden sofort jeden Verstoß gegen ein Verbot, auch wenn es beim Versuch geblieben ist. Wartet keine Abstimmung ab. Drohen auf allen verfügbaren Wegen konkret Folter oder gewaltsame Vergeltung, schützt die Betroffenen sofort, sichert Beweise und sucht mit unabhängigem anwaltlichem Beistand einen sicheren, rechtmäßigen Weg.
+
+Haltet fest, warum sich die Meldung verzögert und wer den Vorfall melden muss. Eine von den Parteien unabhängige Person prüft das Risiko bei jeder Änderung der Lage und mindestens einmal täglich. Meldet den Fall bei der ersten sicheren und rechtmäßigen Gelegenheit. Der Ruf der Gemeinschaft rechtfertigt keine Verzögerung. Interne Regeln setzen keine gesetzlichen Pflichten außer Kraft und erlauben weder Vertuschung noch Selbstjustiz.
+
+[Was, wenn ausgerechnet die Menschen foltern, denen wir den Fall melden sollen?](/de/treatise/#objection-11)
+
+<span id="canon-future" aria-hidden="true"></span>
+
+### Wie weit wir vorausblicken
+
+Wenn eine Entscheidung lange nachwirkt, denkt mindestens 100 Jahre voraus. Die Bauzeit und die Frist bis zur ersten Überprüfung dürfen kürzer sein. Benennt die Unsicherheiten und sagt, was jedem Menschen bleibt, der hier einmal leben wird. Auch Kinder, deren Eltern sich noch nicht kennen, brauchen sauberes Wasser. Ein ferner Nutzen entbindet uns nicht von der Pflicht, heute zu helfen.
+
+[Wem schaden wir, wenn diese Kinder ohne die Fabrik nie geboren würden?](/de/treatise/#objection-9)
+
+<span id="canon-state" aria-hidden="true"></span>
+
+### Was eine Mehrheit entscheiden kann
+
+Der Staat darf die Spirale niemandem aufzwingen. Die politischen Module stellen Vorschläge zur Diskussion. Begründet gemeinsame Entscheidungen auch gegenüber denen, die die Lehre ablehnen. Hört ihre Einwände an und ermöglicht eine Überprüfung. Der Vorschlag, mindestens 10 % des Haushalts für langfristige Vorhaben einzusetzen, kann geändert oder verworfen werden. Weder die Mehrheit noch der Zukunftsrat dürfen eines der Verbote aufheben. Eine Staatsgewalt, die systematisch gegen die Verbote verstößt, verliert das moralische Recht, Gehorsam zu verlangen. Die Menschen behalten ihr Recht auf Schutz.
+
+[Was, wenn die Spirale die Mehrheit im Parlament stellt?](/de/treatise/#objection-17)

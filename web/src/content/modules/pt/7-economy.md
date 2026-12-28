@@ -75,7 +75,7 @@ A recuperação de um rio pode levar décadas. Para que o projeto não precise r
 |-----------|-------------|
 | **Independência** | Um conselho curador administra o fundo. Dele participam cientistas, economistas, ecologistas, especialistas em ética e representantes da sociedade civil. Os mandatos duram de 10 a 15 anos. O governo não pode destituir integrantes do conselho. |
 | **Proteção do capital** | Uma proibição legal, inscrita também na Constituição, impede a retirada de recursos do fundo para despesas correntes. |
-| Investimento a longo prazo | Os administradores distribuem os investimentos entre os ativos ao longo de 20 a 50 anos e divulgam os riscos. Perdas são possíveis |
+| Investimento a longo prazo | Os administradores diversificam os investimentos por prazos de 20 a 50 anos, avaliam os efeitos por pelo menos 100 anos e divulgam os riscos, inclusive o de perdas |
 | **Transparência** | Auditoria pública anual e relatório ao parlamento e aos cidadãos. |
 | **Uso vinculado à finalidade do fundo** | O capital permanece intocado. Os rendimentos só podem ser usados para os fins do fundo. |
 
@@ -93,7 +93,7 @@ A comunidade reserva dinheiro em separado para estoques de água, alimentos, med
 
 ## Seção 4. Orçamento participativo em todos os níveis
 
-No orçamento participativo, os próprios moradores decidem como gastar parte do orçamento comum. A Espiral sugere uma parcela de 10% a 20% no âmbito comunitário, municipal ou nacional.
+No orçamento participativo, os próprios moradores decidem como gastar parte do orçamento comum. A Espiral sugere uma parcela de 10% a 20% no âmbito comunitário, municipal ou nacional. Aqui se discute quem decide. O módulo 13 trata da parcela destinada a projetos de longo prazo. Se os moradores escolherem recuperar um rio, a mesma despesa pode entrar nas duas parcelas. Por isso, não basta somar os percentuais.
 
 Um processo nacional pode funcionar da seguinte forma.
 
@@ -103,7 +103,7 @@ Um processo nacional pode funcionar da seguinte forma.
 4. Os moradores escolhem os projetos por votação secreta, em papel ou eletronicamente.
 5. As assembleias cidadãs acompanham a execução dos projetos.
 
-Após a votação, publique a estimativa, o gasto real e a data de conclusão de cada projeto. Se o parque prometido nunca abrir, os moradores merecem uma explicação.
+Antes da votação, publiquem as estimativas de custo e os argumentos a favor e contra cada projeto. Depois, expliquem como contestar a decisão e informem os gastos reais e os prazos. Se o parque prometido nunca abrir, os moradores merecem uma explicação.
 
 ## Seção 5. Transição para uma jornada semanal de 30 horas
 
@@ -116,7 +116,7 @@ Se uma máquina permite concluir uma encomenda com um turno de antecedência, os
 - **Redução em etapas.** De 40 horas para 36, depois para 32 e por fim para 30. Cada etapa dura de 3 a 5 anos, com acompanhamento dos efeitos econômicos.
 - **Imposto sobre a automação.** Empresas que eliminam vagas por causa da robotização pagam um imposto maior, destinado à requalificação profissional e à manutenção da renda.
 - **Adesão voluntária das pequenas empresas.** Cada empresa faz a transição quando estiver pronta.
-- **Avaliação dos resultados.** Comparem a produção semanal, a qualidade, os ganhos e as horas efetivamente trabalhadas, inclusive as extras. Se as pessoas terminam o trabalho em casa sem remuneração, a experiência fracassou.
+- **Avaliação dos resultados.** Comparem a produção semanal, a qualidade, os ganhos e as horas efetivamente trabalhadas, inclusive as extras. Se as pessoas terminam o trabalho em casa sem remuneração, a experiência fracassou. Verifiquem se outra equipe recebeu trabalho extra sem ter dado seu consentimento.
 
 ### 5.3. Como as cooperativas podem testar horários mais curtos
 
@@ -138,13 +138,13 @@ Os trabalhadores da cooperativa podem escolher a jornada que querem testar e a d
 
 O fundo recebe contribuições voluntárias, doações de parceiros, rendimentos do patrimônio comunitário e uma parte dos lucros das cooperativas por decisão dos cooperados.
 
-A composição do conselho do fundo muda regularmente (módulo 4). A cada trimestre, o conselho publica um relatório sem divulgar os nomes de quem recebeu ajuda. Gastos acima do limite combinado exigem duas assinaturas.
+A composição do conselho do fundo muda regularmente (módulo 4). A cada trimestre, o conselho publica um relatório sem divulgar os nomes de quem recebeu ajuda. Gastos acima do limite exigem a aprovação da assembleia geral e duas assinaturas. Definam de antemão o limite para despesas urgentes.
 
 1. **Reservas.** Coloque de lado os suprimentos de emergência primeiro (Módulo 4, Seção 2.3).
 2. **Caixa de ajuda mútua.** Para tratamentos ou reparos urgentes, o fundo pode conceder um empréstimo sem juros. Registrem o valor e combinem um calendário de pagamento que caiba no orçamento da família.
 3. **Apoio a projetos.** Os organizadores prestam contas à assembleia dos recursos recebidos para um jardim, uma oficina ou um curso.
 
-O fundo complementa a assistência social do Estado. Pagamentos obrigatórios, como impostos e pensão alimentícia, têm prioridade sobre as contribuições.
+O fundo complementa a assistência social do Estado. Pagamentos obrigatórios, como impostos e pensão alimentícia, têm prioridade sobre as contribuições. A ajuda não pode depender de filiação, contribuição financeira ou concordância com as decisões da comunidade.
 
 ## Seção 8. Lista de verificação do preparo econômico da comunidade
 

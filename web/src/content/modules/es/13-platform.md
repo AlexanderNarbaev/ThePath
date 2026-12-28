@@ -28,7 +28,7 @@ El Estado ético es una propuesta de organización del poder público. Los artí
 En este modelo, el Estado asume cinco compromisos.
 
 1. Incorporar las tres prohibiciones a la constitución. Ninguna ley, decreto u orden puede justificar su incumplimiento.
-2. Guiarse por los cuatro principios del florecimiento y evaluar las consecuencias de sus decisiones con un horizonte de al menos cien años.
+2. Tomar los cuatro principios del florecimiento como orientación para las políticas públicas y evaluar las consecuencias de las decisiones a un plazo de al menos cien años.
 3. Dejar las decisiones en manos del nivel más cercano al problema que tenga capacidad para resolverlo. Publicar los presupuestos y limitar la duración de los mandatos.
 4. Crear un Consejo del Futuro independiente que evalúe las decisiones de todos los poderes del Estado.
 5. Garantizar a los ciudadanos la libertad de salir del país y ofrecer a las regiones una vía legal para separarse de forma pacífica una vez resueltas las obligaciones pendientes.
@@ -39,7 +39,7 @@ En este modelo, el Estado asume cinco compromisos.
 
 En este modelo, ni siquiera un referéndum puede derogar las tres disposiciones siguientes. Si se suprimieran, el Estado dejaría de ser un Estado ético.
 
-1. **Prohibición de matar.** «Nadie podrá ser privado de la vida de forma intencionada, salvo ante una amenaza directa, inminente y demostrada para la vida. Una revisión pública e independiente posterior deberá confirmar que existió tal amenaza. Se prohíbe la pena de muerte. El Estado no lleva a cabo ni encarga ejecuciones extrajudiciales».
+1. **Prohibición de matar intencionalmente.** «Se prohíbe matar de forma intencionada. La única excepción es defender la vida propia o ajena ante una amenaza directa, inminente y demostrada. Tras cada uso de fuerza letal, una revisión pública e independiente debe determinar si existía tal amenaza. Se prohíbe la pena de muerte. El Estado no lleva a cabo ni encarga ejecuciones extrajudiciales».
 2. **Prohibición de la tortura.** «Se prohíben la tortura y los tratos inhumanos o degradantes en toda circunstancia, incluso en caso de guerra o estado de emergencia. Una declaración obtenida bajo tortura solo podrá utilizarse como prueba contra la persona acusada de tortura y únicamente para demostrar que se hizo esa declaración».
 3. **Prohibición de esclavizar.** «Se prohíben la esclavitud, la servidumbre, el trabajo forzoso, la trata de personas y la servidumbre por deudas. Una condena penal no suspende esta prohibición».
 
@@ -47,7 +47,7 @@ Según el proyecto, si un funcionario vulnera cualquiera de estas prohibiciones,
 
 ### 2.2. Cuatro principios para las políticas públicas
 
-El gobierno debe explicar cómo tiene en cuenta cada principio. Quien decida no seguir estas orientaciones en su vida personal no se expone a sanciones.
+El gobierno debe explicar cómo tuvo en cuenta cada principio y por qué eligió esa medida. Quienes rechazan la Espiral también deben poder examinar sus razones. El Estado no puede imponer la doctrina ni sancionar a nadie por no seguir estas orientaciones.
 
 - **Cultiva tus capacidades.** El Estado garantiza el acceso a la educación, la atención sanitaria y la cultura.
 - **Crea y ayuda.** Las leyes fomentan el voluntariado, las cooperativas y el emprendimiento social.
@@ -61,15 +61,15 @@ La constitución da al Consejo carácter permanente y fija los límites de sus a
 - El Consejo tiene 21 especialistas. Cada uno ejerce un único mandato de 12 años. Cada cuatro años se renueva un tercio del Consejo.
 - Las universidades, las academias y las organizaciones ciudadanas presentan candidaturas. El parlamento elige a los integrantes con la aprobación de una asamblea ciudadana.
 - La constitución reserva una parte del presupuesto al Consejo. Solo un tribunal independiente puede destituir a un integrante antes de que termine su mandato, y solo si se demuestra que ha infringido la ley.
-- El Consejo puede vetar un proyecto de ley que vulnere alguna de las tres prohibiciones, amenace la supervivencia de la humanidad o cause daños irreversibles a las generaciones futuras. Para levantar el veto, el parlamento necesita dos tercios de los votos y debe justificar su decisión públicamente.
+- El Consejo puede vetar un proyecto de ley que vulnere alguna de las tres prohibiciones, amenace la supervivencia de la humanidad o cause daños irreversibles a las generaciones futuras. Para levantar el veto, el parlamento necesita dos tercios de los votos y debe justificar su decisión públicamente. La ciudadanía puede impugnar tanto las decisiones de la mayoría como las del Consejo y obtener una revisión independiente.
 - En su informe anual *El estado del futuro*, el Consejo evalúa las consecuencias de las decisiones a 50, 100 y 500 años. Entre los temas figuran el clima, la IA, la exploración espacial y la ingeniería genética.
 
 ## 4. La planificación a largo plazo como deber constitucional
 
-El Estado se hace responsable de los fondos a largo plazo del Módulo 7. El plan a cincuenta años fija los plazos de ejecución. La evaluación de las consecuencias abarca un periodo más largo.
+El Estado garantiza la independencia de los fondos del módulo 7. Sus consejos de administración gestionan el dinero. El plan fija los plazos para 50 años y la evaluación abarca al menos 100 años.
 
 - El Estado debe adoptar una «Estrategia de desarrollo a 50 años» y actualizarla cada cinco años.
-- En el apartado «Inversiones en el futuro», el presupuesto destina al menos el 10 % del gasto a proyectos de largo alcance relacionados con el clima, el espacio, la ciencia y los bancos de recursos genéticos.
+- Para «Inversiones en el futuro» proponemos dedicar al menos el 10 % del presupuesto a proyectos de largo plazo sobre clima, espacio, ciencia y conservación de recursos genéticos. Antes de aprobar ese mínimo, compara en público varias opciones. ¿Qué se lograría con cada porcentaje y qué gastos habría que recortar hoy? Si no se puede justificar el mínimo ante la ciudadanía, hay que revisarlo o descartarlo. La parte que los vecinos distribuyen directamente se decide por separado (módulo 7).
 - El Estado crea fondos independientes para el clima, el espacio y la conservación de los recursos genéticos. El gobierno no puede retirar ese dinero para cubrir gastos corrientes.
 - Cada decisión pública de importancia debe incluir una evaluación de su impacto en las generaciones futuras. El análisis abarca tanto el daño ambiental como otros posibles perjuicios a largo plazo.
 
@@ -104,7 +104,7 @@ Incluso con esa autorización, cada uso de fuerza letal se examina por separado 
 
 El Estado ético no desarrolla, fabrica, adquiere ni utiliza sistemas de armas capaces de decidir quitar la vida a una persona sin intervención humana.
 
-Incluso en legítima defensa, solo una persona puede tomar esa decisión y asumir toda la responsabilidad ética y jurídica que conlleva. Un algoritmo carece de responsabilidad moral.
+Incluso en legítima defensa, solo una persona puede decidir usar fuerza letal. Necesita tiempo, información y autoridad para detener la acción. Asume toda la responsabilidad ética y jurídica por su decisión y no puede delegarla en un algoritmo.
 
 ### 5.4. Órdenes delictivas y deber de desobedecerlas
 

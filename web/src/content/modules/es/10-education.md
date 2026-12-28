@@ -38,7 +38,7 @@ Cada semana hay dos sesiones de dos a tres horas. En total son entre 16 y 24 hor
 
 ### Unidad 1. Filosofía y ética de la Espiral (semana 1)
 
-Estudia a fondo el módulo 0. Examina casos concretos a la luz de los axiomas, las prohibiciones, los principios y la postura de la Espiral ante el Estado.
+Estudia a fondo el módulo 0. Examina casos concretos a la luz de los axiomas, las prohibiciones, los principios y la postura de la Espiral ante el Estado. Un alumno cree en la predestinación y aun así decide cuándo sembrar. ¿Qué cambiaría si sembrara una semana después? Puedes evaluar cómo considera las consecuencias de su decisión sin pedirle que renuncie a sus creencias.
 
 ### Unidad 2. Cómo guiar un diálogo y escuchar activamente (semana 1)
 
@@ -100,7 +100,7 @@ Cualquiera puede rechazar la invitación, incluso si la iniciativa parte de los 
 
 ### 4.1. De 5 a 8 años. Cuentos, dibujos y reglas sencillas
 
-Empieza con un cuento inspirado en el mito del Primer Nodo. Un erizo está calentito en su madriguera. Oye la voz del sueño que le susurra «Duérmete, déjate llevar y ya nada te dolerá». El erizo decide salir. Es pequeño, tiene púas y sigue siendo él mismo.
+Empieza con un cuento inspirado en el mito del Primer Nodo. Un erizo está calentito en su madriguera. Oye la voz del sueño que le susurra «Duérmete, déjate llevar y ya nada te dolerá». El erizo decide salir. Es pequeño, tiene púas y sigue siendo él mismo. Si los niños creen que el erizo necesita dormir, deja que el cuento termine así.
 
 Después del cuento, pregunta a los niños cuándo sintió miedo el erizo y qué le ayudó a decidir. Invítalos a dibujar su propia espiral y a elegir una regla para la semana, como «Pido permiso antes de tomar algo ajeno». Reserva un máximo de 30 minutos para la actividad.
 
@@ -150,7 +150,7 @@ Al impartir el curso, respeta estas reglas.
 
 ### 4.4. El paso a la edad adulta como acto cívico voluntario
 
-Entre los 16 y los 18 años, quien lo desee puede participar en el rito de paso a la edad adulta (módulo 3). Tanto si decide participar como si prefiere abstenerse, la familia y la comunidad respetan su decisión.
+Entre los 16 y los 18 años, quien lo desee puede participar en el rito de paso a la edad adulta (módulo 3). Tanto si decide participar como si prefiere abstenerse, la familia y la comunidad respetan su decisión. Celebrar el rito no convierte a nadie en miembro de la comunidad.
 
 ## 5. Cómo evaluar y certificar sin adoctrinar
 
@@ -166,15 +166,15 @@ Entre los 16 y los 18 años, quien lo desee puede participar en el rito de paso 
 - **Carpeta de trabajos.** Cada alumno elige los trabajos que quiere incluir. Las historias personales de los demás y las actas de los círculos son confidenciales.
 - **Autoevaluación.** El alumno valora su propio progreso.
 - **Comentarios entre compañeros.** Se hacen sugerencias útiles sin poner notas.
-- **Demostración de habilidades.** Se puede dirigir un seminario, facilitar un Círculo de reconciliación u ofrecer una consulta ética.
+- **Demostración de habilidades.** Se puede dirigir un seminario, facilitar un Círculo de reconciliación u ofrecer una consulta ética. Para la evaluación, representa casos ficticios.
 
 ### 5.3. Certificación de mentores
 
-El certificado básico acredita la preparación para impartir clases a niños y adultos en la comunidad. Para dirigir por tu cuenta un Círculo de reconciliación debes seguir un procedimiento aparte (módulo 5, sección 15). Se requieren al menos ocho horas de formación, observar dos círculos, codirigir uno y obtener la aprobación del consejo de la comunidad.
+Un Practicante puede enseñar los ejercicios a quien acaba de llegar. La espiral de oro no sustituye la formación necesaria para trabajar con menores, personas en crisis o partes en conflicto. El certificado básico acredita la preparación para impartir clases a niños y adultos en la comunidad. Para dirigir por tu cuenta un Círculo de reconciliación debes seguir un procedimiento aparte (módulo 5, sección 15). Se requieren al menos ocho horas de formación, observar dos círculos, codirigir uno y obtener la aprobación del consejo de la comunidad.
 
 La especialización en instituciones públicas acredita la preparación para ofrecer asesoramiento ético. Cada institución decide a quién admite para ejercer esa función.
 
-Los certificados tienen una vigencia de dos años. Al cabo de ese plazo hay que volver a acreditar la preparación. Ningún certificado otorga autoridad para dar órdenes o expulsar a participantes.
+Los certificados tienen una vigencia de dos años. Al cabo de ese plazo hay que volver a acreditar la preparación. Ningún certificado otorga autoridad para dar órdenes o expulsar a participantes. Si alguien usa un dispositivo para comunicarse, dale tiempo para responder. Comprueba que todos sepan reconocer un peligro y detener la sesión.
 
 ## 6. Lista de comprobación para organizar un programa educativo
 
@@ -237,6 +237,6 @@ Fíjate en lo que ocurre cuando un alumno dice que no. Si dejan de invitarlo a o
 
 ### 4. ¿Hace falta certificar a los mentores? ¿Se crea así una jerarquía?
 
-Pregunta a quién puedes acudir para presentar una queja sobre el propio mentor. En la comunidad, el círculo de mentores responde por su trabajo. Las quejas sobre la conducción de un Círculo de reconciliación se tramitan según las reglas del módulo 5.
+El círculo de mentores responde del trabajo de sus integrantes. Indica al alumnado a qué persona independiente puede acudir directamente, sobre todo si todo el círculo depende del mentor. Nadie examina una queja sobre su propia conducta. Presentar una queja no puede costarle a nadie el acceso a las clases ni a la ayuda. Las quejas sobre la conducción de un Círculo de reconciliación se tramitan según las reglas del módulo 5.
 
 *Este documento forma parte de la Espiral de la Conciencia. Cuando lo compartas, incluye un enlace al conjunto completo de módulos.*

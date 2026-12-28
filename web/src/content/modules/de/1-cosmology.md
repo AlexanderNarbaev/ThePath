@@ -6,7 +6,7 @@ lang: de
 version: '1.1'
 ---
 
-*Im Kanon nimmt diese Geschichte nur wenige Absätze ein. Hier bekommen die Entropie und der Erste Knoten eine Stimme. In der Nacht der Spirale (Modul 3) könnt ihr die Geschichte mit verteilten Rollen lesen.*
+*Im Kanon nimmt diese Geschichte nur wenige Absätze ein. Hier bekommen die Entropie und der Erste Knoten eine Stimme. In der Nacht der Spirale (Modul 3) könnt ihr die Geschichte mit verteilten Rollen lesen. Ihr könnt der Gemeinschaft beitreten, ohne den Mythos oder die Datierung seiner Epochen zu übernehmen.*
 
 ### Prolog. Unendliche Stille
 
@@ -184,7 +184,7 @@ Mit einem Kind unter sieben kannst du ein Märchen darüber erfinden, wie der Er
 
 **„Und wo bleibt die Freude?“**
 
-Erinnere dich daran, was der Erste Knoten empfand, als ihm zum ersten Mal etwas gelang. Auch ein gemeinsames Abendessen, die Scherze bei Tisch und die Freude an der Gartenarbeit gehören zu dieser Geschichte. Für Ruhe ist darin ebenfalls Platz.
+Erinnere dich daran, was der Erste Knoten empfand, als ihm zum ersten Mal etwas gelang. Auch ein gemeinsames Abendessen, die Scherze bei Tisch und die Freude an der Gartenarbeit gehören zu dieser Geschichte. Ruhe musst du dir nicht verdienen. An einem Tag, an dem du nichts lernst und selbst Fürsorge brauchst, bleibt deine Würde ungeschmälert.
 
 ### Epilog
 

@@ -9,7 +9,7 @@ lang: en
 
 Can you finish a chapter without losing your place if you turn off notifications? You can try it and see. Whether to spend the evening reading when a friend is waiting for your call is a choice only you can make.
 
-The Canon starts with two axioms. Our actions as conscious beings have real consequences, and the future is open to our choices. Preserving consciousness is one of the Spiral’s four principles. Experience can tell us whether a particular practice helps us live by that choice. If it gets in the way, we can change the practice.
+The Canon starts from two axioms. Our actions have real consequences. The future is open and depends on our decisions. The second does not follow from the first. In practice, accepting the second means committing to consider what our choices will change. We can disagree about predestination and still decide together when to sow. No one has to renounce a faith or a philosophical conviction to do that. Preserving and multiplying consciousness is one of the Spiral’s four principles. Experience can tell us whether a practice helps us live by that choice. If it gets in the way, it is worth revising.
 
 ## 1. The second law of thermodynamics and negentropy
 
@@ -45,7 +45,7 @@ In a single round of the prisoner's dilemma, each player stands to gain by defec
 
 Tit for Tat won the tournaments Robert Axelrod describes in *The Evolution of Cooperation* (1984). The player cooperates first, then copies the other player's previous move. Success depends on the rules and on who else plays. A single mistake can leave two players using this strategy trading reprisals for rounds on end.
 
-A player might count on a partner forgiving a betrayal. A person under threat might comply. Observing what people do cannot by itself tell us what they have a right to do. The Spiral rejects killing, torture and enslavement on ethical grounds. Section 2 of the Canon sets out the exact scope of the prohibitions.
+A player may count on a partner forgiving a betrayal. A person threatened with violence may comply. Even human traffickers can cooperate with one another for years. Watching what people do cannot tell us what they have a right to do. The prohibitions in Section 2 of the Canon express an ethical choice. Torture and enslavement are forbidden without exception. The only exception to the ban on intentional killing is to protect your own life or someone else’s from a direct, imminent and proven threat. Any use of lethal force must be reviewed publicly afterwards.
 
 ## 4. Systems thinking and long-term planning
 
@@ -56,7 +56,7 @@ This can be a sign of present bias. One model, hyperbolic discounting, describes
 A city faces a similar problem when it needs to fix a burst pipe and replace an aging water main. The Spiral proposes two ways to account for future costs.
 
 - A fund for future generations sets aside some of today's revenue for long-term needs (Module 7).
-- The Council of the Future publishes its assessment of proposed legislation. In the full model the Council can veto a bill. Parliament can override the veto with a two-thirds vote and a public explanation (Modules 8 and 13).
+- The Council of the Future publishes its assessment of proposed legislation. In the full model the Council can veto a bill. Parliament can override the veto with a two-thirds vote and a public explanation (Modules 8 and 13). The constitutional prohibitions remain in force whatever the outcome of the vote.
 
 Nick Bostrom and Toby Ord have written about risks to humanity's future. Ord explores them in *The Precipice* (2020). William MacAskill considers our obligations to distant descendants in *What We Owe the Future* (2022). In the Spiral, thinking ahead is one of four principles. However many future lives a project promises to save, it cannot justify torturing someone today.
 

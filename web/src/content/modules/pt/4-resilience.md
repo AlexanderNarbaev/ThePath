@@ -189,6 +189,8 @@ Esta seção trata das situações em que o Estado passa a ver a comunidade como
 
 Para a Espiral, um Estado que viola sistematicamente as proibições do Cânone perde a legitimidade ética. As proibições continuam em vigor. Entre as possíveis formas de resistência não violenta estão a defesa jurídica, o testemunho público e a desobediência civil. Cada pessoa decide que riscos aceita correr.
 
+Cada pessoa decide se quer dar seu testemunho em público. Em caso de violação ou tentativa de violação de uma das três proibições, proteja as pessoas e avise as autoridades responsáveis pela aplicação da lei imediatamente. Não espere por uma votação. Se todos os meios disponíveis de comunicação apresentarem risco concreto de tortura ou represália violenta, garanta proteção imediata, preserve as provas e procure, com um advogado independente, um meio seguro e legal de comunicar os fatos. Faça a comunicação na primeira oportunidade que satisfaça essas condições. A seção 9.3 do módulo 5 explica como registrar o motivo do atraso, designar o responsável e garantir uma avaliação independente do risco pelo menos a cada 24 horas e sempre que as circunstâncias mudarem.
+
 ## Seção 7. Ajuda mútua entre cidadãos em emergências
 
 Em caso de incêndio, inundação ou acidente, siga as instruções dos serviços de emergência. Avise esses serviços imediatamente se houver ameaça direta à vida. Não entre na área de risco.

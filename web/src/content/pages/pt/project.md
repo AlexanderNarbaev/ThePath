@@ -9,7 +9,7 @@ Quatro vizinhos decidem por unanimidade abrir a oficina aos sábados. Um quinto 
 ## O que pode mudar?
 
 - **O núcleo.** O [Cânone](/pt/modules/0-canon/) estabelece duas premissas, três proibições e quatro princípios. Você pode questionar qualquer parte dele. A participação é voluntária. Você pode sair sem pedir permissão.
-- **Regras locais.** O próprio grupo discute a duração dos mandatos, a organização das reuniões e a distribuição do dinheiro. Os módulos trazem exemplos. Se for perigoso discordar, troquem a pessoa que conduz a conversa ou interrompam a reunião. Ninguém precisa entrar na comunidade para receber ajuda.
+- **Regras locais.** Dentro dos limites do estatuto, o grupo chega a um acordo sobre as reuniões, a divisão de poderes e os gastos. O estatuto pode ser alterado pelo procedimento que ele próprio prevê. Nenhuma votação pode revogar uma proibição nem deixar alguém sem proteção. Em caso de perigo, interrompa a reunião. A ajuda independe da filiação.
 - **Hipóteses que podemos testar.** As imagens do mito podem dar força a alguém. Para saber se uma prática ajuda, observem suas consequências. [Onde termina a analogia e começa o teste](/pt/modules/scientific-foundations/).
 
 ## Uma reunião, uma experiência

@@ -46,7 +46,7 @@ En un taller compartido, los vecinos pueden pedir herramientas prestadas y apren
 1. Busca un local adecuado y averigua qué trabajos están permitidos y pueden hacerse allí con seguridad.
 2. Pregunta qué herramientas están dispuestos a prestar los vecinos y por cuánto tiempo.
 3. Compra lo que falte con aportes voluntarios o con dinero del fondo comunitario.
-4. Acuerda con el grupo cuándo se pedirá un depósito en garantía. Anota en un registro quién se lleva cada herramienta y cuándo la devolverá.
+4. Acuerda con el grupo las condiciones del depósito. Con el consentimiento de quien se lleve la herramienta, anota su nombre y la fecha de devolución.
 5. Explica las normas de seguridad antes del primer uso. Deja a cargo de las máquinas y las herramientas eléctricas a una persona con la formación adecuada.
 
 Elige el equipo según los proyectos y las habilidades del grupo.
@@ -105,7 +105,7 @@ Para aprovechar las cáscaras de vegetales, la hierba y las hojas secas, convien
 
 El banco conserva semillas de variedades locales y registra en qué lugares crecieron bien.
 
-- Anota la variedad, el lugar y el año de recolección. Lleva un registro de quién retira semillas y quién las devuelve.
+- Anota la variedad, el año y el lugar de recolección. Pide permiso para registrar los nombres de quienes toman y devuelven semillas. Publica las coordenadas exactas solo con la autorización de las personas afectadas.
 - Después de la cosecha, intenta devolver al menos tantas semillas como recibiste.
 - Si quieres conservar las características de una variedad, evita recoger semillas de híbridos de primera generación (F1). Las plantas que nazcan pueden ser muy distintas de las originales.
 
@@ -153,14 +153,14 @@ La propuesta consiste en ofrecer un sello voluntario para los bienes y servicios
 
 El proyecto contempla seis criterios.
 
-1. **Producción.** La empresa es una cooperativa o cumple los requisitos de remuneración justa y participación de los trabajadores en la gestión.
+1. **Producción.** En todas las empresas, incluidas las cooperativas, se comprueba que la remuneración sea justa y que los trabajadores participen en la gestión.
 2. **Materiales.** Se emplean materiales reciclados o renovables y se eliminan las sustancias tóxicas o se reduce su uso al mínimo.
 3. **Durabilidad.** El producto está diseñado para durar y se puede reparar.
 4. **Envase.** Se reduce al mínimo, se puede volver a utilizar o es compostable.
 5. **Transparencia.** El productor publica información sobre su cadena de suministro y su impacto ambiental.
-6. **Prohibiciones.** El producto respeta las tres prohibiciones. En su elaboración se excluyen el trabajo forzoso y las pruebas crueles con animales. Tampoco se fabrican instrumentos de tortura o esclavización.
+6. **Prohibiciones.** La producción respeta las tres prohibiciones. Se excluyen el trabajo forzoso y la fabricación de instrumentos de tortura o esclavización. El sello exige además que no se realicen pruebas crueles con animales.
 
-Según la propuesta, auditores independientes concederían el sello. El Estado podría tener en cuenta sus conclusiones en las compras públicas. Los proveedores que carezcan de esta certificación voluntaria deberían conservar el acceso al mercado.
+Según la propuesta, auditores independientes conceden el sello. En las compras públicas cuentan las características verificadas del producto, que también pueden acreditarse sin el sello. Su ausencia por sí sola no impide el acceso al mercado.
 
 ## 6. Cómo compartir lo que sabes hacer
 
@@ -175,7 +175,7 @@ Según la propuesta, auditores independientes concederían el sello. El Estado p
 
 ### 6.2. Mentoría e intercambio de habilidades
 
-«Tú me enseñas inglés y yo te enseño carpintería». Para organizar estos intercambios basta con una tabla de tres columnas. Anota el nombre de cada persona, qué sabe hacer y qué le gustaría aprender.
+«Tú me enseñas inglés y yo te enseño carpintería». Para organizar estos intercambios basta con una tabla de tres columnas. Anota el nombre de cada persona, qué sabe hacer y qué le gustaría aprender. Pide permiso a cada persona antes de incluirla en la tabla.
 
 ### 6.3. Actividades para niños y adolescentes
 
@@ -190,7 +190,7 @@ Revisa el plan antes de empezar y vuelve a esta lista durante el periodo de prue
 - [ ] Se han identificado los terrenos, locales, herramientas y habilidades disponibles en la comunidad.
 - [ ] Hay un grupo de trabajo de tres a cinco personas.
 - [ ] El plan detalla los objetivos, las etapas, el presupuesto, las fuentes de financiación y los plazos.
-- [ ] La asamblea general ha aprobado el plan y ha repartido las tareas.
+- [ ] La asamblea general ha aprobado el plan y cada persona ha aceptado su tarea.
 - [ ] Se ha registrado la entidad si era necesario.
 - [ ] Ha comenzado una prueba piloto de tres a seis meses.
 - [ ] El grupo de trabajo revisa los avances cada dos semanas y la asamblea general lo hace cada tres meses.
@@ -210,7 +210,7 @@ ESTATUTOS DEL TALLER COMUNITARIO «NOMBRE»
 4. La herramienta debe devolverse limpia. Hay que informar de cualquier avería.
 5. El taller se financia con aportes voluntarios y campañas de financiación colectiva.
    Se sugiere aportar un dólar por uso.
-6. Para las herramientas costosas, quien coordina puede solicitar un depósito.
+6. La asamblea fija el importe del depósito para las herramientas costosas y las condiciones para devolverlo. Quien coordina aplica las reglas acordadas.
 7. Antes del primer uso, cada persona recibe instrucciones de seguridad.
 ```
 

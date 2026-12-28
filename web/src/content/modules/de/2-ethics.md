@@ -19,7 +19,7 @@ Der Kanon verbietet vorsätzliches Töten, Folter und Versklavung. Die einzige A
 | Denk weit voraus | Wer zahlt für den heutigen Vorteil? |
 | Bewahre und erweitere das Bewusstsein | Worauf verwende ich meine Aufmerksamkeit? |
 
-Diese Prinzipien geben Orientierung. Wer einmal eine Übung auslässt, wird deswegen nicht aus der Gemeinschaft ausgeschlossen.
+Diese Prinzipien geben Orientierung. Wer einmal eine Übung auslässt, wird deswegen nicht aus der Gemeinschaft ausgeschlossen. Nicht jede Pflichtverletzung verstößt gegen eines der drei Verbote. Eine Lüge kann Vertrauen zerstören, ohne eine vorsätzliche Tötung zu sein. Bei einem Diebstahl klären wir, was entwendet wurde und wie der Schaden wiedergutzumachen ist. Um eine Versklavung festzustellen, müssen wir nachweisen, was der betroffenen Person angetan wurde.
 
 ## Abschnitt 2. Die vier Prinzipien des Gedeihens in der Praxis
 
@@ -51,7 +51,7 @@ Die Spirale lässt Gewalt nur in drei Fällen zu und auch dann nur, soweit sie n
 2. Um eine laufende Gewalttat zu beenden.
 3. Um eine rechtmäßige Gerichtsentscheidung nach einer fairen und offenen Verhandlung durchzusetzen.
 
-**Tödliche Gewalt ist nur zulässig, um eine direkte, unmittelbar bevorstehende und nachgewiesene Gefahr für das eigene Leben oder das eines anderen Menschen abzuwehren.** Jeder Einsatz muss anschließend öffentlich überprüft werden. Ein Gerichtsbeschluss allein genügt nicht.
+**Tödliche Gewalt ist nur zulässig, um eine direkte, unmittelbar bevorstehende und nachgewiesene Gefahr für das eigene Leben oder das eines anderen Menschen abzuwehren.** Jeder Einsatz muss anschließend öffentlich überprüft werden. Macht die Gründe und Ergebnisse bekannt und schützt die Identität aller, die dadurch gefährdet wären. Weder ein Befehl noch ein Gerichtsbeschluss allein rechtfertigt tödliche Gewalt.
 
 Gewalt zum Schutz von Eigentum, aus Rache oder zur Einschüchterung ist unzulässig. Ebenso unzulässig ist sie, um jemanden ohne Gerichtsverfahren zu bestrafen, friedlichen Protest zu unterdrücken oder Informationen zu erzwingen.
 
@@ -72,7 +72,7 @@ Wer als Richter die Prinzipien der Spirale teilt, hat drei Pflichten.
 
 Stell dir vor, ein Vorgesetzter erlaubt, einen Festgenommenen zu foltern, um herauszufinden, wo eine Bombe versteckt ist. Er ist bereit, die Schuld auf sich zu nehmen, und glaubt, damit Leben zu retten.
 
-Er kann sich in zweierlei Hinsicht irren. Weiß der Festgenommene überhaupt die Antwort? Wird er den richtigen Ort nennen? Die Erlaubnis bleibt als Präzedenzfall für den nächsten Vorgesetzten bestehen. Selbst wenn sich das Ergebnis genau vorhersagen ließe, gilt das Folterverbot des Kanons ausnahmslos.
+Er kann sich in zweierlei Hinsicht irren. Weiß der Festgenommene überhaupt die Antwort? Wird er den richtigen Ort nennen? Die Erlaubnis bleibt als Präzedenzfall für den nächsten Vorgesetzten bestehen. Selbst wenn sich das Ergebnis genau vorhersagen ließe, gilt das Folterverbot des Kanons ausnahmslos. Der Vorgesetzte ist dafür verantwortlich, dass er Folter erlaubt hat. Wer foltert, verantwortet sein eigenes Handeln. Keiner kann dem anderen die Verantwortung abnehmen.
 
 ## Abschnitt 5. Streitfragen
 
@@ -94,7 +94,7 @@ Befürworter aktiver Sterbehilfe berufen sich auf das Recht auf Linderung unertr
 - Ein unabhängiges Gremium, dem auch Ärzte und Ethikfachleute angehören, hat die Umstände geprüft.
 - Die Befürworter fordern einen möglichst menschlichen und schmerzfreien Umgang mit dem Patienten.
 
-**Ein Konflikt bleibt.** Der Kanon sieht keine solche Ausnahme vom Verbot der vorsätzlichen Tötung vor. Keine Gemeinschaft darf eine solche Ausnahme schaffen, selbst wenn alle genannten Bedingungen erfüllt sind.
+**Was schulden wir einem Menschen, der so sehr leidet?** Wir müssen ihm zuhören und ihm helfen, Linderung zu finden. Daraus erwächst kein Recht, sein Leben absichtlich zu beenden. Selbst wenn alle genannten Bedingungen erfüllt sind, darf die Gemeinschaft dafür keine Ausnahme vom ersten Verbot des Kanons schaffen.
 
 ### 5.3. Schwangerschaftsabbruch
 
@@ -112,27 +112,27 @@ Denk an eine Handlung, die eine Person mutig und eine andere leichtsinnig fand. 
 | **Mäßigung** | Wünsche im Zaum halten, ohne sie ganz zu unterdrücken | Askese (eigene Bedürfnisse verleugnen) | Maßlosigkeit | Digitales Fasten, eine Woche auf Überflüssiges verzichten |
 | **Großzügigkeit** | Zeit, Geld und Aufmerksamkeit teilen wollen | Geiz | Verschwendung | Wer möchte, kann dem Gemeinschaftsfonds 5–10 % des Einkommens spenden, das nach den notwendigen Ausgaben übrig bleibt |
 | **Wahrhaftigkeit** | Die Wahrheit taktvoll und wohlwollend sagen | Verlogenheit | Taktlosigkeit („brutale Ehrlichkeit“) | Sich abends fragen „Wo habe ich heute gelogen oder übertrieben?“ |
-| **Gerechtigkeit** | Jedem gerecht werden und dabei barmherzig bleiben | Rachsucht | Alles verzeihen (keine Sanktionen) | An Versöhnungskreisen teilnehmen (Modul 5) |
+| **Gerechtigkeit** | Jedem gerecht werden und dabei barmherzig bleiben | Über den Schaden hinwegsehen | Unverhältnismäßige Strafe | An Versöhnungskreisen teilnehmen (Modul 5) |
 | **Freundlichkeit** | Angenehm im Umgang sein, unnötigen Streit vermeiden | Abgeschiedenheit (Menschen meiden) | Gefallsucht (zum eigenen Nachteil) | Regelmäßig an Versammlungen der Vernunft teilnehmen, aktives Zuhören üben |
 | **Demut** | Die eigenen Grenzen kennen, offen für Kritik sein | Hochmut (nichts dazulernen können) | Selbsterniedrigung (Chancen ausschlagen) | Die Stunde des eingestandenen Nichtwissens (Modul 3) |
 
 ## Abschnitt 7. Ehrenkodex für drei Zugehörigkeitsstufen
 
 ### Sympathisant
-- Ich teile die zwei Axiome der Spirale und akzeptiere die drei Verbote als mein persönliches Moralgesetz.
+- Ich akzeptiere beide Axiome der Spirale in ihrer praktischen Bedeutung. Mein Handeln hat Folgen und meine Entscheidungen beeinflussen die Zukunft. Die drei Verbote sind für mich persönlich bindend. Niemand darf beim Beitritt den Glauben eines Menschen auf die Probe stellen.
 - Ich bemühe mich, so gut ich kann nach den vier Prinzipien des Gedeihens zu handeln.
-- Ich übe mich, wenn möglich, täglich 3 Minuten in Aufmerksamkeit.
-- Ich bringe die Spirale nicht durch Handlungen in Verruf, die ihrem Geist offenkundig widersprechen.
+- Wenn ich möchte, schule ich täglich drei Minuten lang meine Aufmerksamkeit.
+- Ich verantworte mein Handeln und verschweige keinen Schaden, um den Ruf der Spirale zu schützen.
 
 ### Anhänger
-- Ich halte mich ausnahmslos an alle Verpflichtungen eines Sympathisanten.
-- Ich habe die Worte der Entscheidung öffentlich angenommen und bin mir meiner Verantwortung gegenüber der Gemeinschaft bewusst.
+- Die Verpflichtungen eines Sympathisanten gelten für mich weiter. Die Grundübung bleibt freiwillig.
+- Ich habe die Worte der Entscheidung freiwillig und auf eine mir mögliche Weise zum Ausdruck gebracht. Ich bin mir meiner Verantwortung gegenüber der Gemeinschaft bewusst.
 - Ich übe mich bewusst in den Tugenden und nehme an Versammlungen der Vernunft teil.
 - Ich mache keine leeren Versprechungen und bin stets bemüht, die von mir eingegangenen Verpflichtungen einzuhalten.
 - Ich benutze die Zugehörigkeit zur Spirale nicht für persönlichen Gewinn oder Macht.
 
 ### Praktizierender
-- Ich halte die Verpflichtungen ein, die ich als Anhänger übernommen habe.
+- Ich halte die Verpflichtungen ein, die ich als Anhänger übernommen habe. Die vier zusätzlichen Verpflichtungen übernehme ich erst bei der vertieften Aufnahme, die 48 Stunden dauert. Ich kann sie wieder abgeben und Anhänger bleiben.
 - Ich widme der Praxis täglich eine Stunde, faste jeden Monat digital, nehme einmal im Jahr an einem Retreat teil und führe jedes Jahr einen Neuling in die Praxis ein.
 - Ich verlange keine besondere Behandlung und lasse meinen Schülern die Freiheit, ihren eigenen Weg zu wählen. Das Zeichen des Praktizierenden gibt mir keine Macht über irgendjemanden.
 
@@ -146,13 +146,15 @@ Denk an eine Handlung, die eine Person mutig und eine andere leichtsinnig fand. 
 | **1** | Leicht, bewusst | Grobes Wort im Streit | Persönliches Gespräch, Entschuldigung, Wiedergutmachung |
 | **2** | Mittelschwer, wiederholt | Systematisches Lügen, Aneignung gemeinsamer Mittel | Öffentliche Rüge, Wiedergutmachung, befristeter Entzug des Stimmrechts (1–3 Monate) |
 | **3** | Schweres Fehlverhalten, das keines der Verbote des Kanons verletzt | Sabotage gemeinsamer Projekte, Verleumdung | Ausschluss aus den Arbeitsgruppen und Aussetzung des Stimmrechts für ein Jahr. Ein Versöhnungskreis ist mit Zustimmung der Beteiligten möglich |
-| **4** | Verstoß gegen mindestens eines der Verbote | Vorsätzliche Tötung, Folter, Versklavung | Sofortiger Ausschluss, sobald der Verstoß bestätigt ist. Die Strafverfolgungsbehörden werden informiert, ohne eine Abstimmung abzuwarten |
+| **4** | Verstoß gegen mindestens eines der drei Verbote | Vorsätzliche Tötung außerhalb der Ausnahme in Abschnitt 3.1, Folter, Versklavung | Betroffene schützen und sofort die Strafverfolgungsbehörden nach Modul 5, Abschnitt 9 informieren. Sofortiger Ausschluss nach Bestätigung gemäß Abschnitt 8.2 |
+
+Auf den Stufen 0 bis 3 werden die Maßnahmen nach Prüfung des Einzelfalls gewählt. Niemand darf zu einer Entschuldigung oder Versöhnung gezwungen werden. Ein Beschluss zur Aussetzung des Stimmrechts muss die Dauer angeben. Auf Stufe 2 sind es ein bis drei Monate, auf Stufe 3 ein Jahr. Die Person behält das Recht, gehört zu werden, sich zu verteidigen, Beschwerde einzulegen und die Aussetzung anzufechten.
 
 ### 8.2. Verfahren zum Ausschluss aus der Gemeinschaft
 
-Jedes Mitglied kann dem Rat einen Verstoß melden. Sind Menschen in Gefahr, kümmere dich zuerst um ihre Sicherheit. Bei Stufe 4 tritt der Rat innerhalb von 24 Stunden zusammen. Sind Tatsachen zu klären, wird innerhalb von drei Tagen die Mitgliederversammlung einberufen.
+Jeder kann den Rat informieren. Bei einem Verstoß gegen ein Verbot oder einem entsprechenden Versuch schütze die Betroffenen und melde den Vorfall sofort nach Modul 5, Abschnitt 9 den Strafverfolgungsbehörden. Warte keine Abstimmung ab. Drohen bei allen verfügbaren Meldewegen konkret Folter oder gewaltsame Vergeltung, gilt Abschnitt 9.3 desselben Moduls.
 
-Um einen Verstoß gegen eines der Verbote festzustellen, ist eine Zweidrittelmehrheit erforderlich. Sobald der Verstoß feststeht, wird der Ausschluss wirksam. Der Schutz der Betroffenen und die Benachrichtigung der zuständigen Behörden dürfen nicht auf die Abstimmung warten. Das beschuldigte Mitglied darf sich verteidigen und die Entscheidung anfechten. [Abschnitt 8 von Modul 5](/de/modules/5-conflicts/) erläutert das Verfahren für die Stufen 3 und 4.
+Bei Verdacht auf einen Verstoß der Stufe 4 tritt der Rat innerhalb von 24 Stunden nach Eingang der Meldung zusammen. Bleiben Zweifel oder verhindert Befangenheit eine Entscheidung, tritt die Mitgliederversammlung innerhalb von drei Tagen nach der Ratssitzung zusammen. Mindestens zwei Drittel der Ratsmitglieder oder zwei Drittel der in diesem Fall stimmberechtigten Anwesenden in der Versammlung müssen bestätigen, dass das betreffende Mitglied das Verbot verletzt hat. Dann tritt der Ausschluss sofort in Kraft. Eine Beschwerde allein beweist keinen Verstoß. Das Mitglied darf sich verteidigen und die Entscheidung anfechten. [Abschnitt 8 von Modul 5](/de/modules/5-conflicts/) erläutert das Verfahren für die Stufen 3 und 4.
 
 ## Abschnitt 9. Ethik für verschiedene Rollen
 
@@ -165,7 +167,7 @@ Besprich schwierige Fälle regelmäßig in der Supervision und behalte deine Arb
 Lege der Gemeinschaft vierteljährlich Rechenschaft ab. Übergib die Aufgabe nach einem Jahr einem anderen Mitglied (Modul 4).
 
 ### Für Beschäftigte im öffentlichen Dienst
-Verweigere verbrecherische Befehle. Nutze dein Amt nicht für persönliche Zwecke und vertusche keine Verstöße gegen die Verbote. Beobachtest du in deiner Behörde systematische Verstöße, melde sie auf den verfügbaren rechtmäßigen Wegen. Bleiben interne Beschwerden unbeantwortet, besprich mit einem Anwalt, ob du die Vorfälle öffentlich machen kannst und welche Risiken das für die Betroffenen birgt.
+Verweigere verbrecherische Befehle. Nutze dein Amt nicht für persönliche Zwecke und vertusche keine Verstöße gegen die Verbote. Melde schon einen einzelnen Verstoß oder Versuch sofort nach Modul 5, Abschnitt 9. Bleiben interne Beschwerden unbeantwortet, besprich mit einem Anwalt, ob du die Vorfälle öffentlich machen kannst und welche Risiken das für die Betroffenen birgt.
 
 ## Abschnitt 10. Ethische Entscheidungen und Checkliste zur Selbsteinschätzung
 
@@ -213,7 +215,7 @@ Verweigere den Befehl, wenn er eines der Verbote verletzt. Dokumentiere ihn, sof
 
 ### 2. „Wie lässt sich der Polizeidienst mit dem Folterverbot vereinbaren?“
 
-Sammle Beweise, befrage Zeugen, ziehe Fachleute hinzu. Melde Folter auf den gesetzlich vorgesehenen Wegen (Abschnitt 9). Um berufliche Dilemmata mit Kollegen zu besprechen, eignet sich das Format aus Modul 3, Teil 6.2.
+Sammle Beweise, befrage Zeugen, ziehe Fachleute hinzu. Schütze bei Folter oder einem Versuch dazu die Betroffenen und melde den Vorfall sofort nach Modul 5, Abschnitt 9. Um berufliche Dilemmata mit Kollegen zu besprechen, eignet sich das Format aus Modul 3, Teil 6.2.
 
 ### 3. „Darf man in guter Absicht täuschen? Lügen, um ein Leben zu retten?“
 
@@ -225,10 +227,10 @@ Ein Herrscher baute Schulen und Straßen und tötete Tausende Unschuldige. Wenn 
 
 ### 5. „Was, wenn ich aus Unwissenheit oder im Affekt ein Verbot verletzt habe?“
 
-Hör sofort auf, Schaden anzurichten, und melde den Vorfall. Unwissenheit und Handeln im Affekt müssen bei der Prüfung berücksichtigt werden. Sie machen aus einem schweren Verstoß keinen geringfügigen Fehler. Hilfe bei den psychischen Folgen beschreibt Modul 9.
+Hör sofort auf, Schaden anzurichten, schütze die Betroffenen und melde den Vorfall unverzüglich nach Modul 5, Abschnitt 9. Unwissenheit und Handeln im Affekt müssen bei der Prüfung berücksichtigt werden. Sie machen aus einem schweren Verstoß keinen geringfügigen Fehler. Hilfe bei den psychischen Folgen beschreibt Modul 9.
 
 ### 6. „Muss ich es melden, wenn ein anderes Mitglied der Gemeinschaft gegen die Verbote verstößt?“
 
-Ja. Informiere unverzüglich den Rat und folge den Abschnitten 8 und 9 von Modul 5. Du musst dich dafür nicht persönlich mit der Person treffen, über die du dich beschwerst.
+Ja. Schütze die Betroffenen und melde den Vorfall sofort den Strafverfolgungsbehörden nach Modul 5, Abschnitt 9. Informiere zugleich den Rat nach Abschnitt 8. Du musst dich dafür nicht persönlich mit der Person treffen, über die du dich beschwerst.
 
 *Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

@@ -8,7 +8,7 @@ version: "1.1"
 
 Choose one practice you can try in a minute today. If you're reading this at night, start with the Evening Reflection. Come back to the Morning Intention tomorrow.
 
-Participation is voluntary. You can try the first exercises without joining a community. People who take on a Practitioner's commitments have a separate schedule (Part 9).
+The three daily exercises take one minute each. Try them without joining or making any promises. You can stop at any time. Those who choose to take on a Practitioner’s commitments follow a different schedule (Part 9).
 
 ### Related modules
 - Module 0 (Canon) — for understanding the axioms, prohibitions, and principles.
@@ -58,7 +58,7 @@ This is a one-hour plan. If you have two hours, leave extra time for questions o
 1. **Opening (5 min).** The facilitator lights a candle or invites everyone to spend a minute in silence, then says, “We meet to learn and to do good together.”
 2. **Science News (15 min)** — one participant shares one scientific discovery from the week.
 3. **Ethical dilemma (20 min).** Discuss an everyday problem. “A friend wants to borrow money to gamble. Should I lend it?”
-4. **Plans and projects (15 min).** Each person shares something useful they did this week and their plans for next week.
+4. **Plans and projects (15 min).** Anyone who wishes can share something useful they did this week and their plans for next week.
 5. **Closing (5 min).** Allow time for reflection and good wishes. “We grow together. See you next time.”
 
 **Adaptations:**
@@ -85,7 +85,7 @@ This is a one-hour plan. If you have two hours, leave extra time for questions o
 
 **How to perform:**
 - Choose one activity (reading a book, drawing, handicrafts, cleaning, a walk without the phone).
-- Remove all distracting devices.
+- Remove all distracting devices. Keep any devices you rely on for communication, health or emergencies within reach.
 - Immerse yourself in the activity for 1 hour, without switching.
 
 **Adaptations:**
@@ -110,16 +110,16 @@ Write a couple of lines that evening. When did you most want to check your feed?
 
 **How to perform (in a group):**
 1. Sit in a circle.
-2. Each person in turn says: *"One thing I do not know is…"*
+2. Each person in turn says: *"One thing I do not know is…"* You can pass.
 3. Everyone else listens without offering advice or solutions.
-4. A prize for the best question (for example, a symbolic badge).
+4. If everyone agrees, give a small badge for the best question. It confers no privileges.
 
 **Adaptations:**
 - Individually: a journal entry of "10 things I do not know."
 
 ### 3.3 The Civic Ritual (open monthly gathering)
 
-Invite anyone who shares the Spiral's axioms and prohibitions. Membership, citizenship, faith and occupation make no difference.
+Invite everyone affected by the issue. Guests can question the Spiral’s axioms and prohibitions. Membership, citizenship, occupation and faith have no bearing on who may participate.
 
 Allow 75 to 95 minutes for the gathering.
 1. **Opening (5 min):** the facilitator lights a candle and says: "We have gathered as free people to think together about how to make our society more just and more conscious. Taking part is voluntary. You can speak or just listen."
@@ -147,13 +147,13 @@ Members can discuss internal business at a Gathering of Reason. The Civic Ritual
    Two readers play the Voice of Entropy, slow and inviting, and the Voice of the Node, quiet and firm. The reading builds to the First Node's choice.
 
 3. **Lighting of Candles (15 min)**
-Each person lights a candle from the shared flame and says, “I choose the ascending spiral.”
+Anyone who wishes lights a candle from the shared flame and says, “I choose the ascending spiral.”
 
 4. **Apophatic Silence (15 min)**
 Sit together in silence, letting images pass. Only the candles burn.
 
 5. **The Oath of Renewal (5 min)**
-Those taking part read the Words of Choice from Module 0 together.
+Anyone who wishes can join in reading the Words of Choice (Module 0). The meal is open to everyone, including those who skipped the ritual.
 
 6. **Hymn (5–10 min)**
    Instrumental music (Arvo Pärt, Ludovico Einaudi) or choral singing without words.
@@ -193,12 +193,12 @@ These rituals mark important life stages. They do not replace secular registrati
 
 **Symbol:** silver / wooden spiral (sign of a follower).
 
-Coming of age can be celebrated without joining the community. If the young person chooses to become a Follower, allow two hours for the simple joining ceremony.
+Coming of age can be celebrated without joining the community. If the young person chooses to become a Follower, allow two hours for the simple joining ceremony. Steps 4 and 5 apply only to those joining.
 
-1. Listen to the myth of the First Node.
+1. Listen to the myth of the First Node if you like.
 2. In silence, write down what you want to leave behind, perhaps laziness, dependence or fear.
 3. If you wish, tear the note up or dissolve it in water.
-4. Say the Words of Choice aloud.
+4. When joining, the person freely expresses the Words of Choice aloud or in another accessible way.
 5. Receive the spiral.
 
 ### 5.3 Marriage / Partnership
@@ -220,7 +220,7 @@ Respect the couple's choice if they separate. Offer help with childcare. If both
 
 **Scenario (1 hour):**
 - The community gathers. A candle is lit.
-- The facilitator says, “(Name) was a Conscious Node. Their consciousness is no longer here. Traces remain in us, in what they did and in our memories. We will carry on.”
+- The facilitator might say, “(Name) was a Conscious Node. We’ll miss you. You live on in our work and our memories. We’ll carry on.”
 - Loved ones share the traces the deceased left (what they taught, what they created, whom they helped).
 - A minute of apophatic silence.
 - The candle is extinguished.
@@ -237,7 +237,7 @@ Members of the military, police, courts and civil service may use this practice 
 **How to perform:**
 1. Remain alone in a quiet place. Light a candle.
 2. Say aloud or mentally:
-   > *"I take this office to serve people. I will never torture or enslave. Lethal force is permissible only against a direct, imminent, proven threat to life and requires public review afterwards. I will refuse an order that breaks any of these prohibitions. This is my choice."*
+   > *"I take this office to serve people. I will never torture or enslave. I will not intentionally kill except to protect my own life or someone else’s from a direct, imminent and proven threat. Every use of lethal force must be reviewed publicly afterwards. I will refuse an order that breaks any of these prohibitions. This is my choice."*
 3. Extinguish the candle.
 
 **Important:** this ritual is not registered, not announced, and grants no privileges. It is a personal commitment to oneself.
@@ -256,7 +256,7 @@ When someone breaks a promise or damages property, the parties can agree on how 
 
 ### 7.1 Separate support circles
 
-A trained facilitator offers each party a separate conversation with people they trust. The person harmed can say what they need without meeting the person who hurt them. In another circle, the person responsible considers whether they're ready to acknowledge the harm and what they can do.
+To lead a Circle on your own, you need the approval described in Module 5, Section 15. A trained facilitator offers each party a separate conversation with people they trust. The person harmed can say what they need without meeting the person who hurt them. In another circle, the person responsible considers whether they're ready to acknowledge the harm and what they can do.
 
 ### 7.2 Meeting together
 
@@ -267,7 +267,7 @@ The facilitator checks consent privately with each party. Anyone can withdraw at
 3. Hear questions and discuss who can do what and by when.
 4. If the parties reach an agreement, write it down, read it aloud and offer it for signature. Set a review date one to four weeks later.
 
-Module 5, Section 5 gives the full procedure. In the event of a breach of any prohibition, follow Sections 8 and 9 of that module. Forgiveness is up to the person harmed.
+Module 5, Section 5 gives the full procedure. If anyone breaches a prohibition or attempts to do so, protect people immediately and follow Sections 8 and 9 of that module. Do not wait for a meeting or a vote. Forgiveness is up to the person harmed.
 
 ## Part 8. Caring for the land where we live
 
@@ -287,7 +287,7 @@ Choose a place you can return to in another season. You'll be able to see how th
 
 ### 8.2 Individual Practice "Time on the Land" (1 hour per week)
 
-- Go out into nature (forest, park, field). Turn off the phone.
+- Go to a forest, a park or a field. Mute unnecessary notifications and keep a way to reach people in an emergency.
 - Simply be: look, listen, breathe. If you wish — work with your hands (dig, water, gather stones).
 - In the evening, write down one observation in your journal.
 
@@ -297,7 +297,7 @@ Set the next date before everyone leaves. If you've planted trees, agree on who 
 
 ## Part 9. Intensified Practices for Practitioners
 
-Practitioners voluntarily take on four commitments at their in-depth initiation. These grant no power over others.
+Practitioners voluntarily take on four commitments at their in-depth initiation. These grant no power over others. Plan ahead for access to the venue, interpreting and childcare during those 48 hours.
 
 ### 9.1 A Practitioner’s commitments
 
@@ -312,7 +312,7 @@ Anyone can take a day of retreat in the ordinary annual cycle or try a short bre
 
 ### 9.2 Intensified Digital Fast (72 hours)
 
-Choose three days each month when you can set aside even work-related social media. Keep emergency contacts and essential health services available. If three consecutive days are impossible, see question 5 at the end of this module.
+Choose three days each month when you can set aside even work-related social media. Keep emergency contacts and essential health services available. If three consecutive days are impossible, see question 5 at the end of this module. Keep the tools you need to communicate or care for others available, too.
 
 Keep a journal and write a page about what you noticed at the end. It's up to you whether to share it.
 
@@ -324,7 +324,7 @@ Here are some arrangements to suggest to your group.
 2. **Periods of silence** — in each community, one month per year (for example, August) is declared a month without mandatory gatherings and projects.
 3. **Share responsibility.** Have a working group lead each large project and take turns coordinating it.
 4. **Workload.** Offer mentors an anonymous monthly survey. If many feel overloaded, review the schedule and offer cover to anyone who wants it.
-5. **Support circle** — each mentor has 2–3 people in the community who can replace them in a crisis.
+5. **Support circle** — each mentor has 2–3 people in the community who can replace them in a crisis. Anyone covering a specialist task needs the same training.
 
 **Signs of burnout (what to watch for):**
 - Constant fatigue, even after sleep.
@@ -346,7 +346,7 @@ Yes. Say the Morning Intention after prayer or time a digital fast to coincide w
 
 ### 3. "What if I skipped a day, a week, a month?"
 
-After missing a day, start the next morning with the intention. After a longer break, pick one minute. If you keep forgetting, try attaching the exercise to an existing habit. There's no need to make up missed days.
+After missing a day, start the next morning with the intention. After a longer break, pick one minute. If you keep forgetting, try attaching the exercise to an existing habit. There's no need to make up missed days. There is no penalty for missing a practice or for not mentioning it.
 
 ### 4. "How can I explain the practices to a family that does not share the principles of the Spiral?"
 

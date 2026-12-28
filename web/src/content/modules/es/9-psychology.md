@@ -93,7 +93,7 @@ Puedes saltarte cualquier paso. Detente si el ejercicio aumenta tu ansiedad.
 
 ### 3.3. Círculos de empatía
 
-Pregunta qué esperan las personas de la reunión. Si buscan apoyo, deja el conflicto para otro momento.
+Pregunta qué esperan las personas de la reunión. Si buscan apoyo, deja el conflicto para otro momento. Explica de antemano qué debes comunicar según la sección 9 del módulo 5. Se puede guardar silencio y recibir apoyo aunque no se participe en el examen de los hechos.
 
 | | Círculo de empatía | Círculo de reconciliación |
 |---|---|---|
@@ -172,7 +172,7 @@ Para la Espiral, la guerra representa un fracaso de la razón y de la ética. Es
 2. Propón alternativas a hablar, como trabajar en el huerto o compartir un rato de silencio (módulo 3).
 3. En el rito voluntario de «Dejar la carga», cada persona escribe lo que le preocupa. Puede guardárselo.
 4. Invita a ayudar con reparaciones o a preparar la cena y facilita que quien lo necesite se marche antes.
-5. Si alguien lo solicita, reserva tiempo para hablar de lo ocurrido. El Canon admite la defensa ante una amenaza directa, inminente y demostrada contra la vida y exige una revisión pública. La venganza y la obediencia a una orden criminal quedan fuera de esa excepción.
+5. Si la persona lo pide, habla con ella en privado sobre lo ocurrido. El Canon solo admite la fuerza letal para proteger la vida propia o ajena ante una amenaza directa, inminente y demostrada. Cada uso de fuerza letal exige una revisión pública posterior, tenga lugar o no la conversación privada. La venganza y la obediencia a una orden criminal quedan fuera de esa excepción.
 
 ### 8.3. Responsabilidad del Estado
 
@@ -190,7 +190,7 @@ Personal sanitario, de rescate, policial, de bomberos y de servicios sociales, a
 
 ### 9.2. Dilemas éticos
 
-Hacer o presenciar algo contrario a tus valores puede causar un sufrimiento intenso que se conoce como lesión moral. Un mentor o terapeuta puede ayudarte a precisar tu responsabilidad y a pensar cómo reparar el daño. Contacta con la persona afectada solo si da su consentimiento. Ante una infracción de las prohibiciones, sigue el módulo 5.
+Hacer o presenciar algo contrario a tus valores puede causar un sufrimiento intenso que se conoce como lesión moral. Un mentor o terapeuta puede ayudarte a precisar tu responsabilidad y a pensar cómo reparar el daño. Contacta con la persona afectada solo si da su consentimiento. En casos de violencia sexual, no organices un encuentro entre las partes (sección 2.2 del módulo 5). Si se infringe una de las tres prohibiciones o se intenta hacerlo, protege a las personas y avisa a las autoridades encargadas de hacer cumplir la ley de inmediato conforme a la sección 9 de ese módulo.
 
 ## 10. Vivir bajo un régimen represivo
 
@@ -223,7 +223,7 @@ Algunas familias guardan silencio durante décadas. Si las personas mayores quie
 
 ### 3. ¿Cómo ayudar a un veterano que infringió las prohibiciones durante la guerra y ahora sufre?
 
-Escucha y ayuda a buscar un profesional con experiencia en la atención a veteranos. No prometas encubrir lo sucedido. Protege a las víctimas y sigue el apartado 8 del módulo 5. Incluso después de la expulsión, la persona puede recibir ayuda.
+Escucha al veterano y ayúdale a encontrar un profesional con experiencia en la atención a veteranos. No prometas encubrir lo sucedido. Si se infringe una prohibición o se intenta hacerlo, protege a las personas y avisa a las autoridades encargadas de hacer cumplir la ley de inmediato conforme a la sección 9 del módulo 5. No esperes a que se vote. Si el procedimiento de la sección 8 del mismo módulo confirma que un miembro de la comunidad infringió una prohibición, la expulsión es inmediata. La ayuda sigue disponible después de la expulsión.
 
 ### 4. ¿Y si no encuentro un terapeuta que comparta los principios de la Espiral?
 

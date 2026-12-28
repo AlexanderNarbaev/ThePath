@@ -28,7 +28,7 @@ Achte in Suworows „Die Wissenschaft vom Siegen“ auf die Forderung, die eigen
 
 - **Immanuel Kant. Grundlegung zur Metaphysik der Sitten**. Warum man einen Menschen niemals bloß als Mittel behandeln darf. *Module 0, 2.*
 
-- **John Stuart Mill. Utilitarismus**. Das Prinzip des „größten Wohls für die größte Zahl“ hilft, die Folgen von Entscheidungen in ethischen Dilemmata abzuschätzen. *Modul 2.*
+- **John Stuart Mill. Utilitarismus**. Wie lassen sich die Folgen für alle Betroffenen abwägen? In Kapitel 4 der Abhandlung setzt die Spirale dieser Rechnung eine Grenze. Auch der größtmögliche Gesamtnutzen hebt die Verbote nicht auf. *Modul 2.*
 
 - **Friedrich Nietzsche. Jenseits von Gut und Böse**. Kritik an der überlieferten Moral und der Gedanke des „Willens zur Macht“. Eine Anregung, die Vielfalt moralischer Systeme wahrzunehmen. *Modul 11.*
 
@@ -122,7 +122,7 @@ Achte in Suworows „Die Wissenschaft vom Siegen“ auf die Forderung, die eigen
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. Wie eine Gruppe entscheidet, wenn keine begründeten Einwände vorliegen. *Modul 8.*
 
-- **James Surowiecki. The Wisdom of Crowds**. Warum kollektive Entscheidungen oft die Entscheidungen von Experten übertreffen. *Modul 8.*
+- **James Surowiecki. The Wisdom of Crowds**. Wann kann eine Gruppe mit ihrem Urteil genauer liegen als Fachleute? Prüft, was sich ändert, wenn die Beteiligten der Mehrheit nicht zu widersprechen wagen. *Modul 8.*
 
 - **Clay Shirky. Here Comes Everybody**. Wie Menschen kollektive Aktionen online organisieren. *Module 4, 8.*
 
@@ -262,7 +262,7 @@ Notiere vor dem Treffen einen Gedanken, dem du widersprichst, und die Seite, auf
 
 ### 1. „Warum so viele Bücher? Reicht es, den Kanon zu lesen?“
 
-Um die Axiome, Verbote und Prinzipien kennenzulernen, genügt Modul 0. Die Gemeinschaft verlangt keine Prüfung über das Literaturverzeichnis.
+Um die Axiome, Verbote und Prinzipien kennenzulernen, genügt Modul 0. Die Gemeinschaft verlangt keine Prüfung über das Literaturverzeichnis. Selbst wer alle Bücher gelesen hat, braucht für die selbstständige Leitung eines Versöhnungskreises eine Ausbildung, praktische Erfahrung und die Zustimmung des Gemeinschaftsrats (Modul 5, Abschnitt 15).
 
 ### 2. „Wie wähle ich meine Lektüre aus, wenn ich wenig Zeit habe?“
 

@@ -19,7 +19,7 @@ O Cânone proíbe matar intencionalmente, torturar e escravizar. A única exceç
 | Pense no futuro distante | Quem pagará pelos ganhos de hoje? |
 | Preserve e amplie a consciência | A que dedico minha atenção? |
 
-Estes princípios orientam as nossas escolhas. Faltar a uma prática não é motivo para expulsar ninguém.
+Estes princípios orientam as nossas escolhas. Faltar a uma prática não é motivo para expulsar ninguém. Nem todo descumprimento de um dever viola uma das três proibições. Uma mentira pode destruir a confiança sem equivaler a matar alguém intencionalmente. Em caso de furto, apuramos o que foi levado e como reparar o dano. Para concluir que houve escravização, é preciso demonstrar o que foi feito à pessoa.
 
 ## Seção 2. Os quatro princípios do Florescimento na prática
 
@@ -51,7 +51,7 @@ A Espiral só admite o uso da força necessária e proporcional em três situaç
 2. Para parar a violência que está acontecendo agora.
 3. Para cumprir uma decisão judicial legítima após julgamento justo e público.
 
-**O uso da força letal só é permitido diante de uma ameaça direta, iminente e comprovada à vida.** Depois, é obrigatória uma análise pública. Uma decisão judicial, por si só, não autoriza o uso da força letal.
+**O uso de força letal só é permitido para proteger a própria vida ou a de outra pessoa diante de uma ameaça direta, iminente e comprovada.** Cada caso exige uma análise pública posterior. Divulgue os motivos e as conclusões sem identificar as pessoas que isso colocaria em risco. Uma ordem ou decisão judicial, por si só, não autoriza o uso de força letal.
 
 Nunca use a força para proteger propriedade, buscar vingança, intimidar, punir sem julgamento, suprimir protestos pacíficos ou extrair informações.
 
@@ -72,7 +72,7 @@ Um juiz que compartilha dos princípios da Espiral tem três deveres.
 
 Imagine que uma autoridade tenha autorizado a tortura de um detido para descobrir onde está escondida uma bomba. Ela aceita assumir a culpa e acredita que vai salvar vidas.
 
-Talvez o detido nem saiba a resposta. Mesmo que saiba, talvez indique o lugar errado. A autorização servirá de precedente para quem vier a ocupar o cargo. Ainda que fosse possível prever o resultado com certeza, o Cânone não admite exceções à proibição da tortura.
+Talvez o detido nem saiba a resposta. Mesmo que saiba, talvez indique o lugar errado. A autorização servirá de precedente para quem vier a ocupar o cargo. Ainda que fosse possível prever o resultado com certeza, o Cânone não admite exceções à proibição da tortura. Quem autoriza a tortura responde por essa decisão. Quem a pratica responde pelos próprios atos. Ninguém pode assumir a responsabilidade do outro.
 
 ## Seção 5. Questões controversas
 
@@ -94,7 +94,7 @@ Quem defende a possibilidade de recorrer à eutanásia invoca o direito ao alív
 - Uma comissão independente, com a participação de médicos e especialistas em ética, examinou as circunstâncias.
 - Os defensores pedem o tratamento mais humano e indolor possível.
 
-**Aqui persiste uma contradição.** O Cânone não prevê essa exceção à proibição de matar intencionalmente. Mesmo que todas as condições acima sejam atendidas, a comunidade não pode abrir uma exceção por decisão própria.
+**O que devemos a quem sofre tanto assim?** Escutar essa pessoa e ajudá-la a encontrar alívio. Desse dever não decorre o direito de tirar intencionalmente a vida dela. Mesmo que todas as condições acima sejam atendidas, a comunidade não pode, por esse motivo, abrir uma exceção à primeira proibição do Cânone.
 
 ### 5.3. Aborto
 
@@ -112,27 +112,27 @@ Lembre-se de um ato que uma pessoa considerou corajoso e outra, imprudente. O qu
 | **Moderação** | Controlar os desejos sem suprimi-los por completo | Ascetismo (negação das necessidades) | Desregramento | Fazer um jejum digital e abrir mão de excessos por uma semana |
 | **Generosidade** | Disposição para compartilhar tempo, dinheiro e atenção | Avareza | Desperdício | Se quiser, destinar ao fundo comunitário de 5% a 10% do que sobrar da renda após as despesas essenciais |
 | **Sinceridade** | Dizer a verdade com tato e boa vontade | Falsidade | Falta de tato (“digo a verdade, doa a quem doer”) | Na Reflexão da Noite, perguntar “Quando menti ou exagerei hoje?” |
-| **Justiça** | Dar a cada um o que lhe cabe, com misericórdia | Sede de vingança | Perdoar tudo (ausência de sanções) | Participar dos Círculos de Reconciliação (módulo 5) |
+| **Justiça** | Dar a cada um o que lhe cabe, com misericórdia | Ignorar o dano | Punição desproporcional | Participar dos Círculos de Reconciliação (módulo 5) |
 | **Cordialidade** | Ser agradável no trato com os outros e evitar conflitos desnecessários | Isolamento (evitar as pessoas) | Agradar aos outros em prejuízo próprio | Participar regularmente das Reuniões da Razão e praticar a escuta ativa |
 | **Humildade** | Conhecer os próprios limites e acolher críticas | Soberba (incapacidade de aprender) | Autodepreciação (recusa de oportunidades) | Participar da Hora de Admitir que Não Sabemos (módulo 3) |
 
 ## Seção 7. Código de honra dos três níveis de pertencimento
 
 ### Simpatizante
-- Eu compartilho os dois axiomas da Espiral e aceito as três proibições como minha lei moral pessoal.
+- Aceito os dois axiomas da Espiral em seu sentido prático. Meus atos têm consequências e minhas escolhas influenciam o futuro. Adoto as três proibições como regra moral pessoal. Ninguém pode exigir uma prova de fé para admitir novos membros.
 - Procuro seguir os quatro princípios do Florescimento na medida das minhas forças.
-- Eu pratico 3 minutos de atenção diariamente, quando posso.
-- Não desonro a Espiral com ações que claramente contradizem seu espírito.
+- Se quiser, dedico três minutos por dia a exercitar a atenção.
+- Respondo pelos meus atos e não escondo danos para proteger a reputação da Espiral.
 
 ### Seguidor
-- Cumpro à risca todos os compromissos do Simpatizante.
-- Adotei publicamente as Palavras de Escolha e estou consciente da minha responsabilidade para com a comunidade.
+- Mantenho os compromissos do Simpatizante. A prática básica continua voluntária.
+- Expressei as Palavras de Escolha por vontade própria, de uma forma acessível para mim. Compreendo minha responsabilidade perante a comunidade.
 - Exercito as virtudes e participo das Reuniões da Razão.
 - Não faço promessas vazias e sempre me esforço para cumprir os compromissos que assumi.
 - Não uso minha participação na Espiral para obter vantagens pessoais ou poder.
 
 ### Praticante
-- Mantenho os compromissos que assumi como Seguidor.
+- Mantenho os compromissos que assumi como Seguidor. Só assumo os quatro compromissos adicionais na adesão aprofundada de 48 horas. Posso abrir mão deles e continuar como Seguidor.
 - Dedico uma hora por dia à prática, faço um jejum digital por mês, participo de um retiro anual e ensino um iniciante.
 - Não exijo tratamento especial nem imponho meu caminho a quem ensino. O símbolo de Praticante não me dá poder sobre os outros.
 
@@ -146,13 +146,15 @@ Lembre-se de um ato que uma pessoa considerou corajoso e outra, imprudente. O qu
 | **1** | Infração leve e consciente | Uma palavra grosseira numa discussão | Conversa em particular, pedido de desculpas e reparação |
 | **2** | Infração moderada e repetida | Mentiras sistemáticas, apropriação de recursos comuns | Advertência pública, reparação e suspensão temporária do direito a voto (1–3 meses) |
 | **3** | Falta grave que não viola as proibições do Cânone | Sabotagem de projetos coletivos, calúnia | Afastamento dos grupos de trabalho e suspensão do direito a voto por um ano. Pode haver um Círculo de Reconciliação se as partes concordarem |
-| **4** | Violação de pelo menos uma proibição | Assassinato, tortura, escravização | Exclusão imediata assim que a violação for confirmada. Comunicação às autoridades competentes sem esperar pela votação |
+| **4** | Violação de uma ou mais das três proibições | Matar intencionalmente fora da exceção da seção 3.1, torturar ou escravizar | Proteger as pessoas e comunicar o ocorrido imediatamente às autoridades responsáveis pela aplicação da lei conforme a seção 9 do módulo 5. Exclusão imediata após a confirmação conforme a seção 8.2 |
+
+Nos níveis 0 a 3, as medidas são escolhidas depois de examinar cada caso. Ninguém pode ser obrigado a pedir desculpas ou a se reconciliar. Em caso de suspensão do direito a voto, a decisão deve indicar o prazo, de um a três meses no nível 2 e de um ano no nível 3. A pessoa mantém o direito de ser ouvida, de se defender, de apresentar queixas e de recorrer da suspensão.
 
 ### 8.2. Procedimento de exclusão da comunidade
 
-Qualquer membro pode comunicar uma violação ao conselho. Se alguém estiver em risco, cuide primeiro da segurança dessa pessoa. No nível 4, o conselho se reúne em até 24 horas. Se for preciso esclarecer os fatos, convoca-se a assembleia geral em até três dias.
+Qualquer pessoa pode avisar o conselho. Em caso de violação ou tentativa de violação de uma das proibições, proteja as pessoas e comunique o fato imediatamente às autoridades responsáveis pela aplicação da lei, conforme a seção 9 do módulo 5, sem esperar pela votação. Se todos os canais disponíveis oferecerem risco concreto de tortura ou represálias violentas, siga a seção 9.3 desse módulo.
 
-São necessários dois terços dos votos para confirmar que alguém violou uma das proibições. A exclusão entra em vigor assim que a violação é confirmada. A proteção das pessoas e a comunicação às autoridades competentes não podem esperar pela votação. A pessoa acusada tem o direito de se defender e de recorrer da decisão. A [seção 8 do módulo 5](/pt/modules/5-conflicts/) detalha os procedimentos para os níveis 3 e 4.
+Em caso de suspeita de violação de nível 4, o conselho se reúne em até 24 horas após receber a comunicação. Se restarem dúvidas ou um impedimento inviabilizar a decisão, a assembleia geral se reúne em até três dias após a reunião do conselho. Pelo menos dois terços dos membros do conselho ou dois terços dos presentes na assembleia com direito a voto no caso devem confirmar que aquele membro violou a proibição. A exclusão tem efeito imediato após a confirmação. A queixa por si só não comprova a violação. O membro tem direito à defesa e a recurso. A [seção 8 do módulo 5](/pt/modules/5-conflicts/) detalha os procedimentos para os níveis 3 e 4.
 
 ## Seção 9. Ética para diferentes funções
 
@@ -165,7 +167,7 @@ Discuta regularmente os casos difíceis durante a supervisão e acompanhe sua ca
 Preste contas à comunidade a cada trimestre. Após um ano, passe a função a outro participante (módulo 4).
 
 ### Para o servidor público
-Recuse ordens criminosas. Não use o cargo para fins pessoais nem encubra violações das proibições. Se presenciar violações sistemáticas no órgão em que trabalha, comunique-as pelos canais legais disponíveis. Se as denúncias internas ficarem sem resposta, converse com um advogado sobre a possibilidade de tornar os fatos públicos e os riscos para as pessoas afetadas.
+Recuse ordens criminosas. Não use o cargo para fins pessoais nem encubra violações das proibições. Comunique de imediato até mesmo uma única violação ou tentativa de violação, conforme a seção 9 do módulo 5. Se as denúncias internas ficarem sem resposta, converse com um advogado sobre a possibilidade de tornar os fatos públicos e os riscos para as pessoas afetadas.
 
 ## Seção 10. Procedimento para decisões éticas e lista de autoavaliação
 
@@ -213,7 +215,7 @@ Recuse ordens que violem uma proibição. Se for possível fazê-lo com seguran�
 
 ### 2. "Como é possível combinar o serviço na polícia com a proibição da tortura?"
 
-Reúna provas, ouça testemunhas e consulte especialistas. Denuncie a tortura pelos canais legais (seção 9). Para discutir dilemas profissionais com colegas, experimente o formato da seção 6.2 do módulo 3.
+Reúna provas, ouça testemunhas e consulte especialistas. Em caso de tortura ou tentativa de tortura, proteja as pessoas e comunique os fatos imediatamente conforme a seção 9 do módulo 5. Para discutir dilemas profissionais com colegas, experimente o formato da seção 6.2 do módulo 3.
 
 ### 3. "É permitido enganar para o bem? Mentir para salvar uma vida?"
 
@@ -225,10 +227,10 @@ Um governante construiu escolas e estradas e matou milhares de pessoas inocentes
 
 ### 5. “E se eu tiver violado uma proibição por desconhecimento ou sob forte emoção?”
 
-Pare de causar dano e comunique o ocorrido. O desconhecimento e o estado emocional devem ser considerados na análise do caso. Nenhum deles transforma uma violação grave em um erro pequeno. O módulo 9 trata do apoio para lidar com as consequências psicológicas.
+Pare de causar dano, proteja as pessoas e comunique os fatos imediatamente conforme a seção 9 do módulo 5. O desconhecimento e o estado emocional devem ser considerados na análise do caso. Nenhum deles transforma uma violação grave em um erro pequeno. O módulo 9 trata do apoio para lidar com as consequências psicológicas.
 
 ### 6. "Tenho que denunciar uma violação das proibições por outro membro da comunidade?"
 
-Sim. Avise o conselho sem demora e siga as seções 8 e 9 do módulo 5. Você não precisa se encontrar pessoalmente com quem foi alvo da denúncia.
+Sim. Proteja as pessoas e comunique o fato imediatamente às autoridades responsáveis pela aplicação da lei conforme a seção 9 do módulo 5. Avise também o conselho no mesmo momento, conforme a seção 8. Você não precisa se encontrar pessoalmente com quem foi alvo da denúncia.
 
 *Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

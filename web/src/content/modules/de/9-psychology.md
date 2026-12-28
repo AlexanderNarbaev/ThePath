@@ -92,7 +92,7 @@ Du kannst jeden Punkt auslassen. Hör auf, wenn die Angst zunimmt.
 
 ### 3.3. Empathiekreise (Gruppenunterstützung)
 
-Fragt zu Beginn des Treffens, was sich die Anwesenden erhoffen. Sind sie gekommen, um Unterstützung zu bekommen, schlagt ihnen nicht gleich vor, einen Streit aufzuarbeiten.
+Fragt zu Beginn des Treffens, was sich die Anwesenden erhoffen. Sind sie gekommen, um Unterstützung zu bekommen, schlagt ihnen nicht gleich vor, einen Streit aufzuarbeiten. Erklärt vorab, was ihr nach Modul 5, Abschnitt 9 melden müsst. Wer schweigen und an der Aufarbeitung nicht teilnehmen möchte, hat trotzdem Anspruch auf Unterstützung.
 
 | | Empathiekreis | Versöhnungskreis |
 |---|---|---|
@@ -171,7 +171,7 @@ Die Spirale sieht Krieg als ein Versagen der menschlichen Vernunft und Ethik. Gi
 2. Lasst denen, die gerade schwer sprechen können, eine Wahl. Sie können im Garten arbeiten oder gemeinsam schweigen (Modul 3).
 3. Beim freiwilligen Ritual „Die Last ablegen“ schreibt die Person auf, was sie quält. Sie braucht den Zettel nicht vorzulesen.
 4. Ladet sie ein, bei einer Reparatur oder beim Kochen des Abendessens zu helfen. Lasst ihr die Möglichkeit, früher zu gehen.
-5. Besprecht auf Wunsch der Person in einem eigenen Gespräch, was geschehen ist. Der Kanon erlaubt die Abwehr einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das Leben. Anschließend ist eine öffentliche Überprüfung Pflicht. Rache und die Ausführung eines verbrecherischen Befehls fallen nicht unter diese Ausnahme.
+5. Sprecht auf Wunsch der Person unter vier Augen mit ihr über das Geschehene. Der Kanon erlaubt tödliche Gewalt nur zur Abwehr einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das eigene Leben oder das eines anderen Menschen. Jeder Einsatz tödlicher Gewalt muss anschließend öffentlich überprüft werden, auch wenn kein persönliches Gespräch stattgefunden hat. Rache und die Ausführung eines verbrecherischen Befehls fallen nicht unter diese Ausnahme.
 
 ### 8.3. Die Gemeinschaft und der Staat
 
@@ -191,7 +191,7 @@ Bei Ärzten, Rettungskräften, Polizisten, Feuerwehrleuten, Sozialarbeitern und 
 
 Was jemand getan oder gesehen hat, kann ihn schwer belasten, wenn es seinen Überzeugungen widerspricht. Man spricht dann von einer moralischen Verletzung.
 
-Mit einem Mentor oder Psychotherapeuten kannst du besprechen, wofür du verantwortlich bist und wie du den Schaden wiedergutmachen kannst. Nimm nur mit Zustimmung der geschädigten Person Kontakt zu ihr auf. Bei einem Verstoß gegen die Verbote gilt das Verfahren aus Modul 5.
+Mit einem Mentor oder Psychotherapeuten kannst du besprechen, wofür du verantwortlich bist und wie du den Schaden wiedergutmachen kannst. Nimm nur mit Zustimmung der geschädigten Person Kontakt zu ihr auf. Bei sexualisierter Gewalt darfst du kein Treffen der Beteiligten organisieren (Modul 5, Abschnitt 2.2). Verstößt jemand gegen eines der drei Verbote oder versucht es, schütze die Menschen und melde den Vorfall sofort den Strafverfolgungsbehörden nach Abschnitt 9 desselben Moduls.
 
 ## Abschnitt 10. Psychologie in einem repressiven Staat
 
@@ -224,7 +224,7 @@ In einer Familie kann jahrzehntelang über das Erlebte geschwiegen werden. Wenn 
 
 ### 3. „Wie helfe ich einem Veteranen, der im Krieg gegen die Verbote verstoßen hat und jetzt leidet?“
 
-Hör ihm zu und hilf ihm, eine Fachkraft mit Erfahrung in der Arbeit mit Veteranen zu finden. Versprich nicht, einen Verstoß zu verschweigen. Sorge für die Sicherheit der Betroffenen und halte dich an das Verfahren in Modul 5, Abschnitt 8. Der Person kannst du auch nach ihrem Ausschluss aus der Gemeinschaft helfen.
+Hör ihm zu und hilf ihm, eine Fachkraft mit Erfahrung in der Arbeit mit Veteranen zu finden. Versprich nicht, das Geschehene zu verschweigen. Verstößt jemand gegen eines der Verbote oder versucht es, schütze die Menschen und melde den Vorfall sofort den Strafverfolgungsbehörden nach Modul 5, Abschnitt 9. Warte keine Abstimmung ab. Bestätigt das Verfahren nach Abschnitt 8 desselben Moduls, dass ein Mitglied der Gemeinschaft ein Verbot verletzt hat, tritt der Ausschluss sofort in Kraft. Hilfe bleibt auch nach dem Ausschluss zugänglich.
 
 ### 4. „Was mache ich, wenn ich keinen Psychologen finde, der die Prinzipien der Spirale teilt?“
 

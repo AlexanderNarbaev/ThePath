@@ -28,7 +28,7 @@ Mit dem Ethischen Staat ist hier und im Folgenden ein Entwurf für die Ausübung
 In diesem Modell übernimmt der Staat fünf Verpflichtungen.
 
 1. Er verankert die drei Verbote in der Verfassung. Weder ein Gesetz noch ein Erlass oder ein Befehl rechtfertigt einen Verstoß.
-2. Er richtet sich nach den vier Prinzipien des Gedeihens und schätzt die Folgen seiner Entscheidungen mindestens hundert Jahre im Voraus ab.
+2. Er orientiert seine Politik an den vier Prinzipien des Gedeihens und schätzt die Folgen seiner Entscheidungen mindestens hundert Jahre im Voraus ab.
 3. Er überlässt Entscheidungen der Ebene, die der Aufgabe am nächsten ist und sie bewältigen kann. Er legt die Haushalte offen und begrenzt die Amtszeiten.
 4. Er richtet einen unabhängigen Zukunftsrat ein, der die Entscheidungen aller Staatsgewalten prüft.
 5. Er garantiert den Bürgern die Freiheit, das Land zu verlassen. Regionen eröffnet er einen rechtlichen Weg, nach Klärung ihrer Verpflichtungen friedlich aus dem Staatsverband auszuscheiden.
@@ -39,7 +39,7 @@ In diesem Modell übernimmt der Staat fünf Verpflichtungen.
 
 Selbst ein Volksentscheid kann die folgenden Bestimmungen nicht ändern. Mit ihrer Aufhebung würde der Ethische Staat als solcher aufhören zu bestehen.
 
-1. **Verbot vorsätzlicher Tötung.** „Niemandem darf vorsätzlich das Leben genommen werden. Die einzige Ausnahme ist die Abwehr einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das eigene Leben oder das eines anderen Menschen. Eine anschließende unabhängige öffentliche Überprüfung muss diese Gefahr bestätigen. Die Todesstrafe ist verboten. Der Staat nimmt keine außergerichtlichen Tötungen vor und gibt sie auch nicht in Auftrag.“
+1. **Verbot vorsätzlicher Tötung.** „Niemandem darf vorsätzlich das Leben genommen werden. Die einzige Ausnahme ist die Abwehr einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das eigene Leben oder das eines anderen Menschen. Nach jedem Einsatz tödlicher Gewalt muss unabhängig und öffentlich geprüft werden, ob eine solche Gefahr bestand. Die Todesstrafe ist verboten. Der Staat nimmt keine außergerichtlichen Tötungen vor und gibt sie auch nicht in Auftrag.“
 2. **Folterverbot.** „Folter und unmenschliche oder erniedrigende Behandlung sind unter allen Umständen verboten, auch im Krieg und im Ausnahmezustand. Unter Folter erzwungene Aussagen dürfen nicht als Beweismittel verwendet werden. Einzige Ausnahme ist ihre Verwendung gegen eine der Folter beschuldigte Person zum Nachweis, dass die Aussage getätigt wurde.“
 3. **Verbot der Versklavung.** „Sklaverei, Knechtschaft, Zwangsarbeit, Menschenhandel und Schuldknechtschaft sind verboten. Auch eine gerichtlich verhängte Strafe hebt dieses Verbot nicht auf.“
 
@@ -47,7 +47,7 @@ Der Entwurf stuft jeden Verstoß eines Amtsträgers gegen eines dieser drei Verb
 
 ### 2.2. Vier Prinzipien als Leitlinien staatlichen Handelns
 
-Die Regierung muss erklären, wie sie die einzelnen Prinzipien berücksichtigt. Einzelpersonen werden nicht bestraft, wenn sie sich weigern, diese Richtlinien zu befolgen.
+Die Regierung muss erklären, wie sie jedes Prinzip berücksichtigt hat und warum sie die jeweilige Maßnahme wählt. Auch wer die Spirale ablehnt, muss die Gründe prüfen können. Der Staat darf weder die Lehre aufzwingen noch Menschen dafür bestrafen, dass sie diesen Leitlinien nicht folgen.
 
 - **Entwickle dich weiter.** Der Staat garantiert Zugang zu Bildung, Gesundheitsversorgung und kultureller Entfaltung.
 - **Schaffe etwas und hilf anderen.** Die Gesetzgebung fördert ehrenamtliche Arbeit, Genossenschaften und soziales Unternehmertum.
@@ -61,15 +61,15 @@ Die Verfassung verankert den Zukunftsrat als ständige Einrichtung und begrenzt 
 - Dem Rat gehören 21 Fachleute an. Die Amtszeit beträgt einmalig 12 Jahre. Alle vier Jahre wechselt ein Drittel der Mitglieder.
 - Universitäten, Akademien und zivilgesellschaftliche Organisationen nominieren Kandidaten. Das Parlament wählt sie mit Zustimmung einer Bürgerversammlung.
 - Die Verfassung reserviert einen Teil des Haushalts für den Rat. Nur ein unabhängiges Gericht kann ein Mitglied vor Ablauf seiner Amtszeit entlassen, und nur bei nachgewiesener Gesetzesverletzung.
-- Der Rat darf sein Veto gegen einen Gesetzentwurf einlegen, der gegen eines der drei Verbote verstößt, den Fortbestand der Menschheit bedroht oder künftigen Generationen unumkehrbaren Schaden zufügt. Um das Veto zu überstimmen, braucht das Parlament eine Zweidrittelmehrheit und eine öffentliche Begründung.
+- Der Rat darf sein Veto gegen einen Gesetzentwurf einlegen, der gegen eines der drei Verbote verstößt, den Fortbestand der Menschheit bedroht oder künftigen Generationen unumkehrbaren Schaden zufügt. Um das Veto zu überstimmen, braucht das Parlament eine Zweidrittelmehrheit und eine öffentliche Begründung. Bürger können sowohl Mehrheitsbeschlüsse als auch Entscheidungen des Rats anfechten und unabhängig überprüfen lassen.
 - Im Jahresbericht „Wie steht es um die Zukunft?“ bewertet der Rat die Folgen von Entscheidungen für die nächsten 50, 100 und 500 Jahre. Zu den Themen gehören Klima, KI, Erschließung des Weltraums und Gentechnik.
 
 ## Abschnitt 4. Langfristige Planung als Verfassungspflicht
 
-Der Staat übernimmt die Verantwortung für die in Modul 7 vorgeschlagenen langfristigen Fonds. Ein Fünfzig-Jahres-Plan setzt Meilensteine. Die Bewertung der Folgen blickt weiter in die Zukunft.
+Der Staat sichert die Unabhängigkeit der Fonds aus Modul 7. Die Kuratorien verwalten das Geld. Der Plan setzt Termine für 50 Jahre. Die Folgen werden für mindestens 100 Jahre abgeschätzt.
 
 - Der Staat muss eine „Entwicklungsstrategie für 50 Jahre“ beschließen und alle 5 Jahre aktualisieren.
-- Der Haushalt enthält einen Abschnitt „Investitionen in die Zukunft“. Mindestens ein Zehntel der Ausgaben fließt in langfristige Vorhaben für Klima, Raumfahrt, Wissenschaft und eine Genbank.
+- Für „Investitionen in die Zukunft“ schlagen wir mindestens 10 % des Haushalts vor. Es geht um langfristige Vorhaben für Klima, Raumfahrt, Wissenschaft und den Erhalt genetischer Ressourcen. Vergleichen wir die Alternativen öffentlich. Was bringt der jeweilige Anteil und woran müssten wir heute sparen? Lässt sich die Untergrenze vor den Bürgern nicht begründen, müssen wir sie ändern oder verwerfen. Über welchen Anteil die Einwohner selbst entscheiden, ist eine eigene Frage (Modul 7).
 - Unabhängige Fonds für Klima, Raumfahrt und genetische Vielfalt arbeiten langfristig. Die Regierung darf ihnen keine Mittel für laufende Ausgaben entnehmen.
 - Jede wichtige staatliche Entscheidung geht mit einer „Folgenabschätzung für künftige Generationen“ einher. Sie erweitert die Umweltverträglichkeitsprüfung auf sämtliche Formen langfristiger Schäden.
 
@@ -102,7 +102,7 @@ Auch mit Mandat ist jeder Einsatz tödlicher Gewalt einzeln am Kanon zu messen. 
 
 Der Ethische Staat darf keine Systeme entwickeln, herstellen, beschaffen oder einsetzen, die ohne menschliche Entscheidung einem Menschen das Leben nehmen können.
 
-**Verbindlicher Grundsatz.** Auch in Notwehr darf nur ein Mensch die Entscheidung über eine Tötung treffen. Er trägt dafür die volle ethische und rechtliche Verantwortung. Ein Algorithmus ist kein moralisches Subjekt.
+**Verbindlicher Grundsatz.** Auch in Notwehr darf nur ein Mensch über tödliche Gewalt entscheiden. Er braucht Zeit, Informationen und die Befugnis, den Einsatz zu stoppen. Er trägt die volle ethische und rechtliche Verantwortung für die Entscheidung und kann sie nicht auf einen Algorithmus abwälzen.
 
 ### 5.4. Verbrecherische Befehle und die Pflicht zur Verweigerung
 
@@ -129,7 +129,7 @@ Die Spirale lehnt jede gewaltsame Machtübernahme ab. Die Zeiträume in der Tabe
 | Etappe | Ungefährer Zeitraum | Wichtigste Schritte |
 |-------|----------------------|-----------|
 | **I. Ethisches Bewusstsein entsteht** | 0–10 Jahre | Ein Netzwerk von Gemeinschaften der Spirale entsteht. Mentoren werden ausgebildet. Pilotprojekte zu Umweltschutz und kommunaler Selbstverwaltung beginnen. Bildungseinrichtungen bieten Wahlkurse zu Ethik und kritischem Denken an. Die drei Verbote werden öffentlich diskutiert. |
-| **II. Institutionen erproben** | 10–25 Jahre | Kommunen beteiligen Einwohner an der Haushaltsplanung. Erste Bürgerversammlungen werden erprobt. Haushalte und Erklärungen von Amtsträgern müssen veröffentlicht werden. Erste Genossenschaftsbanken und Fonds entstehen. Autonome Waffen und die Todesstrafe werden gesetzlich verboten. |
+| **II. Institutionen erproben** | 10–25 Jahre | Kommunen beteiligen Einwohner an der Haushaltsplanung. Erste Bürgerversammlungen werden erprobt. Haushalte und Erklärungen von Amtsträgern müssen veröffentlicht werden. Erste Genossenschaftsbanken und Fonds entstehen. Autonome tödliche Waffensysteme und die Todesstrafe werden gesetzlich verboten. |
 | **III. Verfassung ändern** | 25–40 Jahre | Die Verfassung verankert die drei Verbote als unabänderliche Normen. Der Zukunftsrat erhält ein ethisches Vetorecht. Gesetze müssen auf langfristige Folgen geprüft werden. Ausgewählte Branchen erproben die 30-Stunden-Woche. |
 | **IV. Der Ethische Staat nimmt Gestalt an** | 40–60 Jahre | Die vierte Gewalt erfüllt alle ihre Aufgaben. Dezentralisierung und Subsidiarität sind auf allen Ebenen verankert. Staatsfonds arbeiten geschützt vor politischer Einflussnahme. Bildung fördert kritisches Denken und ethisches Bewusstsein. |
 | **V. Weltweite Zusammenarbeit** | 60–100 Jahre | Zusammenarbeit mit dem Rat der Zivilisationen bei den Vereinten Nationen, sofern er eingerichtet wird. Abkommen über das Verbot autonomer tödlicher Waffen, digitale Souveränität und den Schutz des genetischen Erbes. |

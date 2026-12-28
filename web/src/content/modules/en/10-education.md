@@ -37,7 +37,7 @@ Notice whether students distinguish facts from guesses, consider consequences fo
 Two sessions a week, each lasting two to three hours, add up to 16-24 hours. Participants spend most of that time in role play and teaching practice. The course has its own numbering, separate from the Spiral's modules.
 
 ### Session 1. Philosophy and ethics of the Spiral (week 1)
-Study the axioms, prohibitions, principles and approach to the state in Module 0. Discuss concrete cases.
+Study the axioms, prohibitions, principles and approach to the state in Module 0. Discuss concrete cases. A student believes in predestination and still has to decide when to sow. What would change if the seeds went in a week later? You can assess how a student weighs the consequences of a choice without asking them to renounce their beliefs.
 
 ### Session 2. Guiding dialogue and listening actively (week 1)
 Try Marshall Rosenberg’s principles of nonviolent communication in a role play called “A difficult conversation”.
@@ -91,7 +91,7 @@ Even when a commander suggests a meeting, anyone can decline. Mentors must not u
 ## Section 4. Programmes for children and teenagers
 
 ### 4.1. Ages 5-8. Stories, drawing and simple rules
-Tell a version of the First Node story. A hedgehog in a warm burrow hears sleep calling, "Fall asleep, fade away, nothing will hurt." He chooses to step outside, small and prickly but still himself. Ask when the hedgehog felt scared and what helped him decide. Invite children to draw their own spiral and choose one rule for the week, such as "I ask before borrowing something." Allow up to 30 minutes.
+Tell a version of the First Node story. A hedgehog in a warm burrow hears sleep calling, "Fall asleep, fade away, nothing will hurt." He chooses to step outside, small and prickly but still himself. Ask when the hedgehog felt scared and what helped him decide. Invite children to draw their own spiral and choose one rule for the week, such as "I ask before borrowing something." Allow up to 30 minutes. If the children think the hedgehog needs a good night’s sleep, let the story end that way.
 
 ### 4.2. Ages 9-12. Comics, heroes and first dilemmas
 Children can draw a comic about the First Node and the Forces of Degradation or tell stories about school mediators. Give them a dilemma to play through. You find a wallet and nobody else is around. What would you do and why? Hear different answers. Then try a short practice Circle about a fictional quarrel. The adult keeps everyone to the rules and stops the game if anyone feels uncomfortable.
@@ -136,7 +136,7 @@ Participation is voluntary. A club or a class in social studies, ethics or philo
 
 ### 4.4. A voluntary coming-of-age ritual
 
-At ages 16-18, teenagers may choose the coming-of-age ritual (Module 3). The community and family respect their decision either way.
+At ages 16-18, teenagers may choose the coming-of-age ritual (Module 3). The community and family respect their decision either way. The celebration by itself does not make a teenager a member of the community.
 
 ## Section 5. Assessment and certification without indoctrination
 
@@ -152,15 +152,15 @@ At ages 16-18, teenagers may choose the coming-of-age ritual (Module 3). The com
 - **Portfolio.** Students choose which work to include. Other people's stories and Circle records stay confidential.
 - **Self-assessment** - the student evaluates their own progress.
 - **Peer feedback** - without grades, only constructive comments.
-- **Demonstration.** Assess skills by watching the participant lead a seminar, a Reconciliation Circle or an ethics consultation.
+- **Demonstration.** Assess skills by watching the participant lead a seminar, a Reconciliation Circle or an ethics consultation. Use fictional cases for the assessment.
 
 ### 5.3. Mentor certification
 
-The basic certificate records training to teach children and adults in the community. Leading Reconciliation Circles independently requires separate approval (Module 5, Section 15). This involves at least eight hours of training, observing two Circles, co-leading one and receiving approval from the community council.
+A Practitioner may guide a newcomer through the exercises. The gold spiral cannot replace training to work with children, people in crisis or parties to a conflict. The basic certificate records training to teach children and adults in the community. Leading Reconciliation Circles independently requires separate approval (Module 5, Section 15). This involves at least eight hours of training, observing two Circles, co-leading one and receiving approval from the community council.
 
 The public service specialisation records training in ethics consultation. The institution decides whom it authorises to work there.
 
-Certificates last two years and then require renewal. They give no authority to issue orders or expel members.
+Certificates last two years and then require renewal. They give no authority to issue orders or expel members. If a participant uses a communication device, allow time for a response. Check that everyone can recognise danger and stop a session.
 
 ## Section 6. Checklist for a community education programme
 
@@ -221,6 +221,6 @@ Look at what follows a refusal. If a student loses invitations to other meetings
 
 ### 4. "Should mentors be certified, and won't that create a hierarchy?"
 
-Ask where someone can raise a concern about the mentor. The mentors' circle oversees their work. Complaints about a Reconciliation Circle follow the procedure in Module 5.
+The mentors’ circle oversees mentors’ work. Tell students who can hear their complaint independently and how to contact that person directly, especially if everyone in the circle depends on the mentor. No one reviews a complaint about their own conduct. Students must not lose access to classes or support for speaking up. Complaints about a Reconciliation Circle follow the rules in Module 5.
 
 *This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

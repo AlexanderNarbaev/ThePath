@@ -50,7 +50,7 @@ Incluso si solo se discute por un objeto, comprueba que ambas partes puedan nega
 
 ### 2.2. Cuándo evitarlo
 
-- **Infracción de una prohibición.** Sigue los apartados 8 y 9. Solo se podrá contemplar un círculo conjunto tras una resolución judicial, a petición de la persona afectada, con el consentimiento de todos y si la ley lo permite.
+- **Infracción o intento de infracción de una de las tres prohibiciones.** Aplica de inmediato el apartado 9. La permanencia en la comunidad se decide por separado según el apartado 8. Solo cabe un círculo conjunto tras una resolución judicial, a petición de quien sufrió el daño, con el consentimiento de todas las partes y si la ley lo permite. En casos de violencia sexual no se organiza un encuentro ni siquiera después del juicio.
 - **Violencia sexual.** No organices un encuentro con la persona agresora. Ofrece atención médica, asesoramiento jurídico y, si la persona afectada lo desea, un círculo de apoyo por separado. Sobre la denuncia ante la policía, consulta el apartado 9.1.
 - **Falta de consentimiento libre.** Si las amenazas, la dependencia o la dificultad para entender las condiciones impiden decidir con libertad, no celebres el círculo.
 
@@ -114,7 +114,7 @@ Reúne a las partes solo cuando ambas hayan dado su consentimiento expreso.
 
 ## 5. Guion del círculo conjunto
 
-Reserva entre una hora y media y dos horas y media. Los tiempos son orientativos. Interrumpe la reunión si deja de ser segura.
+Reserva entre 95 y 125 minutos para las siete etapas. Con las pausas, la reunión puede durar hasta dos horas y media. Interrúmpela si deja de ser segura.
 
 ### 5.1. Apertura (10 minutos)
 
@@ -184,33 +184,37 @@ Cualquiera de las partes puede impugnar el proceso o el resultado si considera q
 **Cómo reclamar**
 
 1. Presenta por escrito los motivos al consejo dentro de los 14 días posteriores al círculo.
-2. El consejo dispone de 7 días para examinar la queja. Puede pedir explicaciones a los participantes y al facilitador.
+2. El consejo dispone de 7 días para examinar la queja. Puede pedir explicaciones a los participantes y al facilitador. Si la queja se refiere a un mentor del que depende el consejo, remítela a una instancia independiente ajena al consejo para que la examine en ese mismo plazo.
 3. Si la queja tiene fundamento, el consejo invita a un mediador externo. Toda nueva reunión requiere consentimiento. Los desacuerdos sobre estatutos pueden pasar a arbitraje interno.
-4. Ahí termina esta revisión interna. Cualquier persona puede acudir a los tribunales con independencia del proceso comunitario.
+4. Ahí termina esta revisión interna. Cualquier persona puede acudir a los tribunales con independencia del proceso comunitario. Estos plazos solo se aplican al recurso sobre el círculo. La protección y el aviso del apartado 9 no pueden esperar a que se resuelva.
 
 ## 8. Expulsión de un miembro
 
-La expulsión es el último recurso. Termina con la condición de miembro y los derechos vinculados a ella. No autoriza a emplear violencia ni a poner a nadie en peligro.
+La expulsión pone fin a la condición de miembro y a los derechos que conlleva. Presentar una queja no es motivo de expulsión. La queja por sí sola no prueba una infracción. Cada persona responde por sus propios actos. La comunidad no emplea la violencia ni pone a nadie en peligro. Si el consejo depende del mentor contra el que se presenta una queja, el examen debe ser independiente y externo al consejo.
 
 ### 8.1. Motivos
 
-1. Infracción confirmada de una de las tres prohibiciones, nivel 4 del módulo 2. La expulsión surte efecto inmediato.
+1. Si el procedimiento del apartado 8.2 confirma que el miembro infringió una de las tres prohibiciones (nivel 4 del módulo 2), la expulsión surte efecto inmediato.
 2. Daños graves reiterados que infringen los estatutos, nivel 3, cuando las demás medidas han fallado. Discrepar sobre un principio no basta.
 
 ### 8.2. Procedimiento urgente por infracción de una prohibición
 
-1. Comunica de inmediato la información fundada al consejo. El aviso a las autoridades no depende de una votación (apartado 9).
-2. El consejo, de tres a cinco miembros, se reúne en un plazo de 24 horas. Examina las pruebas y escucha a la persona señalada. Incluso cuando hay pruebas o se reconoce la infracción, para confirmarla se requieren al menos dos tercios de los votos del consejo.
-3. Si persisten dudas, la asamblea general se reúne en un plazo de tres días. Escucha testimonios y la defensa del miembro. Se precisan dos tercios de los votos de los miembros presentes para confirmar la infracción.
+1. Si tienes información fundada sobre una infracción o un intento de infringir una prohibición, protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley según el apartado 9. Informa a la vez al consejo. No esperes a que se vote.
+2. El consejo, de tres a cinco miembros, se reúne en las 24 horas siguientes a la recepción del aviso. Examina las pruebas y escucha a la persona señalada. Incluso si las pruebas son claras o el miembro admite la infracción, deben confirmarla al menos dos tercios de los miembros del consejo.
+3. Si persisten dudas o una recusación impide al consejo decidir, la asamblea general se reúne en los tres días siguientes a la reunión del consejo. Escucha los testimonios y los argumentos de la defensa. Deben confirmar la infracción al menos dos tercios de los miembros presentes con derecho a voto en el caso.
 4. En ambas fases, el miembro puede elegir a otra persona de la comunidad para su defensa. Puede recurrir a la asamblea cívica, si existe, o al arbitraje externo.
 
-Mientras se aclaran los hechos, se pueden separar los turnos o restringir temporalmente el acceso al lugar de riesgo. Fija una fecha de revisión y nombra a quien la hará. Quien denuncie o sea parte del conflicto no puede juzgarlo. Se necesitan dos tercios de los votos para dar por probada la infracción. Una vez confirmada, la expulsión es inmediata y no hay otra votación sobre los méritos personales. Si faltan pruebas, indica qué sigue sin demostrarse. Si se revoca una decisión errónea, hay que restituir los derechos y comunicar la rectificación a quienes recibieron el aviso anterior.
+Mientras se aclaran los hechos, se pueden separar los turnos o restringir temporalmente el acceso al lugar de riesgo. Fija una fecha de revisión y nombra a quien la hará. Quien denuncie o sea parte del conflicto no puede juzgarlo.
+
+Se necesitan dos tercios de los votos para dar por probada la infracción. Una vez confirmada, la expulsión es inmediata y no hay otra votación sobre los méritos personales. Si faltan pruebas, indica qué sigue sin demostrarse. Si se revoca una decisión errónea, hay que restituir los derechos y comunicar la rectificación a quienes recibieron el aviso anterior.
+
+En los niveles 3 y 4 se requiere una mayoría de dos tercios. Los estatutos fijan el cuórum. La regla de recusación se aplica en los dos niveles.
 
 ### 8.3. Otros motivos
 
 1. Pueden proponer la expulsión el consejo, el coordinador del círculo o un grupo de al menos el 10 % de los miembros.
 2. Dentro de los 14 días siguientes, el consejo o la asamblea general escucha al miembro y a sus testigos.
-3. Se requieren dos tercios de los votos del consejo o, si este remite el caso a la asamblea general, dos tercios de los votos de la asamblea.
+3. Para expulsar a un miembro por una falta de nivel 3, deben votar a favor al menos dos tercios de los miembros del consejo. Si este remite el caso a la asamblea general, deben votar a favor al menos dos tercios de los miembros presentes con derecho a voto en el caso.
 4. La persona expulsada puede recurrir ante la asamblea cívica o un árbitro externo.
 
 ## 9. Relación con la justicia del Estado
@@ -219,9 +223,9 @@ El Canon reconoce la facultad del Estado de ejercer coacción legítima dentro d
 
 ### 9.1. Aviso a las autoridades
 
-- Ante un peligro inmediato, llama a emergencias. La Espiral exige comunicar sin demora a las autoridades competentes toda infracción o intento de infracción de cualquiera de las tres prohibiciones.
+- Ante un peligro inmediato, llama a emergencias. Si alguien infringe o intenta infringir una de las tres prohibiciones, protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley, sin esperar una votación. Si el peligro viene de las propias autoridades, sigue el apartado 9.3.
 
-- En otros casos, incluida la violencia sexual, consulta con un profesional del derecho local qué obligaciones existen y a quién corresponden. Si es obligatorio informar, explícaselo a la persona afectada y ayúdala a buscar protección. Si no hay tal obligación, deja que decida.
+- Si la violencia sexual implica también una infracción o un intento de infringir una prohibición, se aplica el primer punto. En los demás casos, consulta con un profesional del derecho local qué obligaciones existen y a quién corresponden. Si es obligatorio informar, explícaselo a la persona afectada y ayúdala a buscar protección. Si no hay tal obligación, deja que decida.
 - Ofrece ayuda sin exigir que denuncie ni que asista a una reunión.
 
 ### 9.2. Durante un proceso judicial
@@ -230,17 +234,19 @@ Puedes ofrecer apoyo por separado desde el principio. En un litigio civil, las p
 
 ### 9.3. Si los propios funcionarios suponen una amenaza
 
-Si acudir a determinadas autoridades expone a alguien a represalias o tortura, prioriza su seguridad. Busca asesoramiento jurídico independiente sobre vías seguras y legales para informar de lo ocurrido (módulo 4).
+Si avisar a determinados funcionarios supone un riesgo concreto de tortura o represalias violentas, utiliza de inmediato otra vía segura y legal (módulo 4). Si en ese momento todas las vías disponibles conllevan ese riesgo, protege a las personas de inmediato, conserva las pruebas y busca con un abogado independiente una vía segura y legal para informar de lo sucedido.
+
+Anota en qué consiste el riesgo y quién se encarga de avisar a las autoridades. Una persona independiente de las partes en conflicto vuelve a evaluar el riesgo al menos una vez cada 24 horas y cada vez que cambien las circunstancias. Informa en la primera ocasión segura y legal, sin esperar a la siguiente revisión. Las obligaciones legales siguen vigentes. Nunca encubras los hechos ni retrases el aviso para proteger la reputación de la comunidad.
 
 ## 10. Mediación
 
-Si las partes quieren hablar sin testigos, pueden elegir a un mediador neutral. Con el consentimiento de ambas, escucha los relatos, aclara el desacuerdo y ayuda a redactar una solución. Si ambas partes lo aceptan, también puede transmitir propuestas de una parte a otra sin que se vean.
+Si las partes quieren hablar sin testigos, pueden elegir a un mediador neutral. Con el consentimiento de ambas, escucha los relatos, aclara el desacuerdo y ayuda a redactar una solución. Si ambas partes lo aceptan, también puede transmitir propuestas de una parte a otra sin que se vean. La mediación respeta los límites del apartado 2.2 y no exime de las obligaciones del apartado 9.
 
 ## 11. Arbitraje interno
 
 Tres miembros ajenos al conflicto pueden examinar una disputa sobre seguridad o estatutos. Escuchan a las partes, formulan preguntas y comunican una decisión por mayoría en un plazo de tres días.
 
-Dentro de sus competencias, pueden limitar temporalmente el acceso a recursos comunes, proponer una compensación o remitir un caso de expulsión al procedimiento del apartado 8. No pueden imponer trabajo, disculpas ni reconciliación. El recurso interno contra el laudo se limita a errores de procedimiento.
+Dentro de sus competencias, pueden limitar temporalmente el acceso a recursos comunes, proponer una compensación o remitir un caso de expulsión al procedimiento del apartado 8. No pueden imponer trabajo, disculpas ni reconciliación. El recurso interno contra el laudo se limita a errores de procedimiento. Nadie puede perder el acceso a alimentos y ayuda esenciales durante el conflicto ni tras dejar la comunidad.
 
 ## 12. Tras una ruptura o pérdida de confianza
 

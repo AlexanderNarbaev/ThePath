@@ -26,7 +26,7 @@ Find out who set the goal and how developers measure success. If an agency track
 
 | Prohibition | What it rules out |
 |-------------|--------------------------|
-| Do not kill intentionally | Developing or using fully autonomous lethal weapons systems (LAWS), algorithms that incite mass violence or weapons that leave no time for a person to make an ethical decision |
+| Do not kill intentionally | Developing or using lethal autonomous weapons systems (LAWS), algorithms that incite mass violence or weapons that leave no time for a person to make an ethical decision |
 | **Do not torture** | Using technology to deliberately torment, humiliate or intimidate people under constant surveillance |
 | **Do not enslave** | Compulsory biometrics or implants and denial of essential services on the basis of low social credit scores |
 
@@ -55,13 +55,13 @@ Breadth of skill alone cannot establish whether a system feels pain or is aware 
 |-------------|---------------|
 | **Explainability** | An AI decision affecting human rights must be explainable in natural language. |
 | Accountability | A specific individual or legal entity must answer for every AI decision. Responsibility cannot be transferred to the AI. |
-| **Right to Human Intervention** | At any moment, a human must be able to stop, correct, or overturn an AI decision. |
-| **Prohibition on Autonomous Goal-Setting** | AI may not independently set goals that contradict the ethical principles laid down by humans. |
+| **Right to Human Intervention** | Anyone affected may challenge the decision. The person in charge must be able to halt its implementation, correct it or overturn it at any time. |
+| **Prohibition on Autonomous Goal-Setting** | People set the goals within the limits of the three prohibitions. AI may not change them on its own. |
 | **Non-Discrimination** | AI must not reproduce or amplify existing prejudices based on race, sex, age, religion, or social status. |
 
 ### 2.3. Limits on military uses of AI
 
-1. **Ban on lethal autonomous weapons systems (LAWS).** Only a human may decide to use lethal force. The Canon requires a direct, imminent and proven threat to life. A public review must follow each use.
+1. **Ban on lethal autonomous weapons systems (LAWS).** Only a human may decide to use lethal force. The Canon allows this only to defend one’s own life or someone else’s against a direct, imminent and proven threat. A public review must follow each use.
 2. **Human control.** Operators need time, information and authority to check a recommendation and stop the action. A confirmation button alone cannot provide that control.
 3. **Prohibition on preemptive strikes based on AI predictions.** An algorithmic threat forecast is not a direct and imminent threat. Striking on the basis of an AI prediction is a violation of the First Prohibition.
 4. **International treaty.** The Spiral calls on all states to conclude a binding treaty banning autonomous lethal systems, modelled on the conventions prohibiting chemical and biological weapons.
@@ -82,7 +82,7 @@ For the Spiral, digital sovereignty means individuals, communities and states ca
 | Level | Subject | What It Means |
 |-------|---------|---------------|
 | **Personal** | The Individual | The right to know what data has been collected, the right to its deletion, the right to portability. |
-| Community | The Spiral community | Run its own digital infrastructure. Share data with third parties only with consent. See the Digital Fortress in Module 4. |
+| Community | The Spiral community | Run its own infrastructure (Digital Fortress, Module 4). Sharing personal data with others requires consent from those concerned. Module 5, Section 9 covers mandatory reporting of violations. |
 | **State** | The State | The right to establish laws protecting citizens' data, to require the localisation of critical infrastructure. |
 
 State sovereignty must respect the rights of individuals and communities. The Spiral opposes blanket surveillance by governments and companies alike.
@@ -97,7 +97,7 @@ These are ethical proposals. The legal rights and remedies available vary by cou
 | **Right to be Forgotten** | The ability to demand the deletion of personal data from public and private systems. |
 | **Right to Portability** | The ability to retrieve one's data in a machine-readable format and transfer it to another operator. |
 | **Right to Refuse Biometrics** | No one may be coerced into surrendering biometric data. Refusal must not lead to a loss of rights. |
-| **Prohibition on Total Surveillance** | Mass, indiscriminate data collection without a court order violates the Third Prohibition. |
+| **Prohibition on Total Surveillance** | Indiscriminate mass collection of data violates the third prohibition. A court order in one case does not authorize surveillance of everyone. |
 | **Right to Encryption** | Strong end-to-end encryption for communications must be available to citizens by default. |
 
 ### 3.4. Digital colonialism
@@ -149,7 +149,7 @@ The Spiral proposes independent ethical review for AI in government, healthcare,
 | 6 | Was the data on which the system was trained collected with informed consent? | Mandatory |
 | 7 | Does the system collect only necessary personal data? | Mandatory |
 | 8 | Can people opt out and speak to a staff member? | Mandatory for public services |
-| 9 | Has anyone assessed the social impact at least ten years ahead? | Recommended |
+| 9 | Have we considered the effects on society in 10 years and over at least 100 years, including what we cannot yet predict? | Recommended |
 | 10 | Can independent experts audit the algorithms under confidentiality safeguards? | Mandatory where rights and freedoms are at stake |
 
 Deployment requires evidence for a "Yes" on every applicable mandatory item. If an answer is negative or the evidence is missing, the commission specifies what to fix or verify before another review.

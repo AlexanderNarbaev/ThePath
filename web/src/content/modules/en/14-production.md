@@ -46,7 +46,7 @@ At a shared workshop, people can borrow tools and learn how to use them.
 1. Find a suitable space and check what work is safe and permitted there.
 2. Ask which tools people can lend.
 3. Use voluntary donations or the community fund to buy missing tools.
-4. Agree on deposits. Log who borrowed each tool and when they will return it.
+4. Agree on deposit rules. With the borrower’s consent, record who took each tool and when it is due back.
 5. Give a safety briefing before first use. Put a trained person in charge of machinery and power tools.
 
 Choose equipment to suit the group's projects and skills.
@@ -105,7 +105,7 @@ Use three bays for vegetable peelings, grass and dry leaves. Fill one while comp
 
 A seed library keeps seeds of local varieties and records of where they grew well.
 
-- Label each packet with the variety, place and year of collection. Record who took seeds and who returned them.
+- Label each packet with the variety, year and place of collection. Get consent before recording borrowers’ names and returns. Publish precise locations only with permission from those affected.
 - After harvest, return at least as many seeds as you borrowed if you can.
 - To preserve a variety, avoid saving seed from first-generation hybrids (F1). Their offspring can differ considerably from the parent plants.
 
@@ -153,14 +153,14 @@ A voluntary label could identify goods and services that meet the principles of 
 
 The proposal sets out six criteria.
 
-1. **Production:** the enterprise is a cooperative or meets the criteria of fair labor compensation and worker participation in management.
+1. **Production.** Auditors check fair pay and worker participation in management at every enterprise, including cooperatives.
 2. **Materials.** Use recycled or renewable materials. Eliminate toxic substances or keep them to a minimum.
 3. **Durability.** The product is built to last and can be repaired.
 4. **Packaging:** minimal, reusable, or compostable.
 5. **Transparency:** the producer publishes information about the supply chain and environmental impact.
-6. **Prohibitions.** The product must be free of any link to breaches of the three prohibitions. The producer must rule out forced labor and cruel animal testing and must never make instruments of torture or enslavement.
+6. **Prohibitions.** Production must respect all three prohibitions. This rules out forced labor and making instruments of torture or enslavement. The label also requires that no cruel animal testing take place.
 
-Under this proposal, independent auditors award the label. Public buyers could consider the findings. Producers without this voluntary label should still have access to the market.
+Under this proposal, independent auditors award the label. Public buyers consider verified product qualities and accept equivalent evidence without the label. Its absence alone must not bar market access.
 
 ## Section 6. Teaching and sharing skills
 
@@ -175,7 +175,7 @@ Under this proposal, independent auditors award the label. Public buyers could c
 
 ### 6.2. Mentoring and skill exchanges
 
-“You teach me English and I’ll teach you carpentry.” To help people find a partner, keep a table with three columns for each person’s name, the skills they can share and what they would like to learn.
+“You teach me English and I’ll teach you carpentry.” To help people find a partner, keep a table with three columns for each person’s name, the skills they can share and what they would like to learn. Ask each person’s permission before adding their details.
 
 ### 6.3. Classes for children
 
@@ -190,7 +190,7 @@ Review the plan before launch and return to the list during the trial period.
 - [ ] Resource audit conducted (land, buildings, tools, members' competencies).
 - [ ] Working group formed (3-5 people).
 - [ ] Plan drawn up (goals, stages, budget, sources of funding, timeline).
-- [ ] General meeting held (plan approval, role distribution).
+- [ ] The general meeting approved the plan. Each person agreed to their role.
 - [ ] Legal form registered (if needed).
 - [ ] A three- to six-month trial is under way.
 - [ ] Regular reflection (what works, what doesn't) - every 2 weeks in the working group, every 3 months at the general meeting.
@@ -208,7 +208,7 @@ CHARTER OF THE COMMUNITY WORKSHOP "NAME"
 3. Rights of members: borrow tools (logbook entry) for up to 7 days.
 4. Duties: return clean, report breakage.
 5. Financing: voluntary contributions (recommended $1 per use), crowdfunding.
-6. Deposit for expensive tools (at the coordinator's discretion).
+6. The assembly sets the deposit for expensive tools and the terms for its refund. The coordinator applies the agreed rules.
 7. Safety: instruction before first use.
 ```
 

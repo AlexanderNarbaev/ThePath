@@ -75,7 +75,7 @@ Restaurar un río puede llevar décadas. Para que el proyecto continúe tras las
 |-----------|------------|
 | Independencia | El consejo de administración reúne especialistas en ciencia, economía, ecología y ética y representantes de la sociedad civil. Los mandatos duran de 10 a 15 años. El gobierno no puede destituir a los miembros del consejo |
 | Protección del capital | Se propone que la ley y la constitución impidan que el gobierno retire el capital para sufragar gastos corrientes |
-| Inversión a largo plazo | El consejo diversifica las inversiones con un horizonte de 20 a 50 años y publica los riesgos. Puede haber pérdidas |
+| Inversión a largo plazo | El consejo diversifica las inversiones a 20–50 años, evalúa las consecuencias a un plazo de al menos 100 años y publica los riesgos, incluidas las posibles pérdidas |
 | Transparencia | Cada año se publican una auditoría y un informe para el parlamento y la ciudadanía |
 | Uso de los rendimientos | El fondo reserva el capital y destina los rendimientos exclusivamente a proyectos que cumplan sus fines |
 
@@ -93,7 +93,7 @@ Las comunidades reservan dinero para agua, alimentos, medicamentos y suministro 
 
 ## 4. Presupuestos participativos
 
-El presupuesto participativo permite que los habitantes decidan directamente el destino de una parte del dinero común. La Espiral propone como referencia entre el 10 % y el 20 % del presupuesto de una comunidad, municipio o país.
+El presupuesto participativo permite que los habitantes decidan directamente el destino de una parte del dinero común. La Espiral propone como referencia entre el 10 % y el 20 % del presupuesto de una comunidad, municipio o país. Aquí se trata de quién decide. El módulo 13 plantea cuánto dedicar a proyectos de largo plazo. Si los vecinos eligen recuperar un río, ese gasto puede contar en ambas partidas. Por eso no basta con sumar los porcentajes.
 
 A escala nacional, el proceso podría funcionar así.
 
@@ -103,7 +103,7 @@ A escala nacional, el proceso podría funcionar así.
 4. La ciudadanía elige los proyectos mediante voto secreto, en papel o por vía electrónica.
 5. Las asambleas ciudadanas supervisan la ejecución.
 
-Después de la votación, publica el coste previsto, el gasto real y la fecha de finalización de cada proyecto. Si el parque prometido nunca abre, los vecinos merecen una explicación.
+Antes de votar, publica el coste previsto y los argumentos a favor y en contra de cada proyecto. Después explica cómo impugnar la decisión e informa del gasto real y los plazos. Si el parque prometido nunca abre, los vecinos merecen una explicación.
 
 ## 5. Hacia una semana laboral de 30 horas
 
@@ -116,7 +116,7 @@ Si una máquina permite acabar un pedido con un turno de antelación, los trabaj
 - Pasar de 40 horas a 36, después a 32 y finalmente a 30. Dedicar de tres a cinco años a cada etapa y evaluar sus consecuencias económicas.
 - Proponer un impuesto más alto a las empresas que supriman empleos mediante la automatización. Dedicar la recaudación a la formación y al apoyo económico de los trabajadores afectados.
 - Dejar que las empresas pequeñas se incorporen cuando estén preparadas.
-- Comparar la producción semanal, la calidad, los sueldos y las horas reales, incluidas las extraordinarias. Si hay que terminar el trabajo en casa sin cobrar, la prueba ha fracasado.
+- Comparar la producción semanal, la calidad, los sueldos y las horas reales, incluidas las extraordinarias. Si hay que terminar el trabajo en casa sin cobrar, la prueba ha fracasado. Comprueba si se trasladó trabajo extra a otro turno sin el consentimiento de ese equipo.
 
 ### 5.3. Cómo probar una jornada más corta en una cooperativa
 
@@ -138,13 +138,13 @@ La Espiral propone cuatro criterios para la política fiscal.
 
 El fondo se nutre de aportaciones voluntarias, donaciones de colaboradores, ingresos del patrimonio comunitario y la parte de los beneficios que acuerden aportar los socios de las cooperativas.
 
-El consejo del fondo se renueva periódicamente (módulo 4). Cada trimestre publica las cuentas sin identificar a quienes reciben ayuda. Los gastos que superen el límite acordado requieren dos firmas.
+El consejo del fondo se renueva periódicamente (módulo 4). Cada trimestre publica las cuentas sin identificar a quienes reciben ayuda. Los gastos que superen el límite requieren la aprobación de la asamblea general y dos firmas. Fija de antemano el límite para gastos urgentes.
 
 1. **Reservas.** Da prioridad a los suministros para emergencias (módulo 4, apartado 2.3).
 2. **Caja de ayuda mutua.** El fondo puede conceder préstamos sin intereses para tratamientos o reparaciones urgentes. Anota el importe y un calendario de devolución que la familia pueda cumplir.
 3. **Subvenciones.** Quienes reciben dinero para un huerto, un taller o un curso rinden cuentas ante la asamblea.
 
-El fondo complementa la protección social pública. Las obligaciones legales, incluidos los impuestos y las pensiones de alimentos, tienen prioridad sobre las aportaciones.
+El fondo complementa la protección social pública. Las obligaciones legales, incluidos los impuestos y las pensiones de alimentos, tienen prioridad sobre las aportaciones. La ayuda no puede depender de que alguien se afilie, aporte dinero o apruebe las decisiones de la comunidad.
 
 ## 8. Lista de comprobación de la preparación económica de la comunidad
 

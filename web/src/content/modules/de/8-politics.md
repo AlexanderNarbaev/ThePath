@@ -10,7 +10,7 @@ version: '1.1'
 
 Der Werkstattkreis darf die Farbe für den Zaun aussuchen. Würde der Anstrich die Jahresrücklage der Gemeinschaft aufbrauchen, muss die Frage vor die Mitgliederversammlung. Die Befugnis des Kreises endet dort, wo seine Entscheidung andere Menschen bindet.
 
-Für Gemeinschaft und Staat schlägt die Spirale unterschiedliche Verfahren vor. Ein Kreis erörtert Einwände, eine Bürgerversammlung stimmt ab, das Parlament verantwortet das verabschiedete Gesetz. Das Modell des Ethischen Staates setzt die freiwillige Unterstützung der Bürger voraus.
+Für Gemeinschaft und Staat schlägt die Spirale unterschiedliche Verfahren vor. Ein Kreis erörtert Einwände, eine Bürgerversammlung stimmt ab, das Parlament verantwortet das verabschiedete Gesetz. Das Modell des Ethischen Staates setzt die freiwillige Unterstützung der Bürger voraus. Der Staat darf niemandem die Lehre der Spirale aufzwingen. Er muss seine Entscheidungen öffentlich auch vor denen begründen, die diese Lehre ablehnen.
 
 ### Verwandte Module
 
@@ -35,7 +35,7 @@ Für Gemeinschaft und Staat schlägt die Spirale unterschiedliche Verfahren vor.
 
 In der Soziokratie hat jeder Kreis eigene Aufgaben. Die Mitglieder suchen nach einer Lösung, gegen die niemand begründete Einwände erhebt. Dieses Verfahren heißt Konsent.
 
-- Zur Mitgliederversammlung (Basiskreis) gehören alle vollberechtigten Mitglieder der Gemeinschaft. Sie beschließt die Satzung und legt gemeinsame Ziele fest. Jeder Anhänger und jeder Praktizierende hat eine Stimme. Gäste und Sympathisanten dürfen bei offenen Treffen sprechen. Eine Diskussion auf der Versammlung der Vernunft allein ändert die Satzung nicht.
+- Zur Mitgliederversammlung (Basiskreis) gehören alle vollberechtigten Mitglieder der Gemeinschaft. Sie beschließt die Satzung und legt gemeinsame Ziele fest. Stimmberechtigte Anhänger und Praktizierende haben je eine Stimme. Der Status verleiht keine Macht. Nach Prüfung des Falls kann das Stimmrecht vorübergehend ruhen (Modul 2, Abschnitt 8). Jeder behält das Recht, gehört zu werden, sich zu verteidigen und die Entscheidung anzufechten. Gäste und Sympathisanten dürfen bei offenen Treffen sprechen. Eine Diskussion auf der Versammlung der Vernunft allein ändert die Satzung nicht.
 - Arbeitskreise kümmern sich um einzelne Aufgaben, etwa den Garten oder die Werkstatt.
 - Der Mentorenkreis unterstützt die Mitglieder und kümmert sich um die Qualität der Praxis.
 - Der Koordinatorenkreis stimmt die Arbeit der verschiedenen Gruppen aufeinander ab.
@@ -46,7 +46,7 @@ In der Soziokratie hat jeder Kreis eigene Aufgaben. Die Mitglieder suchen nach e
 2. Gebt allen Gelegenheit, Verständnisfragen zu stellen.
 3. Hört euch die Einwände an. „Mir gefällt der Farbton nicht“ ist eine Geschmacksfrage. „Diese Farbe ist für draußen ungeeignet“ weist auf ein Risiko für das gemeinsame Ziel hin.
 4. Ändert den Vorschlag so, dass er das Risiko berücksichtigt.
-5. Fragt alle einzeln erneut nach Einwänden. Gibt es keine begründeten Einwände mehr, ist die Entscheidung getroffen.
+5. Fragt alle einzeln erneut nach Einwänden. Gibt es keine begründeten Einwände mehr, ist die Entscheidung getroffen. Wer eine Aufgabe übernehmen soll, muss selbst zustimmen.
 
 Bei einer Wahl, in der niemand sich selbst vorschlagen kann, beschreibt ihr zunächst die Aufgabe. Dann nennt jeder eine geeignete Person und begründet seine Wahl. Etwa „Irina führt die Bücher besser als wir alle.“ Besprecht die Gründe und vergewissert euch, dass der Kreis und Irina selbst einverstanden sind.
 
@@ -72,7 +72,7 @@ Bei Wahlen bestimmen die Bürger ihre Vertreter. Das Losverfahren gibt auch Mens
 
 1. **Losverfahren.** Die Auswahl erfolgt nach dem Zufallsprinzip aus der gesamten Wohnbevölkerung. Damit sie diese möglichst gut abbildet, wird nach Geschlecht, Alter, Region und Bildung ausgelost. Die Teilnahme ist freiwillig, die Zeit wird vergütet, die Kosten werden erstattet.
 2. **Einarbeitung.** Die Teilnehmer erhalten ausgewogene Informationen von Fachleuten und Interessengruppen.
-3. **Beratung.** In professionell moderierten Kleingruppen diskutieren die Teilnehmer, bis sie eine gemeinsame Position gefunden haben.
+3. **Beratung.** In professionell moderierten Kleingruppen suchen die Teilnehmer nach Gemeinsamkeiten. Der Bericht hält auch die Einwände der Minderheit fest.
 4. **Abstimmung:** Empfehlungen werden mit qualifizierter Mehrheit (in der Regel 2/3 oder mehr) angenommen.
 5. **Antwort der Politik.** Parlament oder Regierung müssen die Empfehlungen prüfen und öffentlich begründen, welche sie annehmen und welche sie ablehnen.
 
@@ -86,7 +86,7 @@ Das klassische Modell unterscheidet drei Staatsgewalten. Das sind Legislative, E
 
 ### 4.1. Wozu brauchen wir den Zukunftsrat?
 
-Legt die Regierung eine unrentable Bahnstrecke still, spart sie schon in diesem Jahr Geld. Der Rat soll abschätzen, wie die Menschen in der Gegend in einem halben Jahrhundert leben werden, falls sich die Strecke nicht wiederherstellen lässt.
+Legt die Regierung eine unrentable Bahnstrecke still, spart sie schon in diesem Jahr Geld. Der Rat soll abschätzen, wie die Menschen in der Gegend in fünfzig Jahren, in hundert Jahren und darüber hinaus leben werden, falls sich die Strecke nicht wiederherstellen lässt.
 
 ### 4.2. Zusammensetzung und Wahl
 
@@ -99,7 +99,7 @@ Legt die Regierung eine unrentable Bahnstrecke still, spart sie schon in diesem 
 
 1. **Veto.** Der Rat kann einen Gesetzentwurf stoppen, der den Fortbestand der Menschheit bedroht, gegen eines der drei Verbote verstößt oder künftigen Generationen unumkehrbaren Schaden zufügt. Um das Veto zu überstimmen, braucht das Parlament eine Zweidrittelmehrheit und eine öffentliche Begründung. Die in der Verfassung verankerten Verbote gelten unabhängig vom Abstimmungsergebnis weiter.
 2. **Beobachtung und Berichte.** Im jährlichen öffentlichen Bericht „Wie steht es um die Zukunft?“ bewertet der Rat die staatliche Politik mit Blick auf die nächsten 50, 100 und 500 Jahre.
-3. **Auskunftsrecht.** Regierung und Parlament stellen dem Rat auf Verlangen alle Informationen zur Verfügung, die er für die ethische Prüfung benötigt.
+3. **Auskunftsrecht.** Regierung und Parlament müssen dem Rat auf Anfrage die für die ethische Prüfung nötigen Informationen geben und dabei den Datenschutz wahren (Modul 6).
 4. **Öffentliche Anhörungen.** Der Rat befasst sich mit Fragen, die die gesamte Zivilisation betreffen, etwa Genomeditierung, starke KI, Besiedlung des Weltraums und Nuklearpolitik.
 
 ### 4.4. Garantien für Unabhängigkeit
@@ -126,7 +126,7 @@ Ein möglicher Verfassungsartikel lautet „Bürger, Familien und Gemeinschaften
 
 ## Abschnitt 6. Die Spirale und die politischen Parteien
 
-Die Spirale stellt keine Kandidaten, nimmt nicht an Wahlkämpfen teil und unterstützt keine Parteien. Gemeinschaften können an einem bestimmten Projekt mit Gruppen arbeiten, die die drei Verbote und vier Prinzipien teilen.
+Die Spirale stellt keine Kandidaten, nimmt nicht an Wahlkämpfen teil und unterstützt keine Parteien. Wer an einem Projekt mitarbeitet, kann sich auf dessen Ziel und die Einhaltung der drei Verbote verständigen, ohne die Lehre der Spirale zu teilen.
 
 Mitglieder der Spirale können Parteien angehören und sich unter den folgenden Bedingungen in öffentliche Ämter wählen lassen.
 
@@ -151,8 +151,8 @@ Solange die Parteien bereit sind zu verhandeln, bietet die Gemeinschaft die folg
 Sind alle Möglichkeiten ausgeschöpft und ist ein Zusammenleben unmöglich geworden, gilt das folgende Verfahren.
 
 1. **Ankündigung.** Eine Gruppe teilt dem Gemeinschaftsrat offiziell mit, dass sie die Gemeinschaft verlassen will.
-2. **Verhandlungen über die Teilung:** Die Parteien vereinbaren die Aufteilung der gemeinsamen Ressourcen (Fonds, Vermögen, Archive) im Verhältnis zur Anzahl der Mitglieder und der geleisteten Beiträge. Wird keine Einigung erzielt, wird ein externer Schiedsrichter eingeladen.
-3. **Schutz der Rechte.** Bis zum Abschluss der Teilung behalten alle Zugang zu den gemeinsamen Ressourcen. Niemand darf wegen der Spaltung ausgeschlossen werden. Jeder entscheidet frei.
+2. **Verhandlungen über die Teilung.** Die Gruppen teilen Geld und Eigentum im Verhältnis zu ihren Mitgliederzahlen und Beiträgen auf. Den Archivzugang regeln sie gesondert unter Beachtung des Datenschutzes (Modul 6). Kommt keine Einigung zustande, ziehen sie einen externen Schiedsrichter hinzu.
+3. **Schutz der Rechte.** Bis zum Abschluss der Teilung behalten alle unter Beachtung der Schutzmaßnahmen aus Modul 5 Zugang zu den gemeinsamen Ressourcen. Jeder entscheidet frei. Die Spaltung ist kein Ausschlussgrund.
 4. Die Vertreter der beteiligten Seiten unterzeichnen die Vereinbarung. Wurde ein Schiedsrichter hinzugezogen, unterschreibt auch er.
 5. **Neue Gemeinschaften.** Es entstehen zwei oder mehr unabhängige Gemeinschaften. Jede darf sich Gemeinschaft der Spirale nennen, wenn sie den Kanon einhält.
 
@@ -204,7 +204,7 @@ Eine Versammlung zieht sich in die Länge, wenn sowohl die Satzung als auch die 
 
 ### 2. „Wer kontrolliert den Zukunftsrat?“
 
-Die Bürger wählen ihn nicht direkt. Das Parlament wählt seine Mitglieder mit Zustimmung einer Bürgerversammlung. Anhand öffentlicher Gutachten lassen sich die Argumente des Rats anfechten. Für das Überstimmen eines Vetos und die Amtsenthebung eines Ratsmitglieds gelten unterschiedliche Voraussetzungen (Abschnitte 4.3 und 4.4).
+Die Bürger wählen den Rat nicht direkt. Das Parlament wählt seine Mitglieder mit Zustimmung einer Bürgerversammlung. Der Rat veröffentlicht seine Begründungen. Bürger können Rats- und Mehrheitsbeschlüsse anfechten und unabhängig überprüfen lassen. Für das Überstimmen eines Vetos und die Amtsenthebung eines Ratsmitglieds gelten eigene Verfahren (Abschnitte 4.3 und 4.4).
 
 ### 3. „Wie lässt sich verhindern, dass Populisten die Kontrolle über Bürgerversammlungen übernehmen?“
 

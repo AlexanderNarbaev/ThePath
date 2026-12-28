@@ -9,7 +9,7 @@ Vier Nachbarn beschließen einstimmig, die Werkstatt samstags zu öffnen. Ein f�
 ## Was können wir ändern?
 
 - **Der Kern.** Der [Kanon](/de/modules/0-canon/) hält zwei Grundannahmen, drei Verbote und vier Prinzipien fest. Du darfst jede Formulierung infrage stellen. Die Teilnahme ist freiwillig. Wer gehen möchte, braucht dafür keine Erlaubnis.
-- **Regeln vor Ort.** Die Gruppe berät selbst darüber, wie lange Ämter besetzt bleiben, wie die Treffen ablaufen und wie das Geld verteilt wird. Die Module liefern Beispiele. Muss jemand wegen eines Einwands Nachteile fürchten, wechselt die Gesprächsleitung oder beendet das Treffen. Niemand muss einer Gemeinschaft beitreten, um Hilfe zu erhalten.
+- **Regeln vor Ort.** Im Rahmen der Satzung regelt die Gruppe, wann sie sich trifft, wer wozu befugt ist und wie sie das Geld ausgibt. Für Satzungsänderungen gilt das dort festgelegte Verfahren. Keine Abstimmung darf ein Verbot aufheben oder jemandem den Schutz entziehen. Unterbrich bei Gefahr das Treffen. Hilfe hängt nicht von der Mitgliedschaft ab.
 - **Annahmen, die sich überprüfen lassen.** Die Bilder des Mythos können einem Menschen Mut machen. Ob eine bestimmte Übung hilft, lässt sich an ihren Folgen beurteilen. [Wo der Vergleich endet und die Überprüfung beginnt](/de/modules/scientific-foundations/).
 
 ## Ein Treffen, eine Probe

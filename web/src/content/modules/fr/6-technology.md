@@ -26,7 +26,7 @@ Découvrez qui a fixé l’objectif et comment les développeurs mesurent le suc
 
 | Interdit | Ce qu’il exclut dans le domaine technologique |
 |-------------|--------------------------|
-| **Ne tue pas intentionnellement** | Concevoir ou employer des systèmes d’armes létales entièrement autonomes (LAWS), des algorithmes qui incitent à la violence de masse ou des armes qui ne laissent pas le temps à un être humain de porter un jugement éthique. |
+| **Ne tue pas intentionnellement** | Concevoir ou employer des systèmes d’armes létales autonomes (LAWS), des algorithmes qui incitent à la violence de masse ou des armes qui ne laissent pas le temps à un être humain de porter un jugement éthique. |
 | **Ne torture personne** | Recourir à des technologies pour faire délibérément souffrir, humilier ou intimider des personnes sous surveillance constante |
 | **Ne réduis personne en esclavage** | Imposer la biométrie ou une implantation, priver une personne de services vitaux en raison d’une mauvaise note sociale |
 
@@ -55,13 +55,13 @@ L’étendue des compétences ne prouve à elle seule ni la capacité de ressent
 |-------------|---------------|
 | **Explicabilité (Explainability)** | On doit pouvoir expliquer en langage naturel toute décision de l’IA qui affecte les droits humains. |
 | **Obligation de rendre des comptes (Accountability)** | Une personne physique ou morale déterminée répond de chaque décision de l’IA. Cette responsabilité ne peut être attribuée à l’IA elle-même. |
-| **Droit à l’intervention humaine** | À tout moment, un humain doit pouvoir arrêter, corriger ou annuler une décision de l’IA. |
-| **Interdiction de la fixation autonome d’objectifs** | L’IA ne peut pas fixer de manière indépendante des objectifs qui contredisent les principes éthiques établis par les humains. |
+| **Droit à l’intervention humaine** | Toute personne concernée peut contester la décision. Le responsable doit pouvoir en suspendre l’exécution, la corriger ou l’annuler à tout moment. |
+| **Interdiction de la fixation autonome d’objectifs** | Les humains fixent les objectifs dans le respect des trois interdits. L’IA ne peut les modifier de sa propre initiative. |
 | **Non-discrimination** | L’IA ne doit pas reproduire ou amplifier les préjugés existants fondés sur la race, le sexe, l’âge, la religion ou le statut social. |
 
 ### 2.3. Limites aux utilisations militaires de l’IA
 
-1. **Interdiction des systèmes d’armes létales autonomes (LAWS).** Seul un être humain peut décider de recourir à la force létale. Le Canon exige une menace directe, imminente et avérée pour la vie. Un examen public est obligatoire après chaque recours à cette force.
+1. **Interdiction des systèmes d’armes létales autonomes (LAWS).** Seul un être humain peut décider de recourir à la force létale. Le Canon ne le permet que pour défendre sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Un examen public est obligatoire après chaque recours à cette force.
 2. **Contrôle humain.** L’opérateur doit disposer du temps, des informations et des pouvoirs nécessaires pour vérifier la recommandation et interrompre l’action. Un simple bouton de confirmation ne suffit pas.
 3. **Interdiction des frappes préventives fondées sur les prévisions d’une IA.** La menace prédite par un algorithme ne constitue pas en soi une menace directe et imminente. Une frappe fondée sur cette prédiction enfreint le premier interdit.
 4. **Traité international.** La Spirale appelle tous les États à conclure un traité contraignant interdisant les systèmes létaux autonomes, sur le modèle des conventions interdisant les armes chimiques et biologiques.
@@ -82,7 +82,7 @@ Pour la Spirale, la souveraineté numérique signifie que les individus, les com
 | Niveau | Qui l’exerce | Ce qu’elle implique |
 |-------|---------|---------------|
 | **Personnel** | L’individu | Le droit de savoir quelles données ont été collectées, le droit à leur suppression, le droit de portabilité. |
-| **Communautaire** | La communauté de la Spirale | Disposer de sa propre infrastructure numérique. Les données ne sont transmises à des tiers qu’avec consentement (voir la « forteresse numérique » du module 4). |
+| **Communautaire** | La communauté de la Spirale | Infrastructure propre (« forteresse numérique », module 4). La transmission de données personnelles à des tiers exige l’accord des personnes concernées. Pour les signalements obligatoires, voir le module 5, section 9. |
 | **National** | L’État | Lois protégeant les données des citoyens, implantation des infrastructures critiques sur le territoire. |
 
 La Spirale reconnaît ces trois niveaux de souveraineté. Celle de l’État ne doit pas étouffer celle des individus ou des communautés. Une surveillance totale constitue le même abus, qu’elle soit exercée par un État ou par une entreprise.
@@ -97,7 +97,7 @@ Ce sont des propositions éthiques. Les droits légaux et les recours disponible
 | **Droit à l’oubli** | La possibilité d’exiger la suppression des données personnelles des systèmes publics et privés. |
 | **Droit à la portabilité** | La possibilité de récupérer ses données dans un format lisible par machine et de les transférer à un autre opérateur. |
 | **Droit de refuser la biométrie** | Nul ne peut être contraint de fournir des données biométriques. Le refus ne doit pas entraîner une perte de droits. |
-| **Interdiction de la surveillance généralisée** | La collecte massive et indiscriminée de données sans décision de justice enfreint le troisième interdit. |
+| **Interdiction de la surveillance généralisée** | La collecte massive et indiscriminée de données enfreint le troisième interdit. Une décision de justice dans une affaire précise n’autorise pas à surveiller tout le monde. |
 | **Droit au chiffrement** | Les citoyens disposent par défaut d’un chiffrement robuste de bout en bout pour leurs communications. |
 
 ### 3.4. Le colonialisme numérique
@@ -149,7 +149,7 @@ Pour les systèmes d’IA utilisés dans l’administration, la santé, l’édu
 | 6 | Données. Le système a-t-il été entraîné sur des données recueillies avec le consentement éclairé des personnes concernées ? | Obligatoire |
 | 7 | Le système ne collecte-t-il que les données personnelles nécessaires ? | Obligatoire |
 | 8 | Peut-on refuser le recours à l’IA et s’adresser à un membre du personnel ? | Obligatoire pour les services publics |
-| 9 | Les conséquences pour la société ont-elles été évaluées sur un horizon d’au moins dix ans ? | Recommandé |
+| 9 | A-t-on évalué les effets sur la société à 10 ans et sur au moins 100 ans, en précisant ce qui reste imprévisible ? | Recommandé |
 | 10 | Des experts indépendants peuvent-ils auditer les algorithmes sous des garanties de confidentialité ? | Obligatoire lorsque les droits et libertés sont en jeu |
 
 La mise en service exige un « oui » étayé pour chaque critère obligatoire applicable. En cas de réponse négative ou de données insuffisantes, la commission précise ce qui doit être corrigé ou vérifié avant le prochain examen.

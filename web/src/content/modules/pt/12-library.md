@@ -28,7 +28,7 @@ Ao ler *A ciência da vitória*, de Suvorov, observe a exigência de compreender
 
 - **Immanuel Kant. Fundamentação da metafísica dos costumes**. Por que é errado tratar uma pessoa apenas como meio. *Módulos 0, 2.*
 
-- **John Stuart Mill. Utilitarismo**. O princípio do “maior bem para o maior número de pessoas” como instrumento para avaliar consequências em dilemas éticos. *Módulo 2.*
+- **John Stuart Mill. Utilitarismo**. Como pesar as consequências para todas as pessoas afetadas? No capítulo 4 do tratado, a Espiral estabelece um limite para esse cálculo. Nem mesmo o maior benefício coletivo suspende as proibições. *Módulo 2.*
 
 - **Friedrich Nietzsche. Além do bem e do mal**. A crítica à moral tradicional e a ideia de “vontade de poder” ajudam a perceber a diversidade dos sistemas morais. *Módulo 11.*
 
@@ -122,7 +122,7 @@ Ao ler *A ciência da vitória*, de Suvorov, observe a exigência de compreender
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. Como um grupo toma uma decisão na ausência de objeções fundamentadas. *Módulo 8.*
 
-- **James Surowiecki. A sabedoria das multidões**. Por que as decisões coletivas muitas vezes superam as dos especialistas. *Módulo 8.*
+- **James Surowiecki. A sabedoria das multidões**. Em que condições um grupo pode chegar a uma avaliação mais precisa que a de um especialista? Veja o que muda quando as pessoas têm medo de discordar da maioria. *Módulo 8.*
 
 - **Clay Shirky. Here Comes Everybody**. Como as pessoas organizam ações coletivas online. *Módulos 4, 8.*
 
@@ -262,7 +262,7 @@ Traga uma ideia com a qual você discorde para a reunião, juntamente com a pág
 
 ### 1. "Por que tantos livros? É suficiente apenas ler o Cânone?"
 
-Para conhecer os axiomas, as proibições e os princípios, basta o módulo 0. A comunidade não exige uma prova sobre os livros desta biblioteca.
+Para conhecer os axiomas, as proibições e os princípios, basta o módulo 0. A comunidade não exige uma prova sobre os livros desta biblioteca. Mesmo quem leu todos os livros precisa de formação, prática e autorização do conselho da comunidade para conduzir um Círculo de Reconciliação por conta própria (módulo 5, seção 15).
 
 ### 2. "Como escolho o que ler se tenho pouco tempo?"
 

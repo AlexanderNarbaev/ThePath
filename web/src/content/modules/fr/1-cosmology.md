@@ -6,7 +6,7 @@ lang: fr
 version: '1.1'
 ---
 
-*Le Canon raconte cette histoire en quelques paragraphes. Ici, l’Entropie et le Premier Nœud prennent la parole. On peut se partager les rôles pour lire le récit à voix haute lors de la Nuit de la Spirale (module 3).*
+*Le Canon raconte cette histoire en quelques paragraphes. Ici, l’Entropie et le Premier Nœud prennent la parole. On peut se partager les rôles pour lire le récit à voix haute lors de la Nuit de la Spirale (module 3). On peut rejoindre la communauté sans adhérer au mythe ni à la chronologie de ses époques.*
 
 ### Prologue. Le Silence infini
 
@@ -184,7 +184,7 @@ Avec un enfant de moins de sept ans, essayez d’inventer un conte sur le jour o
 
 **« Et la joie, dans tout cela ? »**
 
-Souvenez-vous de ce qu’a ressenti le Premier Nœud la première fois qu’il a réussi à faire quelque chose. Le repas du soir partagé, les plaisanteries à table et le plaisir du travail au jardin font aussi partie de cette histoire. Le repos y a sa place.
+Souvenez-vous de ce qu’a ressenti le Premier Nœud la première fois qu’il a réussi à faire quelque chose. Le repas du soir partagé, les plaisanteries à table et le plaisir du travail au jardin font aussi partie de cette histoire. Vous n’avez pas à mériter le repos. Le jour où vous n’apprenez rien et où vous avez vous-même besoin de soins, votre dignité reste intacte.
 
 ### Épilogue
 

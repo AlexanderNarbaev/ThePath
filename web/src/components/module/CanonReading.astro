@@ -1,0 +1,40 @@
+---
+import { BASE_PATH } from '@/constants';
+import { t, type Lang } from '@/i18n/ui';
+
+const { lang, moduleNumber } = Astro.props as { lang: Lang; moduleNumber: number };
+const topic: Record<number, string> = {
+  0: 'reading', 1: 'growth', 2: 'limits', 3: 'join', 4: 'report', 5: 'report',
+  6: 'life', 7: 'state', 8: 'voice', 9: 'growth', 10: 'voice', 11: 'choice',
+  12: 'limits', 13: 'state', 14: 'future', 98: 'join', 99: 'choice',
+};
+const canon = moduleNumber === 0;
+const href = (canon ? '' : BASE_PATH + '/' + lang + '/modules/0-canon/') + '#canon-' + topic[moduleNumber];
+---
+<aside class:list={["canon-reading", { notice: canon }]}>
+  <a href={href}>{t('canon.apply', lang)}</a>
+  {canon && <p>{t('canon.notice', lang)}</p>}
+</aside>
+
+<script>
+  // В разных изданиях заголовки различаются. Адреса пояснений общие.
+  if (document.querySelector('.canon-reading.notice')) {
+    const alternates = document.querySelectorAll<HTMLAnchorElement>('.lang-switch a, .translation-note a');
+    function syncTopic() {
+      const id = location.hash.slice(1);
+      const topic = id.startsWith('canon-') && document.getElementById(id) ? id : '';
+      for (const alternate of alternates) alternate.hash = topic;
+    }
+    window.addEventListener('hashchange', syncTopic);
+    syncTopic();
+  }
+</script>
+
+<style>
+  .canon-reading { margin-block: 1rem; }
+  .canon-reading a { color: var(--color-gold); text-decoration: underline; text-underline-offset: .2em; }
+  .notice { border-inline-start: .2rem solid var(--color-gold); padding: .9rem 1.15rem; background: var(--color-card-bg); }
+  .notice p { margin-block-start: .4rem; line-height: 1.6; }
+  :global(.prose span[id^="canon-"]) { display: block; scroll-margin-top: 6rem; }
+  :global(.prose p:has(> span[id^="canon-"]:target) + :is(h2, h3)) { text-decoration: underline; text-underline-offset: .2em; }
+</style>

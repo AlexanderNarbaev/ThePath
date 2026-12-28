@@ -35,15 +35,15 @@ Pour un essai de courte durée, choisissez une tâche et décidez d’avance com
 
 ## Une première rencontre de deux heures
 
-La rencontre de découverte et le rite d’adhésion durent chacun deux heures. Ce sont deux rendez-vous distincts. Un invité peut écouter les autres, refuser les exercices et partir. Pour devenir Adepte, la personne prend connaissance de ses droits et devoirs lors d’une rencontre séparée, pose ses questions et prononce les Paroles du choix de son plein gré. Si elle hésite, laissez-lui du temps. Ni le silence, ni la participation au travail, ni l’aide reçue ne valent adhésion.
+La rencontre de découverte et le rite d’adhésion simple de l’Adepte durent chacun deux heures. Ce sont deux rendez-vous distincts. Un invité peut écouter les autres, refuser les exercices et partir. Pour devenir Adepte, la personne prend connaissance de ses droits et devoirs lors d’une rencontre séparée, pose ses questions et exprime les Paroles du choix de son plein gré par un moyen qui lui est accessible. Si elle hésite, laissez-lui du temps. Ni le silence, ni la participation au travail, ni l’aide reçue ne valent adhésion.
 
-À la fin de la rencontre, décidez si vous souhaitez vous revoir. Faire connaissance ne vous oblige pas à adhérer. Le rite d’adhésion simple de l’Adepte a lieu séparément (module 0).
+Avant de vous quitter, décidez si vous voulez vous revoir. Personne n’est tenu d’adhérer. Le Sympathisant accepte les deux axiomes dans leur sens pratique et les trois interdits. Les trois minutes de pratique quotidienne sont facultatives. Devenir Pratiquant relève d’un choix distinct et volontaire qui suppose un rite d’adhésion approfondi de 48 heures et les quatre engagements de la section 5 du Canon (module 0).
 
 ### Modèle d’ordre du jour
 
 **1. Cercle de présentation (20 minutes)**
 
-Chaque participant, y compris la personne à l’origine de la rencontre, aborde trois questions sans être interrompu.
+Proposez à chacun, y compris à la personne qui a pris l’initiative de la rencontre, de s’exprimer sur trois questions. Écoutez sans interrompre.
 - Pourquoi suis-je ici ? Quelle expérience personnelle et concrète m’a conduit à la Spirale ?
 - Qu’est-ce que j’espère ? Du soutien, des projets, des pratiques, du sens ? Qu’est-ce que j’attends de la communauté ?
 - Qu’est-ce qui m’inquiète ? Je peux parler à voix haute de mes craintes, de mes doutes et de mes peurs.
@@ -66,7 +66,7 @@ Si vous manquez de temps, notez une question ouverte pour la prochaine fois.
 
 **4. Trois pratiques (10 minutes)**
 
-Essayez ensemble les trois pratiques du module 3 en les adaptant à la rencontre.
+Les volontaires essaient ensemble trois exercices adaptés du module 3.
 - Intention du matin. « Quelle intention est-ce que j’apporte à cette communauté ? »
 - Bouclier numérique. Une minute de silence sans téléphone.
 - Réflexion du soir. « Qu’est-ce que je retiens de cette rencontre ? »
@@ -101,7 +101,7 @@ Ceux qui le souhaitent disent en un mot comment ils se sentent. L’animateur pa
 | **Secrétaire de séance** | Note les décisions et envoie un bref compte rendu | 1 à 2 mois, puis il passe le relais |
 | **Responsable des communications** | Gère la messagerie et rappelle les dates des rencontres | 3 à 6 mois |
 
-Ces durées concernent les rôles liés aux rencontres. Chacun peut essayer un rôle puis y renoncer.
+Ces durées concernent les rôles liés aux rencontres. Chacun peut essayer un rôle puis y renoncer. Animer une rencontre de découverte et animer un cercle de réconciliation sont deux tâches différentes. La seconde exige une autorisation particulière (module 5, section 15).
 
 ### Parvenir à un accord
 
@@ -109,7 +109,7 @@ Notez la proposition, laissez chacun poser ses questions et écoutez les objecti
 
 ### Quand faut-il une assemblée générale et un conseil ?
 
-Dans une communauté établie, l’assemblée générale admet les nouveaux membres, approuve le budget, élit le conseil et peut révoquer ses membres. Elle se réunit habituellement une fois par mois. Un tiers des membres peut exiger une réunion extraordinaire. Pour modifier les statuts, le quorum est de deux tiers des membres.
+Dans une communauté déjà constituée, l’assemblée générale officialise les nouvelles adhésions. Si elle n’existe pas encore, les premières personnes qui adhèrent tiennent elles-mêmes une assemblée constitutive. L’assemblée générale approuve le budget, élit le conseil et peut révoquer ses membres. Elle se réunit habituellement une fois par mois. Un tiers des membres peut exiger une réunion extraordinaire. Pour modifier les statuts, le quorum est de deux tiers des membres. Chaque Adepte et chaque Pratiquant dispose d’une voix, sauf en cas de suspension du droit de vote selon les règles du module 2. Chacun conserve le droit de s’opposer, d’être entendu, de se défendre et de faire appel. En réunion ouverte, on peut discuter des règles sans porter d’insigne. Les mentors n’ont pas de droit de veto.
 
 Le conseil compte 3 à 5 personnes. Le mandat dure 1 à 2 ans et nul ne peut en exercer deux de suite. Entre les assemblées, le conseil gère les affaires courantes dans les limites du budget approuvé (module 8, section 9). Les exclusions et les recours suivent la procédure distincte du module 5, section 8.
 
@@ -167,10 +167,10 @@ Pour commencer, une rencontre chez quelqu’un est peu coûteuse, conviviale et 
 
 ### Ressources partagées
 
-Il n’y a pas de cotisation d’adhésion. Vous pouvez prêter un objet au groupe, donner de votre temps ou contribuer volontairement au loyer de la salle.
+Aucune cotisation n’est obligatoire. Si vous le souhaitez, prêtez un objet, donnez de votre temps ou contribuez au loyer selon vos moyens. Vous pouvez aussi ne rien verser.
 - **Bibliothèque.** Apportez vos livres de philosophie, de sciences ou d’éthique et empruntez ceux des autres.
 - **Trousse de pratique** — bougies, tapis, minuterie, papier, stylos pour les cercles.
-- **Fonds d’urgence.** Il apporte une aide en cas de difficulté. Fixez à l’avance le plafond des dépenses urgentes et décidez qui en rendra compte à l’assemblée.
+- **Fonds d’urgence.** Il apporte une aide en cas de difficulté. Fixez à l’avance le plafond des dépenses urgentes et décidez qui en rendra compte à l’assemblée. Aidez selon les besoins, sans condition d’adhésion, d’insigne ou de cotisation.
 - **Outils** — pour les travaux en commun (réparations, nettoyage, construction).
 
 ### Outils numériques
@@ -189,12 +189,12 @@ Restez simples. Pour les six premiers mois, une messagerie, un calendrier et des
 
 | Problème | Comment il se manifeste | Que faire |
 |---------|----------------|------------|
-| **Épuisement des membres actifs** | « Tout repose sur moi », ressentiment, départ | Faire tourner les rôles, éviter les reproches et prévoir du repos obligatoire |
+| **Épuisement des membres actifs** | « Tout repose sur moi », ressentiment, départ | Faites tourner les rôles et prévoyez les temps de repos et les remplacements sans faire de reproches |
 | **Désaccord sur l’orientation** | « Où allons-nous ? » devient un sujet de dispute | Tenir une Assemblée de la raison avec un animateur et décider par consentement |
 | **Conflit personnel** | Deux personnes ne supportent plus d’être dans la même pièce | Parler à chacune séparément et vérifier si une rencontre est possible en toute sécurité (module 5) |
 | **« L’éternel invité »** | Quelqu’un assiste aux rencontres sans s’impliquer | Accueillir la personne comme elle est, sans pression. La participation est volontaire |
 | **Baisse de la fréquentation** | De 10 participants on passe à 3 | Cela arrive. Sans paniquer ni faire de reproches, demander aux personnes parties ce qui les a décidées à partir |
-| **Domination** | Une personne couvre toujours la voix des autres | L’animateur équilibre les temps de parole. Chacun peut finir sa phrase sans être interrompu |
+| **Domination** | Une personne couvre toujours la voix des autres | Laissez chacun finir de parler. Faites examiner toute plainte visant la personne qui anime par un tiers indépendant et protégez de toute pression la personne qui a porté plainte |
 | **Déception** | « Je pensais que ce serait différent » | Parler ouvertement des écarts entre les attentes de chacun et la réalité |
 
 ### Cercles de réconciliation
@@ -206,8 +206,8 @@ Si les parties s’entendent, notez qui réparera le tort causé et quand. Prév
 ### Prévention de l’épuisement
 
 - Animez les rencontres à tour de rôle.
-- Chacun peut prendre un mois de pause sans se justifier.
-- Demandez aux personnes qui partent si elles veulent rester en contact.
+- Chacun peut prendre un mois de pause sans se justifier. Vous pouvez aussi quitter la communauté dès aujourd’hui, sans autorisation ni pénalité. Si la communauté gère l’unique cantine, vous gardez accès aux repas pendant un litige et après votre départ. Après votre départ, vous gardez le droit de recevoir de l’aide, de déposer une plainte et d’obtenir réparation. Vous restez responsable des dommages que vous avez causés.
+- Demandez aux personnes qui partent si elles veulent rester en contact. Un refus n’a pas à être justifié. Si quelqu’un s’est engagé à garder un enfant, organisez le relais en toute sécurité.
 - Célébrez votre dixième réunion ou la fin d’un module ensemble.
 
 ### Si les réunions s’arrêtent

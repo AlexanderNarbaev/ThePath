@@ -189,6 +189,8 @@ Dieser Abschnitt gilt, wenn der Staat in der Gemeinschaft eine Bedrohung sieht. 
 
 Nach Ansicht der Spirale verliert ein Staat, der systematisch gegen die Verbote des Kanons verstößt, seine ethische Legitimität. Die Verbote gelten weiterhin. Gewaltfreie Reaktionen umfassen rechtliche Schritte, öffentliche Zeugenaussagen und zivilen Ungehorsam. Jeder Mensch entscheidet, welche Risiken er eingehen will.
 
+Jeder Mensch entscheidet selbst, ob er öffentlich aussagt. Verstößt jemand gegen eines der drei Verbote oder versucht es, schützt die Menschen und meldet den Vorfall sofort den Strafverfolgungsbehörden. Wartet keine Abstimmung ab. Besteht bei jedem verfügbaren Meldeweg die konkrete Gefahr von Folter oder gewaltsamer Vergeltung, schützt die Menschen sofort, sichert Belege und sucht mit unabhängigem anwaltlichem Beistand einen sicheren, rechtmäßigen Weg. Meldet den Vorfall bei der ersten solchen Gelegenheit. Modul 5, Abschnitt 9.3 beschreibt, wie ihr den Grund der Verzögerung festhaltet, eine verantwortliche Person benennt und die Gefahr mindestens alle 24 Stunden sowie bei jeder Änderung der Lage unabhängig prüfen lasst.
+
 ## Abschnitt 7. Gegenseitige Hilfe in Notlagen
 
 Befolgt bei Bränden, Überschwemmungen oder Unfällen die Anweisungen der Rettungsdienste. Meldet ihnen unmittelbare Lebensgefahr sofort. Betretet keine Gefahrenzone.

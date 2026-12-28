@@ -50,7 +50,7 @@ Mesmo em uma disputa sobre propriedade, primeiro verifique se ambas as partes s�
 
 ### 2.2. Casos inapropriados (requerem outras medidas)
 
-- **Violação de qualquer uma das três proibições.** Sigam as seções 8 e 9. Um Círculo conjunto só pode ocorrer após uma decisão judicial, por iniciativa de quem sofreu o dano, com o consentimento de todas as partes e se a lei permitir.
+- **Violação ou tentativa de violação de uma das três proibições.** Sigam de imediato a seção 9. A permanência na comunidade é decidida separadamente conforme a seção 8. Um Círculo conjunto só é possível após decisão judicial, por iniciativa de quem sofreu o dano, com o consentimento de todas as partes e se a lei permitir. Em casos de violência sexual, não organizem um encontro conjunto nem mesmo após a decisão judicial.
 - **Violência sexual.** Não organizem um encontro com o agressor. Ofereçam à vítima assistência médica e jurídica e, se ela quiser, um círculo de apoio separado. A seção 9.1 explica como proceder em relação à comunicação à polícia.
 - **Não há livre consentimento.** Ameaças, dependência da outra parte ou dificuldade em entender os termos de uma reunião podem impedir uma pessoa de fazer uma escolha livre. Não faça um Círculo nessas circunstâncias.
 
@@ -113,7 +113,7 @@ Realizem a reunião somente depois de obter o consentimento explícito das duas 
 
 ## Seção 5. Roteiro do Círculo de Reconciliação conjunto, passo a passo
 
-**Duração total:** 1,5 a 2,5 horas.
+**Reservem de 95 a 125 minutos para as sete etapas.** Com os intervalos, o encontro pode durar até duas horas e meia. Interrompam o encontro se deixar de ser seguro.
 
 ### 5.1. Abertura (10 minutos)
 - O facilitador dá as boas-vindas a todos e acende uma vela, se o grupo a escolheu como símbolo da reunião.
@@ -181,33 +181,37 @@ Qualquer parte pode contestar o processo ou o resultado se considerar que houve 
 Como recorrer
 
 1. **Apresentação da queixa.** Em até 14 dias após o Círculo, a parte envia ao conselho da comunidade uma queixa escrita com os motivos.
-2. **Análise pelo conselho.** O conselho tem 7 dias para examinar a queixa e pode pedir explicações ao facilitador e aos participantes.
+2. **Análise pelo conselho.** O conselho tem 7 dias para examinar a queixa e pode pedir explicações ao facilitador e aos participantes. Se a queixa for contra um mentor de quem o conselho depende, encaminhe-a para análise independente fora do conselho, respeitando o mesmo prazo.
 3. Se a queixa tiver fundamento, o conselho convida um mediador externo. Um novo encontro requer consentimento das partes. Questões internas relativas ao estatuto podem ir para arbitragem.
-4. Assim termina a revisão interna. Qualquer pessoa pode recorrer à Justiça independentemente do procedimento comunitário.
+4. Assim termina a revisão interna. Qualquer pessoa pode recorrer à Justiça independentemente do procedimento comunitário. Os prazos se aplicam apenas ao recurso sobre o Círculo. A proteção e a comunicação previstas na seção 9 não podem esperar pelo resultado.
 
 ## Seção 8. Procedimento comum para exclusão de membros
 
-A exclusão é o último recurso. Encerra a participação como membro e todos os direitos correspondentes. A comunidade não usa violência nem põe em risco a segurança da pessoa.
+A exclusão encerra a condição de membro e os direitos correspondentes. Apresentar uma queixa não é motivo de exclusão. A queixa por si só não comprova a infração. Cada pessoa responde pelos próprios atos. A comunidade não usa violência nem coloca ninguém em perigo. Se o conselho depender do mentor contra quem foi apresentada a queixa, a análise deve ser independente e externa ao conselho.
 
 ### 8.1. Motivos para exclusão
 
-1. Confirmação de que houve violação de pelo menos uma proibição (nível 4 do módulo 2). A exclusão entra em vigor imediatamente.
+1. Assim que o procedimento da seção 8.2 confirmar que o membro violou uma das três proibições (nível 4 do módulo 2), a exclusão terá efeito imediato.
 2. Um membro causa danos graves de forma sistemática, violando o estatuto (nível 3), e as demais medidas não surtiram efeito. Discordar da interpretação de um princípio, por si só, não é motivo para exclusão.
 
 ### 8.2. Procedimento acelerado para a violação de uma proibição
 
-1. Ao receber informações confiáveis, avise o conselho imediatamente. A comunicação às autoridades competentes independe do resultado da votação (seção 9).
-2. O conselho, composto por 3 a 5 pessoas, reúne-se em até 24 horas. Examina as provas e ouve a pessoa alvo da queixa. Mesmo que as provas sejam claras ou a pessoa admita o ocorrido, pelo menos dois terços dos membros do conselho precisam confirmar que houve violação.
-3. Se restarem dúvidas, convoca-se a assembleia geral em até três dias. Ela ouve os depoimentos e os argumentos em defesa da pessoa. Para considerar comprovada a violação, são necessários dois terços dos votos dos membros presentes.
+1. Ao receber informações confiáveis sobre uma violação ou tentativa de violação de uma das proibições, proteja as pessoas e comunique o fato imediatamente às autoridades responsáveis pela aplicação da lei conforme a seção 9. Avise também o conselho no mesmo momento. Não espere pela votação.
+2. O conselho, composto por 3 a 5 pessoas, reúne-se em até 24 horas após receber a comunicação. Examina as provas e ouve a pessoa alvo da queixa. Mesmo que as provas sejam claras ou a pessoa admita o ocorrido, pelo menos dois terços dos membros do conselho precisam confirmar que houve violação.
+3. Se restarem dúvidas ou se um impedimento não permitir que o conselho decida, a assembleia geral se reúne em até três dias após a reunião do conselho. Ela ouve os depoimentos e os argumentos em defesa da pessoa. Pelo menos dois terços dos membros presentes com direito a voto no caso precisam confirmar a violação.
 4. Nas duas etapas, a pessoa pode escolher outro membro da comunidade para defendê-la. Pode recorrer da decisão à assembleia cidadã, se houver, ou à arbitragem externa.
 
-Enquanto os fatos são apurados, é possível separar os turnos e restringir temporariamente o acesso ao local onde surgiu o perigo. Definam o prazo e o responsável pela revisão. Quem apresentou a queixa ou participa do conflito não decide o caso. São necessários dois terços dos votos para considerar a violação comprovada. Assim que ela é confirmada, a exclusão entra em vigor automaticamente, sem segunda votação sobre os méritos da pessoa. Se as provas forem insuficientes, registrem o que não foi possível estabelecer. Se uma decisão equivocada for anulada, restabeleçam os direitos da pessoa e retifiquem a informação junto a todos que receberam o comunicado anterior.
+Enquanto os fatos são apurados, é possível separar os turnos e restringir temporariamente o acesso ao local onde surgiu o perigo. Definam o prazo e o responsável pela revisão. Quem apresentou a queixa ou participa do conflito não decide o caso.
+
+São necessários dois terços dos votos para considerar a violação comprovada. Assim que ela é confirmada, a exclusão entra em vigor automaticamente, sem segunda votação sobre os méritos da pessoa. Se as provas forem insuficientes, registrem o que não foi possível estabelecer. Se uma decisão equivocada for anulada, restabeleçam os direitos da pessoa e retifiquem a informação junto a todos que receberam o comunicado anterior.
+
+Nos níveis 3 e 4, exige-se maioria de dois terços. O estatuto define o quórum. A regra de impedimento vale para os dois níveis.
 
 ### 8.3. Procedimento de exclusão por outros motivos
 
 1. **Iniciativa.** A proposta pode partir do conselho da comunidade, do coordenador do Círculo ou de um grupo com pelo menos 10% dos membros.
 2. **Análise.** Em até 14 dias, o conselho ou a assembleia geral se reúne. O membro apresenta sua defesa e suas testemunhas.
-3. **Votação.** A exclusão exige 2/3 dos votos do conselho ou, se o conselho assim decidir, da assembleia geral.
+3. **Votação.** No nível 3, a exclusão exige o voto favorável de pelo menos dois terços dos membros do conselho. Se o conselho remeter o caso à assembleia geral, pelo menos dois terços dos membros presentes com direito a voto no caso devem votar a favor.
 4. **Recurso.** A pessoa excluída pode recorrer à assembleia cidadã ou a um árbitro externo.
 
 ## Seção 9. Relação com o sistema de justiça do Estado
@@ -216,8 +220,8 @@ O Cânone reconhece ao Estado o direito de exercer a coerção prevista em lei d
 
 ### 9.1. Quando denunciar
 
-- Em caso de perigo imediato, acione os serviços de emergência. As regras da Espiral exigem que qualquer violação ou tentativa de violação das proibições seja comunicada imediatamente às autoridades competentes.
-- Nos demais casos, inclusive os de violência sexual, consulte um advogado local para saber quem tem o dever legal de comunicar o ocorrido e o que deve informar. Se a comunicação for obrigatória, explique isso à vítima e ajude-a a obter proteção. Se não houver essa obrigação, a própria vítima decide se vai comunicar o caso.
+- Em caso de perigo imediato, acione os serviços de emergência. Se alguém violar ou tentar violar uma das três proibições, proteja as pessoas e comunique o fato imediatamente às autoridades responsáveis pela aplicação da lei. Não espere pela votação. Se a ameaça vier das próprias autoridades, siga a seção 9.3.
+- O primeiro item também se aplica quando a violência sexual envolve violação ou tentativa de violação de uma das proibições. Nos demais casos, consulte um advogado local para saber quem tem o dever legal de comunicar o ocorrido e o que deve informar. Se a comunicação for obrigatória, explique isso à vítima e ajude-a a obter proteção. Se não houver essa obrigação, a própria vítima decide se vai comunicar o caso.
 - Não exija que a pessoa aceite uma reunião ou faça uma denúncia à polícia em troca de ajuda.
 
 ### 9.2. O que se pode fazer em paralelo
@@ -226,17 +230,19 @@ Já é possível oferecer um círculo de apoio separado. Em uma disputa civil, a
 
 ### 9.3. Se as próprias autoridades ameaçarem as pessoas
 
-Se procurar determinados agentes públicos puder expor alguém à tortura ou a represálias violentas, priorize a segurança das pessoas. Com um advogado independente, encontre uma forma segura e legal de comunicar o ocorrido (módulo 4).
+Se procurar determinados agentes públicos expuser alguém a um risco concreto de tortura ou de represálias violentas, use imediatamente outro canal seguro e legal (módulo 4). Se, no momento, todos os canais disponíveis oferecerem esse risco, proteja as pessoas de imediato, preserve as provas e procure, com um advogado independente, uma via segura e legal para comunicar os fatos.
+
+Registre o risco específico e quem fica responsável pela comunicação. Uma pessoa independente das partes em conflito reavalia o risco pelo menos uma vez a cada 24 horas e sempre que a situação mudar. Comunique os fatos na primeira oportunidade segura e legal, sem esperar a próxima revisão. As obrigações legais continuam em vigor. Não se pode encobrir o caso nem adiar a comunicação para proteger a reputação da comunidade.
 
 ## Seção 10. A mediação como etapa intermediária
 
-Se as partes quiserem conversar sem testemunhas, ofereça mediação. Com o consentimento das duas partes, um mediador neutro ouve cada uma e ajuda a esclarecer o motivo da disputa e a registrar a solução por escrito. Se assim combinarem, o mediador pode transmitir propostas entre as partes sem que elas precisem se encontrar.
+Se as partes quiserem conversar sem testemunhas, ofereça mediação. Com o consentimento das duas partes, um mediador neutro ouve cada uma e ajuda a esclarecer o motivo da disputa e a registrar a solução por escrito. Se assim combinarem, o mediador pode transmitir propostas entre as partes sem que elas precisem se encontrar. A mediação não afasta os limites da seção 2.2 nem os deveres da seção 9.
 
 ## Seção 11. Arbitragem interna
 
 Se uma disputa sobre o estatuto ou a segurança ficar sem solução, as partes podem levá-la a uma comissão de três membros da comunidade que não participam do conflito. A comissão ouve as partes, faz perguntas e anuncia em até três dias a decisão tomada por maioria de votos.
 
-Nos limites do estatuto, a comissão pode restringir temporariamente o acesso a recursos comuns, propor uma reparação ou encaminhar a questão da exclusão para análise nos termos da seção 8. Não pode obrigar ninguém a trabalhar, pedir desculpas ou se reconciliar. Cabe recurso interno contra uma decisão da comissão se houver falha no procedimento.
+Nos limites do estatuto, a comissão pode restringir temporariamente o acesso a recursos comuns, propor uma reparação ou encaminhar a questão da exclusão para análise nos termos da seção 8. Não pode obrigar ninguém a trabalhar, pedir desculpas ou se reconciliar. Cabe recurso interno contra uma decisão da comissão se houver falha no procedimento. Ninguém pode ficar sem acesso a alimentos e à ajuda essencial durante o conflito ou depois de sair da comunidade.
 
 ## Seção 12. Após uma divisão ou perda de confiança
 

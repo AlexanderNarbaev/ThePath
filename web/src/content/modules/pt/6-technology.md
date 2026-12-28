@@ -26,7 +26,7 @@ Descubra quem definiu a tarefa e como os desenvolvedores medem o sucesso. Se um 
 
 | Proibição | Aplicação à tecnologia |
 |-------------|--------------------------|
-| **Não mate** | É proibido criar ou usar sistemas letais totalmente autônomos (LAWS), algoritmos que incitem a violência em massa ou armas que não deixem tempo para uma decisão ética humana. |
+| **Não mate intencionalmente** | É proibido criar ou usar sistemas letais autônomos (LAWS), algoritmos que incitem a violência em massa ou armas que não deixem tempo para uma decisão ética humana. |
 | **Não torture ninguém** | A Espiral rejeita tecnologias usadas para atormentar, humilhar ou intimidar deliberadamente pessoas sob vigilância constante. |
 | **Não escravize ninguém** | São proibidos a coleta forçada de dados biométricos, os implantes compulsórios e o corte de serviços essenciais por baixa pontuação social. |
 
@@ -55,13 +55,13 @@ A variedade de habilidades, por si só, nada prova sobre a capacidade de sentir 
 |-------------|---------------|
 | **Explicabilidade** (Explainability) | Uma decisão da IA que afete direitos humanos deve ser explicável em linguagem natural. |
 | **Responsabilização** (Accountability) | Uma pessoa física ou jurídica identificada responde por cada decisão da IA. A responsabilidade não pode ser atribuída à própria IA. |
-| **Direito à Intervenção Humana** | A qualquer momento, um ser humano deve ser capaz de parar, corrigir ou reverter uma decisão de IA. |
-| **Proibição de definir objetivos de forma autônoma** | A IA não estabelece objetivos que contrariem os princípios definidos pelos seres humanos. |
+| **Direito à Intervenção Humana** | Quem for afetado pode contestar a decisão. A pessoa responsável deve poder suspender a execução, corrigir ou anular a decisão a qualquer momento. |
+| **Proibição de definir objetivos de forma autônoma** | As pessoas definem os objetivos respeitando as três proibições. A IA não pode alterá-los por conta própria. |
 | **Não discriminação** | A IA não deve reproduzir ou amplificar preconceitos existentes baseados em raça, sexo, idade, religião ou status social. |
 
 ### 2.3. Limites aos usos militares da IA
 
-1. **Proibição de sistemas de armas letais autônomos (LAWS).** Só um ser humano pode decidir usar força letal. O Cânone exige uma ameaça direta, iminente e comprovada à vida. Após cada uso, é obrigatória uma análise pública.
+1. **Proibição de sistemas de armas letais autônomos (LAWS).** Só um ser humano pode decidir usar força letal. O Cânone só permite esse uso para defender a própria vida ou a de outra pessoa diante de uma ameaça direta, iminente e comprovada. Após cada uso, é obrigatória uma análise pública.
 2. **Controle humano.** Os operadores precisam de tempo, informação e autoridade para verificar uma recomendação e parar a ação. Um botão de confirmação sozinho não pode fornecer esse controle.
 3. **Proibição de ataques preventivos baseados em previsões da IA.** Uma ameaça prevista por um algoritmo não constitui ameaça direta e iminente. Atacar com base nessa previsão viola a primeira proibição.
 4. **Tratado internacional.** A Espiral propõe aos Estados um tratado de cumprimento obrigatório que proíba os LAWS, a exemplo das convenções sobre armas químicas e biológicas.
@@ -82,7 +82,7 @@ Para a Espiral, soberania digital significa que pessoas, comunidades e Estados p
 | Nível | Quem decide | O que significa |
 |-------|---------|---------------|
 | **Pessoal** | O indivíduo | O direito de saber quais dados foram coletados, o direito de exclusão, o direito à portabilidade. |
-| **Comunitário** | A comunidade da Espiral | Infraestrutura digital própria. Os dados só podem ser enviados a terceiros com consentimento. Veja “Fortaleza Digital” no módulo 4. |
+| **Comunitário** | A comunidade da Espiral | Infraestrutura própria (“Fortaleza Digital”, módulo 4). Compartilhar dados pessoais com terceiros exige consentimento das pessoas afetadas. A seção 9 do módulo 5 trata da comunicação obrigatória de violações. |
 | **Nacional** | O Estado | Leis de proteção dos dados dos cidadãos e manutenção da infraestrutura crítica em território nacional. |
 
 A Espiral reconhece os três níveis. A soberania do Estado não pode suprimir a das pessoas e das comunidades. A vigilância total por parte do Estado é uma violação tão grave quanto a das empresas.
@@ -97,7 +97,7 @@ São exigências éticas do projeto. A extensão dos direitos e as formas de def
 | **Direito de ser esquecido** | A possibilidade de exigir a eliminação de dados pessoais de sistemas públicos e privados. |
 | **Direito à portabilidade** | Receber os próprios dados em formato legível por máquina e transferi-los a outro operador. |
 | **Direito de recusar a biometria** | Ninguém pode ser obrigado a entregar dados biométricos. A recusa não deve implicar a perda de direitos. |
-| **Proibição da vigilância total** | A coleta em massa e indiscriminada de dados sem decisão judicial viola a terceira proibição. |
+| **Proibição da vigilância total** | A coleta de dados em massa sem distinção viola a terceira proibição. Uma ordem judicial para um caso específico não autoriza vigiar toda a população. |
 | **Direito à criptografia** | Os cidadãos devem contar, por padrão, com criptografia robusta de ponta a ponta em suas comunicações. |
 
 ### 3.4. O colonialismo digital
@@ -149,7 +149,7 @@ A Espiral propõe uma avaliação ética independente da IA na administração p
 | 6 | Os dados de treinamento foram coletados com consentimento informado? | Obrigatório |
 | 7 | O sistema recolhe apenas os dados pessoais necessários? | Obrigatório |
 | 8 | É possível recusar o uso da IA e falar com um funcionário? | Obrigatório para serviços públicos |
-| 9 | O impacto social foi avaliado para um horizonte de pelo menos dez anos? | Recomendado |
+| 9 | Foram avaliados os efeitos sociais em 10 anos e em um horizonte de pelo menos 100 anos? Está claro o que ainda não se pode prever? | Recomendado |
 | 10 | Os algoritmos podem ser auditados por especialistas independentes sob salvaguardas de confidencialidade? | Obrigatório quando estão em jogo direitos e liberdades |
 
 Para colocar o sistema em uso, é preciso comprovar a resposta “sim” a cada item obrigatório aplicável. Se a resposta for negativa ou faltarem dados, a comissão indica o que corrigir ou verificar antes de uma nova avaliação.

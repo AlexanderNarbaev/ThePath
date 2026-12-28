@@ -4,6 +4,8 @@ export type { Lang };
 
 export const ui = {
   ru: {
+    'canon.apply': 'Как применять Канон',
+    'canon.notice': 'Если короткая формула и подробное правило звучат по-разному, при решении конкретного дела руководствуйтесь разъяснениями.',
     'nav.treatise': 'Трактат',
     'treatise.contents': 'Вопросы трактата',
     'treatise.objections': 'Возражения к Спирали',
@@ -211,6 +213,8 @@ export const ui = {
     'simulator.privacy': 'В ссылке только суммы баллов. Иногда по ним можно восстановить все ответы. Делитесь ссылкой, только если вас это устраивает.',
   },
   en: {
+    'canon.apply': 'Applying the Canon',
+    'canon.notice': 'When a short formula and a detailed rule seem to disagree, use these clarifications to decide the case at hand.',
     'nav.treatise': 'Treatise',
     'treatise.contents': 'Questions in the treatise',
     'treatise.objections': 'Objections to the Spiral',
@@ -417,6 +421,8 @@ export const ui = {
     'simulator.privacy': 'The link contains only the totals. Sometimes they reveal every answer. Share the link only if you’re comfortable with that.',
   },
   es: {
+    'canon.apply': 'Cómo aplicar el Canon',
+    'canon.notice': 'Si una fórmula breve y una regla detallada parecen discrepar, usa estas aclaraciones para resolver el caso concreto.',
     'nav.treatise': 'Tratado',
     'treatise.contents': 'Preguntas del tratado',
     'treatise.objections': 'Objeciones a la Espiral',
@@ -622,6 +628,8 @@ export const ui = {
     'simulator.privacy': 'El enlace solo incluye las puntuaciones totales. A veces permiten deducir todas tus respuestas. Comparte el enlace solo si te parece bien.',
   },
   fr: {
+    'canon.apply': 'Comment appliquer le Canon',
+    'canon.notice': 'Si une formule brève et une règle détaillée semblent se contredire, appuyez-vous sur ces précisions pour trancher le cas concret.',
     'nav.treatise': 'Traité',
     'treatise.contents': 'Les questions du traité',
     'treatise.objections': 'Objections à la Spirale',
@@ -827,6 +835,8 @@ export const ui = {
     'simulator.privacy': 'Le lien ne contient que les totaux. Ils permettent parfois de déduire toutes vos réponses. Ne partagez le lien que si cela vous convient.',
   },
   de: {
+    'canon.apply': 'Den Kanon anwenden',
+    'canon.notice': 'Wenn eine Kurzformel und die ausführliche Regel unterschiedlich klingen, gelten für den konkreten Fall diese Erläuterungen.',
     'nav.treatise': 'Abhandlung',
     'treatise.contents': 'Fragen der Abhandlung',
     'treatise.objections': 'Einwände gegen die Spirale',
@@ -1034,6 +1044,8 @@ export const ui = {
     'simulator.privacy': 'Der Link enthält nur die Punktesummen. Manchmal lassen sich daraus alle Antworten ableiten. Teile den Link nur, wenn das für dich in Ordnung ist.',
   },
   pt: {
+    'canon.apply': 'Como aplicar o Cânone',
+    'canon.notice': 'Quando uma fórmula breve e a regra detalhada parecerem divergir, use estes esclarecimentos para decidir o caso concreto.',
     'nav.treatise': 'Tratado',
     'treatise.contents': 'Questões do tratado',
     'treatise.objections': 'Objeções à Espiral',
@@ -1238,6 +1250,8 @@ export const ui = {
     'simulator.privacy': 'O link contém apenas os totais de pontos. Às vezes é possível deduzir todas as respostas a partir deles. Só compartilhe o link se concordar com isso.',
   },
   zh: {
+    'canon.apply': '如何运用《螺旋准则》',
+    'canon.notice': '如果简短的说法与详细规则看起来有出入，处理具体事情时请以这里的说明为准。',
     'nav.treatise': '论述',
     'treatise.contents': '各章问题',
     'treatise.objections': '对螺旋理念的质疑',
@@ -1436,6 +1450,8 @@ export const ui = {
     'simulator.privacy': '链接只包含各项总分。有时可以据此推断出全部答案。请在确认自己可以接受这一点后再分享。',
   },
   ar: {
+    'canon.apply': 'كيف نطبّق الميثاق؟',
+    'canon.notice': 'إذا بدا أنّ العبارة المختصرة تختلف عن القاعدة المفصّلة، فاعتمد هذه الإيضاحات عند البتّ في الحالة المعروضة.',
     'nav.treatise': 'رسالة فلسفية',
     'treatise.contents': 'أسئلة الرسالة',
     'treatise.objections': 'اعتراضات على اللولب',
@@ -1636,6 +1652,8 @@ export const ui = {
     'simulator.privacy': 'لا يتضمّن الرابط سوى مجموع النقاط في كل مقياس. وقد يكشف ذلك أحيانًا كلّ إجاباتك. لا تشارك الرابط إلا إذا كنت تقبل بهذا.',
   },
   hi: {
+    'canon.apply': 'मूल संहिता को व्यवहार में कैसे अपनाएँ',
+    'canon.notice': 'अगर छोटा सूत्र और विस्तृत नियम अलग बातें कहते लगें, तो किसी मामले का फ़ैसला करते समय इन स्पष्टीकरणों को आधार बनाएँ।',
     'nav.treatise': 'दार्शनिक निबंध',
     'treatise.contents': 'निबंध के प्रश्न',
     'treatise.objections': 'सर्पिल पर आपत्तियाँ',

@@ -28,7 +28,7 @@ En lisant La Science de la victoire de Souvorov, observez l’importance de comp
 
 - **Emmanuel Kant. Fondements de la métaphysique des mœurs**. Pourquoi on ne peut traiter une personne uniquement comme un moyen. *Modules 0, 2.*
 
-- **John Stuart Mill. L’Utilitarisme**. Le principe du « plus grand bien pour le plus grand nombre » aide à évaluer les conséquences d’un choix face à un dilemme éthique. *Module 2.*
+- **John Stuart Mill. L’Utilitarisme**. Comment peser les conséquences pour toutes les personnes concernées ? Au chapitre 4 du traité, la Spirale fixe une limite à ce calcul. Même le plus grand bénéfice collectif ne lève pas les interdits. *Module 2.*
 
 - **Friedrich Nietzsche. Par-delà bien et mal**. La critique de la morale traditionnelle et l’idée de « volonté de puissance » invitent à saisir la diversité des systèmes moraux. *Module 11.*
 
@@ -122,7 +122,7 @@ En lisant La Science de la victoire de Souvorov, observez l’importance de comp
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. Comment un groupe prend une décision en l’absence d’objection fondée. *Module 8.*
 
-- **James Surowiecki. La Sagesse des foules**. Pourquoi les décisions collectives surpassent souvent celles des experts. *Module 8.*
+- **James Surowiecki. La Sagesse des foules**. Dans quelles conditions le jugement d’un groupe peut-il être plus précis que celui d’un expert ? Demandez-vous ce qui change si les participants craignent de contredire la majorité. *Module 8.*
 
 - **Clay Shirky. Here Comes Everybody**. Comment les gens organisent l’action collective en ligne. *Modules 4, 8.*
 
@@ -262,7 +262,7 @@ Avant la rencontre, notez une idée que vous contestez et la page où on peut la
 
 ### 1. « Pourquoi tant de livres ? Est-ce qu’il suffit de lire le Canon ? »
 
-Le module 0 suffit pour découvrir les axiomes, les interdits et les principes. La communauté ne demande à personne de passer un examen sur cette bibliothèque.
+Le module 0 suffit pour découvrir les axiomes, les interdits et les principes. La communauté ne demande à personne de passer un examen sur cette bibliothèque. Même après avoir lu tous ces livres, il faut une formation, de la pratique et l’accord du conseil de la communauté pour animer seul un cercle de réconciliation (module 5, section 15).
 
 ### 2. « Que lire si je manque de temps ? »
 

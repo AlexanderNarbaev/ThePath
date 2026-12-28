@@ -34,13 +34,13 @@ Entendemos por desarrollo una mejora real de nuestra capacidad de comprender el 
 
 En un antiguo discurso budista (SN 22.59), el Buda advierte del error de identificarse incluso con la propia conciencia. Hasta mi propio crecimiento espiritual puede acabar obsesionándome. ¿En quién me he convertido? ¿Cuánta ventaja les llevo a los demás?
 
-Imagina que el niño deja de contar las puntadas que le han salido bien y se da cuenta de que su abuela está cansada. La Espiral tiene motivos para valorar esa atención. Aún no nos hemos puesto de acuerdo sobre qué significaría ampliar la conciencia ni para qué hacerlo.
+El nieto deja de contar las puntadas que le salen bien y se da cuenta de lo cansada que está su abuela. Ahora puede preguntarle si ya es hora de parar. Así entendemos lo que significa [ampliar la conciencia en la vida cotidiana](/es/modules/0-canon/#canon-growth). No tenemos una medida que indique quién de los dos tiene más conciencia.
 
 </details>
 
 ## 2. ¿De dónde nace el deber?
 
-El [Canon](/es/modules/0-canon/) afirma que nuestros actos tienen consecuencias y que el futuro no está predeterminado. Son dos afirmaciones distintas. Quien cree en la predestinación también puede pensar que la cosecha depende de que siembre. Podemos ir juntos al campo y seguir discrepando sobre el segundo axioma.
+El apartado 1 del [Canon](/es/modules/0-canon/) reúne dos afirmaciones. Nuestros actos tienen consecuencias. El futuro no está predeterminado. Quien cree en la predestinación también puede pensar que la cosecha depende de si siembra o no el grano. Podemos ir juntos al campo y seguir discrepando sobre el segundo axioma.
 
 De esas premisas por sí solas no se deduce que yo tenga el deber de proteger la vida ajena. Un tirano astuto también prevé las consecuencias. Aquí tomamos una decisión moral. **El dolor ajeno importa a quien lo siente. El mero hecho de que sea de otro no me da motivos para descartarlo.**
 
@@ -51,7 +51,7 @@ De esas premisas por sí solas no se deduce que yo tenga el deber de proteger la
 
 El Corán (81:28–29) habla tanto de la voluntad humana de seguir el camino recto como de su dependencia de la voluntad de Dios. Una persona musulmana puede decir con sinceridad que la decisión es suya y ver en la capacidad misma de elegir un don de Dios.
 
-A ella le corresponde decidir si acepta el segundo axioma del Canon. Si para ingresar en la Espiral tuviera que profesar una creencia que no comparte, tendría buenas razones para quedarse fuera de la comunidad. Le sigue correspondiendo la misma parte de la cosecha por el trabajo realizado en común.
+Al plantearse el ingreso, esa persona decide por sí misma si está dispuesta a responder por las consecuencias de sus decisiones. [El sentido práctico de los axiomas](/es/modules/0-canon/#canon-choice) admite distintas posturas sobre la predestinación. Si se queda fuera de la comunidad, conserva íntegra su parte de la cosecha que ayudó a cultivar.
 
 </details>
 
@@ -82,12 +82,12 @@ En las Analectas (13.18), un padre ha robado una oveja. Confucio ve rectitud en 
 
 **Supongamos que la tortura salvará con toda certeza una ciudad.** Aceptemos por entero la premisa de este experimento mental. En ese caso, renunciar a la tortura tendría un precio terrible. Aun así, no estamos dispuestos a concederle a nadie el derecho a torturar a otra persona. Aquí se sitúa un límite de nuestra ética. Quien defienda maximizar el bienestar total puede discrepar. En una ciudad real queda otra pregunta. ¿Quién tendrá el poder de presentar una conjetura como una certeza y cómo podrá el prisionero contradecirlo?
 
-El Canon sostiene que todos los demás deberes se derivan de las tres prohibiciones. Probemos con una promesa. Le dije a mi vecina que iría a las siete a regar sus plantas. Cambié de idea y no le avisé. No maté, torturé ni esclavicé a nadie. Las plantas sobrevivieron al calor. ¿Por qué le debo una disculpa? Yo le di motivos para contar conmigo. Decir que el engaño mata la confianza expresa lo que puede sentir quien sufre una decepción. Esa metáfora no basta para deducir de la prohibición de matar el deber de cumplir la palabra.
+Entre las preguntas frecuentes al final del núcleo del Canon figura [el argumento de que las tres prohibiciones bastan](/es/modules/0-canon/#canon-limits). Probemos con una promesa. Le dije a mi vecina que iría a las siete a regar sus flores. Cambié de idea y no le avisé. No maté, torturé ni esclavicé a nadie. Las flores sobrevivieron al calor. ¿Por qué le debo una disculpa? Yo le di motivos para contar conmigo. Decir que el engaño mata la confianza expresa lo que puede sentir quien sufre una decepción. Esa metáfora no basta para deducir de la prohibición de matar el deber de cumplir la palabra.
 
 <details class="objection" id="objection-4">
 <summary>¿Y si los opresores cooperan muy bien?</summary>
 
-Los traficantes de personas pueden confiar unos en otros durante años, cumplir su palabra y repartirse los beneficios. El Canon sostiene que infringir las prohibiciones imposibilita la cooperación duradera. ¿Quién coopera con quién?
+Los traficantes de personas pueden confiar unos en otros durante años, cumplir su palabra y repartirse los beneficios. El apartado 2 del núcleo sostiene que infringir las prohibiciones imposibilita la cooperación duradera. ¿Quién coopera con quién?
 
 Si hablamos del negocio de los traficantes, tenemos un contraejemplo. Si hablamos de la libre cooperación de todas las personas afectadas, ya hemos reconocido a la persona cautiva el derecho a decidir si participa. Defenderemos ese derecho aunque se derrumbe un orden estable. No basta con señalar las ventajas de cooperar para fundamentarlo.
 
@@ -200,9 +200,9 @@ Una interpretación de la idea de [Ubuntu](https://www.scielo.org.za/j/ahrlj/a/z
 <details class="objection" id="objection-11">
 <summary>¿Y si quienes deben recibir la denuncia practican la tortura?</summary>
 
-El Canon exige comunicar el caso a las autoridades encargadas de hacer cumplir la ley y prohíbe la tortura. El apartado 9 del módulo 5 exige informar de inmediato y buscar una vía segura para hacerlo. Supongamos que los agentes de la única comisaría a la que podemos acudir torturan a los detenidos. De momento no hay ninguna vía segura.
+El Canon exige comunicar el caso a las autoridades encargadas de hacer cumplir la ley y prohíbe la tortura. El apartado 9 del módulo 5 exige informar en cuanto haya una vía segura y legal. Supongamos que los agentes de la única comisaría a la que podemos acudir torturan a los detenidos. De momento no hay ninguna vía segura.
 
-En este experimento mental damos prioridad a proteger a las personas de la tortura, aunque eso retrase el aviso. Protegemos a la persona afectada, conservamos las pruebas y buscamos con un abogado independiente una vía segura y legal para comunicar lo ocurrido. El deber de informar sigue en pie. También tendremos que responder por el retraso y el riesgo de causar más daño. Nada de esto justifica tomarse la justicia por mano propia.
+De inmediato protegemos a la víctima, conservamos las pruebas y buscamos con un abogado independiente una vía segura y legal para informar de lo ocurrido. Anotamos la causa de la demora y quién dará el aviso. Una persona independiente revisa el riesgo cuando cambian las circunstancias y al menos una vez al día. Cumplimos [el deber de avisar](/es/modules/0-canon/#canon-report) en la primera oportunidad segura y legal. También debemos responder por la demora y el riesgo de nuevos daños.
 
 </details>
 
@@ -307,7 +307,7 @@ Otras veces lograremos más. Nombra con tus propias palabras una tarea de la que
 
 El Canon prohíbe convertir la Espiral en ideología de Estado. Según la propuesta del módulo 13, el gobierno debe explicar cómo tiene en cuenta cada uno de los cuatro principios. Nadie recibe un castigo por negarse a seguirlos. Pero el presupuesto es de todos. Planteemos una pregunta inspirada en el liberalismo político de John Rawls. ¿Cómo justificamos el ejercicio del poder sobre los ciudadanos que rechazan nuestra doctrina?
 
-El módulo 13 reserva al menos una décima parte del presupuesto para proyectos a largo plazo. ¿Por qué esa proporción si hoy un hospital cierra uno de sus servicios? Debemos mostrar qué se lograría con distintos porcentajes y quién saldría perjudicado en cada caso. Si no podemos justificar ese mínimo ante la ciudadanía, nos toca revisar la propuesta, aunque tengamos los votos necesarios para aprobarla.
+El módulo 13 propone dedicar al menos una décima parte del presupuesto a proyectos a largo plazo. ¿Por qué esa cantidad si hoy el hospital cierra una de sus unidades? Mostremos qué se lograría con cada porcentaje y quién saldría perjudicado. Si no podemos justificar ese mínimo ante nuestros conciudadanos, debemos [modificar o rechazar la propuesta](/es/modules/0-canon/#canon-state), aunque tengamos votos para aprobarla.
 
 </details>
 

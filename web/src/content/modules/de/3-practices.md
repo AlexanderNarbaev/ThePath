@@ -8,7 +8,7 @@ version: '1.1'
 
 Fang mit einer Übung an. Sie dauert eine Minute. Liest du das am Abend, beginne mit dem Rückblick vor dem Schlafengehen. Für den morgendlichen Vorsatz ist morgen Zeit.
 
-Alle Übungen sind freiwillig. Du kannst die ersten ausprobieren, ohne einer Gemeinschaft beizutreten. Wer die Verpflichtungen eines Praktizierenden übernimmt, hat einen eigenen Zeitplan (Teil 9).
+Drei Minuten am Tag, eine für jede Übung. Du kannst sie ausprobieren, ohne der Gemeinschaft beizutreten oder etwas zu versprechen. Du kannst jederzeit aufhören. Wer freiwillig die Verpflichtungen eines Praktizierenden übernimmt, folgt einem anderen Zeitplan (Teil 9).
 
 ### Verwandte Module
 - Modul 0 (Kanon) – zum Verständnis der Axiome, Verbote und Prinzipien.
@@ -58,7 +58,7 @@ Der folgende Ablauf dauert eine Stunde. Wenn ihr zwei Stunden habt, nutzt die ü
 1. **Eröffnung (5 Min.).** Der Moderator zündet eine Kerze an oder lädt zu einer Minute der Stille ein. Er sagt „Wir kommen zusammen, um gemeinsam zu lernen und Gutes zu tun.“
 2. **Neues aus der Wissenschaft (15 Min.).** Ein Teilnehmer berichtet über eine wissenschaftliche Entdeckung der letzten Woche.
 3. **Ethisches Dilemma (20 Min.).** Besprecht einen kurzen Fall aus dem Alltag. Etwa „Ein Freund will sich Geld fürs Glücksspiel leihen. Soll ich es ihm geben?“
-4. **Pläne und Projekte (15 Min.).** Jeder erzählt, was er diese Woche Nützliches getan hat und was er sich für die nächste vornimmt.
+4. **Pläne und Projekte (15 Min.).** Wer möchte, erzählt, was er diese Woche Nützliches getan hat und was er sich für die nächste vornimmt.
 5. **Abschluss (5 Min.).** Zeit für einen Rückblick und gute Wünsche. Zum Schluss sagt ihr „Wir wachsen gemeinsam. Bis zum nächsten Treffen.“
 
 **Varianten**
@@ -85,7 +85,7 @@ Der folgende Ablauf dauert eine Stunde. Wenn ihr zwei Stunden habt, nutzt die ü
 
 **So geht es**
 - Wähle eine Tätigkeit. Du kannst ein Buch lesen, zeichnen, Handarbeiten machen, putzen oder ohne Handy spazieren gehen.
-- Entferne alle ablenkenden Geräte.
+- Entferne alle ablenkenden Geräte. Behalte die Geräte griffbereit, die du für die Verständigung, deine Gesundheit oder für Notfälle brauchst.
 - Widme dich dieser einen Tätigkeit 1 Stunde lang, ohne zu etwas anderem zu wechseln.
 
 **Varianten**
@@ -110,16 +110,16 @@ Schreibe an diesem Abend ein paar Zeilen. Wann wolltest du am liebsten deinen Fe
 
 **Ablauf in der Gruppe**
 1. Setzt euch in einen Kreis.
-2. Reihum vervollständigt jeder den Satz *„Was ich nicht weiß, ist …“*
+2. Reihum vervollständigt jeder den Satz *„Was ich nicht weiß, ist …“* Du kannst auch aussetzen.
 3. Niemand gibt Ratschläge oder löst Probleme. Hört einfach zu.
-4. Die beste Frage bekommt einen Preis, etwa ein kleines Abzeichen als Anerkennung.
+4. Wenn alle einverstanden sind, zeichnet die beste Frage mit einem kleinen Abzeichen aus. Es verleiht keine Vorrechte.
 
 **Varianten**
 - Allein kannst du unter der Überschrift „10 Dinge, die ich nicht weiß“ einen Tagebucheintrag schreiben.
 
 ### 3.3 Das Bürgerritual (offenes monatliches Treffen)
 
-Ladet alle ein, die die Axiome und Verbote der Spirale teilen. Ob jemand der Gemeinschaft angehört, welche Staatsangehörigkeit, welchen Beruf oder welchen Glauben er hat, spielt keine Rolle.
+Ladet alle ein, die die Frage betrifft. Gäste dürfen die Axiome und Verbote der Spirale hinterfragen. Mitgliedschaft, Staatsangehörigkeit, Beruf und Glaube spielen für die Teilnahme keine Rolle.
 
 Plant für das Treffen 75–95 Minuten ein.
 1. **Eröffnung (5 Min.).** Der Moderator zündet eine Kerze an und sagt „Wir sind als freie Menschen zusammengekommen, um gemeinsam darüber nachzudenken, wie wir unsere Gesellschaft gerechter und bewusster machen können. Die Teilnahme ist freiwillig. Ihr könnt etwas sagen oder einfach zuhören.“
@@ -147,13 +147,13 @@ Auf der Versammlung der Vernunft geht es auch um interne Angelegenheiten der Gem
    Lest mit verteilten Rollen. Die Stimme der Entropie klingt gedehnt und verlockend, die des Knotens leise und fest. Höhepunkt ist der Augenblick, in dem sich der Erste Knoten entscheidet.
 
 3. **Kerzenanzünden (15 min)**
-   Alle treten nacheinander an die gemeinsame Kerze, zünden daran ihre eigene an und sagen „Ich wähle die aufsteigende Spirale.“
+   Wer möchte, tritt an die gemeinsame Kerze, zündet daran die eigene an und sagt „Ich wähle die aufsteigende Spirale.“
 
 4. **Apophatische Stille (15 min)**
    Alle zusammen tauchen in Stille ohne Bilder ein. Nur brennende Kerzen.
 
 5. **Der Eid der Erneuerung (5 min)**
-   Alle lesen gemeinsam die Worte der Entscheidung aus Modul 0.
+   Wer möchte, liest die Worte der Entscheidung aus Modul 0 mit. Zum Essen sind auch alle eingeladen, die das Ritual ausgelassen haben.
 
 6. **Hymne (5–10 min)**
    Instrumentalmusik (Arvo Pärt, Ludovico Einaudi) oder Chorgesang ohne Worte.
@@ -193,12 +193,12 @@ Diese Rituale markieren wichtige Lebensabschnitte. Sie können die standesamtlic
 
 **Symbol:** eine Spirale aus Silber oder Holz (Zeichen eines Anhängers).
 
-Ihr könnt das Erwachsenwerden auch ohne Beitritt zur Gemeinschaft feiern. Entscheidet sich der junge Mensch aus eigenem Willen, Anhänger zu werden, plant für die einfache Aufnahme zwei Stunden ein.
+Ihr könnt das Erwachsenwerden auch ohne Beitritt zur Gemeinschaft feiern. Entscheidet sich der junge Mensch aus eigenem Willen, Anhänger zu werden, plant für die einfache Aufnahme zwei Stunden ein. Die Schritte 4 und 5 gehören nur zur Aufnahme.
 
-1. Alle hören den Mythos vom Ersten Knoten.
+1. Wer möchte, hört sich den Mythos vom Ersten Knoten an.
 2. In der Stille schreibt der junge Mensch auf, was er hinter sich lassen möchte, etwa Trägheit, Abhängigkeit oder Angst.
 3. Wer den Zettel geschrieben hat, kann ihn zerreißen oder in Wasser auflösen.
-4. Der junge Mensch bekennt sich laut zu den Worten der Entscheidung.
+4. Wer beitritt, bekundet die Worte der Entscheidung aus freiem Willen, laut oder auf eine andere, für ihn zugängliche Weise.
 5. Die Spirale wird überreicht.
 
 ### 5.3 Ehe / Partnerschaft
@@ -220,7 +220,7 @@ Respektiert bei einer Trennung die Entscheidung des Paares. Bietet Hilfe bei der
 
 **Ablauf (1 Stunde)**
 - Die Gemeinschaft versammelt sich und zündet eine Kerze an.
-- Der Moderator sagt „(Name) war ein bewusster Knoten. Dieses Bewusstsein ist nicht mehr hier. Seine Spuren aber bleiben in uns, in den Taten, in der Erinnerung. Wir machen weiter.“
+- Die Leitung kann sagen „(Name) war ein bewusster Knoten. Du wirst uns fehlen. Deine Spuren bleiben in uns, in unserem Tun und in unserer Erinnerung. Wir machen weiter.“
 - Angehörige und Freunde erzählen von den Spuren, die der verstorbene Mensch hinterlassen hat. Was hat er sie gelehrt, was geschaffen, wem geholfen?
 - Eine Minute apophatische Stille.
 - Die Kerze wird gelöscht.
@@ -237,7 +237,7 @@ Wer beim Militär, bei der Polizei, an einem Gericht oder in der Verwaltung arbe
 **So geht es**
 1. Such dir einen ruhigen Ort, an dem du allein bist. Zünde eine Kerze an.
 2. Sprich laut oder im Stillen.
-   > *„Ich übernehme dieses Amt, um den Menschen zu dienen. Ich werde niemanden foltern oder versklaven. Tödliche Gewalt ist nur bei einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das Leben zulässig. Anschließend ist eine öffentliche Überprüfung Pflicht. Ich werde jeden Befehl verweigern, der gegen diese Verbote verstößt. Das ist meine Entscheidung.“*
+   > *„Ich übernehme dieses Amt, um den Menschen zu dienen. Ich werde niemanden foltern oder versklaven. Ich werde keinen Menschen vorsätzlich töten, außer um mein eigenes Leben oder das eines anderen vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Bedrohung zu schützen. Jeder Einsatz tödlicher Gewalt muss im Nachhinein öffentlich überprüft werden. Ich werde jeden Befehl verweigern, der gegen diese Verbote verstößt. Das ist meine Entscheidung.“*
 3. Lösche die Kerze.
 
 **Wichtig.** Dieses Ritual wird weder registriert noch öffentlich bekannt gegeben. Es verleiht keinerlei Vorrechte. Du gehst diese Verpflichtung dir selbst gegenüber ein.
@@ -257,7 +257,7 @@ Hat jemand ein Versprechen gebrochen oder den Besitz eines anderen beschädigt, 
 
 ### 7.1 Getrennte Unterstützungskreise
 
-Ein geschulter Moderator bietet beiden Seiten getrennt ein Gespräch mit Menschen an, denen sie vertrauen. Wer geschädigt wurde, kann dort sagen, welche Hilfe er braucht, ohne der Person begegnen zu müssen, die ihm geschadet hat. Diese überlegt in einem eigenen Kreis, ob sie den Schaden anerkennen will und was sie tun kann.
+Wer einen Kreis selbstständig leitet, braucht die Zulassung nach Modul 5, Abschnitt 15. Ein geschulter Moderator bietet beiden Seiten getrennt ein Gespräch mit Menschen an, denen sie vertrauen. Wer geschädigt wurde, kann dort sagen, welche Hilfe er braucht, ohne der Person begegnen zu müssen, die ihm geschadet hat. Diese überlegt in einem eigenen Kreis, ob sie den Schaden anerkennen will und was sie tun kann.
 
 ### 7.2 Gemeinsames Treffen
 
@@ -268,7 +268,7 @@ Der Moderator holt das Einverständnis beider Seiten einzeln ein. Jeder kann jed
 3. Hört euch die Fragen an und besprecht, wer bereit ist, was bis wann zu tun.
 4. Kommt ihr zu einer Einigung, haltet sie schriftlich fest, lest sie vor und bietet beiden Seiten an, sie zu unterzeichnen. Vereinbart einen Termin zur Überprüfung in 1–4 Wochen.
 
-Den genauen Ablauf beschreibt Modul 5, Abschnitt 5. Bei Verstößen gegen eines oder mehrere Verbote gelten die Abschnitte 8 und 9 desselben Moduls. Ob die geschädigte Person verzeiht, entscheidet sie allein.
+Den genauen Ablauf beschreibt Modul 5, Abschnitt 5. Verstößt jemand gegen ein Verbot oder versucht es, schützt die Betroffenen sofort und geht nach den Abschnitten 8 und 9 desselben Moduls vor. Wartet weder auf ein Treffen noch auf eine Abstimmung. Ob die geschädigte Person verzeiht, entscheidet sie allein.
 
 ## Teil 8. Arbeit mit der Erde (Verbindung zum eigenen Ort und Verantwortung für die Natur)
 
@@ -288,7 +288,7 @@ Wählt einen Ort, an den ihr zu einer anderen Jahreszeit zurückkehren könnt. S
 
 ### 8.2 Übung für dich allein „Zeit in der Natur“ (1 Stunde pro Woche)
 
-- Geh hinaus in den Wald, in einen Park oder aufs Feld. Schalte das Handy aus.
+- Geh in den Wald, in einen Park oder aufs Feld. Schalte unnötige Benachrichtigungen stumm. Im Notfall solltest du jemanden erreichen können.
 - Sei einfach da. Schau, hör zu, atme. Wenn du magst, arbeite mit den Händen. Grab um, gieße oder sammle Steine.
 - Schreibe am Abend eine Beobachtung in dein Tagebuch.
 
@@ -298,7 +298,7 @@ Legt den nächsten Termin fest, bevor ihr auseinandergeht. Habt ihr Bäume gepfl
 
 ## Teil 9. Vertiefende Übungen für Praktizierende
 
-Bei der vertieften Aufnahme gehen Praktizierende freiwillig vier Verpflichtungen ein. Daraus erwächst ihnen keine Macht über andere.
+Bei der vertieften Aufnahme gehen Praktizierende freiwillig vier Verpflichtungen ein. Daraus erwächst ihnen keine Macht über andere. Klärt vorab, wie ihr in diesen 48 Stunden den Zugang zu den Räumen, das Dolmetschen und die Kinderbetreuung ermöglicht.
 
 ### 9.1 Verpflichtungen eines Praktizierenden
 
@@ -313,7 +313,7 @@ Der jährliche Tag der Einkehr steht allen offen. Weder dafür noch für eine ku
 
 ### 9.2 Verlängertes digitales Fasten (72 Stunden)
 
-Wähle jeden Monat drei Tage, an denen du auch auf beruflich genutzte soziale Netzwerke verzichten kannst. Notfallkommunikation und alles, was du für deine Gesundheit brauchst, müssen zugänglich bleiben. Sind drei Tage am Stück nicht möglich, lies Frage 5 am Ende des Moduls.
+Wähle jeden Monat drei Tage, an denen du auch auf beruflich genutzte soziale Netzwerke verzichten kannst. Notfallkommunikation und alles, was du für deine Gesundheit brauchst, müssen zugänglich bleiben. Sind drei Tage am Stück nicht möglich, lies Frage 5 am Ende des Moduls. Auch die Hilfsmittel, die du zur Verständigung oder zur Pflege anderer brauchst, bleiben verfügbar.
 
 Führe ein Tagebuch und fasse deine Beobachtungen am Schluss auf einer Seite zusammen. Du musst sie niemandem zeigen.
 
@@ -325,7 +325,7 @@ Schlag der Gemeinschaft folgende Regelung vor.
 2. **Zeiten der Stille.** Ein Monat im Jahr, etwa der August, bleibt frei von verpflichtenden Treffen und Projekten.
 3. **Wechselnde Verantwortung.** Eine Arbeitsgruppe mit wechselnden Koordinatoren leitet große Projekte. So liegt die Leitung nicht bei einem Einzelnen.
 4. **Arbeitsbelastung.** Bietet den Mentoren einmal im Monat eine anonyme Befragung an. Sind viele überlastet, passt den Zeitplan an und bietet allen, die es wünschen, eine Vertretung an.
-5. **Unterstützungskreis.** Jeder Mentor hat in der Gemeinschaft 2–3 Personen, die ihn in einer Krise vertreten können.
+5. **Unterstützungskreis.** Jeder Mentor hat in der Gemeinschaft 2–3 Personen, die ihn in einer Krise vertreten können. Wer eine Fachaufgabe übernimmt, braucht dieselbe Ausbildung.
 
 **Achtet auf folgende Anzeichen von Burnout**
 - Ständige Müdigkeit, auch nach dem Schlaf.
@@ -347,7 +347,7 @@ Ja. Du kannst den morgendlichen Vorsatz nach dem Gebet aussprechen oder das digi
 
 ### 3. „Was mache ich, wenn ich einen Tag, eine Woche oder einen Monat ausgesetzt habe?“
 
-Hast du einen Tag ausgelassen, beginne am nächsten Morgen wieder mit dem Vorsatz. Nimm dir nach einer längeren Pause eine Minute. Vergisst du die Übung immer wieder, verbinde sie mit einer Gewohnheit. Du musst keine Tage nachholen.
+Hast du einen Tag ausgelassen, beginne am nächsten Morgen wieder mit dem Vorsatz. Nimm dir nach einer längeren Pause eine Minute. Vergisst du die Übung immer wieder, verbinde sie mit einer Gewohnheit. Du musst keine Tage nachholen. Niemand darf dich dafür bestrafen, dass du eine Übung ausgelassen oder nicht darüber gesprochen hast.
 
 ### 4. „Wie erkläre ich die Übungen meiner Familie, wenn sie die Prinzipien der Spirale nicht teilt?“
 

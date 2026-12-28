@@ -9,7 +9,7 @@ Four neighbours vote unanimously to open a workshop on Saturdays. A fifth looks 
 ## What can change?
 
 - **The core.** The [Canon](/en/modules/0-canon/) sets out two starting assumptions, three prohibitions and four principles. You can question any part of it. Participation is voluntary. You can leave without permission.
-- **Local rules.** Each group decides how long people hold office, how meetings work and how to share the money. The modules give examples. If people feel unsafe disagreeing, change facilitators or stop the meeting. Nobody should have to join a community to receive help.
+- **Local rules.** Within the limits of its charter, a group agrees on when to meet, who can make decisions and how to spend its funds. Any amendment must follow the procedure set out in the charter. No vote can lift a prohibition or strip someone of protection. Stop the meeting if anyone is in danger. Help is available regardless of membership.
 - **Claims we can test.** A story may give someone courage. To find out whether a practice helps, look at what happens when people try it. [Where an analogy ends and testing begins](/en/modules/scientific-foundations/).
 
 ## One meeting, one test

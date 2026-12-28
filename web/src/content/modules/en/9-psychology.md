@@ -92,7 +92,7 @@ Feel free to skip a step. Stop if the exercise makes you more anxious.
 
 ### 3.3. Empathy Circles (Group Support)
 
-Ask what people want from the meeting. If they came for support, leave any dispute for another time.
+Ask what people want from the meeting. If they came for support, leave any dispute for another time. Explain in advance what you must report under Module 5, Section 9. People can stay silent and receive support even if they take no part in the review.
 
 | | Empathy Circle | Reconciliation Circle |
 |---|---|---|
@@ -171,7 +171,7 @@ The Spiral sees war as a failure of human reason and ethics. Give people room to
 2. Give people who find talking difficult a choice. They could work in the garden or sit in silence with others (Module 3).
 3. In the voluntary ritual of "Laying Down the Burden," people write down what's troubling them. They can keep the note private.
 4. Invite them to help with repairs or dinner. Make it easy to leave early.
-5. If someone asks, set aside time to discuss what happened. The Canon allows defence against a direct, imminent, proven threat to life, with a mandatory public review afterwards. Revenge and following a criminal order fall outside this exception.
+5. If someone asks, talk privately with them about what happened. The Canon permits lethal force only to protect your own life or someone else’s against a direct, imminent and proven threat. Every use of lethal force requires a public review afterwards, whether or not the private conversation takes place. Revenge and following a criminal order fall outside this exception.
 
 ### 8.3. The Community and the State
 
@@ -191,7 +191,7 @@ Doctors, rescue workers, police officers, firefighters, social workers and journ
 
 People can feel intense distress over something they did or witnessed that went against their values. This is known as moral injury.
 
-A mentor or therapist can help you think through what you're responsible for and how to make amends. Only contact the person harmed with their consent. If someone has broken a prohibition, follow the procedure in Module 5.
+A mentor or therapist can help you think through what you're responsible for and how to make amends. Only contact the person harmed with their consent. In cases of sexual violence, do not arrange a meeting between the parties (Module 5, Section 2.2). If anyone breaches one of the three prohibitions or attempts to do so, protect people and report it to law enforcement immediately under Section 9 of that module.
 
 ## Section 10. Psychology Under a Repressive State
 
@@ -224,7 +224,7 @@ Families sometimes go decades without speaking about what happened. If older rel
 
 ### 3. "How do I help a veteran who violated the prohibitions in war and now suffers?"
 
-Listen and help them find a clinician experienced in working with veterans. Don't promise to conceal a violation. Protect those harmed and follow the procedure in Module 5, Section 8. A person can still receive help after expulsion from the community.
+Listen and help them find a clinician experienced in working with veterans. Do not promise to conceal what happened. If someone breaches a prohibition or attempts to do so, protect people and report it to law enforcement immediately under Module 5, Section 9. Do not wait for a vote. If the procedure in Section 8 of that module confirms that a community member breached a prohibition, expulsion takes effect immediately. Support remains available after expulsion.
 
 ### 4. "What if I can't find a therapist who shares the Spiral's principles?"
 

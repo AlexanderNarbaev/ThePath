@@ -28,7 +28,7 @@ version: '1.1'
 
 - **Immanuel Kant. Groundwork of the Metaphysics of Morals** 康德在《道德形而上学奠基》中追问，为什么不能只把人当作手段？ *模块0、2。*
 
-- **John Stuart Mill. Utilitarianism** 《功利主义》提出“最大多数人的最大幸福”原则，可以用它来权衡伦理困境中各种选择的后果。 *模块2。*
+- **John Stuart Mill. Utilitarianism** 《功利主义》让我们思考，怎样权衡一项决定给所有相关者带来的后果？论著第4章说明了螺旋为这种权衡划下的界限。即使总体利益最大，也不能取消禁令。 *模块2。*
 
 - **Friedrich Nietzsche. Beyond Good and Evil** 尼采在《善恶的彼岸》中批判传统道德，讨论“权力意志”。读这本书，有助于理解道德体系之间的差异。 *模块11。*
 
@@ -122,7 +122,7 @@ version: '1.1'
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making** 当没有人提出合理异议时，小组如何作出决定？ *模块8。*
 
-- **James Surowiecki. The Wisdom of Crowds** 为什么群体的决定往往比专家的决定更好？ *模块8。*
+- **James Surowiecki. The Wisdom of Crowds** 什么条件下，群体的判断可能比专家的判断更准确？想想看，如果参与者不敢反对多数人的意见，结果会有什么变化？ *模块8。*
 
 - **Clay Shirky. Here Comes Everybody** 人们如何通过互联网组织集体行动？ *模块4、8。*
 
@@ -262,7 +262,7 @@ version: '1.1'
 
 ### 1. 为什么要读这么多书？只读《螺旋准则》不够吗？
 
-要认识公理、禁令和原则，读模块0就够了。社群不要求大家参加书目考试。
+要认识公理、禁令和原则，读模块0就够了。社群不要求大家参加书目考试。即使读完这里所有的书，要独立主持和解圈，仍然需要接受培训、参加实践并获得社群理事会的批准（模块5第15节）。
 
 ### 2. 如果时间不够，我该如何选择阅读的内容？
 

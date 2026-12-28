@@ -92,7 +92,7 @@ N’hésitez pas à sauter une étape. Arrêtez si l’exercice vous rend plus a
 
 ### 3.3. Cercles d’empathie (Soutien de groupe)
 
-En début de rencontre, demandez aux participants ce qu’ils en attendent. S’ils cherchent du soutien, ne leur proposez pas de régler un différend sur-le-champ.
+En début de rencontre, demandez aux participants ce qu’ils en attendent. S’ils cherchent du soutien, ne leur proposez pas de régler un différend sur-le-champ. Précisez à l’avance ce que vous devez signaler en vertu de la section 9 du module 5. On peut garder le silence et recevoir du soutien même sans participer à l’examen des faits.
 
 | | Cercle d’empathie | Cercle de réconciliation |
 |---|---|---|
@@ -171,7 +171,7 @@ La Spirale voit dans la guerre un échec de la raison et de l’éthique humaine
 2. Laissez le choix aux personnes qui ont du mal à parler pour l’instant. Elles peuvent jardiner ou s’asseoir en silence avec d’autres (module 3).
 3. Dans le rituel facultatif « Déposer le fardeau », la personne écrit ce qui la tourmente. Elle n’a pas à lire son texte à voix haute.
 4. Invitez la personne à vous aider à faire des réparations ou à préparer le dîner. Laissez-lui la possibilité de partir plus tôt.
-5. À sa demande, parlez avec elle en privé de ce qui s’est passé. Le Canon admet la défense face à une menace directe, imminente et avérée pour la vie, avec examen public obligatoire après les faits. Ni la vengeance ni l’exécution d’un ordre criminel ne relèvent de cette exception.
+5. Si la personne le demande, parlez avec elle en privé de ce qui s’est passé. Le Canon ne permet le recours à la force létale que pour défendre sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Chaque recours à la force létale exige ensuite un examen public, même si l’entretien privé n’a pas eu lieu. Ni la vengeance ni l’exécution d’un ordre criminel ne relèvent de cette exception.
 
 ### 8.3. La communauté et l’État
 
@@ -191,7 +191,7 @@ Les médecins, les secouristes, les policiers, les pompiers, les travailleurs so
 
 Ce qu’on a fait ou vu peut causer une profonde détresse quand cela heurte nos convictions. On parle alors de blessure morale.
 
-Vous pouvez discuter avec un mentor ou un psychothérapeute de ce dont vous êtes responsable et de la manière de réparer le préjudice. Ne contactez la personne lésée qu’avec son consentement. En cas de violation des interdits, suivez la procédure du module 5.
+Vous pouvez discuter avec un mentor ou un psychothérapeute de ce dont vous êtes responsable et de la manière de réparer le préjudice. Ne contactez la personne lésée qu’avec son consentement. En cas de violence sexuelle, n’organisez pas de rencontre entre les parties (module 5, section 2.2). En cas de violation ou de tentative de violation de l’un des trois interdits, protégez les personnes et prévenez les forces de l’ordre sans délai conformément à la section 9 de ce module.
 
 ## Section 10. Psychologie sous un État répressif
 
@@ -224,7 +224,7 @@ Dans certaines familles, ce qu’on a vécu reste tu pendant des décennies. Si 
 
 ### 3. « Comment aider un ancien combattant qui a enfreint les interdits pendant la guerre et qui en souffre aujourd’hui ? »
 
-Écoutez-le et aidez-le à trouver un spécialiste habitué à travailler avec les anciens combattants. Ne promettez pas de dissimuler les faits. Assurez la sécurité des victimes et suivez la procédure du module 5, section 8. On peut continuer à aider quelqu’un après son exclusion de la communauté.
+Écoutez-le et aidez-le à trouver un spécialiste habitué à travailler avec les anciens combattants. Ne promettez pas de dissimuler les faits. En cas de violation ou de tentative de violation d’un interdit, protégez les personnes et prévenez les forces de l’ordre sans délai conformément à la section 9 du module 5. N’attendez pas un vote. Si la procédure prévue à la section 8 de ce module confirme qu’un membre de la communauté a enfreint un interdit, l’exclusion prend effet immédiatement. L’aide reste accessible après l’exclusion.
 
 ### 4. « Et si je ne trouve pas de psychologue qui partage les principes de la Spirale ? »
 

@@ -10,7 +10,7 @@ Assumir a responsabilidade por uma decisão exige saber quem vai arcar com as co
 
 ## O que nos une
 
-Nossas ações têm consequências. O futuro está em aberto. O [Cânone](/pt/modules/0-canon/) começa com essas duas ideias. A imagem do Nó Consciente representa cada um de nós, com um ponto de vista próprio e uma parcela da responsabilidade pelo que acontecerá a seguir.
+Nossas ações têm consequências. O futuro está em aberto. O [Cânone](/pt/modules/0-canon/) começa com essas duas ideias. Ele chama o ser humano de “nó consciente”. Cada um de nós tem sua maneira de ver o que acontece e sua parcela de responsabilidade. Para trabalharmos juntos, importa reconhecer que nossas escolhas influenciam o futuro. Podemos discordar sobre o destino e assumir juntos a responsabilidade pelos nossos atos.
 
 No mito da Espiral, vivemos na era da Grande Prova. O que acontece com a nossa atenção quando alguém ganha dinheiro a cada minuto a mais que passamos diante de uma tela? Quem responde pela recusa de ajuda quando um funcionário diz que foi o computador que decidiu? Pessoas de qualquer convicção podem discutir essas questões. Para participar, basta querer entendê-las em conjunto.
 
