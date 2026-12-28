@@ -50,7 +50,7 @@ export default function ModuleGraph({ lang }: Props) {
           <line x1={e.x1} y1={e.y1} x2={e.x2} y2={e.y2} stroke="#666" stroke-width="1" stroke-opacity="0.4" />
         ))}
         {nodes.map((n) => (
-          <a href={`${BASE_PATH}/${lang}/modules/${n.slug}`} aria-label={n.title}>
+          <a href={`${BASE_PATH}/${lang}/modules/${n.slug}/`} aria-label={n.title}>
             <g cursor="pointer">
               <title>{n.title}</title>
               <circle cx={n.x} cy={n.y} r="18" fill={pathColors[n.path] || '#888'} stroke="#fff" stroke-width="2" />

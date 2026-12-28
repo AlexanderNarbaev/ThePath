@@ -33,13 +33,13 @@ const recomModules = (studyPath.recommended || []).map((n) => modules.find((m) =
     <h2>{t('paths.required', lang)}</h2>
     <div class="module-list">
       {quickstart && (
-        <a href={`${base}/${lang}/manifesto`} class="module-card">
+        <a href={`${base}/${lang}/manifesto/`} class="module-card">
           <span class="module-card-num" aria-hidden="true">§</span>
           <div><strong>{t('nav.manifesto', lang)}</strong><p>{t('paths.manifesto_note', lang)}</p></div>
         </a>
       )}
       {pathModules.map((m) => m ? (
-        <a href={`${base}/${lang}/modules/${m.slug}`} class="module-card">
+        <a href={`${base}/${lang}/modules/${m.slug}/`} class="module-card">
           <span class="module-card-num">{m.number}</span>
           <div><strong>{m.title[lang]}</strong><p>{m.subtitle[lang]}</p></div>
         </a>
@@ -50,7 +50,7 @@ const recomModules = (studyPath.recommended || []).map((n) => modules.find((m) =
       <h2>{t('paths.recommended', lang)}</h2>
       <div class="module-list">
         {recomModules.map((m) => m ? (
-          <a href={`${base}/${lang}/modules/${m.slug}`} class="module-card">
+          <a href={`${base}/${lang}/modules/${m.slug}/`} class="module-card">
             <span class="module-card-num">{m.number}</span>
             <div><strong>{m.title[lang]}</strong><p>{m.subtitle[lang]}</p></div>
           </a>
@@ -62,7 +62,7 @@ const recomModules = (studyPath.recommended || []).map((n) => modules.find((m) =
       <h2>{t('paths.optional', lang)}</h2>
       <div class="module-list">
         {optionalModules.map((m) => m ? (
-          <a href={`${base}/${lang}/modules/${m.slug}`} class="module-card module-card-optional">
+          <a href={`${base}/${lang}/modules/${m.slug}/`} class="module-card module-card-optional">
             <span class="module-card-num">{m.number}</span>
             <div><strong>{m.title[lang]}</strong><p>{m.subtitle[lang]}</p></div>
           </a>
@@ -71,7 +71,7 @@ const recomModules = (studyPath.recommended || []).map((n) => modules.find((m) =
     </>)}
 
     {pathModules[0] && (
-      <a href={quickstart ? `${base}/${lang}/manifesto` : `${base}/${lang}/modules/${pathModules[0].slug}`} class="btn-primary" style="display:inline-block;margin-top:2rem;">
+      <a href={quickstart ? `${base}/${lang}/manifesto/` : `${base}/${lang}/modules/${pathModules[0].slug}/`} class="btn-primary" style="display:inline-block;margin-top:2rem;">
         {t('paths.start', lang)} &rarr;
       </a>
     )}

@@ -14,7 +14,7 @@ const langPath = `/${lang}`;
 
 <nav class="nav">
   <div class="nav-inner">
-    <a href={`${base}${langPath}`} class="nav-logo" aria-label={siteName}>
+    <a href={`${base}${langPath}/`} class="nav-logo" aria-label={siteName}>
       <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
         <circle cx="16" cy="16" r="14" stroke="var(--color-gold)" stroke-width="2" />
         <path d="M16 4 Q24 12 16 28 Q8 12 16 4" stroke="var(--color-gold)" stroke-width="1.5" fill="none" />
@@ -22,11 +22,11 @@ const langPath = `/${lang}`;
       <span class="meta-label">{siteName}</span>
     </a>
     <div class="nav-links" id="nav-menu">
-      <a href={`${base}${langPath}/start`} class:list={['nav-link', { active: currentPath.includes('/start') }]}>{t('nav.start', lang)}</a>
-      <a href={`${base}${langPath}/manifesto`} class:list={['nav-link', { active: currentPath.includes('/manifesto') }]}>{t('nav.manifesto', lang)}</a>
-      <a href={`${base}${langPath}/map`} class:list={['nav-link', { active: currentPath.includes('/map') }]}>{t('nav.map', lang)}</a>
-      <a href={`${base}${langPath}/questions`} class:list={['nav-link', { active: currentPath.includes('/questions') }]}>{t('nav.questions', lang)}</a>
-      <a href={`${base}${langPath}/community`} class:list={['nav-link', { active: currentPath.includes('/community') }]}>{t('nav.community', lang)}</a>
+      <a href={`${base}${langPath}/start/`} class:list={['nav-link', { active: currentPath.includes('/start') }]}>{t('nav.start', lang)}</a>
+      <a href={`${base}${langPath}/manifesto/`} class:list={['nav-link', { active: currentPath.includes('/manifesto') }]}>{t('nav.manifesto', lang)}</a>
+      <a href={`${base}${langPath}/map/`} class:list={['nav-link', { active: currentPath.includes('/map') }]}>{t('nav.map', lang)}</a>
+      <a href={`${base}${langPath}/questions/`} class:list={['nav-link', { active: currentPath.includes('/questions') }]}>{t('nav.questions', lang)}</a>
+      <a href={`${base}${langPath}/community/`} class:list={['nav-link', { active: currentPath.includes('/community') }]}>{t('nav.community', lang)}</a>
     </div>
     <div class="nav-controls">
       <LanguageSwitch lang={lang} currentPath={currentPath} />

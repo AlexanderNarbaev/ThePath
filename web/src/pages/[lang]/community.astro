@@ -16,7 +16,7 @@ const lang = Astro.params.lang as Lang;
   <div class="content">
     <h1>{t('community.title', lang)}</h1>
     <p class="community-intro">{t('community.intro', lang)}</p>
-    <a href={`${BASE_PATH}/${lang}/modules/community-guide`} class="guide-card">
+    <a href={`${BASE_PATH}/${lang}/modules/community-guide/`} class="guide-card">
       <span class="guide-label">{t('community.guide_label', lang)}</span>
       <span class="guide-title">{t('community.guide_cta', lang)} →</span>
     </a>

@@ -20,7 +20,7 @@ const base = BASE_PATH;
     <ul>
       {modules.map(m => (
         <li class:list={['sidebar-item', { active: currentModule === m.number }]}>
-          <a href={`${base}/${lang}/modules/${m.slug}`}>
+          <a href={`${base}/${lang}/modules/${m.slug}/`}>
             <span class="sidebar-num">{m.number < 15 ? m.number : '§'}</span>
             <span class="sidebar-module-title">{m.title[lang]}</span>
           </a>
