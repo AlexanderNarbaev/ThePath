@@ -322,3 +322,39 @@ The Spiral chooses trust in the networked intelligence of free people. If people
 ---
 
 *So may it be.*
+
+## Notes on applying the Canon
+
+The core above remains unchanged. These notes explain how people put its axioms, prohibitions and principles into practice.
+
+### When you're unsure
+
+Doubt is part of practice. Here's one way to work through it.
+
+1. Reread the relevant passage in the Canon. The exact wording of a prohibition often settles a disagreement.
+2. Work through the five steps in Module 2, Section 10.1. Check the prohibitions, weigh the principles and consider how the decision might look a hundred years from now.
+3. Ask a mentor or bring the question to a Gathering of Reason. Give others a chance to challenge your interpretation.
+4. Write down the outcome in one sentence. Over a year, these notes become a local commentary on the Canon grounded in experience.
+
+### A basic weekly rhythm
+
+The Canon sets aside three minutes a day. A few regular appointments can help keep that habit going.
+
+- Every day, spend a minute each on the Morning Intention, the Digital Shield and the Evening Reflection.
+- Once a week, take an hour away from screens and go through the self-assessment in Module 2, Section 10.2.
+- Once a month, join a Gathering of Reason or talk with at least one other person who practices.
+- Once a year, set aside a day for a retreat and join the community's annual celebration (Module 3).
+
+Missing a day needn't break the habit. It can be harder to return if you keep quiet about it for a week.
+
+### Words for difficult conversations
+
+It helps to have a few words ready.
+
+**Refusing a criminal order.** "This order violates a prohibition. I won't carry it out. Please put my refusal on record."
+
+**Leaving a community.** "I'm leaving with no hard feelings. As I understand it, the door swings both ways."
+
+**Inviting someone new.** "Here's the Canon. Give it ten minutes. Try the three-minute practice for a week, then decide for yourself."
+
+The Russian Words of Choice on the website end with «Это мой выбор» ("This is my choice"). The English text above retains the earlier closing, "So may it be."

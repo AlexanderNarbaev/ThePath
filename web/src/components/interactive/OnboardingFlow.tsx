@@ -55,7 +55,7 @@ export default function OnboardingFlow({ lang }: Props) {
         {steps.map((s, i) => (
           <li class={`ob-step ${done[s.id] ? 'done' : ''}`}>
             <label class="ob-check">
-              <input type="checkbox" checked={done[s.id] || false} onChange={() => toggle(s.id)} />
+              <input type="checkbox" aria-label={t(`onboarding.${s.id}.title` as UIKey, lang)} checked={done[s.id] || false} onChange={() => toggle(s.id)} />
               <span class="ob-num">{i + 1}</span>
             </label>
             <div class="ob-body">

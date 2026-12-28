@@ -1,0 +1,47 @@
+---
+import { home } from '@/i18n/home';
+import type { Lang } from '@/constants';
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<template id="task-actions">
+  <div class="task-actions">
+    <output aria-live="polite"></output>
+    <button type="button">{home[lang].reset}</button>
+    <span>{home[lang].temporary}</span>
+  </div>
+</template>
+<script>
+  // Не сохраняем ответы из личных и групповых опросников.
+  const template = document.querySelector<HTMLTemplateElement>('#task-actions')!;
+  for (const list of document.querySelectorAll('.prose ul.contains-task-list')) {
+    const boxes = list.querySelectorAll<HTMLInputElement>(':scope > li.task-list-item > input[type=checkbox]');
+    if (!boxes.length) continue;
+    const controls = template.content.firstElementChild!.cloneNode(true) as HTMLElement;
+    const counter = controls.querySelector('output')!;
+    const reset = controls.querySelector('button')!;
+    const count = () => {
+      const checked = Array.from(boxes).filter(box => box.checked).length;
+      counter.value = checked + ' / ' + boxes.length;
+      reset.disabled = !checked;
+    };
+    for (const box of boxes) {
+      box.disabled = false;
+      box.setAttribute('aria-label', box.parentElement!.textContent!.trim());
+      box.addEventListener('change', count);
+    }
+    reset.addEventListener('click', () => {
+      boxes.forEach(box => { box.checked = false; });
+      count();
+      boxes[0].focus();
+    });
+    count();
+    list.after(controls);
+  }
+</script>
+<style>
+  .task-actions { font-size: .85rem; color: var(--color-text-secondary); display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin: .5rem 0 2rem; }
+  button { cursor: pointer; padding: .45rem .75rem; border: 1px solid currentColor; color: var(--color-gold); border-radius: .4rem; }
+  button:disabled { color: var(--color-text-secondary); cursor: default; }
+  output { font-variant-numeric: tabular-nums; font-weight: 600; }
+</style>

@@ -22,7 +22,7 @@ export default function VisitorCounter({ lang }: Props) {
         <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
         <circle cx="12" cy="12" r="3"/>
       </svg>
-      {count.toLocaleString()} {t('counter.visitors', lang)}
+      {count.toLocaleString(lang)} {t('counter.visitors', lang)}
     </span>
   );
 }

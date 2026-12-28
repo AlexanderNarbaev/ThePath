@@ -6,138 +6,103 @@ subtitle: "Dialogue Pedagogy, Mentor Certification"
 version: "1.1"
 ---
 
-## For mentors, education coordinators, and all who teach others within the "Spiral of Consciousness" system
+## When a student disagrees
 
----
+A teenager challenges a mentor and spots a mistake in the example. Losing marks for that would give the student a reason to keep the next question to herself. A Spiral mentor should be able to pause, check the example with the group and change their mind if necessary.
 
-### Introduction
+### Related modules
 
-Education in the "Spiral of Consciousness" is neither the transmission of ready-made answers nor the formation of loyalty to any ideology or state. It is the creation of conditions in which a person learns to think independently, to take responsibility for their choices, and to see the consequences of their actions in the long term. We do not raise "patriots" or "soldiers." We cultivate conscious nodes capable of cooperation, compassion, and critical analysis.
+- Module 0 (The Canon) - axioms, prohibitions, principles, section "The Spiral and the State."
+- Module 2 (Ethics) - the ethics of power, code of honor, the dirty hands dilemma.
+- Module 3 (Practices) - the coming-of-age ritual.
+- Module 5 (Conflicts) - Reconciliation Circles, teaching children non-violent dispute resolution.
+- Module 9 (Psychology) - age-specific characteristics, burnout prevention, moral injury.
 
-This module provides:
+## Section 1. Paulo Freire’s pedagogy of liberation
 
-- A pedagogical philosophy grounded in dialogue and liberation (Paulo Freire).
-- A mentor training program (4 weeks, 8 modules), including a specialization for work in state institutions on the principles of ethical consulting.
-- Age-specific programs for children and adolescents, including an optional course "Foundations of the Spiral" for schools and universities.
-- Assessment tools free of indoctrination and coercion.
+### 1.1. The banking model of education
 
-**References:**
-- Module 0 (The Canon) — axioms, prohibitions, principles, section "The Spiral and the State."
-- Module 2 (Ethics) — the ethics of power, code of honor, the dirty hands dilemma.
-- Module 3 (Practices) — the coming-of-age ritual.
-- Module 5 (Conflicts) — Circles of Reconciliation, teaching children non-violent dispute resolution.
-- Module 9 (Psychology) — age-specific characteristics, burnout prevention, moral injury.
+Paulo Freire called it the "banking" model when teachers deposit knowledge in students who return it on an exam. Ethics classes can fall into the same trap. A student might recite all three prohibitions and still be afraid to challenge an adult humiliating a classmate.
 
----
+### 1.2. Dialogue in practice
 
-## Section 1. Pedagogy of Liberation (Paulo Freire) — Application within the "Spiral"
+Give the group a fictional scene. A teacher reads a student's private note aloud to the class. What do we know about what happened? What's missing? Give students time to suggest different responses. Ask a volunteer to restate a view they disagree with and check whether they understood it correctly.
 
-### 1.1. Critique of the "Banking Model" and Ideological Indoctrination
+### 1.3. Recognising independent thought
 
-Traditional education is often built as a "banking model": the teacher deposits knowledge into passive students. Even more dangerous is when education turns into an instrument of ideological indoctrination — cultivating loyalty to the state, national exceptionalism, or blind patriotism. The Spiral rejects both.
+Notice whether students distinguish facts from guesses, consider consequences for others and explain their choices. Anyone may pass. Avoid asking children to describe similar events in their own lives.
 
-- Knowledge is not transmitted; it is constructed in dialogue.
-- Value lies not in memorizing correct answers, but in the ability to ask questions.
-- A mentor is a facilitator who creates a safe space for reflection, not a transmitter of doctrine.
+## Section 2. Four weeks of mentor training
 
-### 1.2. Dialogue as Method
+Two sessions a week, each lasting two to three hours, add up to 16-24 hours. Participants spend most of that time in role play and teaching practice. The course has its own numbering, separate from the Spiral's modules.
 
-In dialogical pedagogy:
-
-- **Teacher and student learn from each other.** The student's experience is as important as the teacher's knowledge.
-- **Questions are worth more than answers.** A good question launches an inquiry.
-- **Mistakes are opportunities for growth, not grounds for punishment.**
-
-### 1.3. Cultivating Responsibility and Critical Thinking
-
-The goal of education in the Spiral is not "patriotic upbringing" but the formation of:
-
-- **Critical thinking:** the ability to analyze information, recognize manipulation, see cause-and-effect relationships.
-- **Ethical awareness:** understanding how personal and collective actions affect other people and future generations.
-- **Civic responsibility:** readiness to participate in the life of the community and society, without delegating decisions to "chieftains" and "experts."
-
----
-
-## Section 2. Mentor Training Program (4 Weeks, 8 Modules)
-
-**Format:** 4 weeks, 2 modules per week (each module — 2–3 hours).  
-**Methods:** minimal lectures, role-playing, case study analysis, practical assignments.  
-**Outcome:** mentor certification (valid for 2 years).
-
-### Module 1. Philosophy and Ethics of the Spiral (Week 1)
+### Module 1. Philosophy and ethics of the Spiral (week 1)
 In-depth study of Module 0: axioms, prohibitions, principles, relationship to the state. Case study analysis.
 
-### Module 2. Dialogue Facilitation and Active Listening (Week 1)
+### Module 2. Guiding dialogue and listening actively (week 1)
 Principles of Nonviolent Communication (Rosenberg). Role-play "Difficult Conversation."
 
-### Module 3. Sociocracy and Decision-Making (Week 2)
-How to conduct a circle meeting, protocol, timing, processing objections. Practice.
+### Module 3. Sociocracy and decision-making (week 2)
+Chair a circle meeting. Plan the time, hear objections and record the decision.
 
-### Module 4. Conflict Resolution and Circles of Reconciliation (Week 2)
-Full scenario of a Circle of Reconciliation (Module 5). Role-play. Facilitator's code of conduct.
+### Module 4. Conflict resolution and Reconciliation Circles (week 2)
+Full scenario of a Reconciliation Circle (Module 5). Role-play. Facilitator's code of conduct.
 
-### Module 5. Psychological Support and Burnout Prevention (Week 3)
-Signs of burnout, active listening techniques in crisis situations, Circle of Empathy (Module 9).
+### Module 5. Psychological support and burnout prevention (week 3)
+Signs of burnout, active listening techniques in crisis situations, Empathy Circle (Module 9).
 
-### Module 6. Education for Children and Adolescents (Week 3)
+### Module 6. Teaching children and teenagers (week 3)
 Age-specific characteristics, how to explain Spiral principles through fairy tales, games, dialogues. Lesson development.
 
-### Module 7. Dialogue Pedagogy in Practice (Week 4)
+### Module 7. Dialogue in the classroom (week 4)
 How to build a course where participants themselves formulate questions. Assessment without grades. Mini-seminar by each participant.
 
-### Module 8. Final Examination and Certification (Week 4)
-Oral interview, demonstration of skills (leading a circle or seminar). Awarding of certificate.
+### Module 8. Practical assessment and certification (week 4)
+At the interview, each participant explains their lesson plan, then leads a practice circle or seminar. Those who pass receive the basic certificate.
 
----
+## Section 3. Mentoring in the armed forces, police and emergency services
 
-## Section 3. Specialization: Mentor in State Institutions (Army, Police, Emergency Services)
+Mentors help personnel work through ethical questions on duty, including doubts about a superior's decision.
 
-This specialization is intended for mentors who plan to work (or already work) in state structures associated with the use of force or work in extreme conditions. Its purpose is **ethical consulting**, not ideological indoctrination of personnel.
-
-### 3.1. Who May Complete the Specialization?
+### 3.1. Who can take this course?
 
 - A certified Spiral mentor (basic program).
 - Preferably, experience of service in relevant structures or an understanding of their specific nature.
 
-### 3.2. Content of the Specialization (Additional 20 Hours)
+### 3.2. Specialist training (20 additional hours)
 
 | Block | Topics |
 |-------|--------|
 | **Ethics of Power and Force** | The Three Prohibitions in the context of service duties. Criminal orders and the duty to refuse. Analysis of the "dirty hands" dilemma (Module 2). |
 | **Psychology of Extreme Situations** | Basics of combat trauma, secondary traumatization, moral injury (Module 9). Principles of psychological first aid. |
-| **Ethical Consulting** | How to conduct conversations about values without violating chain of command or undermining morale. Format of the "ethical minute" — a brief discussion of dilemmas within service time. |
-| **Boundaries of the Mentor** | A mentor is neither a commander nor a psychotherapist. They do not give orders, do not make diagnoses, and do not collect compromising material. Their role is to be a neutral ethical mirror. |
-| **Secular Nature of the Work** | In state institutions, a Spiral mentor does not preach, does not proselytize, and does not create "Spiral cells" without a voluntary request. They offer tools of ethical reflection to those who are interested. |
+| Ethics consultation | Discuss a dilemma in a brief "ethics minute" during working hours. Where does the duty to obey end? |
+| Limits of mentoring | Mentors cannot issue orders, diagnose conditions or collect information to put pressure on personnel |
+| Secular approach | Participation is voluntary. Mentors neither preach nor recruit people into the community |
 
-### 3.3. Formats of a Mentor's Work in State Institutions
+### 3.3. What mentors do in public service
 
 - **Voluntary ethical conversations** (upon request from colleagues or command).
 - **Participation in incident reviews** (assistance in making sense of difficult situations from an ethical perspective).
-- **Pre-service preparation** (helping recruits become aware of ethical boundaries).
-- **Post-extreme-event support** (Circles of Empathy, assistance in overcoming moral injury).
+- Preparing recruits for difficult decisions on duty.
+- Support after distressing events, including Empathy Circles and help finding a specialist.
 
-**Important:** a mentor must not be used by the command as an instrument for "raising morale" or justifying questionable decisions. Their loyalty is only to the Three Prohibitions, not to a flag or a superior.
+Even when a commander suggests a meeting, anyone can decline. A mentor has no duty to defend a superior's decisions.
 
----
+## Section 4. Programmes for children and teenagers
 
-## Section 4. Programs for Children and Adolescents
+### 4.1. Ages 5-8. Stories, drawing and simple rules
+Tell a version of the First Node story. A hedgehog in a warm burrow hears sleep calling, "Fall asleep, fade away, nothing will hurt." He chooses to step outside, small and prickly but still himself. Ask when the hedgehog felt scared and what helped him decide. Invite children to draw their own spiral and choose one rule for the week, such as "I ask before borrowing something." Allow up to 30 minutes.
 
-### 4.1. Ages 5–8 (Fairy Tales, Coloring Pages, Simple Rules)
-(Condensed, as in the previous version: a tale about a little hedgehog, discussion of feelings, drawing a spiral.)
+### 4.2. Ages 9-12. Comics, heroes and first dilemmas
+Children can draw a comic about the First Node and the Forces of Degradation or tell stories about school mediators. Give them a dilemma to play through. You find a wallet and nobody else is around. What would you do and why? Hear different answers. Then try a short practice Circle about a fictional quarrel. The adult keeps everyone to the rules and stops the game if anyone feels uncomfortable.
 
-### 4.2. Ages 9–12 (Comics, Stories about Heroes, First Ethical Dilemmas)
-(Condensed.)
+### 4.3. Ages 13-17. Debates and an optional course
 
-### 4.3. Ages 13–17 (Dialogues on Complexity, Ethical Dilemmas, Optional Course)
+Teenagers can try individual debates and projects or a series of meetings.
 
-At this age, adolescents are capable of abstract thinking and ethical reflection. Two formats are offered:
+#### Foundations of the Spiral, an elective for schools and universities
 
-- **Dialogue meetings** (as in the previous version: case studies, debates, projects).
-- **Optional course "Foundations of the Spiral"** for schools and universities.
-
-#### Optional Course "Foundations of the Spiral" (for Schools and Universities)
-
-**Status:** secular, voluntary, non-compulsory. May be taught within social studies, ethics, or philosophy classes, or as a separate club.
+Participation is voluntary. A club or a class in social studies, ethics or philosophy can host this secular course.
 
 **Course Objectives:**
 
@@ -150,12 +115,12 @@ At this age, adolescents are capable of abstract thinking and ethical reflection
 | Lesson | Topic | Method |
 |--------|-------|--------|
 | 1 | What is a "conscious node"? The Two Axioms. | Dialogue, examples from life |
-| 2 | The Three Prohibitions: why are they absolute? | Analysis of historical and contemporary cases |
+| 2 | When does the Canon allow lethal force to protect life? Why are there no exceptions for torture or enslavement? | Analysis of historical and contemporary cases |
 | 3 | The Principles of Flourishing: how to apply them in life? | Group work, creating a personal plan |
 | 4 | The Spiral and the State: ethics of power and citizen. | Debate "Where are the boundaries of obedience?" |
 | 5 | Digital Hygiene: how to protect your attention. | Workshop on screen time analysis |
 | 6 | Economics for Life: cooperatives and the common good. | Game "Create Your Own Cooperative" |
-| 7 | Conflicts and How to Resolve Them Without Violence. | Role-play "Circle of Reconciliation" |
+| 7 | Conflicts and How to Resolve Them Without Violence. | Role-play "Reconciliation Circle" |
 | 8 | Technology and Ethics: AI, biohacking, data. | Discussion "Does a robot have the right to kill?" |
 | 9 | Psychology of Stress and How to Help Others. | Grounding and empathy practices |
 | 10 | Global World: Ubuntu, sobornost, dialogue of cultures. | Project "Bridge Between Cultures" |
@@ -167,43 +132,37 @@ At this age, adolescents are capable of abstract thinking and ethical reflection
 - No propaganda. The course does not agitate to join Spiral communities.
 - Respect for diverse worldviews. Students may agree or disagree with the material.
 - Voluntary participation in discussions. No one is obliged to speak.
-- Grades — only in the form of self-assessment and feedback, without coercion.
+- Grades - only in the form of self-assessment and feedback, without coercion.
 
-### 4.4. The Coming-of-Age Ritual as a Voluntary Civic Act
+### 4.4. A voluntary coming-of-age ritual
 
-Upon reaching 16–18 years of age, an adolescent may voluntarily undergo the coming-of-age ritual (Module 3). This is neither a state oath nor a compulsory rite. It is a personal act of accepting responsibility for one's choices and one's future. The community and family may support the adolescent in this decision, but may not impose it.
+At ages 16-18, teenagers may choose the coming-of-age ritual (Module 3). The community and family respect their decision either way.
 
----
+## Section 5. Assessment and certification without indoctrination
 
-## Section 5. Assessment and Certification Without Indoctrination
-
-### 5.1. What Is Prohibited
+### 5.1. What to avoid
 
 - Exams on knowledge of "correct answers" (this is the banking model).
 - Punishment for doubt or criticism (in the Spiral, doubt is the engine of development).
 - Coercion to participate in classes or rituals.
 - Hierarchical grades as an instrument of pressure.
 
-### 5.2. What Is Recommended
+### 5.2. Ways to assess progress
 
-- **Portfolio** — the student collects their works (reflections, projects, records of participation in Circles).
-- **Self-assessment** — the student evaluates their own progress.
-- **Peer feedback** — without grades, only constructive comments.
-- **Attestation through demonstration of skills** — conducting a seminar, Circle of Reconciliation, ethical consultation.
+- **Portfolio.** Students choose which work to include. Other people's stories and Circle records stay confidential.
+- **Self-assessment** - the student evaluates their own progress.
+- **Peer feedback** - without grades, only constructive comments.
+- **Attestation through demonstration of skills** - conducting a seminar, Reconciliation Circle, ethical consultation.
 
-### 5.3. Mentor Certification
+### 5.3. Mentor certification
 
-The basic mentor certificate grants the right to conduct educational sessions for children and adults, and to moderate Circles of Reconciliation.
+The basic certificate records training to teach children and adults in the community. Leading Reconciliation Circles independently requires separate approval (Module 5, Section 15). This involves at least eight hours of training, observing two Circles, co-leading one and receiving approval from the community council.
 
-The mentor certificate with "state institutions" specialization additionally grants the right to work in the army, police, and emergency services as an ethical consultant.
+The public service specialisation records training in ethics consultation. The institution decides whom it authorises to work there.
 
-Both certificates **do not grant power** over the community or over colleagues. A mentor may not give orders or exclude anyone.
+Certificates last two years and then require renewal. They give no authority to issue orders or expel members.
 
-**Validity period:** 2 years, after which advanced training is required.
-
----
-
-## Section 6. Checklist for Creating an Educational Program in a Community
+## Section 6. Checklist for a community education programme
 
 For a community of any size:
 
@@ -211,51 +170,57 @@ For a community of any size:
 - [ ] At least one mentor trained in dialogue pedagogy.
 - [ ] Materials developed (fairy tales, case studies) that account for local culture and secularity.
 - [ ] The optional course "Foundations of the Spiral" (or its elements) available for adolescents and youth.
-- [ ] Classes for children held at least once a month (2–4 times recommended).
+- [ ] Classes for children held at least once a month (2-4 times recommended).
 - [ ] A feedback mechanism in place (anonymous suggestions and criticism).
 - [ ] Courses for adults held upon request (at least once a year).
 - [ ] Attendance and portfolio tracking maintained (without compulsion).
 - [ ] No class contains calls for violence, national exceptionalism, or blind loyalty to the state.
 
----
+## Section 7. Examples and templates
 
-## Section 7. Examples and Templates
+### 7.1. Lesson plan
 
-### 7.1. Lesson Plan Template for a Mentor
-(Retain as in the previous version.)
+1. Topic and age group.
+2. A one-sentence goal stating what students will be able to do.
+3. Schedule for older groups. Allow 5 minutes to begin, 15 for discussion, 25 for an activity and 10 for reflection. The final 5 minutes of the hour allow for transitions.
+4. Materials and preparation.
+5. Two or three open questions for reflection.
+6. Observations to include in the portfolio without grades.
 
-### 7.2. Mentor Certificate Template
-(Retain, with the addition of a specialization line if applicable.)
+### 7.2. Mentor certificate
 
-### 7.3. Example of a Dialogue Between a Mentor and an Adolescent About the State
-(A short dialogue may be added, illustrating how to discuss complex topics without ideology.)
+- Mentor's name, programme, hours completed and specialisation, if any.
+- Date of issue and validity period (two years).
+- Skills demonstrated. Include authorisation to lead Circles independently only after council approval.
+- Commitment to follow the Facilitator's Code (Module 5).
+- Signatures of the course leader and a representative of the coordinators' circle.
 
-**Situation:** An adolescent (16 years old) says: "I heard that the Spiral supports no state. So, are you against our country?"
+### 7.3. A conversation about loyalty to the state
 
-**Mentor:** "We are not against countries. We are in favor of any state observing the Three Prohibitions. What do you think — if a state begins to torture people or kill without a threat — is it in the right?"
-**Adolescent:** "No, that's horrible."
-**Mentor:** "So, we are not against the state. We are against torture and killing. And we believe that citizens have the right to expect their state to observe these boundaries. That is not disloyalty. It is holding one's country to a standard that makes it worthy of respect. What do you think?"
+**Teenager, 16.** "I heard the Spiral doesn't back any government. Are you against our country?"
 
----
+**Mentor.** "I love my country. Sometimes I disagree with what the government does. What have you heard about our position?"
 
-*This document is part of the "Spiral of Consciousness" system. When distributing, be sure to include a link to the full set of modules.*
+**Teenager.** "That people can refuse orders. If everyone gets to choose, who answers for what happens?"
 
----
+**Mentor.** "That's the hard part. Under the Canon, I must refuse an order to torture someone. Let's also consider an order I happen to disagree with. What difference do you see?"
 
 ## Frequently Asked Questions
 
 ### 1. "How do we teach children the Spiral without imposing it?"
 
-The key word is "dialogue," not "lesson." The pedagogy of liberation by Paulo Freire (Section 1) provides the method: do not deposit answers, ask questions. Not "the Spiral says killing is forbidden," but "what do you think — can killing ever be justified? What if someone threatens you?" Not "here are the Three Prohibitions — memorise them," but "what rules do you consider most important for all people?" The child will arrive at conclusions resonant with the Spiral on their own, or will propose different ones — both are valuable as objects of reflection. Second: do not separate "the Spiral's teaching" from the rest of life. The Three Prohibitions run through a fairy tale about a little hedgehog for five-year-olds and through debates about drones for adolescents — the form changes, the content emerges naturally. Third: your life is the main textbook. Children absorb not words but behaviour: if you preach non-violence and shout at your loved ones — you are teaching hypocrisy, not the Spiral. Fourth: respect the child's right to say "I disagree." Doubt is not a failure of pedagogy, but its success.
+Invite the child to invent another ending for the hedgehog story. If the hedgehog stays in the burrow, ask what the burrow protects him from. Let the child keep that ending.
 
 ### 2. "What if the school forbids mentioning the Spiral?"
 
-The Spiral does not require mentioning itself by name. The Three Prohibitions can be discussed as "universal ethical principles." Cooperatives — as "the economy for the common good." Circles of Reconciliation — as "restorative justice." Content is more important than brand. The optional course "Foundations of the Spiral" is designed as secular, voluntary, and compatible with the framework of social studies, ethics, or philosophy (Section 4.3). If the school forbids even this — seek extracurricular formats: a club, a debate society, a volunteer project. The community can organise an educational space outside the school. And remember: prohibition often intensifies interest. History knows many examples where ideas banned at school became subjects of the deepest independent study by adolescents. Do not fight the school — that will exhaust you and harm the children. Seek parallel paths, and let the quality of your pedagogy speak for itself.
+Check school rules and agree on the material in advance. Name your sources openly. Respect a school's decision to decline the course. The community can offer families an optional club separately.
 
 ### 3. "How do you distinguish imposition from mentoring?"
 
-Three tests. The test of voluntariness: "Can the student refuse the session without consequences for their status in the community?" If yes — it is mentoring. If refusal entails condemnation or a loss of rights — it is imposition. The test of doubt: "Can the student say 'I disagree' and receive in response not an argument, but an exploration of their position?" If yes — it is dialogue. If disagreement is met with "you're just not mature enough to understand" — it is indoctrination. The test of purpose: "Do I want the student to think like me, or to think for themselves?" A mentor cultivates thinking; a propagandist cultivates loyalty. The certification programme (Section 2) specifically includes a module on active listening and dialogue facilitation — these are skills opposite to imposition. The best mentor is not the one whose students repeat their words, but the one whose students ask questions to which the mentor themselves has no ready answer.
+Look at what follows a refusal. If a student loses invitations to other meetings or faces ridicule for asking questions, participation is no longer voluntary. Give students a way to raise this with another adult.
 
 ### 4. "Should mentors be certified, and won't that create a hierarchy?"
 
-Certification is necessary, but it is structured differently from traditional systems. Its purpose is not to create a privileged caste, but to ensure quality and safety. A mentor works with people's psyches, leads Circles of Reconciliation where what is at stake is people's ability to live together after conflict. A dilettante here can do harm. The certificate confirms that the person has mastered skills (facilitation, active listening, ethical analysis), not that they are "above" others. The certificate grants no power to command or exclude, is valid for two years, and requires re-qualification (Section 5.3). Moreover, in a sociocratic community, the mentor is embedded in the system of double links and rotation — they are accountable to the circle of mentors and cannot transform their role into a throne. Hierarchy arises not from certification as such, but from whether the certificate can be monetised into power. In the Spiral — it cannot. Competence and equality do not contradict each other; what contradicts are competence and unaccountability.
+Ask where someone can raise a concern about the mentor. The mentors' circle oversees their work. Complaints about a Reconciliation Circle follow the procedure in Module 5.
+
+*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

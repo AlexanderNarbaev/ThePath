@@ -1,109 +1,54 @@
 ---
-title: "Manifesto of the Spiral of Consciousness"
 lang: en
+title: "Manifesto of the Spiral of Consciousness"
+description: "The limits we set for ourselves and those in power, and how to give people a say in decisions that affect them."
 ---
 
-## A Moral Compass for the Individual, the Citizen, and Authority
+At the dinner table, it’s easy to say that everyone gets a say. It’s harder to put down your phone when your son tries for the third time to explain why he’s afraid of going to school. Harder still to let him change a decision you’ve already made for him.
 
----
+We call this the Spiral. We face the same choice again, only this time we know how the last one turned out.
 
-### The Era of the Great Trial
+## What holds us together
 
-We live in a time when the forces of degradation assault the very foundation of humanity.
+Our actions have consequences. The future is open. The [Canon](/en/modules/0-canon/) starts with those two ideas. It calls each of us a “Conscious Node”, someone with a particular view of events and a share of responsibility for what happens next.
 
-Digital opium steals our attention. Blind economics depletes the planet. The black box of AI learns to think for us. Poisonous distrust divides people who could have become comrades.
+The Spiral’s founding story calls our time the Great Trial. What happens to our attention when someone earns money for every extra minute we spend on a screen? Who answers for a refusal of aid when a public official says a computer made the decision? People of any faith or none can work through these questions together.
 
-This is neither chaos nor conspiracy. This is a **filter**. Those who preserve depth of consciousness, cooperation, and long-term thinking will pass through it. The rest will remain in agony or dissolve into gray boredom.
+## Three prohibitions
 
-We need a new path. Not a religion — there is too much dogma in religion. Not an ideology — ideology too often justifies violence. Simply a practical system for survival and flourishing.
+We accept the same limits at home, at work and in public office. Neither an order nor a majority vote can set them aside.
 
-**The Spiral of Consciousness is that path.**
+**Do not kill intentionally.** The Canon allows one exception when there is a direct, imminent and proven threat to your life or someone else’s. Any use of lethal force must undergo public review. Revenge, capital punishment and wars of conquest fall outside this exception.
 
----
+**Do not torture.** This holds even when someone may have information that could save lives. There are no exceptions.
 
-### The Three Prohibitions: Red Lines for All
+**Do not enslave.** No debt bondage, human trafficking, forced labour or denial of personal autonomy. In a community, this begins with the freedom to turn down a task and to leave.
 
-These prohibitions are absolute. No goal, no benefit, no order can override them. They are binding upon the individual, the community, and the state.
+## What we mean by flourishing
 
-**Do not kill.**  
-The only exception is a direct, imminent, proven threat to life. Capital punishment, extrajudicial killings, aggressive war — these are murder. They are forbidden.
+When several choices are open to us, four principles help us decide where to put our efforts.
 
-**Do not torture.**  
-No torture. Under no circumstances. Not to save lives, not to obtain information, not as punishment. This is an absolute prohibition without exceptions.
+1. **Develop yourself.** Learn a skill you’ve always had to rely on others for. Leave room for rest.
+2. **Create and help.** Ask what would help. A neighbour may just need someone to watch the children while he sorts things out himself.
+3. **Think long term.** The Canon asks us to look at least a hundred years ahead. If we build along the riverbank today, will our great-grandchildren still be able to reach the water?
+4. **Preserve and expand consciousness.** Protect your freedom to decide what gets your attention. Give other people time to think and room to disagree.
 
-**Do not enslave.**  
-No forced labor, debt bondage, or human trafficking. No deprivation of autonomy without voluntary consent.
+## When others live with the decision
 
-A state that systematically violates these prohibitions — torturing, executing without trial, enslaving — loses ethical legitimacy. Its orders are void before conscience. It may and must be refused obedience.
+Imagine the city plans to move a bus stop. The report says it will shorten the journey. For whom? Walk the proposed route with someone who pushes a stroller every day. Count the steps down to the underpass. Before work begins, say who will hear objections and what would change the plan.
 
----
+We expect the police, the military and the courts to answer for the consequences of their actions too. Under the Canon, anyone in public service must refuse an order that breaks even one prohibition. A government that routinely crosses these lines loses its moral claim to obedience. This is the Spiral’s ethical position. A legal assessment depends on the facts of each case.
 
-### The Four Principles of Flourishing: Guides for Life and Policy
+We support peaceful civic action, open decisions and regular changes of leadership. The Spiral is independent of political parties and states. No one may impose it as a creed.
 
-**Develop yourself.**  
-Learn, train your attention, care for your body and mind. Ignorance is entropy's ally.
+## Three minutes today
 
-**Create and help.**  
-Add value to the world according to your abilities, without sacrificing yourself. Art, science, craft, upbringing, a kind word — all are contributions to the common cause.
+**In the morning**, choose one thing to do. “After dinner I’ll ask my son what happened at school and let him finish.”
 
-**Think long-term.**  
-Your choice today affects life 100, 1,000, 1,000,000 years from now. Do not close off the future to your descendants through short-term gain.
+**Before you use a screen**, name your purpose. If you picked up the phone out of habit, put it aside for five minutes.
 
-**Preserve and multiply consciousness.**  
-Guard your attention as the greatest treasure. Digital garbage, endless feeds, clip thinking — these are enemies. Protect your mind and help others protect theirs.
+**In the evening**, recall what worked, when your attention slipped and what you’ll try tomorrow. If you miss a day, start again at the next opportunity.
 
----
+You can [try the practice](/en/#practices) on your own. If you’d like company, bring one example to the [community](/en/community/) of a time you changed your mind after listening to someone. Changing a decision can be harder than defending it.
 
-### The Spiral and Authority: A Moral Compass, Not an Ideology
-
-The Spiral of Consciousness is a supranational moral guide. It serves no state, no party, no leader. It does not seek to become a state religion or ideology.
-
-But it sets ethical boundaries that are binding upon any authority.
-
-The army, the police, the courts — these are necessary institutions. The Spiral does not call for their destruction. But it demands that their actions be constrained by the three prohibitions. An order that violates the prohibitions is criminal and inherently void. A citizen in service is obligated to refuse to carry it out.
-
-The Spiral is a moral compass for the individual, for the citizen, and for authority.
-
----
-
-### Practice: 3 Minutes a Day
-
-**In the morning:** "Today I choose the ascending spiral. I will not violate the three prohibitions and I will perform one conscious action for the growth of consciousness."
-
-**Before a screen:** "Why am I opening this? Is this a conscious choice or an escape from silence?"
-
-**In the evening:** "What did I do to preserve consciousness? Where did I succumb to entropy? What will I do differently tomorrow?"
-
-No obligations. No fees. No faith required. Only choice.
-
----
-
-### Community and Civic Action
-
-You are not alone. All over the world, people are creating Spiral communities — from 2 to 5,000 people. We gather in Assemblies of Reason, resolve conflicts in Circles of Reconciliation, share tools and food.
-
-But the Spiral is not merely a private practice. It is a call to civic action. Defend the principles not only in your personal life, but in public space. Demand that your country observe the three prohibitions. Refuse complicity in criminal orders. Participate in governance — from community assemblies to civic assemblies. Build institutions founded on transparency, rotation, and subsidiarity.
-
-Everything is voluntary. You can leave at any moment — without loss, without judgment.
-
----
-
-### A Call
-
-Begin with three minutes today.
-
-Find or create a community — online or offline.
-
-Choose the ascending spiral — every day.
-
-The future is not predetermined. It is created by us — not by lone individuals, not by leaders, but by a network of conscious nodes acting together.
-
-We are not building a strong state. We are building a just society, in which authority serves rather than dominates, and in which no human being is a means to an end.
-
----
-
-> *You are a conscious node. Entropy pulls downward. Choice pulls upward. Choose the ascending spiral.*
-
----
-
-*The Manifesto is part of the "Spiral of Consciousness" system and is distributed under the CC BY‑SA 4.0 license.*
+*Participation is voluntary. You can leave at any time. Licensed under CC BY-SA 4.0.*

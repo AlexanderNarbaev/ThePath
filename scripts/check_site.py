@@ -1,0 +1,93 @@
+"""Проверка статической сборки. Запуск из web/ после npm run build."""
+
+import json
+import os
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlsplit
+from xml.etree import ElementTree
+
+ROOT = Path(__file__).resolve().parents[1] / "web" / "dist"
+BASE = os.getenv("BASE_PATH", "/ThePath").rstrip("/")
+LANGS = {"ru", "en", "es"}
+errors = []
+pages = {}
+
+
+class Page(HTMLParser):
+    def __init__(self, file):
+        super().__init__()
+        self.links = []
+        self.alternates = {}
+        self.ids = set()
+        self.lang = self.canonical = None
+        self.h1 = 0
+        self.feed(file.read_text(encoding="utf-8"))
+        self.close()
+
+    def handle_starttag(self, tag, pairs):
+        attrs = dict(pairs)
+        if tag == "html":
+            self.lang = attrs.get("lang")
+        if tag == "h1":
+            self.h1 += 1
+        if "id" in attrs:
+            self.ids.add(attrs["id"])
+        if tag == "link" and attrs.get("rel") == "canonical":
+            self.canonical = urlsplit(attrs["href"]).path
+        if tag == "link" and "hreflang" in attrs:
+            self.alternates[attrs["hreflang"]] = urlsplit(attrs["href"]).path
+        if tag in {"a", "img", "script", "link", "audio", "source"}:
+            ref = attrs.get("href") or attrs.get("src")
+            if ref and not urlsplit(ref).netloc and not urlsplit(ref).scheme:
+                self.links.append(ref)
+
+
+for file in ROOT.rglob("*.html"):
+    path = BASE + "/" + file.relative_to(ROOT).as_posix().removesuffix("index.html")
+    pages[path] = Page(file)
+
+for path, page in pages.items():
+    relative = path[len(BASE) + 1:]
+    if relative not in ("", "404.html"):
+        lang, _, rest = relative.partition("/")
+        if lang not in LANGS or page.lang != lang or page.h1 != 1:
+            errors.append(f"{path} lang={page.lang}, h1={page.h1}")
+        if page.canonical != path or page.alternates != {
+            code: f"{BASE}/{code}/{rest}" for code in LANGS
+        }:
+            errors.append(f"{path} canonical/hreflang")
+    for href in page.links:
+        link = urlsplit(urljoin(path, href))
+        target = unquote(link.path)
+        if not target.startswith(BASE + "/"):
+            errors.append(f"{path} → {href} (BASE_PATH)")
+            continue
+        if target.rstrip("/") + "/" in pages:
+            target = target.rstrip("/") + "/"
+        if target not in pages and not (ROOT / target[len(BASE) + 1:]).is_file():
+            errors.append(f"{path} → {href}")
+        elif link.fragment and target in pages and unquote(link.fragment) not in pages[target].ids:
+            errors.append(f"{path} → {href} (якорь)")
+
+sitemap = ElementTree.parse(ROOT / "sitemap.xml")
+listed = {urlsplit(tag.text).path for tag in sitemap.findall(".//{*}loc")}
+expected = set(pages) - {BASE + "/", BASE + "/404.html"}
+if listed != expected:
+    errors.append(f"sitemap.xml {sorted(listed ^ expected)}")
+for item in ElementTree.parse(ROOT / "rss.xml").findall(".//item/link"):
+    if urlsplit(item.text).path not in pages:
+        errors.append(f"rss.xml → {item.text}")
+
+for lang in sorted(LANGS):
+    index = json.loads((ROOT / f"search-index-{lang}.json").read_text(encoding="utf-8"))
+    if len(index) != 17 or {entry["number"] for entry in index} != {*range(15), 98, 99}:
+        errors.append(f"{lang} — состав поискового индекса")
+    for entry in index:
+        route = f"{BASE}/{lang}/modules/{entry['slug']}/"
+        if route not in pages or not entry["text"].strip():
+            errors.append(f"{route} — нет страницы или текста в поиске")
+
+print(f"Страниц {len(pages)}, ссылок {sum(len(p.links) for p in pages.values())}, ошибок {len(errors)}")
+if errors:
+    raise SystemExit("\n".join(errors[:40]))

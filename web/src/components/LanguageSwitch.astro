@@ -1,24 +1,28 @@
 ---
-import type { Lang } from '../i18n/ui';
-import { BASE_PATH } from '../constants';
+import { LOCALES, type Lang } from '@/constants';
+import { t } from '@/i18n/ui';
+import { localizedPath } from '@/utils/static-paths';
+
 const { lang, currentPath } = Astro.props as { lang: Lang; currentPath: string };
-const otherLang = lang === 'ru' ? 'en' : 'ru';
-const base = BASE_PATH;
-const relPath = currentPath.startsWith(base) ? currentPath.slice(base.length) : currentPath;
-const otherPath = relPath.replace(`/${lang}`, `/${otherLang}`) || `/${otherLang}`;
 ---
 
-<div class="lang-switch">
-  {lang === 'ru' ? (
-    <><span class="lang-active">RU</span><a href={base + otherPath} class="lang-link">EN</a></>
-  ) : (
-    <><a href={base + otherPath} class="lang-link">RU</a><span class="lang-active">EN</span></>
-  )}
+<div class="lang-switch" role="group" aria-label={t('language.choose', lang)}>
+  {LOCALES.map((code) => (
+    <a
+      href={localizedPath(currentPath, code)}
+      lang={code}
+      hreflang={code}
+      aria-label={t('language.name', code)}
+      title={t('language.name', code)}
+      aria-current={code === lang ? 'page' : undefined}
+      class="lang-link"
+    >{code.toUpperCase()}</a>
+  ))}
 </div>
 
 <style>
-  .lang-switch { display: flex; align-items: center; gap: 0.25rem; font-size: 0.8rem; font-weight: 600; }
-  .lang-active { padding: 0.25rem 0.5rem; border-radius: 4px; background: var(--color-accent); color: white; }
-  .lang-link { padding: 0.25rem 0.5rem; border-radius: 4px; color: var(--color-text-secondary); text-decoration: none; }
+  .lang-switch { display: flex; align-items: center; gap: 0.125rem; font-size: 0.8rem; font-weight: 600; }
+  .lang-link { padding: 0.35rem 0.5rem; border-radius: 5px; color: var(--color-text-secondary); text-decoration: none; }
   .lang-link:hover { background: var(--color-bg-secondary); color: var(--color-text-primary); }
+  .lang-link[aria-current] { background: var(--color-accent); color: var(--color-bg-primary); }
 </style>
