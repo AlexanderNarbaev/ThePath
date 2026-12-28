@@ -1,0 +1,22 @@
+import type { Lang } from '@/constants';
+
+// Один вопрос на главу. Он предлагает проверить прочитанное на собственном примере.
+export const review: Record<number, Record<Lang, string>> = {
+  0: { ru: 'Какие условия вы бы отказались принять, даже если за них проголосовали все остальные?', en: 'What would you refuse to accept even if everyone else voted for it?', es: '¿Qué te negarías a aceptar aunque todos los demás votaran a favor?' },
+  1: { ru: 'Как рассказать эту историю тому, кто видит в ней только притчу?', en: 'How would you tell this story to someone who reads it as a parable?', es: '¿Cómo contarías esta historia a quien la lee como una parábola?' },
+  2: { ru: 'Что вы сделаете, если человек, от которого вы зависите, попросит вас причинить вред другому?', en: 'What would you do if someone you rely on asked you to hurt another person?', es: '¿Qué harías si alguien de quien dependes te pidiera hacer daño a otra persona?' },
+  3: { ru: 'Кому, кроме вас, будет заметно, что вы стали слушать внимательнее?', en: 'Who else would notice that you listen more closely?', es: '¿Quién más notaría que escuchas con más atención?' },
+  4: { ru: 'Если координатор недоступен, кто ещё знает, где лежит план и что делать первым?', en: 'If the coordinator is away, who else knows where the plan is and what to do first?', es: 'Si falta la persona que coordina, ¿quién sabe dónde está el plan y qué hacer primero?' },
+  5: { ru: 'Как участник сможет остановить разговор, если боится самого ведущего?', en: 'How could someone stop a meeting if the facilitator is the person they fear?', es: '¿Cómo podría alguien detener la reunión si teme a quien la dirige?' },
+  6: { ru: 'Кто может исправить ошибку программы до того, как человек лишится помощи?', en: 'Who can fix a software error before someone loses access to support?', es: '¿Quién puede corregir un error del programa antes de que alguien pierda la ayuda?' },
+  7: { ru: 'Как оспорить отказ фонда, если его председатель сам получил деньги?', en: 'How could you appeal a refusal if the fund chair received money from the same fund?', es: '¿Cómo puedes recurrir una negativa si quien preside el fondo recibió dinero de él?' },
+  8: { ru: 'Кто не смог прийти на голосование и как его мнение ещё может изменить решение?', en: 'Who missed the vote, and how could their views still change the decision?', es: '¿Quién no pudo acudir a la votación y cómo podría aún influir en la decisión?' },
+  9: { ru: 'Какое дело можно отменить, чтобы у того, кто помогает всем, появился выходной?', en: 'What could you cancel to give the person who helps everyone a day off?', es: '¿Qué se puede cancelar para que quien ayuda a todos tenga un día libre?' },
+  10: { ru: 'Как ученик может возразить наставнику, от которого зависит его оценка?', en: 'How can learners challenge the mentor who grades their work?', es: '¿Cómo puede un estudiante discrepar de quien evalúa su trabajo?' },
+  11: { ru: 'Кого вы попросите проверить, верно ли передали чужую традицию?', en: 'Who could check whether you have represented another tradition fairly?', es: '¿A quién pedirías que revisara tu interpretación de otra tradición?' },
+  12: { ru: 'Какой вывод автора изменится, если вы прочтёте первоисточник иначе?', en: 'Which conclusion would change if you read the original source differently?', es: '¿Qué conclusión cambiaría si interpretaras la fuente original de otra manera?' },
+  13: { ru: 'Кто проверит тех, кому вы поручили следить за соблюдением запретов?', en: 'Who will scrutinise the people charged with enforcing the prohibitions?', es: '¿Quién vigilará a quienes deben velar por el cumplimiento de las prohibiciones?' },
+  14: { ru: 'Если ремонт бесплатный, кто оплачивает детали и сколько времени отдаёт мастер?', en: 'If the repair is free, who pays for parts and how much time does the repairer give?', es: 'Si la reparación es gratuita, ¿quién paga las piezas y cuánto tiempo dedica quien repara?' },
+  98: { ru: 'Если встреча окажется единственной, что полезного останется у тех, кто пришёл?', en: 'If you meet only once, what will people take away from the meeting?', es: 'Si solo se reúnen una vez, ¿qué se llevará cada participante de la reunión?' },
+  99: { ru: 'Какое наблюдение заставит вас отказаться от любимого объяснения?', en: 'What observation would make you reconsider your favourite explanation?', es: '¿Qué observación te haría reconsiderar tu explicación favorita?' },
+};

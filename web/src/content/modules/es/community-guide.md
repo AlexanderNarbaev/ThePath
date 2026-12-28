@@ -31,6 +31,8 @@ Si viven lejos, empiecen por una llamada. Quizá puedan verse una vez por trimes
 
 Calcula unos diez minutos para el Manifiesto y veinte para el Canon (módulo 0). Marca un fragmento que te gustaría discutir.
 
+Para una primera prueba, elijan una tarea y acuerden cómo podrá retirarse cada persona. Pueden abrir el [ejemplo de los turnos y la hoja de acuerdos](/es/project/#worksheet) durante la reunión.
+
 ## Primera reunión de dos horas
 
 Al terminar, decidan si quieren volver a verse. La asistencia no implica ingresar como miembro. La ceremonia de ingreso como Seguidor se organiza por separado.

@@ -51,8 +51,18 @@ const ogImage = new URL(`${base}/og-image-${lang}.svg`, Astro.url).href;
       if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
     } catch { /* Браузер запретил доступ к хранилищу. Оставляем исходную тему. */ }
   </script>
-  <script data-goatcounter="https://alex-narbaev.goatcounter.com/count"
-          async src="//gc.zgo.at/count.js"></script>
+  <script is:inline>
+    // Только путь опубликованной страницы. Не передаём параметры поиска и содержимое полей.
+    (() => {
+      const url = new URL(document.querySelector('link[rel="canonical"]').href);
+      if (url.origin !== location.origin || navigator.doNotTrack === '1' ||
+          navigator.globalPrivacyControl || navigator.webdriver) return;
+      const pixel = new Image();
+      pixel.referrerPolicy = 'no-referrer';
+      const params = new URLSearchParams({p: url.pathname, t: document.title, rnd: String(Date.now())});
+      pixel.src = 'https://alex-narbaev.goatcounter.com/count?' + params;
+    })();
+  </script>
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'WebSite',

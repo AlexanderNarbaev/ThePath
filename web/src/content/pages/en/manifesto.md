@@ -4,9 +4,9 @@ title: "Manifesto of the Spiral of Consciousness"
 description: "The limits we set for ourselves and those in power, and how to give people a say in decisions that affect them."
 ---
 
-At the dinner table, it’s easy to say that everyone gets a say. It’s harder to put down your phone when your son tries for the third time to explain why he’s afraid of going to school. Harder still to let him change a decision you’ve already made for him.
+Imagine the city has moved a bus stop. The bus now runs two minutes faster. A neighbour with a pushchair has to take a detour to avoid the steps on the new route. The city’s report on journey times misses the extra ten minutes she spends walking.
 
-We call this the Spiral. We face the same choice again, only this time we know how the last one turned out.
+Taking responsibility means knowing who will live with our decision, listening to objections and putting things right. The more power we hold, the fewer chances other people may have to call us to account.
 
 ## What holds us together
 
@@ -35,7 +35,7 @@ When several choices are open to us, four principles help us decide where to put
 
 ## When others live with the decision
 
-Imagine the city plans to move a bus stop. The report says it will shorten the journey. For whom? Walk the proposed route with someone who pushes a stroller every day. Count the steps down to the underpass. Before work begins, say who will hear objections and what would change the plan.
+Go back to the bus stop. Before work starts, walk from the building to the bus with the people who use it. If the steps are already there, name the person who will hear objections and set a date for a reply. After making changes, time the whole journey again. This return to the consequences of a choice is what we mean by the Spiral.
 
 We expect the police, the military and the courts to answer for the consequences of their actions too. Under the Canon, anyone in public service must refuse an order that breaks even one prohibition. A government that routinely crosses these lines loses its moral claim to obedience. This is the Spiral’s ethical position. A legal assessment depends on the facts of each case.
 
@@ -43,7 +43,7 @@ We support peaceful civic action, open decisions and regular changes of leadersh
 
 ## Three minutes today
 
-**In the morning**, choose one thing to do. “After dinner I’ll ask my son what happened at school and let him finish.”
+**In the morning**, choose one thing to do. “Today I’ll walk to the bus stop with my neighbour.”
 
 **Before you use a screen**, name your purpose. If you picked up the phone out of habit, put it aside for five minutes.
 

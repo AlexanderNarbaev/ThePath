@@ -26,7 +26,7 @@ type Home = {
 export const home: Record<Lang, Home> = {
   ru: {
     illustration: 'Путник смотрит на посёлок у озера. Тропа повторяет изгиб спирали вокруг солнца.',
-    intro: 'Этика на каждый день',
+    intro: 'Спираль Сознания',
     start: 'Попробовать за минуту',
     read: 'Читать Манифест',
     practice: 'Три минуты в день',
@@ -45,13 +45,14 @@ export const home: Record<Lang, Home> = {
     choices: [
       ['5-conflicts', 'Как вернуться к разговору после ссоры?', 'Разберитесь, согласны ли оба на встречу, и договоритесь, как исправить ущерб.'],
       ['6-technology', 'Кто отвечает за ошибку алгоритма?', 'Проверьте, кто может объяснить решение и как добиться пересмотра.'],
+      ['8-politics', 'Кто проверяет тех, кто принимает решения?', 'Разберите, как оспорить решение совета и что делать при расколе.'],
       ['community-guide', 'Как провести первую встречу?', 'Возьмите план на два часа и выберите одно общее дело.'],
     ],
     all: 'Все модули и маршруты', appendix: 'Приложение',
   },
   en: {
     illustration: 'A walker overlooks a lakeside village. The path echoes the spiral around the sun.',
-    intro: 'Everyday ethics',
+    intro: 'Spiral of Consciousness',
     start: 'Try a one-minute exercise', read: 'Read the Manifesto',
     practice: 'Three minutes a day',
     guide: 'Choose a moment that suits you. Each exercise takes one minute. The timer is optional.',
@@ -69,13 +70,14 @@ export const home: Record<Lang, Home> = {
     choices: [
       ['5-conflicts', 'How do we talk again after an argument?', 'Find out if both people want to meet and agree on how to repair the harm.'],
       ['6-technology', 'Who answers for an algorithm’s mistake?', 'Check who can explain a decision and how to request a review.'],
+      ['8-politics', 'Who holds decision-makers to account?', 'See how to challenge a council decision and what to do when a group splits.'],
       ['community-guide', 'How do we hold a first meeting?', 'Use a two-hour agenda to choose one thing to do together.'],
     ],
     all: 'All modules and reading paths', appendix: 'Companion guide',
   },
   es: {
     illustration: 'Una persona contempla un pueblo junto al lago. El sendero repite la curva de la espiral alrededor del sol.',
-    intro: 'Ética para cada día',
+    intro: 'La Espiral de la Conciencia',
     start: 'Prueba un ejercicio de un minuto', read: 'Lee el Manifiesto',
     practice: 'Tres minutos al día',
     guide: 'Elige el momento que te convenga. Dedica un minuto a cada ejercicio. Puedes hacerlo sin temporizador.',
@@ -93,6 +95,7 @@ export const home: Record<Lang, Home> = {
     choices: [
       ['5-conflicts', '¿Cómo hablar después de una discusión?', 'Averigua si las dos personas quieren reunirse y busca un acuerdo para reparar el daño.'],
       ['6-technology', '¿Quién responde por un error del algoritmo?', 'Comprueba quién puede explicar una decisión y cómo pedir que se revise.'],
+      ['8-politics', '¿Quién pide cuentas a quienes deciden?', 'Cómo cuestionar la decisión de un consejo y qué hacer si el grupo se divide.'],
       ['community-guide', '¿Cómo organizar la primera reunión?', 'Usa el plan de dos horas para elegir una tarea en común.'],
     ],
     all: 'Todos los módulos y rutas', appendix: 'Guía complementaria',
