@@ -1,7 +1,9 @@
 ---
-import { t, type Lang } from '../../i18n/ui';
-
-const { lang, term } = Astro.props as { lang: Lang; term?: string };
+import { t, type Lang } from '@/i18n/ui';
+import { BASE_PATH } from '@/constants';
+const { lang, term: topic } = Astro.props as { lang: Lang; term?: string };
+// Сохраняем прежний ключ pathname с GitHub Pages и для зеркала.
+const term = topic ?? 'ThePath' + Astro.url.pathname.slice(BASE_PATH.length);
 ---
 
 <div class="comments-section" style="margin-top:2rem;padding-top:2rem;border-top:1px solid var(--color-border);">
@@ -9,6 +11,10 @@ const { lang, term } = Astro.props as { lang: Lang; term?: string };
   <p style="font-size:0.8rem;color:var(--color-text-secondary);margin-bottom:1rem;">
     {t('comments.powered', lang)} · {t('comments.github_required', lang)}
   </p>
+  <p class="comment-error" hidden role="status">
+    {t('comments.unavailable', lang)} <a href={`${BASE_PATH}/${lang}/contact/`}>{t('nav.contact', lang)}</a>
+  </p>
+  <noscript><a href={`${BASE_PATH}/${lang}/contact/`}>{t('nav.contact', lang)}</a></noscript>
   <script is:inline define:vars={{ lang, term }}>
     (() => {
       const theme = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
@@ -18,12 +24,8 @@ const { lang, term } = Astro.props as { lang: Lang; term?: string };
       s.setAttribute('data-repo-id', 'R_kgDOSs0fJg');
       s.setAttribute('data-category', 'General');
       s.setAttribute('data-category-id', 'DIC_kwDOSs0fJs4DD8Br');
-      if (term) {
-        s.setAttribute('data-mapping', 'specific');
-        s.setAttribute('data-term', term);
-      } else {
-        s.setAttribute('data-mapping', 'pathname');
-      }
+      s.setAttribute('data-mapping', 'specific');
+      s.setAttribute('data-term', term);
       s.setAttribute('data-strict', '0');
       s.setAttribute('data-reactions-enabled', '1');
       s.setAttribute('data-emit-metadata', '0');
@@ -33,6 +35,32 @@ const { lang, term } = Astro.props as { lang: Lang; term?: string };
       s.setAttribute('data-loading', 'lazy');
       s.crossOrigin = 'anonymous';
       s.async = true;
+      const parent = document.currentScript.parentElement;
+      const fallback = parent.querySelector('.comment-error');
+      const failed = () => { fallback.hidden = false; };
+      s.addEventListener('error', failed);
+      // Отсчёт начинается, когда читатель дошёл до лениво загружаемого виджета.
+      let ready = false;
+      const observer = new IntersectionObserver(entries => {
+        if (!entries.some(entry => entry.isIntersecting)) return;
+        observer.disconnect();
+        setTimeout(() => { if (!ready) failed(); }, 15000);
+      });
+      observer.observe(parent);
+      window.addEventListener('message', event => {
+        if (event.origin !== 'https://giscus.app' ||
+            event.source !== parent.querySelector('iframe.giscus-frame')?.contentWindow ||
+            !event.data?.giscus?.resizeHeight) return;
+        ready = true;
+        fallback.hidden = true;
+      });
+      const themeObserver = new MutationObserver(() => {
+        const frame = parent.querySelector('iframe.giscus-frame');
+        frame?.contentWindow?.postMessage({
+          giscus: { setConfig: { theme: document.documentElement.dataset.theme } }
+        }, 'https://giscus.app');
+      });
+      themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
       document.currentScript.after(s);
     })();
   </script>

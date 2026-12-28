@@ -20,6 +20,10 @@ const lang = Astro.params.lang as Lang;
       <span class="guide-label">{t('community.guide_label', lang)}</span>
       <span class="guide-title">{t('community.guide_cta', lang)} →</span>
     </a>
+    <a class="guide-card" href={`${BASE_PATH}/${lang}/project/#worksheet`}>
+      <span class="guide-label">{t('nav.project', lang)}</span>
+      <span class="guide-title">{t('sheet.title', lang)} →</span>
+    </a>
     <Comments lang={lang} term={`community-${lang}`} />
   </div>
 </BaseLayout>

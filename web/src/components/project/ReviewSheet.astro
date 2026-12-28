@@ -1,0 +1,42 @@
+---
+import { t, type Lang } from '@/i18n/ui';
+const { lang } = Astro.props as { lang: Lang };
+const prompts = ['sheet.change', 'sheet.consent', 'sheet.cost', 'sheet.review', 'sheet.stop'] as const;
+---
+<section id="worksheet" aria-labelledby="sheet-title">
+  <h2 id="sheet-title">{t('sheet.title', lang)}</h2>
+  <p>{t('sheet.note', lang)}</p>
+  {prompts.map(key => (
+    <label>{t(key, lang)}
+      <textarea rows="2" maxlength="1000" autocomplete="off" spellcheck="false"></textarea>
+    </label>
+  ))}
+  <button type="button" class="btn-primary" hidden>{t('sheet.save', lang)}</button>
+</section>
+
+<script>
+  const sheet = document.querySelector<HTMLElement>('#worksheet');
+  const button = sheet?.querySelector('button');
+  if (button && sheet) {
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      const lines = Array.from(sheet.querySelectorAll('textarea'), field =>
+        field.labels[0].textContent?.trim() + '\n' + (field.value.trim() || '___'));
+      const file = new Blob([sheet.querySelector('h2')?.textContent + '\n\n' + lines.join('\n\n') + '\n'],
+        { type: 'text/plain;charset=utf-8' });
+      const download = document.createElement('a');
+      download.download = 'ThePath-' + document.documentElement.lang + '.txt';
+      download.href = URL.createObjectURL(file);
+      download.click();
+      setTimeout(() => URL.revokeObjectURL(download.href), 30000);
+    });
+  }
+</script>
+
+<style>
+  section { margin-top: 3rem; padding: 0 clamp(1rem,4vw,2rem) 2rem; display: flow-root; border: 1px solid var(--color-border); border-radius: 1.25rem; background: var(--color-bg-secondary); scroll-margin-top: 6rem; }
+  label { display: block; font-size: 1rem; line-height: 1.5; margin: 1.3rem 0; }
+  textarea { display: block; width: 100%; background: var(--color-bg-primary); margin-top: .45rem; border: 1px solid var(--color-border); padding: .65rem; border-radius: .4rem; resize: vertical; }
+  textarea:focus-visible { outline: 2px solid var(--color-gold); }
+  button[hidden] { display:none; }
+</style>

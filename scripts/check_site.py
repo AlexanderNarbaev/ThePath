@@ -10,6 +10,7 @@ from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1] / "web" / "dist"
 BASE = os.getenv("BASE_PATH", "/ThePath").rstrip("/")
+ORIGIN = os.getenv("SITE_URL", "https://alexandernarbaev.github.io").rstrip("/")
 LANGS = {"ru", "en", "es"}
 errors = []
 pages = {}
@@ -49,6 +50,9 @@ class Page(HTMLParser):
             self.h1 += 1
         if "id" in attrs:
             self.ids.add(attrs["id"])
+        if tag == "link" and (attrs.get("rel") == "canonical" or "hreflang" in attrs):
+            if not attrs["href"].startswith(ORIGIN + BASE + "/"):
+                errors.append(f"Неверная площадка в метаданных → {attrs['href']}")
         if tag == "link" and attrs.get("rel") == "canonical":
             self.canonical = urlsplit(attrs["href"]).path
         if tag == "link" and "hreflang" in attrs:
@@ -113,12 +117,18 @@ for path, source in pages.items():
                     )
 
 sitemap = ElementTree.parse(ROOT / "sitemap.xml")
+for node in sitemap.findall(".//{*}loc") + sitemap.findall(".//{*}link"):
+    url = node.get("href") or node.text
+    if not url.startswith(ORIGIN + BASE + "/"):
+        errors.append(f"Неверная площадка в sitemap.xml → {url}")
+if f"Sitemap: {ORIGIN}{BASE}/sitemap.xml" not in (ROOT / "robots.txt").read_text().splitlines():
+    errors.append("Неверный адрес карты в robots.txt")
 listed = {urlsplit(tag.text).path for tag in sitemap.findall(".//{*}loc")}
 expected = set(pages) - {BASE + "/", BASE + "/404.html"}
 if listed != expected:
     errors.append(f"sitemap.xml {sorted(listed ^ expected)}")
 for item in ElementTree.parse(ROOT / "rss.xml").findall(".//item/link"):
-    if urlsplit(item.text).path not in pages:
+    if not item.text.startswith(ORIGIN + BASE + "/") or urlsplit(item.text).path not in pages:
         errors.append(f"rss.xml → {item.text}")
 
 for lang in sorted(LANGS):

@@ -1,13 +1,15 @@
 ---
 lang: en
-title: "Who gets your attention?"
-description: "The Spiral of Consciousness brings together short daily practices and readings on ethics. Take a minute now or explore a decision that affects others."
+title: "Who decides? Who gets to object?"
+description: "A family argues about phones at dinner. A city moves a bus stop. How do the people affected get a say? The Spiral’s ethics begin with three prohibitions and four principles."
 ---
 
 ## Why a spiral?
 
-Yesterday you opened your feed at dinner without thinking. Today you noticed and put your phone face down. Tomorrow your family might agree to leave phones by the door. The situation repeats. Your choice can change.
+At dinner you put your phone down to hear your son out. The next day the family agrees to leave phones by the door. A week later your daughter asks why she has to follow that rule while you still take calls from work.
 
-The [Canon](/en/modules/0-canon/) connects a personal habit to responsibility for others. If you schedule a meeting for seven in the evening, who can’t come? If you decide on behalf of a whole city, who can challenge your decision?
+You’ve come back to the same question from a different angle. At first the screen got in the way. Now the issue is who makes the rules and who gets an exception.
 
-The Spiral has its own [founding story](/en/modules/1-cosmology/). Read it as a parable or go straight to the [limits of the scientific analogies](/en/modules/scientific-foundations/). You can explore both without joining a group or sharing anyone’s religious beliefs.
+The [Canon](/en/modules/0-canon/) sets limits on the use of power. The Spiral also has an [origin story](/en/modules/1-cosmology/) you can read as a parable. People of any faith or none can work together.
+
+[How the Spiral began and what remains to be tested](/en/project/)

@@ -4,17 +4,31 @@ import { t, type Lang } from '../../i18n/ui';
 interface Props { lang: Lang; }
 
 export default function VisitorCounter({ lang }: Props) {
-  const [count, setCount] = useState<number | null>(null);
+  const [count, setCount] = useState<string | null>(null);
 
   useEffect(() => {
-    const path = window.location.pathname;
-    fetch(`https://alex-narbaev.goatcounter.com/counter/${encodeURIComponent(path)}.json`)
-      .then(r => r.json())
-      .then(d => setCount(d.count || 0))
-      .catch(() => setCount(null));
-  }, []);
+    const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) return;
+    const url = new URL(canonical.href);
+    if (url.origin !== location.origin || navigator.doNotTrack === '1' ||
+        ('globalPrivacyControl' in navigator && navigator.globalPrivacyControl)) return;
+    const controller = new AbortController();
+    fetch(`https://alex-narbaev.goatcounter.com/counter/${encodeURIComponent(url.pathname)}.json`, {
+      signal: controller.signal,
+      referrerPolicy: 'no-referrer',
+    })
+      .then(response => response.ok ? response.json() : null)
+      .then(data => {
+        // GoatCounter возвращает строку со своим разделителем разрядов.
+        const value = String(data?.count ?? '').replace(/[.,’'\s]/g, '');
+        if (/^\d+$/.test(value)) setCount(Number(value).toLocaleString(lang));
+      })
+      .catch(() => {}); // Недоступная статистика не должна выглядеть нулевой.
+    return () => controller.abort();
+  }, [lang]);
 
-  if (count === null) return null;
+  // client:visible наблюдает дочерний элемент. Пустой SSR-остров никогда не активируется.
+  if (count === null) return <span aria-hidden="true" style="display:block;height:1px" />;
 
   return (
     <span class="visitor-counter" title={t('counter.visitors', lang)}>
@@ -22,7 +36,7 @@ export default function VisitorCounter({ lang }: Props) {
         <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
         <circle cx="12" cy="12" r="3"/>
       </svg>
-      {count.toLocaleString(lang)} {t('counter.visitors', lang)}
+      {t('counter.visitors', lang)} · {count}
     </span>
   );
 }

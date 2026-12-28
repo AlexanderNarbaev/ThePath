@@ -6,7 +6,8 @@ import { getLangPaths } from '../../utils/static-paths';
 
 export async function getStaticPaths() { return getLangPaths(); }
 const lang = Astro.params.lang as Lang;
-const web3Key = import.meta.env.PUBLIC_WEB3FORMS_KEY || '';
+const web3Key = import.meta.env.PUBLIC_WEB3FORMS_KEY?.trim();
+const email = lang === 'ru' ? 'alexander.narbayev@yandex.ru' : 'alexander.narbayev@gmail.com';
 ---
 
 <BaseLayout lang={lang} title={t('contact.title', lang)}>
@@ -15,11 +16,15 @@ const web3Key = import.meta.env.PUBLIC_WEB3FORMS_KEY || '';
       <h1>{t('contact.title', lang)}</h1>
       <p>{t('contact.intro', lang)}</p>
     </div>
-    <ContactForm lang={lang} web3Key={web3Key} client:visible />
+    {web3Key && <ContactForm lang={lang} web3Key={web3Key} client:load />}
+    <p class="cf-direct">{t('contact.offline', lang)} <a href={`mailto:${email}`}>{email}</a></p>
   </div>
 </BaseLayout>
 
 <style is:global>
+  .cf-direct { margin-top: 1.5rem; line-height: 1.6; overflow-wrap: anywhere; }
+  .cf-direct a { text-decoration: underline; }
+  .contact-page astro-island[ssr] .cf-form { visibility: hidden; height: 0; overflow: hidden; }
   .contact-page {
     max-width: 560px;
     margin: 0 auto;

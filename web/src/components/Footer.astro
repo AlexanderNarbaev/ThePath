@@ -13,11 +13,12 @@ const base = BASE_PATH;
       <p>&copy; {new Date().getFullYear()} {t('footer.license', lang)}</p>
     </div>
     <div class="footer-links">
+      <a href={`${base}/${lang}/project/`}>{t('nav.project', lang)}</a>
       <a href={`${base}/${lang}/glossary/`}>{t('nav.glossary', lang)}</a>
       <a href={`${base}/${lang}/simulator/`}>{t('nav.simulator', lang)}</a>
       <a href={`${base}/${lang}/contact/`}>{t('nav.contact', lang)}</a>
     </div>
-    <div class="footer-counter" style="margin-top:0.5rem;font-size:0.8rem;opacity:0.5;">
+    <div class="footer-counter" style="margin-top:0.5rem;font-size:0.875rem;">
       <VisitorCounter lang={lang} client:visible />
     </div>
   </div>
