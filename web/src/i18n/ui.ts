@@ -6,6 +6,9 @@ export const ui = {
   ru: {
     'nav.treatise': 'Трактат',
     'treatise.contents': 'Вопросы трактата',
+    'treatise.objections': 'Возражения к Спирали',
+    'treatise.expand': 'Раскрыть все возражения',
+    'treatise.collapse': 'Свернуть все возражения',
     'simulator.consider': 'Что изменит ваш ответ?',
     'simulator.note':
       'Для каждого довода мы заранее назначили ответам баллы. Процент показывает, сколько из возможных баллов набралось по этой шкале за шесть ситуаций. По нему нельзя судить о характере человека. Что не учла такая оценка?',
@@ -210,6 +213,9 @@ export const ui = {
   en: {
     'nav.treatise': 'Treatise',
     'treatise.contents': 'Questions in the treatise',
+    'treatise.objections': 'Objections to the Spiral',
+    'treatise.expand': 'Expand all objections',
+    'treatise.collapse': 'Collapse all objections',
     'simulator.consider': 'What might change your answer?',
     'simulator.note':
       'Each answer carries points we assigned in advance. Each percentage shows the share of the possible points on that scale across all six situations. It tells you nothing about a person’s character. What does this scoring leave out?',
@@ -413,6 +419,9 @@ export const ui = {
   es: {
     'nav.treatise': 'Tratado',
     'treatise.contents': 'Preguntas del tratado',
+    'treatise.objections': 'Objeciones a la Espiral',
+    'treatise.expand': 'Mostrar todas las objeciones',
+    'treatise.collapse': 'Ocultar todas las objeciones',
     'simulator.consider': '¿Qué cambiaría tu respuesta?',
     'simulator.note':
       'Asignamos puntos a cada respuesta de antemano. Cada porcentaje indica la parte del máximo posible en esa escala para los seis casos. No describe el carácter de una persona. ¿Qué se le escapa a esta forma de puntuar?',
@@ -615,6 +624,9 @@ export const ui = {
   fr: {
     'nav.treatise': 'Traité',
     'treatise.contents': 'Les questions du traité',
+    'treatise.objections': 'Objections à la Spirale',
+    'treatise.expand': 'Déplier toutes les objections',
+    'treatise.collapse': 'Replier toutes les objections',
     'simulator.consider': 'Qu’est-ce qui changerait votre réponse ?',
     'simulator.note':
       'Nous avons attribué des points à chaque réponse à l’avance. Chaque pourcentage indique la part du maximum possible sur cette échelle pour les six situations. Il ne permet pas de juger le caractère d’une personne. Que laisse de côté ce calcul ?',
@@ -817,6 +829,9 @@ export const ui = {
   de: {
     'nav.treatise': 'Abhandlung',
     'treatise.contents': 'Fragen der Abhandlung',
+    'treatise.objections': 'Einwände gegen die Spirale',
+    'treatise.expand': 'Alle Einwände aufklappen',
+    'treatise.collapse': 'Alle Einwände zuklappen',
     'simulator.consider': 'Was könnte deine Antwort ändern?',
     'simulator.note':
       'Wir haben jeder Antwort vorab Punkte zugeordnet. Der Prozentwert gibt an, welcher Anteil der möglichen Punkte auf jeder Skala in den sechs Situationen erreicht wurde. Über den Charakter eines Menschen sagt er nichts aus. Was lässt diese Wertung außer Acht?',
@@ -1021,6 +1036,9 @@ export const ui = {
   pt: {
     'nav.treatise': 'Tratado',
     'treatise.contents': 'Questões do tratado',
+    'treatise.objections': 'Objeções à Espiral',
+    'treatise.expand': 'Expandir todas as objeções',
+    'treatise.collapse': 'Recolher todas as objeções',
     'simulator.consider': 'O que mudaria a sua resposta?',
     'simulator.note':
       'Atribuímos pontos a cada resposta de antemão. A porcentagem mostra a fração do máximo possível em cada escala nas seis situações. Ela não revela o caráter de ninguém. O que essa pontuação deixa de fora?',
@@ -1222,6 +1240,9 @@ export const ui = {
   zh: {
     'nav.treatise': '论述',
     'treatise.contents': '各章问题',
+    'treatise.objections': '对螺旋理念的质疑',
+    'treatise.expand': '展开全部质疑与回应',
+    'treatise.collapse': '收起全部质疑与回应',
     'simulator.consider': '什么情况会改变你的回答？',
     'simulator.note':
       '我们预先给每个选项设定了分值。每项百分比表示六个情境中这一项的总得分占该项满分的比例，不能用来判断一个人的品格。这种算法忽略了什么？',
@@ -1417,6 +1438,9 @@ export const ui = {
   ar: {
     'nav.treatise': 'رسالة فلسفية',
     'treatise.contents': 'أسئلة الرسالة',
+    'treatise.objections': 'اعتراضات على اللولب',
+    'treatise.expand': 'عرض جميع الاعتراضات',
+    'treatise.collapse': 'طيّ جميع الاعتراضات',
     'simulator.consider': 'ما الذي قد يغيّر إجابتك؟',
     'simulator.note':
       'حدّدنا مسبقًا نقاطًا لكل إجابة. تبيّن النسبة المئوية حصّة النقاط المحقّقة من مجموع النقاط الممكنة على كل مقياس في المواقف الستة. لا يمكن الحكم منها على شخصية أحد. ما الذي يغفله هذا الحساب؟',
@@ -1614,6 +1638,9 @@ export const ui = {
   hi: {
     'nav.treatise': 'दार्शनिक निबंध',
     'treatise.contents': 'निबंध के प्रश्न',
+    'treatise.objections': 'सर्पिल पर आपत्तियाँ',
+    'treatise.expand': 'सभी आपत्तियाँ खोलें',
+    'treatise.collapse': 'सभी आपत्तियाँ समेटें',
     'simulator.consider': 'किस बात से आपका जवाब बदल सकता है?',
     'simulator.note':
       'हमने हर जवाब के अंक पहले से तय किए हैं। हर पैमाने पर प्रतिशत बताता है कि छह स्थितियों में मिले अंक उस पैमाने के अधिकतम अंकों का कितना हिस्सा हैं। इससे किसी के चरित्र का अंदाज़ा नहीं लगाया जा सकता। इस हिसाब से क्या छूट जाता है?',
