@@ -80,28 +80,23 @@ The facilitator checks consent separately with each party and considers whether 
 
 ## Section 4. Preparation for the Joint Reconciliation Circle
 
-### 4.1. Roles and Their Selection
+### 4.1. Who takes part
 
-| Role | Who Performs It | Responsibilities |
-|------|-----------------|------------------|
-| **Facilitator** | A trained mentor (not a party to the conflict) | Open the circle, explain the rules, monitor time, ask questions, ensure a safe atmosphere, close the circle. |
-| **Victim (injured party)** | The one who was harmed | Relates their feelings, the harm, what is needed for restoration. |
-| **Offender (violator)** | The one who caused the harm | Relates their version, acknowledges (or does not acknowledge) guilt, proposes methods of correction. |
-| **Support Circle** | Trusted persons of the victim and the offender (1–2 people each) | Provide emotional support, help formulate thoughts. |
-| **Witnesses (as needed)** | Community members who possess information | Share observations, without giving judgments. |
+| Role | Who takes it | What they do |
+|---|---|---|
+| Facilitator | A trained mentor with no stake in the dispute | Explain the rules, keep time, ask questions and stop the meeting if anyone is at risk. |
+| Person harmed | Whoever suffered the harm | Describe what happened, how it affected them and what would help. |
+| Person held responsible | The person the complaint concerns | Give their account, say what responsibility they accept and suggest ways to repair the harm. |
+| Supporters | One or two people each party trusts | Offer support and help each person put their thoughts into words. |
+| Witnesses, if needed | People with first-hand knowledge | Describe what they observed without passing judgement. |
 
-The parties decide for themselves. If one depends on the other, invite an outside mediator and assess the risk of pressure in private.
+Each party chooses whom to bring. If one depends on the other, invite an outside mediator and assess the risk of pressure in private.
 
-### 4.2. Preliminary Conversations
+### 4.2. Before the meeting
 
-Before the joint circle, the facilitator conducts **separate conversations with each party** (30–60 minutes each). Goals:
+Set aside 30–60 minutes to speak to each party in private. Explain how the Circle works, including how to take a break or leave. Ask what they hope for and what worries them. Talk through what to do if emotions run high.
 
-- Explain the principles of restorative justice.
-- Ensure that the parties are participating voluntarily.
-- Clarify expectations, fears, needs.
-- Prepare for the fact that the dialogue may be emotional.
-- Ask the person harmed, "What would help you now?"
-- For the offender: "Are you ready to acknowledge the harm and to repair it?"
+Ask the person harmed, “What would help you now?” Ask the other party, “Are you willing to acknowledge the harm and put it right?”
 
 Hold a meeting only if both parties explicitly agree.
 
@@ -119,19 +114,21 @@ Hold a meeting only if both parties explicitly agree.
 - Welcome everyone and light a candle if the group chose one for the meeting.
 - Explain how to take a break or leave, who will see any written agreement and when reporting is necessary. Ask people to take turns.
 
-### 5.2. The Victim's Account (15–20 minutes)
-- The facilitator passes the talking piece to the victim.
-- The victim relates: what happened, what they feel, what harm was caused, what is needed for restoration.
-- The offender and witnesses listen in silence.
+### 5.2. The person harmed speaks (15–20 minutes)
 
-### 5.3. The Offender's Account (15–20 minutes)
-- The offender relates their version, what they felt, whether they acknowledge the harm, what they are ready to do.
+Pass them the talking piece. Ask what happened, how it affected them and what they need now. Everyone else listens without interrupting.
+
+### 5.3. The other party speaks (15–20 minutes)
+
+Ask for their account. How did they feel at the time? What harm do they recognise? What are they willing to do about it?
 
 ### 5.4. Questions from the Circle (10–15 minutes)
-- Witnesses and the support circle may ask clarifying questions (without accusations).
 
-### 5.5. Dialogue Between the Victim and the Offender (15–20 minutes)
-- The facilitator offers the parties the opportunity to speak directly. Possible questions: "What do you want to say to the offender now?" "What do you want to say to the victim?"
+Witnesses and supporters can ask questions to clarify what happened. Stop any accusations.
+
+### 5.5. A conversation between the parties (15–20 minutes)
+
+Invite each person to address the other directly. Ask each what they heard and give the other person a chance to correct any misunderstanding.
 
 ### 5.6. Seeking an Agreement (20–30 minutes)
 - For each step, name the person responsible, set a deadline and agree on how to check the result.
@@ -151,39 +148,31 @@ Check progress with each party. If someone missed a deadline, ask what got in th
 
 If you have a close tie to either party or depend on them, ask someone else to facilitate.
 
-| Principle | What It Means | Example of Violation |
-|-----------|---------------|----------------------|
-| **Neutrality** | The facilitator does not take anyone's side, does not express personal sympathies or antipathies, has no conflict of interest. | The facilitator is a close friend of one of the parties. |
-| **Non-judgment** | The facilitator does not give moral evaluations of actions, does not say "that's bad" or "you're wrong." They ask questions. | "Do you realize that you acted horribly?" |
-| **Prohibition on Pressure** | The facilitator does not coerce acknowledgment of guilt, forgiveness, or apologies. Everything must come from the parties. | "You have to apologize, or we won't finish." |
-| **Ensuring Safety** | The facilitator ensures that no one is subjected to threats, insults, or humiliation. If escalation occurs, they stop the process. | Allowing the offender to raise their voice at the victim. |
-| **Confidentiality** | Respects the agreement about personal information and explains the exceptions in Section 9 in advance. | Sharing details of a family dispute in a community chat. |
-| **Professionalism** | The facilitator is trained, respects timing, keeps minutes, does not permit discrimination. | Ignoring the cultural specificities of a party. |
+| Principle | What to do | What crosses the line |
+|---|---|---|
+| Impartiality | Give both parties an equal chance to speak. | Taking a close friend’s side. |
+| Listening without judgement | Ask about actions and their effects. | “Do you realise how badly you behaved?” |
+| Free choice | Let each person decide whether to apologise or forgive. | “We can’t finish until you apologise.” |
+| Safety | Stop the meeting if anyone threatens, insults or humiliates another person. | Letting someone shout down the person who was harmed. |
+| Confidentiality | Agree on how to handle personal information. Explain the exceptions in Section 9 beforehand. | Posting details of a family dispute in the community chat. |
+| Preparation | Keep time, record agreements and address discrimination. | Dismissing a participant’s cultural practices. |
 
-**Consequences of violations:**
-- One of the parties may demand the replacement of the facilitator before the circle begins.
-- If a violation occurs during the circle, the process is suspended. The community council reviews the complaint and may appoint a new facilitator or an external mediator.
-- Systematic violations lead to the revocation of the right to facilitate circles.
+Either party may ask for a different facilitator before the Circle begins. If someone breaks the code during the meeting, pause the session. The council reviews the complaint and appoints a different facilitator or an external mediator. Anyone who repeatedly breaks the code loses the right to facilitate Circles.
 
-## Section 7. Mechanism for Appealing a Reconciliation Circle Decision
+## Section 7. How to appeal a Circle decision
 
-Any of the parties has the right to appeal the process or the result if they consider that:
+Either party may challenge the process or the outcome if the facilitator took sides, someone felt unsafe, pressure or deception led to the agreement, or important new facts emerged.
 
-- The rules were violated (coercion, facilitator bias, absence of safety).
-- The agreement was imposed by deception or under pressure.
-- New significant circumstances have come to light.
-
-**Appeal procedure:**
-1.  **Submitting a complaint:** within 14 days after the circle, the party submits a written complaint to the community council specifying the reasons.
-2.  **Review by the council:** within 7 days, the council reviews the complaint and is entitled to request explanations from the facilitator and participants.
+1. Within 14 days of the Circle, write to the community council explaining what went wrong.
+2. The council has 7 days to examine the complaint. It may ask the facilitator and participants for their accounts.
 3. If the complaint has merit, the council invites an external mediator. A further meeting requires the parties' consent. Charter issues can go to internal arbitration.
 4. This ends the internal review. Anyone may seek help from a court independently of community proceedings.
 
-## Section 8. Unified Algorithm for Exclusion of a Community Member
+## Section 8. Expelling a member
 
-Exclusion is an extreme measure, meaning the termination of membership and all associated rights. The community does not apply violence and does not deprive a person of personal safety.
+Expulsion is a last resort. It ends membership and the rights that come with it. The community must never use violence or put the person in danger.
 
-### 8.1. Grounds for Exclusion
+### 8.1. Grounds for expulsion
 
 1. A confirmed violation of any one prohibition (Level 4 in Module 2). Expulsion takes effect immediately.
 2. A member repeatedly causes serious harm in breach of the charter (Level 3) and other measures have failed. Disagreeing over how to interpret a principle is no ground for expulsion.
@@ -195,12 +184,12 @@ Exclusion is an extreme measure, meaning the termination of membership and all a
 3. If doubts remain, a general assembly meets within three days to hear testimony and the member's defence. Expulsion requires two thirds of the votes of members present.
 4. At either stage, the member may choose another member to speak in their defence. They may appeal to the community's civic assembly, if it has one, or to external arbitration.
 
-### 8.3. Procedure for Exclusion on Other Grounds
+### 8.3. Other grounds for expulsion
 
-1.  **Initiation:** a proposal for exclusion may be brought by the community council, the circle coordinator, or a group of no less than 10% of the members.
-2.  **Proceedings:** within 14 days, a council session or general assembly is held. The member is given the opportunity to speak and present witnesses.
-3.  **Vote:** the decision is taken by a 2/3 majority of the council (or general assembly, if the council so decides).
-4.  **Right to appeal:** the excluded person may appeal to the civil assembly or an external arbitrator.
+1. The council, the Circle coordinator or a group representing at least 10% of the members may propose expulsion.
+2. Within 14 days, the council or general assembly hears the member and their witnesses.
+3. Expulsion requires two thirds of the council’s votes. If the council refers the case to the general assembly, the same threshold applies there.
+4. An expelled member may appeal to the civic assembly or an external arbitrator.
 
 ## Section 9. Interaction with the State Judicial System
 
@@ -264,7 +253,7 @@ In a long-standing conflict between communities, hold a joint meeting only if bo
 | Lack of follow-up on compliance | The conflict returns | Appoint someone responsible for monitoring, set deadlines. |
 | The circle turns into a trial | The offender becomes defensive, the process fails | At the beginning, remind of the goals, moderate accusations. |
 
-## Section 15. Training Mentors for Facilitating Circles
+## Section 15. Training mentors to facilitate Circles
 
 Candidates must have at least a year in the community, a mentor's recommendation and no disciplinary action above Level 1 in the past two years.
 
