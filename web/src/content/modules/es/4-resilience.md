@@ -67,7 +67,7 @@ Si el resultado supera los 10 puntos, prepara un plan por escrito. Estudia cualq
 | Tercera alternativa | Radios portátiles (PMR o CB) | Si fallan internet y la telefonía móvil |
 | Cuarta alternativa | Cadena de avisos en persona entre gente de confianza | Si fallan todos los demás medios |
 
-Cada seis meses, ensaya el cambio a otro medio. Comprueba quién recibió el mensaje y a quién no llegó. Consulta las normas locales sobre el uso de la radio. Para avisar en persona, asegúrate primero de que sea seguro desplazarse.
+Cada seis meses, ensaya el cambio a otro medio. Comprueba quién recibió el mensaje y a quién no llegó. Consulta las normas locales sobre el uso de la radio. Para avisar en persona, comprueba primero que el trayecto sea seguro.
 
 ### 2.3. Reservas para cortes de suministro
 
@@ -184,7 +184,7 @@ Las autoridades pueden considerar a la comunidad una amenaza y prohibir reunione
 
 **Registro.** Evita oponer resistencia física. Pide hablar con un abogado. Las normas sobre presencia de testigos, grabación de vídeo y firma de documentos dependen de la legislación local. Consúltalas de antemano con un abogado.
 
-**Detención de un miembro de la comunidad.** Contacta cuanto antes con un abogado y avisa a las personas que el detenido haya indicado. Ofrece ayuda a sus allegados. Antes de publicar nombres o detalles, pide el consentimiento de los afectados y evalúa los riesgos.
+**Detención de un miembro de la comunidad.** Contacta cuanto antes con un abogado y avisa a las personas que el detenido haya indicado. Ofrece ayuda a sus allegados. No publiques nombres ni detalles sin contar con el consentimiento de los afectados y evaluar los riesgos.
 
 ### 6.3. Ética de la resistencia
 
@@ -228,7 +228,7 @@ Una vez al año, revisa estos puntos con la comunidad.
 - [ ] Hemos evaluado los riesgos y establecido las prioridades.
 - [ ] Contamos con al menos dos vías de comunicación independientes, una de ellas descentralizada.
 - [ ] Tenemos reservas personales y comunitarias para dos semanas.
-- [ ] Hemos realizado al menos un simulacro en los últimos doce meses.
+- [ ] Hemos realizado al menos un taller práctico en los últimos doce meses.
 - [ ] Hemos aprobado un calendario de rotación de funciones.
 - [ ] Hemos practicado las medidas de seguridad digital.
 - [ ] Conservamos copias digitales y en papel de los documentos esenciales.
@@ -243,7 +243,7 @@ Elige un incidente probable y otro que pueda tener consecuencias graves. Pon a p
 
 ### 2. ¿Qué hago si el Estado prohíbe las comunidades de la Espiral?
 
-Consulta a un abogado independiente para saber qué se ha prohibido y cómo recurrir la decisión. Evita exponer a otras personas a riesgos sin su consentimiento. Puedes seguir respetando las tres prohibiciones y los cuatro principios en tu vida personal.
+Consulta a un abogado independiente para saber qué se ha prohibido y cómo recurrir la decisión. No expongas a otras personas a riesgos sin su consentimiento. Puedes seguir respetando las tres prohibiciones y los cuatro principios en tu vida personal.
 
 ### 3. ¿La Fortaleza digital es solo para Practicantes? ¿Y si sé poco de tecnología?
 

@@ -1,77 +1,77 @@
 ---
 module_number: 99
-title: Fundamentos Científicos e Filosóficos
-subtitle: O que podemos testar e onde começa o julgamento ético
+title: Fundamentos científicos e filosóficos
+subtitle: O que podemos testar e onde começa a escolha ética
 lang: pt
 ---
 
 ## O que podemos testar
 
-Você consegue terminar um capítulo sem perder seu lugar se você desativar as notificações? Você pode experimentar e ver. Se passar a leitura da noite quando um amigo está esperando por sua ligação é uma questão diferente.
+Se desligar as notificações, você consegue terminar de ler um capítulo sem se distrair? Faça a experiência. Já a decisão de passar a noite lendo quando um amigo espera uma ligação sua cabe a você.
 
-O Cânone começa com dois axiomas. Nossas ações como seres conscientes têm consequências reais, e o futuro está aberto às nossas escolhas. Preservar a consciência é um dos quatro princípios da Espiral. A experiência pode nos dizer se uma prática particular nos ajuda a viver por essa escolha. Se isso ficar no caminho, podemos mudar a prática.
+O Cânone parte de dois axiomas. Nossas ações têm consequências reais. O futuro está em aberto e depende das nossas escolhas. Preservar a consciência é um dos quatro princípios da Espiral. A experiência mostra se uma prática específica ajuda a viver de acordo com essa escolha. Se ela atrapalha, vale a pena revê-la.
 
 ## 1. A segunda lei da termodinâmica e a negentropia
 
-A entropia de um sistema isolado não pode diminuir. Um organismo vivo troca matéria e energia com o seu ambiente. Pode manter a ordem interna enquanto a entropia total do organismo e seu entorno aumenta.
+A entropia de um sistema isolado não diminui. Um organismo vivo troca matéria e energia com o ambiente. É possível manter a ordem interna enquanto aumenta a entropia total do organismo e do ambiente.
 
-Em O que é a vida? (1944), Erwin Schrödinger descreveu isso como alimentando-se de "entropia negativa". Ilya Prigogine estudou como padrões como ondas químicas podem persistir longe do equilíbrio. Os físicos chamam-lhes estruturas dissipativas.
+No livro “O que é a vida?” (1944), Erwin Schrödinger escreveu que o organismo se alimenta de “entropia negativa”. Ilya Prigogine estudou como surgem estruturas estáveis longe do equilíbrio, como as ondas que se formam em reações químicas. São as chamadas estruturas dissipativas.
 
-A Espiral usa "negentropia" como uma metáfora. Classificar notas espalhadas pode revelar por que um projeto conjunto se desfez. Você não pode medir o valor dessa descoberta em unidades de entropia. Mesmo na teoria da informação, a entropia de Shannon mede a incerteza sobre uma mensagem antes que ela chegue. Não nos diz nada sobre o significado da mensagem.
+A Espiral usa a palavra “negentropia” como metáfora. Ao organizar anotações dispersas, você pode enfim entender por que um projeto coletivo fracassou. Não há como medir o valor dessa descoberta em unidades de entropia. Mesmo na teoria da informação, a entropia de Shannon descreve a incerteza sobre uma mensagem antes de recebê-la. Nada diz sobre o significado da mensagem.
 
 ## 2. Atenção e hábitos digitais
 
-Você pega seu telefone para verificar o tempo. Dez minutos depois, você ainda está rolando. O quarto princípio da Espiral, "Preservar e multiplicar a consciência", tem uma aplicação cotidiana aqui. Você pode querer decidir por si mesmo como gastar esses dez minutos.
+Às vezes você pega o celular para ver as horas e, dez minutos depois, ainda está lendo as novidades nas redes sociais. O quarto princípio da Espiral, “Preserve e amplie a consciência”, também tem esse sentido no dia a dia. Você quer poder escolher o que fazer com esses dez minutos.
 
-Experimente uma das práticas do Escudo digital durante algumas noites.
+Em algumas noites, dá para testar uma das técnicas do Escudo Digital.
 
-1. Escolha algo que você faça regularmente, como ler. Anote com que frequência você para e por quê.
-2. Outra noite, leia por um tempo semelhante, com as notificações não essenciais desligadas. Deixe um caminho para que as pessoas próximas a você possam chegar até você em caso de emergência.
-3. Compare suas anotações. Você conseguiu seguir o argumento do autor? Você verificou seu telefone com mais frequência por medo de perder uma chamada?
+1. Escolha uma atividade habitual, como a leitura. Anote quantas vezes teve de parar e por quê.
+2. Em outra noite, desligue as notificações desnecessárias pelo mesmo período. Garanta que as pessoas próximas ainda tenham como falar com você em caso de urgência.
+3. Compare as anotações. Você conseguiu acompanhar o raciocínio do autor? Passou a olhar o celular com mais frequência por medo de perder uma ligação?
 
-Estudos sobre práticas de atenção exigem cuidados semelhantes. Em 2011, Britta Hölzel, Sara Lazar e colegas relataram aumento da concentração de matéria cinzenta no hipocampo esquerdo após um curso de mindfulness de oito semanas. Em 2022, Tammi Kral e colegas reuniram dois ensaios clínicos randomizados com 218 participantes. Após o curso, não foram encontradas diferenças estatisticamente significativas nas alterações estruturais do cérebro entre os participantes que fizeram o curso e os grupos controle.
+Vale ter o mesmo cuidado ao ler pesquisas sobre práticas de atenção. Em 2011, Britta Hölzel, Sara Lazar e colegas relataram um aumento na concentração de substância cinzenta no hipocampo esquerdo após um curso de atenção plena de oito semanas. Em 2022, Tammi Kral e colegas reuniram dados de dois estudos randomizados com 218 participantes. Após um curso desse tipo, não encontraram diferenças estatisticamente significativas entre quem fez o curso e os grupos de controle quanto às mudanças na estrutura cerebral.
 
-Temos pouca base para prometer mudanças específicas na estrutura cerebral após oito semanas. Para descobrir se a leitura é mais fácil, preste atenção no que acontece quando você lê.
+Não há base para prometer que o cérebro vai mudar de uma determinada maneira em oito semanas. Para saber se ficou mais fácil ler, observe como você lê.
 
-## 3. Ética e cooperação evolucionárias
+## 3. Ética evolutiva e cooperação
 
-Peter Kropotkin coletou exemplos de cooperação entre animais e humanos em Mutual Aid: A Factor of Evolution (1902). William Hamilton descreveu mais tarde as condições sob as quais a seleção favorece parentes que ajudam. Robert Trivers explorou como a ajuda recíproca pode evoluir entre indivíduos não relacionados.
+Em “Apoio mútuo, um fator de evolução” (1902), Piotr Kropotkin reuniu exemplos de cooperação entre animais e entre seres humanos. Mais tarde, William Hamilton descreveu as condições em que a seleção natural favorece a ajuda a parentes. Robert Trivers investigou como a ajuda recíproca pode se consolidar mesmo entre indivíduos sem laços de parentesco.
 
-Um vizinho te empresta uma ferramenta, mesmo que você não tenha nada a oferecer hoje. Um mês depois, você ajuda com reparos. Isso é reciprocidade direta. Se outro vizinho te ajudar depois de ouvir como você ajudou o primeiro, sua reputação entrou em jogo. Em seu artigo de 2006 sobre cinco mecanismos para a evolução da cooperação, Martin Nowak chama essa reciprocidade indireta. Ele também discute a seleção de parentes, reciprocidade de rede e seleção de grupo.
+Um vizinho empresta uma ferramenta a você, embora hoje você não tenha como retribuir o favor. Um mês depois, você o ajuda com um conserto. Isso é reciprocidade direta. Se um segundo vizinho lhe oferece ajuda porque soube como você ajudou o primeiro, entrou em jogo a sua reputação. Em um artigo de 2006 sobre cinco mecanismos da evolução da cooperação, Martin Nowak chama isso de reciprocidade indireta. Ele também analisa a seleção de parentesco, os vínculos em rede e a seleção entre grupos.
 
 ### Quando vale a pena quebrar um acordo
 
-Em uma única rodada do dilema do prisioneiro, cada jogador ganha ao desertar, mesmo que o outro coopere. Mas se ambos falharem, cada um ganha menos do que se ambos tivessem cooperado. Quando os mesmos jogadores se encontram repetidamente, um ganho rápido pode ser dispendioso.
+Em uma única rodada do dilema do prisioneiro, é mais vantajoso para cada jogador trair o outro, mesmo que o outro coopere. Se os dois se traírem, porém, cada um ganhará menos do que se ambos cooperassem. Em encontros repetidos com o mesmo parceiro, a vantagem de uma única rodada pode sair cara.
 
-Tit for Tat ganhou os torneios que Robert Axelrod descreve em The Evolution of Cooperation (1984). O jogador coopera primeiro, depois copia o movimento anterior do outro jogador. O sucesso depende das regras e de quem mais joga. Um único erro pode deixar dois jogadores usando essa estratégia trocando retaliações por rodadas.
+Nos torneios descritos por Robert Axelrod no livro “A evolução da cooperação” (1984), venceu a estratégia Tit for Tat. O jogador coopera na primeira rodada e depois repete a jogada anterior do parceiro. O resultado depende das regras do jogo e de quem participa. Se um deles errar sem querer, dois jogadores que usam essa estratégia podem passar muito tempo revidando um ao outro.
 
-Um jogador pode contar com um parceiro para perdoar uma traição. Uma pessoa sob ameaça pode cumprir. Observar o que as pessoas fazem não pode por si só nos dizer o que elas têm o direito de fazer. A Espiral rejeita a morte, a tortura e a escravidão por razões éticas. A Seção 2 do Cânone estabelece o escopo exato das proibições.
+Um jogador pode contar com o perdão do parceiro depois de traí-lo. Uma pessoa ameaçada de violência pode se submeter. Só observar o que as pessoas fazem não basta para saber o que têm o direito de fazer. A Espiral rejeita o homicídio, a tortura e a escravização por razões éticas. A seção 2 do Cânone define os limites exatos dessas proibições.
 
-## 4. Pensamento de sistemas e planejamento a longo prazo
+## 4. Pensamento sistêmico e planejamento de longo prazo
 
-Imagine uma escolha entre 1.000 rublos hoje e 1.200 por mês daqui a pouco. Agora, mova ambos os pagamentos para dez anos no futuro. Se você pegar os mil hoje, mas esperar o mês extra daqui a dez anos, sua preferência mudou, mesmo que a recompensa pela espera seja a mesma.
+Imagine que você possa escolher entre receber mil rublos hoje ou mil e duzentos daqui a um mês. Agora adie os dois pagamentos em dez anos. Se no primeiro caso você aceitaria os mil rublos na hora, mas no segundo esperaria um mês a mais, sua escolha mudou, embora a diferença de valor por um mês de espera continue a mesma.
 
-Isso pode ser um sinal de viés presente. Um modelo, o desconto hiperbólico, descreve como as pessoas se tornam mais dispostas a esperar por uma recompensa maior à medida que ambas as datas se aproximam. Claro, se o seu aluguel é devido hoje, há outra razão para pegar o mil.
+É assim que pode se manifestar a preferência pelo presente. Um dos modelos desse comportamento, o desconto hiperbólico, descreve como a disposição para esperar por uma recompensa maior aumenta à medida que as duas datas ficam mais distantes. Mas se o aluguel vence hoje, há outra explicação para preferir os mil rublos.
 
-Uma cidade enfrenta um problema semelhante quando precisa consertar um tubo que rebentou e substituir uma rede de água envelhecida.A Espiral propõe duas maneiras de contabilizar custos futuros.
+Uma cidade enfrenta um problema parecido quando precisa tanto consertar um vazamento quanto substituir a antiga rede de água. A Espiral sugere duas maneiras de levar em conta os custos futuros.
 
-- Um fundo para as gerações futuras reserva parte da receita de hoje para necessidades de longo prazo (Módulo 7).
-- O Conselho do Futuro publica a sua avaliação das propostas legislativas. No modelo completo, o Conselho pode vetar um projeto de lei. O Parlamento pode anular o veto com um voto de dois terços e uma explicação pública (Módulos 8 e 13).
+- Um fundo para as gerações futuras permite reservar parte da receita de hoje para projetos de longo prazo (módulo 7).
+- O Conselho do Futuro publica uma avaliação das consequências de cada projeto de lei. Na versão completa do modelo, o Conselho tem poder de veto. O Parlamento pode derrubar o veto com dois terços dos votos e uma justificativa pública (módulos 8 e 13).
 
-Nick Bostrom e Toby Ord escreveram sobre os riscos para o futuro da humanidade. Ord explora-os em The Precipice (2020). William MacAskill considera nossas obrigações para com os descendentes distantes em O que devemos ao futuro (2022). Na Espiral, pensar à frente é um dos quatro princípios. Por mais vidas futuras que um projeto prometa salvar, isso não pode justificar torturar alguém hoje.
+Nick Bostrom e Toby Ord escrevem sobre os riscos para o futuro da humanidade. Ord trata do tema em *The Precipice* (2020). Em *What We Owe the Future* (2022), William MacAskill discute nossos deveres para com os descendentes distantes. Para a Espiral, pensar no futuro distante continua sendo um dos quatro princípios. Por mais vidas que um projeto prometa salvar no futuro, isso não dá a ninguém o direito de torturar uma pessoa hoje.
 
 ## 5. Paralelos filosóficos
 
-**Estoicismo.** Epicteto sugere uma distinção útil para a reflexão noturna. Separe o que depende de você do que está além do seu controle. Você poderia pedir desculpas. A outra pessoa poderia aceitá-lo ou recusá-lo.
+**Estoicismo.** Uma ideia de Epicteto pode servir de exercício para a Reflexão da Noite. Separe o que dependia de você daquilo que estava fora do seu controle. Você podia pedir desculpas. Cabia à outra pessoa decidir se as aceitava ou não.
 
-**Budismo.** Um aspecto da atenção plena (sati) familiar aos praticantes da Espiral é perceber onde a atenção se desviou. Este exercício por si só nos diz pouco sobre os relatos budistas de sofrimento e libertação.
+**Budismo.** A prática da atenção plena (*sati*) tem um ponto em comum com a Espiral. É o hábito de perceber para onde foi a atenção. Conhecer esse exercício ainda diz pouco sobre a compreensão budista do sofrimento e da libertação.
 
-**Ubuntu.** Uma tradução da expressão Zulu "Umuntu ngumuntu ngabantu" é "Uma pessoa se torna uma pessoa através de outras pessoas" Desmond Tutu escreveu sobre como humilhar os outros diminui a nossa própria humanidade. O Módulo 11 explora esta ideia num debate sobre os limites da autoridade comunitária.
+**Ubuntu.** A expressão zulu “Umuntu ngumuntu ngabantu” pode ser traduzida como “Uma pessoa se torna pessoa por meio de outras pessoas”. Desmond Tutu escreveu sobre como diminuímos nossa própria humanidade ao humilhar alguém. No módulo 11, essa ideia reaparece no debate sobre os limites do poder da comunidade.
 
-**Cosmismo russo.** A "causa comum" de Nikolai Fyodorov dizia respeito à superação da morte. Konstantin Tsiolkovsky imaginou um futuro para a humanidade no espaço. Vladimir Vernadsky escreveu sobre a noosfera e como o pensamento científico muda o planeta. A Espiral compartilha a escala dessas ambições na condição de que as pessoas escolham por si mesmas se querem participar.
+**Cosmismo russo.** Para Nikolai Fiódorov, a “tarefa comum” tinha a ver com vencer a morte. Konstantin Tsiolkovski ligava o futuro da humanidade ao espaço cósmico. Vladimir Vernadsky escreveu sobre a noosfera e sobre como o pensamento científico transforma o planeta. A Espiral se identifica com a amplitude desses projetos, desde que cada pessoa possa decidir por si mesma se quer participar da tarefa comum.
 
-**Immanuel Kant.** Uma formulação do imperativo categórico exige que tratemos as pessoas como fins em si mesmas e proíbe usá-las meramente como meios. Compare isso com a terceira proibição do Cânone. Mentir para um voluntário sobre o propósito de uma angariação de fundos usa essa pessoa, mesmo que ela seja livre para sair a qualquer momento.
+**Immanuel Kant.** Uma das formulações do imperativo categórico exige que vejamos em cada pessoa um fim em si mesmo e proíbe tratá-la apenas como um meio. Compare essa ideia com a terceira proibição do Cânone. Se você mente sobre o destino do dinheiro a quem ajuda na arrecadação, já está usando essa pessoa, mesmo que ela possa sair a qualquer momento.
 
-**Confúcio.** Nos Analectos (13.23), Confúcio distingue harmonia da uniformidade. Em um Círculo de Reconciliação, duas pessoas podem concordar em como reparar o dano e ainda se lembrar do dia da discussão de forma diferente.
+**Confúcio.** Nos Analectos (13.23), Confúcio distingue a harmonia da uniformidade. Em um Círculo de Reconciliação, duas pessoas podem chegar a um acordo sobre como reparar o dano e continuar com lembranças diferentes do dia da discussão.
 
-*Este documento faz parte da Espiral da Consciência. Por favor, faça um link para o conjunto completo de módulos quando você compartilhá-lo.*
+*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

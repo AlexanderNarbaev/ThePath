@@ -2,13 +2,13 @@
 lang: en
 module_number: 10
 title: "Education and Mentoring"
-subtitle: "Dialogue Pedagogy, Mentor Certification"
+subtitle: "Learning through dialogue and training mentors"
 version: "1.1"
 ---
 
 ## When a student disagrees
 
-A teenager challenges a mentor and spots a mistake in the example. Losing marks for that would give the student a reason to keep the next question to herself. A Spiral mentor should be able to pause, check the example with the group and change their mind if necessary.
+A teenager challenges a mentor and spots a mistake in the example. Losing marks for that would give the student a reason to keep quiet next time. A Spiral mentor should be able to pause, check the example with the group and change their mind if necessary.
 
 ### Related modules
 
@@ -20,7 +20,7 @@ A teenager challenges a mentor and spots a mistake in the example. Losing marks 
 
 ## Section 1. Paulo Freire’s pedagogy of liberation
 
-### 1.1. The banking model of education
+### 1.1. The “banking” model and the risk of indoctrination
 
 Paulo Freire called it the "banking" model when teachers deposit knowledge in students who return it on an exam. Ethics classes can fall into the same trap. A student might recite all three prohibitions and still be afraid to challenge an adult humiliating a classmate.
 
@@ -30,34 +30,34 @@ Give the group a fictional scene. A teacher reads a student's private note aloud
 
 ### 1.3. Recognising independent thought
 
-Notice whether students distinguish facts from guesses, consider consequences for others and explain their choices. Anyone may pass. Avoid asking children to describe similar events in their own lives.
+Notice whether students distinguish facts from guesses, consider consequences for others and explain their choices. Anyone may pass. Do not ask children to describe similar events in their own lives.
 
-## Section 2. Four weeks of mentor training
+## Section 2. Eight mentor training sessions in four weeks
 
 Two sessions a week, each lasting two to three hours, add up to 16-24 hours. Participants spend most of that time in role play and teaching practice. The course has its own numbering, separate from the Spiral's modules.
 
-### Module 1. Philosophy and ethics of the Spiral (week 1)
-In-depth study of Module 0: axioms, prohibitions, principles, relationship to the state. Case study analysis.
+### Session 1. Philosophy and ethics of the Spiral (week 1)
+Study the axioms, prohibitions, principles and approach to the state in Module 0. Discuss concrete cases.
 
-### Module 2. Guiding dialogue and listening actively (week 1)
-Principles of Nonviolent Communication (Rosenberg). Role-play "Difficult Conversation."
+### Session 2. Guiding dialogue and listening actively (week 1)
+Try Marshall Rosenberg’s principles of nonviolent communication in a role play called “A difficult conversation”.
 
-### Module 3. Sociocracy and decision-making (week 2)
+### Session 3. Sociocracy and decision-making (week 2)
 Chair a circle meeting. Plan the time, hear objections and record the decision.
 
-### Module 4. Conflict resolution and Reconciliation Circles (week 2)
-Full scenario of a Reconciliation Circle (Module 5). Role-play. Facilitator's code of conduct.
+### Session 4. Conflict resolution and Reconciliation Circles (week 2)
+Act out a full Reconciliation Circle using Module 5. Review the facilitator’s code of conduct.
 
-### Module 5. Psychological support and burnout prevention (week 3)
-Signs of burnout, active listening techniques in crisis situations, Empathy Circle (Module 9).
+### Session 5. Psychological support and burnout prevention (week 3)
+Learn to recognise signs of burnout. Practise active listening during a crisis and take part in an Empathy Circle (Module 9).
 
-### Module 6. Teaching children and teenagers (week 3)
-Age-specific characteristics, how to explain Spiral principles through fairy tales, games, dialogues. Lesson development.
+### Session 6. Teaching children and teenagers (week 3)
+Design a session for the age group you teach. Use stories, games and conversations to explore the principles of the Spiral.
 
-### Module 7. Dialogue in the classroom (week 4)
-How to build a course where participants themselves formulate questions. Assessment without grades. Mini-seminar by each participant.
+### Session 7. Dialogue in the classroom (week 4)
+Design a course where participants develop their own questions. Try giving feedback without grades. Each participant leads a short seminar.
 
-### Module 8. Practical assessment and certification (week 4)
+### Session 8. Practical assessment and certification (week 4)
 At the interview, each participant explains their lesson plan, then leads a practice circle or seminar. Those who pass receive the basic certificate.
 
 ## Section 3. Mentoring in the armed forces, police and emergency services
@@ -66,8 +66,8 @@ Mentors help personnel work through ethical questions on duty, including doubts 
 
 ### 3.1. Who can take this course?
 
-- A certified Spiral mentor (basic program).
-- Preferably, experience of service in relevant structures or an understanding of their specific nature.
+- You need the basic Spiral mentor certificate.
+- Experience in the relevant service or an understanding of how it works is helpful.
 
 ### 3.2. Specialist training (20 additional hours)
 
@@ -86,7 +86,7 @@ Mentors help personnel work through ethical questions on duty, including doubts 
 - Preparing recruits for difficult decisions on duty.
 - Support after distressing events, including Empathy Circles and help finding a specialist.
 
-Even when a commander suggests a meeting, anyone can decline. A mentor has no duty to defend a superior's decisions.
+Even when a commander suggests a meeting, anyone can decline. Mentors must not use these sessions to justify a superior’s decisions.
 
 ## Section 4. Programmes for children and teenagers
 
@@ -114,25 +114,25 @@ Participation is voluntary. A club or a class in social studies, ethics or philo
 
 | Lesson | Topic | Method |
 |--------|-------|--------|
-| 1 | What is a "conscious node"? The Two Axioms. | Dialogue, examples from life |
+| 1 | What is a "Conscious Node"? The Two Axioms. | Dialogue, examples from life |
 | 2 | When does the Canon allow lethal force to protect life? Why are there no exceptions for torture or enslavement? | Analysis of historical and contemporary cases |
 | 3 | The Principles of Flourishing: how to apply them in life? | Group work, creating a personal plan |
-| 4 | The Spiral and the State: ethics of power and citizen. | Debate "Where are the boundaries of obedience?" |
+| 4 | Ethical duties of citizens and people in power. | Debate "Where are the boundaries of obedience?" |
 | 5 | Digital Hygiene: how to protect your attention. | Workshop on screen time analysis |
 | 6 | Economics for Life: cooperatives and the common good. | Game "Create Your Own Cooperative" |
 | 7 | Conflicts and How to Resolve Them Without Violence. | Role-play "Reconciliation Circle" |
 | 8 | Technology and Ethics: AI, biohacking, data. | Discussion "Does a robot have the right to kill?" |
 | 9 | Psychology of Stress and How to Help Others. | Grounding and empathy practices |
-| 10 | Global World: Ubuntu, sobornost, dialogue of cultures. | Project "Bridge Between Cultures" |
+| 10 | Ubuntu, sobornost and dialogue between cultures. | Project "Bridge Between Cultures" |
 | 11 | The Long-Term Future: space, ecology, generations. | Essay "Letter to a Great-Grandchild in 2126" |
 | 12 | Final Lesson: my personal ethical code. | Presentation and discussion |
 
 **Teaching Principles:**
 
-- No propaganda. The course does not agitate to join Spiral communities.
+- **No recruitment.** Never use the course to persuade students to join a Spiral community.
 - Respect for diverse worldviews. Students may agree or disagree with the material.
 - Voluntary participation in discussions. No one is obliged to speak.
-- Grades - only in the form of self-assessment and feedback, without coercion.
+- Assessment is limited to self-assessment and voluntary feedback.
 
 ### 4.4. A voluntary coming-of-age ritual
 
@@ -140,7 +140,7 @@ At ages 16-18, teenagers may choose the coming-of-age ritual (Module 3). The com
 
 ## Section 5. Assessment and certification without indoctrination
 
-### 5.1. What to avoid
+### 5.1. Prohibited practices
 
 - Exams on knowledge of "correct answers" (this is the banking model).
 - Punishment for doubt or criticism (in the Spiral, doubt is the engine of development).
@@ -152,7 +152,7 @@ At ages 16-18, teenagers may choose the coming-of-age ritual (Module 3). The com
 - **Portfolio.** Students choose which work to include. Other people's stories and Circle records stay confidential.
 - **Self-assessment** - the student evaluates their own progress.
 - **Peer feedback** - without grades, only constructive comments.
-- **Attestation through demonstration of skills** - conducting a seminar, Reconciliation Circle, ethical consultation.
+- **Demonstration.** Assess skills by watching the participant lead a seminar, a Reconciliation Circle or an ethics consultation.
 
 ### 5.3. Mentor certification
 
@@ -168,7 +168,7 @@ For a community of any size:
 
 - [ ] Age groups identified (or mixed groups with individual assignments).
 - [ ] At least one mentor trained in dialogue pedagogy.
-- [ ] Materials developed (fairy tales, case studies) that account for local culture and secularity.
+- [ ] Stories and case studies reflect local culture and keep the course secular.
 - [ ] The optional course "Foundations of the Spiral" (or its elements) available for adolescents and youth.
 - [ ] Classes for children held at least once a month (2-4 times recommended).
 - [ ] A feedback mechanism in place (anonymous suggestions and criticism).
@@ -181,8 +181,8 @@ For a community of any size:
 ### 7.1. Lesson plan
 
 1. Topic and age group.
-2. A one-sentence goal stating what students will be able to do.
-3. Schedule for older groups. Allow 5 minutes to begin, 15 for discussion, 25 for an activity and 10 for reflection. The final 5 minutes of the hour allow for transitions.
+2. A one-sentence goal stating what students will be able to do and how to check it.
+3. Schedule for older groups. Allow 5 minutes to begin, 15 for discussion, 25 for a game and 10 for reflection. The final 5 minutes of the hour allow for transitions.
 4. Materials and preparation.
 5. Two or three open questions for reflection.
 6. Observations to include in the portfolio without grades.
@@ -197,7 +197,7 @@ For a community of any size:
 
 ### 7.3. A conversation about loyalty to the state
 
-**Teenager, 16.** "I heard the Spiral doesn't back any government. Are you against our country?"
+**Teenager, 16.** "I heard the Spiral doesn't back any state. Are you against our country?"
 
 **Mentor.** "I love my country. Sometimes I disagree with what the government does. What have you heard about our position?"
 

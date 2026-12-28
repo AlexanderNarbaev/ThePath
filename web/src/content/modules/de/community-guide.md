@@ -1,7 +1,7 @@
 ---
 module_number: 98
 title: Eine Gemeinschaft gründen
-subtitle: Vom ersten Treffen zum nachhaltigen Netzwerk – Ein praktischer Leitfaden
+subtitle: Vom ersten Treffen zum tragfähigen Netzwerk – ein praktischer Leitfaden
 lang: de
 audience: Mentoren, Koordinatoren, alle
 path: mentor
@@ -9,260 +9,260 @@ path: mentor
 
 ## Erste Schritte
 
-"Ich lese den Kanon. Möchten Sie sich am Mittwoch zum Tee treffen und über die Teile reden, bei denen wir uns unsicher sind?“ Zwei Personen reichen für das erste Treffen aus. Du brauchst keine Erlaubnis einer anderen Community, um zu reden.
+„Ich lese gerade den Kanon. Hast du Lust, am Mittwoch bei einer Tasse Tee darüber zu reden, was uns daran zweifeln lässt?“ Für das erste Treffen reichen zwei Menschen. Ihr braucht keine Erlaubnis anderer Gemeinschaften, um miteinander zu sprechen.
 
 ### Wen einladen?
 
-Teilen Sie das Manifest und den Kanon mit ein bis drei Personen, die Sie kennen. Versuche es mit einem Kollegen, einem Nachbarn, einem Elternteil aus der Schule oder jemandem, mit dem du ehrenamtlich gearbeitet hast. Sage in einer Interessengruppe, was du ausprobieren möchtest und schlage eine Zeit vor, um euch zu treffen.
+Biete ein bis drei Bekannten das Manifest und den Kanon zum Lesen an. Frag einen Kollegen, eine Nachbarin oder jemanden aus dem Elternchat oder einem ehrenamtlichen Projekt. In einer Interessengruppe kannst du erzählen, was du ausprobieren möchtest, und einen Termin zum Kennenlernen vorschlagen.
 
-Achte darauf, ob ihr euch drei Minuten lang ohne Unterbrechungen zuhören könnt. Jemand, der skeptisch ist, aber bereit ist, eine Praxis auszuprobieren, gibt dir schon etwas, über das du beim nächsten Mal sprechen kannst.
+Achtet darauf, ob ihr einander jeweils drei Minuten zuhören könnt, ohne euch zu unterbrechen. Bleibt dein Gegenüber skeptisch, möchte aber eine Übung ausprobieren, habt ihr schon ein Thema fürs nächste Treffen.
 
-### Wie man sich trifft
+### Welche Form passt zu euch?
 
-| Format | Pros | Cons |
+| Format | Vorteile | Nachteile |
 |--------|------|------|
-| In Person | Einfacher, gemeinsam an etwas zu arbeiten | Reisezeit |
-| Online | Leute können aus verschiedenen Städten beitreten | Bildschirmmüdigkeit |
-| Hybrid | Teilnehmer können wählen, wie sie teilnehmen | Jemand muss Fragen im Chat folgen |
+| Vor Ort | Man kann leichter gemeinsam etwas tun | Anfahrt nötig |
+| Online | Teilnahme aus verschiedenen Städten möglich | Der Bildschirm ermüdet |
+| Hybrid | Alle können wählen, wie sie teilnehmen | Jemand muss die Fragen im Chat im Blick behalten |
 
-Wenn ihr weit auseinander wohnt, beginnt mit einem Anruf. Überlegen Sie, ob ein vierteljährlicher Besuch funktionieren würde. Fragen Sie jeden um Erlaubnis, bevor Sie aufnehmen.
+Wohnt ihr weit auseinander, beginnt mit einem Anruf. Besprecht, ob ein persönliches Treffen im Vierteljahr möglich ist. Holt vor jeder Aufzeichnung die Zustimmung aller Beteiligten ein.
 
-### Was zu lesen
+### Was lesen wir?
 
-Für das Manifest nehmen Sie sich ca. 10 Minuten Zeit, für den Kanon (Modul 0) 20 Minuten. Markiere eine Passage, die du gerne diskutieren möchtest.
+Nimm dir etwa 10 Minuten für das Manifest und 20 Minuten für den Kanon (Modul 0). Markiere mit Bleistift eine Stelle, über die du gern sprechen würdest.
 
-Wählen Sie für eine kurze Probezeit eine Aufgabe aus und vereinbaren Sie, wie sich jeder abmelden kann. Öffnen Sie die [Arbeitsblatt für Schichtbeispiel und Vereinbarung](/de/project/#worksheet) Während des Treffens.
+Wählt für einen kurzen Versuch eine Aufgabe und klärt vorab, wie jeder ablehnen oder aussteigen kann. Das [Beispiel zur Diensteinteilung mit dem Arbeitsblatt für eure Vereinbarung](/de/project/#worksheet) könnt ihr direkt beim Treffen öffnen.
 
-## Ein zweistündiges Erstgespräch
+## Zwei Stunden für das erste Treffen
 
-Das Einführungsgespräch und die Beitrittszeremonie dauern jeweils zwei Stunden. Es sind getrennte Anlässe. Die Gäste können zuhören, die Übungen überspringen und gehen. Um ein Anhänger zu werden, lernt eine Person über Rechte und Pflichten, stellt Fragen und spricht frei die Worte der Entscheidung. Lassen Sie Zeit für Zweifel. Schweigen, Helfen oder Hilfe annehmen macht niemanden zum Mitglied.
+Das Kennenlernen und die einfache Aufnahme dauern jeweils zwei Stunden. Es sind zwei getrennte Treffen. Gäste können allen zuhören, Übungen ablehnen und gehen. Wer Anhänger werden möchte, lernt bei einem eigenen Termin Rechte und Pflichten kennen, stellt Fragen und spricht aus freiem Willen die Worte der Entscheidung. Gebt der Person Zeit, wenn sie Zweifel hat. Weder Schweigen noch Mitarbeit noch die Annahme von Hilfe machen jemanden zum Mitglied.
 
-Entscheide am Ende des Treffens, ob ihr euch noch einmal treffen wollt. Die Teilnahme verpflichtet Sie nicht zur Mitgliedschaft. Die Zeremonie für den Beitritt als Follower ist ein separates Event (Modul 0).
+Entscheidet am Ende des Treffens, ob ihr euch wiedersehen wollt. Das Kennenlernen verpflichtet niemanden zum Beitritt. Die einfache Aufnahme als Anhänger findet gesondert statt (Modul 0).
 
-### Vorlage für Agenda
+### Vorlage für die Tagesordnung
 
-**1. Einführungskreis (20 Minuten)**
+**1. Vorstellungsrunde (20 Minuten)**
 
-Jeder Teilnehmer (einschließlich des Initiators) spricht – ohne Unterbrechung – über drei Dinge:
-- Warum bin ich hier? Was hat mich zur Spirale geführt? Persönliche Erfahrung, keine abstrakte Überlegung.
-- Worauf hoffe ich? Was will ich von der Gemeinschaft – Unterstützung, gemeinsame Projekte, Praktiken, Sinn?
-- Was beschäftigt mich? Habe ich Sorgen, Zweifel, Ängste – nennt sie.
+Alle dürfen ohne Unterbrechung zu drei Fragen sprechen, auch wer das Treffen angeregt hat.
+- Warum bin ich hier? Welche persönliche Erfahrung hat mich zur Spirale geführt? Bleibt möglichst bei konkreten Erlebnissen.
+- Worauf hoffe ich? Was erwarte ich von der Gemeinschaft? Unterstützung, gemeinsame Projekte, Übungen, Sinn?
+- Was beunruhigt mich? Sorgen, Zweifel und Ängste dürfen zur Sprache kommen.
 
-Wenn eine Person spricht, hören die anderen zu. Es ist in Ordnung, zu übergeben. Teilen Sie die 20 Minuten gleichmäßig, einschließlich der Moderator. Bei fünf Personen ist das jede vier Minuten.
+Während einer spricht, hören die anderen zu. Wer möchte, kann seine Runde auslassen. Teilt die 20 Minuten gleichmäßig auf, auch der Moderator zählt mit. Seid ihr zu fünft, hat jeder vier Minuten.
 
 **2. Lesen des Kanons (15 Minuten)**
 
-Lesen Sie abwechselnd die ersten drei Abschnitte des Kanons laut vor. Sie decken die zwei Axiome, Drei Verbote und Vier Prinzipien ab. Danach eine Schweigeminute einlegen.
+Lest reihum die ersten drei Abschnitte des Kanons über die beiden Axiome, die drei Verbote und die vier Prinzipien vor. Lasst anschließend eine Minute Stille.
 
 **3. Diskussion (40 Minuten)**
 
-Drei Runden von ~13 Minuten. Der Moderator stellt Fragen – jeder antwortet freiwillig:
+Drei Runden von jeweils etwa 13 Minuten. Der Moderator stellt die Fragen. Wer möchte, antwortet.
 
-- **Runde 1: Was resonierte?** Welches Axiom, Verbot oder Prinzip löste ein inneres "Ja" aus? Was fühlte sich selbstverständlich an?
-- **Runde 2. Was fragst du?** Sie können die Verbote selbst und die Art und Weise, wie wir sie interpretieren, in Frage stellen. Gib ein Beispiel. Wer könnte unter der vorgeschlagenen Entscheidung leiden? Niemand auf dieser Versammlung kann für die Aufhebung eines Verbots stimmen.
-- **Runde 3: Was macht dir Angst?** Gibt es etwas in der Spirale, das Angst verursacht, zum Beispiel: "Könnte das zu einem Kult werden?", "Wie passt das zu meinem Glauben?", "Ist das unter dem derzeitigen Regime riskant?"
+- **Runde 1. Was hat dich angesprochen?** Bei welchem Axiom, Verbot oder Prinzip hast du innerlich „Ja“ gesagt? Was schien dir selbstverständlich?
+- **Runde 2. Was wirft Fragen auf?** Ihr könnt über die Verbote selbst und über ihre Auslegung streiten. Nennt ein Beispiel. Wem würde die vorgeschlagene Lösung schaden? Bei diesem Treffen lässt sich kein Verbot durch Abstimmung aufheben.
+- **Runde 3. Was macht dir Angst?** Etwa „Könnte daraus eine Sekte werden?“, „Wie verträgt sich das mit meinem Glauben?“ oder „Ist das unter der jetzigen Regierung gefährlich?“
 
-Wenn dir die Zeit ausgeht, schreibe dir eine offene Frage für das nächste Mal auf.
+Reicht die Zeit nicht für eine Antwort, notiert die offene Frage für das nächste Treffen.
 
 **4. Drei Übungen (10 Minuten)**
 
-Führen Sie drei Übungen aus Modul 3 gemeinsam durch:
-- Morgengedanken (angepasst: "Welche Gedanken bringe ich in diese Gemeinschaft?")
-- Digital Shield (angepasst: eine Schweigeminute ohne Telefone)
-- Abend-Reflexion (angepasst: "Was nehme ich aus diesem Treffen mit?")
+Probiert gemeinsam drei Übungen aus Modul 3 in einer angepassten Form aus.
+- Morgendlicher Vorsatz. „Mit welchem Vorsatz komme ich in diese Gemeinschaft?“
+- Digitaler Schild. Eine Minute Stille ohne Handys.
+- Rückblick am Abend. „Was nehme ich von diesem Treffen mit?“
 
-Nutzen Sie die verbleibenden sieben Minuten, um von allen zu hören, die Eindrücke teilen möchten.
+In den übrigen sieben Minuten kann jeder, der möchte, von seinen Eindrücken erzählen.
 
 **5. Planung (30 Minuten)**
 
-Konkrete Vereinbarungen zum Verlassen mit:
+Haltet zum Schluss konkrete Vereinbarungen fest.
 
-- **Der Meeting-Rhythmus:** Wie oft? Wöchentlich? Zweiwöchentlich? Wochentag, Uhrzeit, Dauer.
-- **Format:** persönlich, online, gemischt? Wo treffen wir uns das nächste Mal?
-- Wählen Sie aus, wie Sie in Kontakt bleiben möchten, zum Beispiel per Nachricht oder E-Mail. Fragen Sie, bevor Sie jemanden zu einem Chat hinzufügen.
-- **Nächstes Treffen Thema:** Was lesen wir / diskutieren? Schlägen Sie Modul 2 (Ethik) oder Modul 3 (Praktiken) vor.
-- **Wer macht was:** Wer bringt Tee? Wer bereitet eine kurze Modulzusammenfassung vor? Wer moderiert das nächste Meeting?
+- **Termine.** Wie oft, an welchem Tag, um welche Uhrzeit und wie lange treffen wir uns?
+- **Format.** Vor Ort, online oder hybrid? Wo findet das nächste Treffen statt?
+- Wählt einen Kontaktweg, etwa Messenger oder E-Mail. Fügt Personen nur mit ihrer Zustimmung einem Chat hinzu.
+- **Thema des nächsten Treffens.** Was lesen und besprechen wir? Schlagt Modul 2 oder Modul 3 vor.
+- **Wer übernimmt was?** Wer bringt Tee mit? Wer fasst ein Modul zusammen? Wer leitet das nächste Treffen?
 
-Senden Sie eine Aufzeichnung der Vereinbarungen an diejenigen, die danach gebeten haben.
+Schickt die schriftliche Vereinbarung an alle, die darum gebeten haben.
 
 **6. Abschluss (5 Minuten)**
 
-Bitten Sie jeden, mit einem Wort zu beschreiben, wie er sich fühlt. Der Moderator geht als letzter. Lassen Sie die Antworten ohne Diskussion stehen.
+Wer möchte, sagt in einem Wort, wie es ihm gerade geht. Der Moderator spricht zuletzt. Lasst die Antworten ohne Diskussion stehen.
 
-## Teilen der Arbeit
+## Die Arbeit aufteilen
 
-Wenn Sie zu zweit sind, kann einer das Meeting leiten und der andere kann Notizen machen und eine Erinnerung senden. Tauschen Sie das nächste Mal.
+Seid ihr zu zweit, kann einer das Treffen leiten, während der andere die Beschlüsse notiert und an den nächsten Termin erinnert. Tauscht beim nächsten Mal die Rollen.
 
-### Drei rotierende Rollen
+### Drei Rollen im Wechsel
 
-| Rolle | Was sie tun | Term |
+| Rolle | Aufgaben | Dauer |
 |------|-------------|------|
-| **Meeting Facilitator** | Bereitet Tagesordnung, Uhren Zeit, hält den Kreis | Ein Treffen, dann geht es weiter |
-| **Note Keeper** | Erfasst Vereinbarungen, sendet eine kurze Zusammenfassung | 1–2 Monate, dann geht es weiter |
-| Kontaktperson | Verwaltet den Chat und sendet Erinnerungen | 3 bis 6 Monate |
+| **Moderation** | Tagesordnung vorbereiten, auf die Zeit achten und den Gesprächskreis leiten | Nach jedem Treffen wechseln |
+| **Protokoll** | Vereinbarungen notieren und eine kurze Zusammenfassung verschicken | Nach 1–2 Monaten wechseln |
+| **Kommunikation** | Chat betreuen und an Treffen erinnern | 3–6 Monate |
 
-Diese Zeitlimits gelten für Meetingrollen. Jeder kann eine Rolle ausprobieren oder ablehnen.
+Die Zeitangaben gelten für die Aufgaben rund um die Treffen. Jeder darf eine Rolle ausprobieren und sie wieder abgeben.
 
 ### Einigung erzielen
 
-Schreibe den Vorschlag auf, nimm Fragen entgegen und höre Einwände an. Angenommen, Sie planen, sich mittwochs zu treffen, aber die Person mit dem Schlüssel arbeitet mittwochs spät. Ziehe einen anderen Tag in Betracht oder finde jemanden, der auch einen Schlüssel halten kann. Fragen Sie noch einmal, welche Hindernisse noch bestehen. Wenn keine begründeten Einwände vorliegen, wird der Vorschlag angenommen.
+Schreibt den Vorschlag auf, lasst alle Fragen stellen und hört euch die Einwände an. Angenommen, ihr wollt euch mittwochs treffen, aber die Person, die den Raum aufschließt, arbeitet mittwochs bis spät abends. Besprecht einen anderen Tag oder findet eine zweite Person mit Schlüssel. Fragt erneut, welche Hindernisse noch bestehen. Gibt es keine begründeten Einwände mehr, ist die Entscheidung getroffen.
 
-### Wenn Sie eine Versammlung und einen Rat brauchen
+### Wann brauchen wir eine Mitgliederversammlung und einen Rat?
 
-In einer etablierten Gemeinschaft nimmt die Generalversammlung Mitglieder auf, genehmigt den Haushalt, wählt den Rat und kann seine Mitglieder abberufen. Er trifft sich in der Regel monatlich. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung einberufen. Die Änderung der Satzung bedarf der Zustimmung von zwei Dritteln der Mitglieder.
+In einer etablierten Gemeinschaft nimmt die Mitgliederversammlung neue Mitglieder auf, beschließt den Haushalt, wählt den Rat und kann seine Mitglieder abberufen. Sie tritt gewöhnlich einmal im Monat zusammen. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung verlangen. Für eine Satzungsänderung ist die Versammlung nur beschlussfähig, wenn mindestens zwei Drittel der Mitglieder anwesend sind.
 
-Der Rat hat drei bis fünf Mitglieder. Jeder von ihnen dient für ein bis zwei Jahre, ohne aufeinanderfolgende Amtszeiten. Der Rat führt die Geschäfte zwischen den Sitzungen im Rahmen des genehmigten Budgets (Modul 8, Abschnitt 9) durch. Ausschluss und Berufung folgen dem gesonderten Verfahren in Modul 5, Abschnitt 8.
+Der Rat hat 3–5 Mitglieder. Die Amtszeit beträgt 1–2 Jahre. Zwei Amtszeiten in Folge sind ausgeschlossen. Zwischen den Versammlungen führt der Rat die Geschäfte im Rahmen des genehmigten Haushalts (Modul 8, Abschnitt 9). Für Ausschluss und Anfechtung gilt das gesonderte Verfahren aus Modul 5, Abschnitt 8.
 
 ### Ein Beispielplan
 
-| Frequenz | Event | Format |
+| Häufigkeit | Veranstaltung | Format |
 |-----------|-------|--------|
 | Wöchentlich | Übungskreis | Gemeinsame Praktiken, Diskussion |
 | Monatlich | Versammlung der Vernunft | Ein Modul lesen und diskutieren |
-| Monatlich | Civic Ritual | Offenes Treffen mit Gästen |
-| Quartal | Retreat oder Ausflug | Ein Tag oder ein Wochenende |
-| Jährlich | Nacht der Spirale | Lesen Sie den Mythos und teilen Sie eine Mahlzeit |
+| Monatlich | Bürgerritual | Offenes Treffen mit Gästen |
+| Vierteljährlich | Retreat oder Ausflug | Ein Tag oder ein Wochenende |
+| Jährlich | Nacht der Spirale | Den Mythos lesen und gemeinsam essen |
 
-Wähle ein Tempo, das du halten kannst. Manche Gruppen können nur eine halbe Stunde pro Woche zur Verfügung haben.
+Beginnt mit einem Rhythmus, den ihr durchhalten könnt. Manche Gruppen haben nur eine halbe Stunde pro Woche Zeit.
 
-## Wenn der Gruppe der Raum ausgeht
+## Wenn der Platz in der Gruppe knapp wird
 
-Erwägen Sie, zu wachsen, wenn das Folgende vertraut klingt.
-- Meetings sind seit mehr als 3 Monaten stabil.
-- Es gibt einen Kern von 5-7 regelmäßigen Teilnehmern.
+Es lohnt sich, über eine Erweiterung nachzudenken, wenn ihr Folgendes beobachtet.
+- Die Treffen finden schon im dritten Monat oder länger regelmäßig statt.
+- Es gibt einen festen Kreis von 5–7 Teilnehmern.
 - Neue Leute zeigen Interesse.
-- Das aktuelle Format (Zuhause, Wohnung) hat Schwierigkeiten, jedem zu passen.
+- Zu Hause findet ihr kaum noch alle Platz.
 
-### Wann nach Split?
+### Wann lohnt sich eine Aufteilung?
 
-Bei 15 bis 20 Personen dauert selbst eine zweiminütige Einführung 30 bis 40 Minuten. Wenn einige Leute selten an der Reihe sind, versuche, dich für eine Weile aufzuteilen. Es gibt mehrere Möglichkeiten, dies zu tun.
-- **Geografisch gesehen:** Wir haben zwei Gruppen in verschiedenen Teilen der Stadt.
-- **Thematisch:** Eine Gruppe konzentriert sich auf Praktika, eine andere auf das Studium von Modulen, eine dritte auf gemeinsame Projekte.
-- **Nach dem Zeitplan:** Gruppen mit unterschiedlichen Rhythmen (Morgen, Abend, Wochenende).
+Bei 15–20 Personen dauert schon die Vorstellungsrunde eine halbe Stunde bis 40 Minuten, wenn jeder nur zwei Minuten spricht. Kommen manche regelmäßig zu kurz, teilt euch versuchsweise für eine Weile auf. Es gibt mehrere Möglichkeiten.
+- **Nach Wohnort.** Zwei Gruppen treffen sich in verschiedenen Stadtteilen.
+- **Nach Thema.** Eine Gruppe widmet sich den Übungen, eine zweite liest die Module, eine dritte arbeitet an gemeinsamen Projekten.
+- **Nach den Möglichkeiten der Mitglieder.** Manche treffen sich morgens, andere abends oder am Wochenende.
 
 Die Gruppen bleiben im selben Netzwerk und treffen sich monatlich oder vierteljährlich.
 
-### Bleiben Sie in Kontakt
+### Wie bleiben wir in Kontakt?
 
-Unabhängige Communities können Veranstaltungen und Ressourcen teilen.
-- **Vierteljährliche regionale Meetups** — Vertreter verschiedener Gemeinschaften aus einer Stadt/Region.
-- **Jahresversammlung** — persönlich, wenn möglich; Online-Streaming für Teilnehmer aus der Ferne.
-- **Gemeinsamer Online-Hub** — Veranstaltungskalender, Ressourcenbibliothek, Gemeinschaftsverzeichnis (Teilnahme freiwillig).
+Unabhängige Gemeinschaften können gemeinsame Treffen vereinbaren und Materialien austauschen.
+- **Regionale Treffen.** Vertreter der Gemeinschaften einer Stadt oder Region kommen einmal im Vierteljahr zusammen.
+- **Jahresversammlung.** Möglichst vor Ort mit einer Onlineübertragung für alle, die weiter entfernt sind.
+- **Gemeinsame Internetseite.** Ein Veranstaltungskalender, eine Materialsammlung und ein Verzeichnis der Gemeinschaften. Die Teilnahme ist freiwillig.
 
-Jede Gemeinde trifft ihre eigenen Entscheidungen. Wenn die Gemeinden nicht übereinstimmen, laden Sie einen unabhängigen Mediator ein (Modul 5).
+Jede Gemeinschaft entscheidet selbst. Bei Streit zwischen Gemeinschaften ladet einen unabhängigen Mediator ein (Modul 5).
 
-## Raum und Ressourcen: Woraus es besteht
+## Räume und gemeinsame Mittel
 
-### Wo zu sammeln?
+### Wo können wir uns treffen?
 
-| Space Type | Kapazität | Pros | Cons |
+| Ort | Personenzahl | Vorteile | Nachteile |
 |-----------|----------|------|------|
-| **Heimversammlungen** | Bis zu 8 | Kostenloser, gemütlicher Küchenzugang | Gastgeberbelastung, persönliche Grenzen |
-| **Gemietetes Zimmer** | 10–30 | Neutrales Gebiet, geräumig | Geld, Buchung, Formalität |
-| **Park / Natur** | Any | Frei, Körperlichkeit, saisonal | Wetter, kein Strom |
-| **Coworking / Café** | 5–15 | Praktisch, Kaffee, Projektor | Lärm, jemand anderes Raum |
-| **Online (Zoom, Jitsi)** | Any | Keine Geographie, Aufnahme | Bildschirmmüdigkeit, schwächere Verbindung |
+| **Treffen zu Hause** | Bis zu 8 | Kostenlos, gemütlich, Küche vorhanden | Belastung für die Gastgeber, persönliche Grenzen |
+| **Gemieteter Saal** | 10–30 | Neutraler Ort, viel Platz | Kosten, Buchung, förmlicher Rahmen |
+| **Park oder Natur** | Beliebig | Kostenlos, Bewegung und bewusstes Erleben der Jahreszeiten | Wetter, kein Strom |
+| **Coworking-Space oder Café** | 5–15 | Praktisch, Kaffee, Projektor | Lärm, fremde Räume |
+| **Online (Zoom, Jitsi)** | Beliebig | Ortsunabhängig, Aufzeichnung mit Zustimmung möglich | Ermüdung am Bildschirm, schlechte Verbindung |
 
-Empfehlung: Beginnen Sie mit Heimversammlungen. Es ist billig, intim und erfordert keine Bürokratie. Wenn Sie es überwinden — mieten Sie ein Zimmer und teilen Sie die Kosten.
+Wir empfehlen zu Beginn Treffen zu Hause. Sie sind günstig, persönlich und unkompliziert. Wird der Platz knapp, mietet gemeinsam einen Saal und teilt die Kosten.
 
 ### Gemeinsam genutzte Ressourcen
 
-Es gibt keine Mitgliedsbeiträge. Leihen Sie etwas, bringen Sie Ihre Zeit freiwillig ein oder tragen Sie mit, was Sie können, zur Raummiete bei.
-- **Bibliothek** — Bücher über Philosophie, Wissenschaft, Ethik; Mitglieder bringen ihre eigenen mit, leihen zum Lesen aus.
-- **Übungskit** — Kerzen, Matten, Timer, Papier, Stifte für Kreise.
-- **Notfallfonds.** Vereinbaren Sie im Voraus ein Ausgabenlimit für Notfälle und wer der Versammlung Bericht erstattet.
-- **Werkzeuge** — für gemeinsame Projekte: Reparaturen, Aufräumarbeiten, Bauarbeiten.
+Es gibt keine Mitgliedsbeiträge. Du kannst etwas zur gemeinsamen Nutzung anbieten, Zeit einbringen oder dich freiwillig an der Miete beteiligen.
+- **Bibliothek.** Die Teilnehmer bringen eigene Bücher zu Philosophie, Wissenschaft und Ethik mit und leihen sich die Bücher anderer aus.
+- **Material für die Übungen.** Kerzen, Matten, Timer, Papier und Stifte für die Kreise.
+- **Notfallfonds.** Er hilft in Notlagen. Legt vorher eine Obergrenze für dringende Ausgaben fest und vereinbart, wer der Versammlung Rechenschaft ablegt.
+- **Werkzeuge.** Für gemeinsame Reparaturen, Aufräumaktionen und Bauarbeiten.
 
-### Digitale Werkzeuge und Tools
+### Digitale Werkzeuge
 
-| Task | Werkzeug | Why |
+| Aufgabe | Werkzeug | Wozu? |
 |------|------|-----|
-| **Chat** | Signal oder Telegramm | Privatsphäre (Signal) oder Komfort (Telegramm) |
-| **Freigegebener Kalender** | Google Calendar / Nextcloud | Transparenz, Mahnungen |
-| **Freigegebene Notizen** | HedgeDoc / Notion / Obsidian | Collaborative Minutemaking |
+| **Chat** | Signal oder Telegram | Privatsphäre (Signal) oder einfache Bedienung (Telegram) |
+| **Gemeinsamer Kalender** | Google Calendar / Nextcloud | Übersicht und Erinnerungen |
+| **Gemeinsame Notizen** | HedgeDoc / Notion / Obsidian | Gemeinsam Protokoll führen |
 | **Videoanrufe** | Jitsi Meet | Überprüfen, ob Gäste per Einladung teilnehmen können |
 | **Newsletter** | E-Mail (Mailchimp / Listmonk) | Für diejenigen, die nicht in Chats sind |
 
-In den ersten sechs Monaten sind Chat, Kalender und Notizen möglicherweise alles, was Sie brauchen.
+Für die ersten sechs Monate genügen ein Chat, ein Kalender und gemeinsame Notizen.
 
 ## Wenn Schwierigkeiten auftreten
 
 | Problem | Wie es sich zeigt | Was zu tun ist |
 |---------|----------------|------------|
-| **Aktivmitglied Burnout** | "Ich trage alles", Groll, Abschied | Rollenrotation, "keine Schuld" -Politik, obligatorische Ruhe |
-| **Meinungsverschiedenheiten über die Richtung** | Argumente über "wohin wir gehen" | Vernunftsammeln mit Erleichterung, Einwilligung |
-| Persönlicher Konflikt | Zwei Personen können sich nicht mehr ein Zimmer teilen | Sprechen Sie separat mit ihnen und prüfen Sie, ob das Treffen sicher ist (Modul 5) |
-| **"Ewiger Gast"** | Jemand besucht, aber engagiert sich nicht | Drücke nicht. Die Teilnahme ist freiwillig. Akzeptiere sie. |
-| **Anwesenheitsrückgang** | War 10, jetzt 3 | Normal. Keine Panik. Fragen Sie diejenigen, die "warum" gegangen sind, ohne Vorwurf. |
-| **Dominanz** | Eine Stimme ist immer am lautesten | Facilitator Balances; "ununterbrochener Kreis" Regel |
-| Enttäuschung | "Ich dachte, es wäre anders" | Erneut prüfen, was die Leute vom ersten Treffen erwartet haben |
+| **Burnout bei besonders Aktiven** | „Alles bleibt an mir hängen“, Verbitterung, Rückzug | Rollen wechseln, niemandem Vorwürfe machen, feste Erholungszeiten einplanen |
+| **Uneinigkeit über den Kurs** | „Wohin wollen wir eigentlich?“ | Eine moderierte Versammlung der Vernunft abhalten und im Konsent entscheiden |
+| **Persönlicher Konflikt** | Zwei Menschen ertragen es nicht mehr, im selben Raum zu sein | Mit jedem einzeln sprechen und prüfen, ob ein Treffen sicher ist (Modul 5) |
+| **„Dauergast“** | Jemand kommt, beteiligt sich aber nicht | Das stehen lassen und keinen Druck ausüben. Die Teilnahme ist freiwillig |
+| **Weniger Teilnehmer** | Erst kamen 10, jetzt 3 | Das kann passieren. Ruhig und ohne Vorwurf bei den Ferngebliebenen nachfragen, warum sie nicht mehr kommen |
+| **Dominanz** | Eine Stimme ist immer am lautesten | Der Moderator sorgt für ausgewogene Redezeiten. Im Kreis darf jeder ausreden |
+| **Enttäuschung** | „Ich hatte mir das anders vorgestellt“ | Offen darüber sprechen, wo die Erwartungen und die Wirklichkeit auseinandergehen |
 
-### Versöhnungskreis der Evangelischen Kirche
+### Versöhnungskreise
 
-Ein geschulter Moderator bietet zunächst jedem Partner einen separaten Unterstützungskreis an. Ein gemeinsames Treffen findet nur statt, wenn es sicher ist und alle einverstanden sind. Jeder kann sich mitten in der Unterhaltung zurückziehen.
+Ein geschulter Moderator bietet beiden Seiten zunächst getrennte Unterstützungskreise an. Ein gemeinsames Treffen findet nur statt, wenn es sicher ist und alle einverstanden sind. Jeder kann auch während des Gesprächs aussteigen.
 
-Wenn die Parteien sich darauf einigen, wie der Schaden wiedergutgemacht werden soll, schreiben Sie auf, wer was tun wird und bis wann. Legen Sie ein Prüfungsdatum für eine bis vier Wochen später fest. Siehe Modul 5, Abschnitte 2 und 9, wann man einen Kreis vermeiden oder Hilfe von außen suchen sollte.
+Wenn die Beteiligten sich einigen, schreibt auf, wer den Schaden bis wann wiedergutmacht. Vereinbart eine Überprüfung in 1–4 Wochen. Wann kein Kreis stattfinden darf und wann ihr Hilfe holen müsst, beschreiben die Abschnitte 2 und 9 von Modul 5.
 
-### Burnout Prävention und Therapie
+### Burnout vorbeugen
 
-- Wechseln Sie sich ab, um Meetings zu erleichtern.
+- Wechselt euch bei der Leitung der Treffen ab.
 - Jeder kann sich einen Monat freinehmen, ohne zu erklären, warum.
-- Frage Leute, die dich verlassen, ob sie mit dir in Kontakt bleiben wollen.
-- Feiern Sie Ihr zehntes Treffen oder den Abschluss eines Moduls zusammen.
+- Fragt diejenigen, die gehen, ob sie in Kontakt bleiben möchten.
+- Feiert gemeinsam das zehnte Treffen oder den Abschluss eines Moduls.
 
-### Wenn Meetings aufhören
+### Wenn keine Treffen mehr stattfinden
 
-Menschen bewegen sich, werden müde oder haben unterschiedliche Vorstellungen von der Zusammenarbeit. Geben Sie ausgeliehene Gegenstände zurück, rechnen Sie mit geteiltem Geld und entscheiden Sie, was Sie mit dem Chat tun sollen. Schreibe auf, was du wiederholen möchtest, wenn du in einem Monat oder Jahr wieder eine Gruppe startest.
+Menschen ziehen um, werden müde oder haben unterschiedliche Vorstellungen von der gemeinsamen Arbeit. Gebt geliehene Gegenstände zurück, legt Rechenschaft über das gemeinsame Geld ab und entscheidet, was aus dem Chat wird. Schreibt auf, was ihr wiederholen möchtet, falls ihr in einem Monat oder einem Jahr eine neue Gruppe gründet.
 
-## Die Gemeinde und ihre Nachbarn
+## Die Gemeinschaft und ihre Nachbarn
 
-### Meetings zu Hause
+### Treffen zu Hause
 
-Wenn du regelmäßige Besucher erwartest, lass die Nachbarn wissen, wann die Treffen enden und wie sie dich erreichen können, wenn es laut ist. Es ist nicht nötig, die Teilnehmer zu nennen. Wenn die Öffentlichkeit jemandem ein Risiko darstellt, siehe Modul 4, Abschnitt 6.
+Wenn regelmäßig Gäste zu dir kommen, sag den Nachbarn, wann das Treffen endet und wie sie dich erreichen können, falls es laut wird. Die Namen der Teilnehmer brauchen sie dafür nicht. Könnte eine öffentliche Bekanntgabe jemanden gefährden, lies Abschnitt 6 von Modul 4.
 
-### Offene Sitzungen
+### Offenes Treffen für Gäste
 
-Einmal im Monat kannst du ein Bürgerritual veranstalten (Modul 3, Teil 3.3). Stellen Sie die Spirale kurz vor, sprechen Sie über ein lokales Thema und nehmen Sie sich Zeit für ein Gespräch bei einem Tee. Die Gäste entscheiden selbst, ob sie wiederkommen.
+Einmal im Monat könnt ihr das Bürgerritual veranstalten (Modul 3, Teil 3.3). Stellt die Spirale kurz vor, besprecht ein örtliches Problem und lasst Zeit für ein Gespräch bei einer Tasse Tee. Die Gäste entscheiden selbst, ob sie wiederkommen.
 
 ### Projekte für die Nachbarschaft
 
-Fragen Sie Nachbarn, was helfen könnte. Wählen Sie ein Projekt und vereinbaren Sie einen Termin.
+Fragt die Nachbarn, was sie gebrauchen können. Wählt eine Aufgabe und vereinbart einen Termin.
 
 | Projekt | Was wir tun | Ressourcen |
 |---------|-----------|-----------|
-| **Cleanup** | Reinigen Sie einen Park, Hof, Flussufer | Handschuhe, Taschen, 2 Stunden |
-| **Repair Café** | Kostenlose Reparatur von Nachbarn Sachen | Werkzeuge, Fähigkeiten |
-| **Skill-Sharing** | Kostenlose Mini-Lektionen: Sprachen, Programmieren, Basteln | Das Wissen der Mitglieder |
-| **Kinderbetreuung coop** | Gemeinsame Kinderbetreuung, Babysitting-Austausch | Vertrauen, Planung und Planung |
-| **Altenhilfe** | Lebensmittel, Medizin, Gespräch für einsame Nachbarn | Koordinierung, Verkehr |
+| **Aufräumaktion** | Park, Hof oder Flussufer aufräumen | Handschuhe, Müllsäcke, 2 Stunden |
+| **Repair Café** | Dinge der Nachbarn kostenlos reparieren | Werkzeuge, handwerkliches Können |
+| **Wissen austauschen** | Kostenlose Kurzstunden in Sprachen, Programmieren oder Handarbeit | Wissen der Teilnehmer |
+| **Kinderbetreuung** | Gemeinsam Kinder betreuen, beim Babysitten abwechseln | Vertrauen, Zeitplan |
+| **Hilfe für Ältere** | Lebensmittel und Medikamente bringen, mit einsamen Nachbarn sprechen | Absprachen, Transport |
 
-### Was Sie einen lokalen Anwalt fragen sollten
+### Was ihr mit einem Anwalt vor Ort klären solltet
 
-| Format | Fragen, bevor Sie beginnen |
+| Format | Fragen vor dem Start |
 |--------|----------------------------|
-| Informelle Gruppe | Welche Regeln gelten für Meetings? Wer unterzeichnet den Mietvertrag und ist für die Zahlungen verantwortlich? |
-| Registrierte gemeinnützige Organisation | Wie eröffnen wir ein Konto? Können wir uns um Fördermittel bewerben? Welche Meldungen müssen wir einreichen? |
+| Informelle Gruppe | Welche Regeln gelten für Treffen? Wer unterschreibt den Mietvertrag und ist für die Zahlungen verantwortlich? |
+| Eingetragene gemeinnützige Organisation | Wie eröffnen wir ein Konto? Dürfen wir Fördermittel erhalten? Welche Berichte müssen wir vorlegen? |
 
 ## Checkliste für die ersten Schritte
 
-Diese Daten sind Vorschläge. Wenn ein Schritt länger dauert, passen Sie die folgenden Daten an.
+Die Zeitangaben in der Tabelle sind Vorschläge. Braucht ihr länger, verschiebt die nächsten Treffen.
 
-| Step | Action | Ungefähre Zeitleiste |
+| Schritt | Aufgabe | Ungefährer Zeitpunkt |
 |------|--------|---------------------|
-| 1 | Lesen Sie das Manifest und den Kanon (Modul 0) | Tag 0 |
-| 2 | Finden Sie 1–3 Gleichgesinnte, teilen Sie Materialien | Woche 1–2 |
-| 3 | Halten Sie die erste Versammlung mit der Vorlage ab (siehe oben) | Woche 3 |
-| 4 | Vereinbaren Sie Meeting-Rhythmus, Kommunikationskanal, Rollen | Woche 3 (während der ersten Versammlung) |
-| 5 | Führen Sie vier regelmäßige Meetings durch | Erster Monat nach der Einführung |
-| 6 | Probiere einen Versöhnungskreis mit einem ausgebildeten Moderator und einem fiktiven Streit | Monat 2 |
-| 7 | Lade Gäste zum ersten Bürgerritual ein | Monat 3 |
-| 8 | Ein Serviceprojekt starten (Aufräumen, Reparaturcafé, Skill-Sharing) | Monat 3–4 |
-| 9 | Diskutieren Sie die Zukunft: Wachsen, stabilisieren oder spalten | Monat 6 |
+| 1 | Manifest und Kanon lesen (Modul 0) | Tag 0 |
+| 2 | 1–3 Gleichgesinnte finden und die Texte mit ihnen teilen | Woche 1–2 |
+| 3 | Erstes Treffen nach der obigen Vorlage abhalten | Woche 3 |
+| 4 | Rhythmus, Kontaktweg und Rollen vereinbaren | Woche 3 (beim ersten Treffen) |
+| 5 | Vier regelmäßige Treffen abhalten | Erster Monat nach dem Kennenlernen |
+| 6 | Mit einem geschulten Moderator an einem erfundenen Streit einen Versöhnungskreis üben | Monat 2 |
+| 7 | Gäste zum ersten Bürgerritual einladen | Monat 3 |
+| 8 | Ein erstes Projekt für andere beginnen (Aufräumaktion, Repair Café, Wissensaustausch) | Monat 3–4 |
+| 9 | Über die Zukunft sprechen. Wachsen, die Gruppe festigen oder uns aufteilen? | Monat 6 |
 
 ### Nach 6 Monaten
 
-Gehen Sie zurück zu den Notizen von Ihrem ersten Meeting. Welche Pläne sprechen noch an? Wenn andere an Mentoring interessiert sind, lernen Sie die Module 0, 2, 3, 4, 5, 9 und 10 zusammen. Wenn die nächste Nachbarschaft um Hilfe bittet, biete deine Agenda an oder besuche ihr erstes Treffen.
+Lest die Notizen vom ersten Treffen noch einmal. Was von dem, was ihr euch vorgenommen habt, möchtet ihr weiter tun? Interessieren sich andere für Mentoring, geht gemeinsam die Module 0, 2, 3, 4, 5, 9 und 10 durch. Bittet ein Nachbarviertel um Hilfe beim ersten Treffen, gebt die Tagesordnung weiter oder kommt zu Besuch.
 
-## Ein Hinweis für Neulinge
+## Was du beim Einstieg wissen solltest
 
-Bei einem offenen Meeting können Sie zuhören, peinliche Fragen stellen oder ohne Erklärung gehen. Die Gemeinschaft erfordert keinen religiösen Glauben, Gehorsam gegenüber Mentoren oder politische Unterstützung. Die Spirale stellt keine Kandidaten vor. Abschnitt 5 des Kanons erklärt, wie man beitritt und welche Rechte Mitglieder haben.
+Bei einem offenen Treffen darfst du zuhören, unbequeme Fragen stellen und ohne Erklärung gehen. Die Gemeinschaft verlangt weder Glauben noch Gehorsam gegenüber einem Mentor noch politische Unterstützung. Die Spirale stellt keine Kandidaten auf. Abschnitt 5 des Kanons erläutert die Aufnahmebedingungen und die Rechte der Teilnehmer.

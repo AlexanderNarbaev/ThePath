@@ -1,86 +1,86 @@
 ---
 module_number: 9
-title: Psicologia e Saúde
-subtitle: Prevenção do esgotamento e cuidado após experiências traumáticas
+title: Psicologia e saúde
+subtitle: Prevenção do esgotamento e cuidado diante do trauma coletivo
 lang: pt
 version: '1.1'
 ---
 
 ## Como oferecer ajuda
 
-"Eu posso fazer o seu turno no sábado, isso ajudaria?" É uma oferta que alguém pode recusar sem ter que explicar por quê. Às vezes, eles preferem que você fique com eles por um tempo.
+“Posso cobrir seu turno no sábado. Isso ajudaria?” É uma pergunta fácil de responder e dá para recusar sem precisar se explicar. Às vezes o que a pessoa mais precisa é que você se sente ao lado dela por um tempo.
 
-Todas as práticas aqui são voluntárias. A comunidade pode ajudar alguém a encontrar um médico ou terapeuta e cobrir a taxa através de seu fundo de ajuda mútua. Se a vida de alguém estiver em perigo imediato, ligue para os serviços de emergência locais.
+Todas as práticas são voluntárias. A comunidade pode ajudar a encontrar um médico ou psicoterapeuta e pagar a consulta com recursos do fundo de ajuda mútua. Se a vida de alguém estiver em perigo imediato, acione os serviços de emergência locais.
 
 ### Módulos relacionados
 - Módulo 0 (Cânone) – axiomas, proibições, princípios, a seção "Espiral e o Estado".
-- Módulo 2 (Ética) – ética do poder e da força, trabalhando com a culpa.
-- O Módulo 3 (Prácticas) aborda o silêncio apofático e o tempo na terra.
-- Módulo 4 (Resiliência) – rotação de papéis, a comunidade em condições de repressão.
-- Módulo 5 (Conflitos) – Círculos de Reconciliação, trabalhando com o trauma das vítimas.
+- Módulo 2 (Ética) — ética do poder e do uso da força, como lidar com a culpa.
+- Módulo 3 (Práticas) — silêncio apofático e atividades de contato com a terra.
+- Módulo 4 (Resiliência) — rodízio de funções e a comunidade em situações de repressão.
+- Módulo 5 (Conflitos) — Círculos de Reconciliação e apoio às vítimas de trauma.
 - Módulo 11 (Síntese Global) – abordagens culturalmente sensíveis, Ubuntu.
 
 ## Seção 1: Como as pessoas descrevem o bem-estar
 
 ### 1.1. O Modelo PERMA (Martin Seligman)
 
-Seligman identifica cinco aspectos do bem-estar. Aqui estão algumas maneiras que as pessoas experimentam em uma comunidade.
+Seligman identifica cinco aspectos do bem-estar. A tabela traz exemplos para a comunidade.
 
 | Elemento | O que significa | Como cultivar na comunidade |
 |---------|---------------|-----------------------------------|
-| **P** – Emoções positivas | Alegria, gratidão, esperança | Rituais de gratidão, celebrações |
-| **E** - Engajamento | Um estado de absorção total, fluxo | Prática de atenção profunda, retiros |
-| **R** – Relações | Conexões significativas, apoio | Círculos de Empatia, Reuniões da Razão, Ubuntu care |
-| **M** – Significado | Pertencer a algo maior | O mito do Primeiro Nó, projetos comuns, serviço |
-| **A** – Realização de | Um senso de mestria, progresso | Níveis de pertença, mentoring |
+| **P** (Positive Emotions) — Emoções positivas | Alegria, gratidão, esperança | Rituais de gratidão, celebrações |
+| **E** (Engagement) — Engajamento | Concentração completa, estado de fluxo | Prática de atenção profunda, retiros |
+| **R** (Relationships) — Relações | Vínculos significativos, apoio | Círculos de Empatia, Reuniões da Razão, cuidado inspirado no Ubuntu |
+| **M** (Meaning) — Sentido | Sentir-se parte de algo maior | Mito do Primeiro Nó, projetos comuns, serviço aos outros |
+| **A** (Accomplishment) — Realização | Sensação de domínio de uma habilidade, progresso | Níveis de pertencimento, mentoria |
 
 ### 1.2. Crescimento Pós-Traumático (PTG)
 
-Após um evento traumático, algumas pessoas se sentem mais próximas de suas famílias, mudam de carreira ou descobrem pontos fortes que não sabiam que tinham. Outros descrevem uma nova apreciação pela vida ou uma mudança em suas vidas espirituais.
+Depois de uma experiência traumática, algumas pessoas passam a valorizar mais quem lhes é próximo, mudam de profissão ou descobrem em si forças que desconheciam. Outras falam da gratidão pela vida ou de uma experiência espiritual.
 
-Uma pessoa pode lamentar por anos sem encontrar nada de bom no que aconteceu. Não peça a eles que encontrem uma lição em sua perda.
+Uma pessoa pode viver o luto por anos sem ver nada de bom no que aconteceu. Não exija que ela tire uma lição da perda.
 
-## Seção 2. Prevenção do burnout
+## Seção 2. Prevenção do esgotamento
 
-A Organização Mundial de Saúde liga o esgotamento ao estresse crônico no trabalho. Na comunidade, também estamos atentos a cargas de trabalho excessivas, especialmente quando alguém tem coberto os turnos de outras pessoas por meses.
+A Organização Mundial da Saúde associa o esgotamento profissional (burnout) ao estresse crônico no trabalho. Na comunidade, também prestamos atenção à carga de trabalho, sobretudo de quem passa meses cobrindo os turnos dos outros.
 
 ### 2.1. O que você pode notar
 
-- Alguém se sente exausto mesmo no início de um turno.
-- Eles se sentem cada vez mais afastados do trabalho ou ressentidos com as pessoas que ajudam.
-- As tarefas familiares tornam-se mais difíceis e a qualidade do trabalho sofre.
+- A pessoa já começa o turno sem energia.
+- Ela se distancia cada vez mais do trabalho e se irrita com quem ajuda.
+- As tarefas habituais ficam mais difíceis e a qualidade do trabalho cai.
 
-Esses sinais não estabelecem um diagnóstico. Pergunte o que eles gostariam de mudar em sua carga de trabalho.
+Esses sinais não bastam para fazer um diagnóstico. Pergunte à pessoa o que gostaria de mudar na sua carga de trabalho.
 
 ### 2.2. Um exemplo de como compartilhar a carga
 
-Use essas datas para planejar a cobertura. Você não pode prever quanto tempo a recuperação levará.
+Os prazos na tabela servem para combinar substituições. Não dá para saber de antemão de quanto tempo a pessoa precisará para se recuperar.
 
-| Estágio | O que você poderia fazer | Hora sugerida |
+| Etapa | O que se pode fazer | Prazo aproximado |
 |-------|-------------------|----------------|
-| Faça uma pausa | Entregue seus turnos, recupere o sono, vá para uma caminhada. Se você quiser um pouco de silêncio, coloque seu telefone de lado por algumas horas | 3 dias |
-| Revise sua carga de trabalho | Converse com um mentor ou terapeuta sobre o que tira o máximo proveito de você e do que você poderia desistir | 1 a 2 semanas |
-| Retorno | Quando estiver pronto, comece com uma tarefa leve. Coloque dias de folga na agenda desde o início | 1 mês |
+| Pausa | Passar os turnos a outra pessoa, dormir o suficiente e sair para caminhar. Se quiser silêncio, deixar o celular de lado por algumas horas | 3 dias |
+| Revisão da carga de trabalho | Conversar com um mentor ou psicólogo sobre o que mais cansa e quais tarefas se pode deixar de fazer | 1 a 2 semanas |
+| Retorno | Se a pessoa estiver pronta, começar com uma tarefa leve. Incluir as folgas na escala desde o início | 1 mês |
 
 ### 2.3. Medidas preventivas na Comunidade
 
-- Rodar tarefas exigentes pelo menos uma vez por ano.
-- Limite cada pessoa a dois papéis.
-- Em cada Reunião da Razão, convide as pessoas a dizer como elas se sentem. Torne fácil passar.
+- Passe as funções mais desgastantes a outra pessoa pelo menos uma vez por ano.
+- Limite a duas as funções de cada pessoa.
+- Na Reunião da Razão, convide quem quiser a contar brevemente como está se sentindo.
 - Ofereça aos mentores uma pesquisa mensal anônima sobre a carga de trabalho. Discuta as descobertas sem tentar identificar os entrevistados.
 - Reserve dinheiro no fundo de ajuda mútua para apoio profissional.
 
-## Seção 3. Trabalhando com Depressão, Anhedonie e Ansiedade
+## Seção 3. Como lidar com a depressão, a anedonia e a ansiedade
 
-### 3.1. Ativação Comportamental (para Depressão e Anhedonie)
+### 3.1. Ativação comportamental na depressão e na anedonia
 
-Anhedonia significa perder o prazer em atividades que você costumava desfrutar. Às vezes ajuda tentar uma pequena ação, mesmo que você não se sinta motivado ainda.
+Na anedonia, atividades que antes davam prazer deixam de dar. Às vezes é mais fácil começar com uma pequena ação, mesmo sem sentir vontade.
 
-Suponha que você achar difícil sair de casa. Hoje você pode apenas abrir a porta. Outra vez você pode ficar no limiar ou dar cinco passos para fora. Observe o que você conseguiu e como se sentiu. Se o mau humor ou a perda de interesse interferir na vida cotidiana, procure ajuda profissional.
+Digamos que seja difícil sair de casa. Hoje você pode apenas abrir a porta. Em outra ocasião, fique na soleira ou dê cinco passos. Observe o que conseguiu fazer e como se sentiu. Se o desânimo ou a perda de interesse atrapalhar seu dia a dia, procure ajuda profissional.
 
-### 3.2. Aterrando quando você se sente ansioso
+### 3.2. Ancoragem no presente em momentos de ansiedade
 
-Primeiro, verifique se você está seguro. Para chamar sua atenção para o seu entorno, tente esta versão do exercício 5-4-3-2-1.
+Primeiro, confirme que está em segurança. Se quiser voltar a atenção para o que está à sua volta, experimente o exercício “5-4-3-2-1”. Procure identificar
 
 - 5 coisas que você pode ver
 - 4 sons que você pode ouvir
@@ -88,44 +88,44 @@ Primeiro, verifique se você está seguro. Para chamar sua atenção para o seu 
 - 2 cheiros
 - 1 coisa que você vai fazer agora.
 
-Sinta-se livre para pular um passo. Pare se o exercício o deixar mais ansioso.
+Você pode pular qualquer item. Se a ansiedade aumentar, pare.
 
-### 3.3. Círculos de Empatia (Suporte em Grupo)
+### 3.3. Círculos de Empatia (apoio em grupo)
 
-Pergunte o que as pessoas querem da reunião. Se eles vieram para o apoio, deixe qualquer disputa para outro momento.
+No início do encontro, pergunte o que as pessoas esperam. Se vieram em busca de apoio, deixe a discussão de conflitos para outra ocasião.
 
-| | Círculo de Empatia | Círculo de reconciliação |
+| | Círculo de Empatia | Círculo de Reconciliação |
 |---|---|---|
-| Objetivo | Ouça alguém | Concordar sobre como reparar o dano |
-| Participantes | Pessoas que procuram apoio | As festas e seus convidados, todos por escolha |
-| Regras | Alterne-se ouvindo, mantenha o conselho para si mesmo | Discutir o impacto e os termos de um acordo |
-| Facilitador | Cuida da segurança e cuida de que todos tenham uma vez | Treinado e segue o Código no Módulo 5 |
+| Objetivo | Escutar a pessoa | Combinar como reparar o dano |
+| Participantes | Pessoas em busca de apoio | As partes e seus convidados, todos por livre escolha |
+| Regras | Ouvir cada pessoa na sua vez, sem dar conselhos | Discutir as consequências e os termos do acordo |
+| Facilitador | Cuida da ordem das falas e da segurança | Recebeu formação e segue o código do módulo 5 |
 
-Em um Círculo de Empatia, quem tiver a peça falando tem a palavra. Você pode passar isso sem falar. Quando for a sua vez, "Obrigado por nos dizer" pode ser suficiente.
+No Círculo de Empatia, fala quem tem nas mãos o objeto da palavra. Você pode passá-lo adiante sem falar. Na sua vez, às vezes basta dizer “Obrigado por compartilhar isso”.
 
-## Seção 4. Passar o tempo na terra
+## Seção 4. Práticas de contato com a terra
 
-Você pode passar uma hora juntos no jardim sem falar sobre o passado, oferecendo a escolha de regar os canteiros, sentar-se ao lado do rio ou tentar "Tempo na Terra" (Módulo 3, Seção 8.2).
+É possível passar uma hora juntos no jardim sem falar do passado. Ofereça opções como regar os canteiros, sentar à beira do rio ou experimentar a prática “Tempo na Terra” (módulo 3, seção 8.2).
 
-## Seção 5. Ubuntu Care: Redes de Apoio Mútuo
+## Seção 5. Cuidado inspirado no Ubuntu e redes de apoio mútuo
 
-"Eu sou porque nós somos" Em um Círculo de Cuidado, quatro a seis pessoas colocam essa ideia em prática. Eles se reúnem por meia hora todas as semanas para discutir o que precisam e quem pode ajudar. O grupo escolhe um novo coordenador a cada três meses.
+“Eu sou porque nós somos.” Num Círculo de Cuidado, de quatro a seis pessoas põem essa ideia em prática. Uma vez por semana, reúnem-se por meia hora para conversar sobre as necessidades de cada uma e o que cada pessoa pode fazer para ajudar. O grupo escolhe um novo coordenador a cada três meses.
 
-Se alguém não vier há algum tempo, entre em contato com ele em particular. Ofereça-se para trazer mantimentos ou cobrir um turno. Eles não devem a ninguém uma explicação por faltar a reuniões.
+Se alguém não aparece há algum tempo, escreva em particular. Ofereça-se para levar mantimentos ou cobrir um turno. A pessoa não precisa justificar sua ausência.
 
 ## Seção 6: Respeito às tradições locais
 
 Pergunte quem a pessoa quer ao lado dela e quais costumes importam para ela. Mesmo membros da mesma família podem responder de forma diferente.
 
-1. Quando as pessoas tiverem experimentado a violência ou a repressão colonial, convide-as a escolher um facilitador de sua própria comunidade.
+1. Se as pessoas passaram por violência colonial ou repressão, convide-as a escolher por conta própria um facilitador da sua comunidade.
 2. Se alguém desejar, um ancião ou curandeiro tradicional pode oferecer apoio ao lado de cuidados médicos, desde que seja seguro e não interfira com o tratamento.
-3. Respeite os costumes da família para funerais, luto e celebrações. Inclua rituais espirais somente por convite.
+3. Respeite os costumes da família nos funerais, no luto e nas comemorações. Inclua rituais da Espiral somente a convite da família.
 
-## Seção 7: Trabalhando com Trauma Coletivo: Guerra, Desastre, Ataque Terrorista
+## Seção 7. Como lidar com o trauma coletivo após guerra, desastre ou ataque terrorista
 
 ### 7.1. O que é o trauma coletivo?
 
-Guerra, genocídio, deslocamento forçado, um ataque terrorista ou um terremoto podem deixar as pessoas com medo de confiar até mesmo em seus vizinhos. As rotinas diárias precisam ser reconstruídas também. Quem pode cuidar das crianças? Onde podemos nos encontrar amanhã se a casa se foi?
+Depois de uma guerra, genocídio, deslocamento forçado, ataque terrorista ou terremoto, as pessoas podem perder a confiança até nos vizinhos. Também é preciso reconstruir a vida cotidiana. Com quem deixar uma criança? Onde nos encontraremos amanhã se a casa foi destruída?
 
 ### 7.2. Ajudar após um desastre ou ataque
 
@@ -134,9 +134,9 @@ O cronograma abaixo é um guia. Se alguém mal consegue comer ou dormir, tem ata
 **As primeiras 72 horas**
 
 1. Entre em contato com os serviços de emergência e siga as instruções. Quando estiver seguro, ajude as pessoas a encontrar abrigo, água, comida e cuidados médicos.
-2. Ajude-os a alcançar seus entes queridos. Use os meios de contato do Módulo 4.
+2. **Restabeleça o contato.** Ajude a localizar pessoas próximas e acione as redes de aviso do módulo 4.
 3. Ofereça primeiros socorros psicológicos.
-   - Pergunte se pode ficar. Não insista em detalhes do que aconteceu.
+   - Pergunte se pode ficar por perto. Não peça um relato detalhado do que aconteceu.
    - Fale com calma. Ofereça água, um cobertor ou ajude a fazer uma ligação.
    - Faça apenas promessas que você pode cumprir. "Eu vou ficar com você até que sua irmã chegue."
    - Evite dizer às pessoas para se acalmarem ou comparar a perda delas com a de outra pessoa.
@@ -144,79 +144,79 @@ O cronograma abaixo é um guia. Se alguém mal consegue comer ou dormir, tem ata
 **As duas primeiras semanas**
 
 1. Se houver interesse, faça um Círculo de Empatia diariamente ou a cada dois dias. As pessoas podem vir e sentar-se em silêncio.
-2. Cozinhem refeições juntos. Espere que as equipes de emergência digam que é seguro antes de começar a limpeza.
+2. Preparem as refeições em conjunto. Só comecem a limpeza da área quando as equipes de resgate autorizarem.
 3. Dê às crianças a oportunidade de brincar, desenhar ou ouvir histórias com adultos em quem elas confiam.
 
 **Nos meses seguintes**
 
-1. Pergunte às famílias se elas gostariam de fazer uma reunião comemorativa, plantar uma árvore ou acender velas.
-2. Se você compilar um Livro de Memória, peça separadamente permissão para gravar uma história e compartilhá-la. Concorde em como creditar o contador de histórias.
-3. Continue oferecendo ajuda com taxas e viagens para consultas, inclusive para pessoas que começam a ter dificuldades mais tarde.
+1. Pergunte às famílias se gostariam de organizar uma noite em memória de quem morreu, plantar uma árvore ou acender velas.
+2. Se estiverem organizando um Livro da Memória, peçam uma autorização para registrar a história e outra para mostrá-la a terceiros. Combinem como assinar o relato.
+3. Ofereçam ajuda para pagar consultas e viagens até especialistas, inclusive a quem só começar a enfrentar dificuldades mais tarde.
 
 ### 7.3. O papel da comunidade na recuperação
 
-Pergunte às equipes de emergência onde eles precisam de ajuda. Se os vizinhos tiverem que se mudar, concorde em quem entrará em contato com cada família novamente e quando.
+Perguntem às equipes de resgate onde a ajuda é necessária. Se os vizinhos tiveram de se dispersar, combinem quem vai retomar o contato com cada família e quando.
 
-## Seção 8. Regresso da guerra
+## Seção 8. A volta da guerra
 
 ### 8.1. O que ter em mente
 
-Combatentes e civis experimentam a guerra de forma diferente. Alguns têm pesadelos ou explosões de raiva. Outros se retiram. Nenhuma dessas reações diz o que alguém fez.
+Combatentes e civis vivem a guerra de maneiras diferentes. Alguns têm pesadelos ou explosões de raiva. Outros se fecham. Nenhuma dessas reações permite julgar os atos de uma pessoa.
 
 A Espiral vê a guerra como um fracasso da razão humana e da ética. Dê espaço para as pessoas contarem suas histórias sem esperar heroísmo. Se alguém ameaçar os outros, cuide da segurança primeiro.
 
 ### 8.2. Passos Práticos para a Comunidade
 
-1. Ofereça um Círculo de Empatia com um facilitador familiarizado com traumas de combate. Um especialista pode co-facilitar.
-2. Dê uma escolha às pessoas que acham difícil falar. Eles poderiam trabalhar no jardim ou sentar-se em silêncio com os outros (Módulo 3).
-3. No ritual voluntário de "Deixar o Fardo", as pessoas escrevem o que as está preocupando. Eles podem manter a nota privada.
-4. Convide-os para ajudar com reparos ou jantar. Torne mais fácil sair cedo.
-5. Se alguém perguntar, reserve um tempo para discutir o que aconteceu. O Cânone permite a defesa contra uma ameaça direta, iminente e comprovada à vida, sujeita a revisão pública. A vingança e o cumprimento de uma ordem criminal não estão incluídos nesta exceção.
+1. Ofereça um Círculo de Empatia conduzido por alguém que conheça os efeitos do trauma de combate. Um especialista pode conduzir o encontro em parceria com essa pessoa.
+2. Ofereça alternativas a quem tem dificuldade para falar agora. É possível trabalhar no jardim ou passar um tempo juntos em silêncio (módulo 3).
+3. No ritual voluntário “Aliviar o fardo”, a pessoa escreve o que a atormenta. Não precisa ler o bilhete em voz alta.
+4. Convide a pessoa para ajudar com um conserto ou com o preparo do jantar. Deixe que saia mais cedo se quiser.
+5. A pedido da pessoa, converse em particular sobre o ocorrido. O Cânone admite a defesa diante de ameaça direta, iminente e comprovada à vida, com análise pública posterior. A vingança e o cumprimento de uma ordem criminosa não se enquadram nessa exceção.
 
 ### 8.3. A Comunidade e o Estado
 
-A Espiral pede aos estados que criem programas de reabilitação psicológica para veteranos, que financiem pesquisas sobre traumas de combate e que garantam o acesso a terapias de qualidade. As comunidades espirais podem atuar como parceiros, fornecendo práticas de apoio informais.
+A Espiral exige dos Estados programas de reabilitação para veteranos, financiamento de pesquisas sobre trauma de combate e acesso a terapias de qualidade. As comunidades da Espiral podem colaborar oferecendo práticas informais de apoio.
 
 ## Seção 9. Resiliência psicológica para profissionais que enfrentam violência
 
-Médicos, trabalhadores de resgate, policiais, bombeiros, assistentes sociais e jornalistas podem ter memórias intrusivas de contas de outras pessoas, ansiedade ou dificuldade em dormir. Estes podem ser sinais de trauma secundário.
+Médicos, socorristas, policiais, bombeiros, assistentes sociais e jornalistas podem ter lembranças intrusivas dos relatos que ouviram, ansiedade ou insônia. Essas são possíveis manifestações de trauma secundário.
 
-### 9.1. Prevenção de traumas por vicácios
+### 9.1. Prevenção do trauma secundário
 
-1.  **Supervisão regular.** Discussão de casos difíceis com colegas ou um mentor com formação psicológica. Não menos de uma vez por mês.
-2. **Tirando o uniforme.** Antes de sair, lave as mãos, troque de roupa e respire três vezes. Você pode dizer para si mesmo: "Eu deixo a dor de outras pessoas aqui. Eu vou para casa."
-3. Concorde com os colegas com antecedência sobre quem pode cobrir por você após um turno difícil.
+1. **Supervisão regular.** Pelo menos uma vez por mês, discuta os casos difíceis com colegas ou com um mentor capacitado.
+2. **Ritual de tirar o uniforme.** Antes de sair, lave as mãos, troque de roupa e respire três vezes com calma. Você pode pensar “Deixo aqui a dor dos outros. Agora vou para casa”.
+3. Combine com os colegas, de antemão, quem chamar para substituir alguém após um turno difícil.
 
 ### 9.2. Dilemas Éticos e Defesa Psicológica
 
-As pessoas podem sentir uma angústia intensa por algo que fizeram ou testemunharam que foi contra seus valores. Isso é conhecido como dano moral.
+Uma pessoa pode sofrer intensamente quando o que fez ou presenciou contraria suas convicções. Essa experiência é chamada de trauma moral.
 
-Um mentor ou terapeuta pode ajudá-lo a pensar sobre o que você é responsável e como fazer as pazes. Só entre em contato com a pessoa lesada com o consentimento dela. Se alguém quebrou uma proibição, siga o procedimento no Módulo 5.
+Com um mentor ou psicoterapeuta, você pode discutir pelo que é responsável e como reparar o dano. Só entre em contato com quem sofreu o dano se essa pessoa consentir. Em caso de violação das proibições, siga o procedimento do módulo 5.
 
 ## Seção 10. Psicologia sob um Estado repressivo
 
 Quando falar abertamente pode levar a punição, as pessoas aprendem a dizer uma coisa em casa e outra no trabalho. O medo de ser denunciado pode dificultar até mesmo pedir ajuda.
 
-- Encontre algumas pessoas em quem você confia. Eles podem estar fora da comunidade.
-- Mantenha um diário apenas se as entradas não colocarem você ou qualquer outra pessoa em risco.
+- Encontre algumas pessoas em quem confia. Elas podem estar fora da comunidade.
+- Mantenha um diário somente se as anotações não colocarem você nem outras pessoas em risco.
 - Ajudem-se onde for seguro. O Módulo 4 aborda como a comunidade pode responder a ameaças.
 
 ## Seção 11. Lista de Verificação de Saúde Psicológica da Comunidade
 
-- [ ] Pesquisa anônima dos membros da comunidade sobre a condição psicológica realizada (pelo menos uma vez por ano).
-- [ ] Pelo menos um Círculo de Cuidado se reúne em um grupo de quatro a seis.
-- [ ] Círculos de empatia regulares realizados, e os membros da comunidade entendem a diferença entre eles e os Círculos da Reconciliação.
+- [ ] Os membros responderam a uma pesquisa anônima sobre o bem-estar psicológico pelo menos uma vez no ano.
+- [ ] Há pelo menos um Círculo de Cuidado ativo, com 4 a 6 pessoas.
+- [ ] Há Círculos de Empatia regulares e os membros sabem distingui-los dos Círculos de Reconciliação.
 - [ ] Existe orçamento para apoio psicológico externo (no fundo de ajuda mútua).
-- [ ] Treinamento de sensibilidade cultural realizado para mentores.
-- [ ] Protocolo de assistência em caso de emergência e ataque terrorista desenvolvido (ligado ao Módulo 4).
-- [ ] Para comunidades com combatentes – Círculos de Empatia especiais e práticas baseadas no corpo.
-- [ ] Para profissionais que enfrentam violência — supervisão e rituais de higiene psicológica acessíveis.
+- [ ] Os mentores receberam formação em sensibilidade cultural.
+- [ ] Foi elaborado um protocolo de ajuda em emergências e ataques terroristas, articulado com o módulo 4.
+- [ ] Onde há pessoas que participaram de combates, foram organizados Círculos de Empatia específicos e práticas corporais.
+- [ ] Profissionais expostos à violência têm acesso a supervisão e a rituais de cuidado com a saúde mental.
 
 ## Perguntas mais frequentes
 
 ### 1. "Como eu sei se é esgotamento e não apenas fadiga?"
 
-Um fim de semana não te dirá. Pense em como o trabalho mudou nos últimos meses. Constantemente pegando turnos extras? Peça aos colegas para rever a programação. Se a fadiga persistir ou perturbar a vida diária, discuta outras possíveis causas com um médico.
+Um fim de semana não basta para saber. Pense em como o trabalho mudou nos últimos meses. Você vive assumindo turnos extras? Peça aos colegas que revejam a escala. Se a fadiga persistir ou dificultar o dia a dia, converse com um médico sobre outras causas possíveis.
 
 ### 2. "Pode o trauma coletivo entre gerações ser curado?"
 
@@ -224,10 +224,10 @@ As famílias às vezes passam décadas sem falar sobre o que aconteceu. Se paren
 
 ### 3. "Como posso ajudar um veterano que violou as proibições na guerra e agora sofre?"
 
-Ouça e ajude-os a encontrar um médico experiente em trabalhar com veteranos. Não prometa esconder uma violação. Proteja os feridos e siga o procedimento no Módulo 5, Seção 8. Uma pessoa ainda pode receber ajuda após a expulsão da comunidade.
+Escute o veterano e ajude-o a encontrar um profissional com experiência no atendimento a veteranos. Não prometa encobrir uma violação. Garanta a segurança das vítimas e siga o procedimento da seção 8 do módulo 5. É possível continuar ajudando alguém mesmo após sua exclusão da comunidade.
 
-### 4. "E se eu não conseguir encontrar um terapeuta que compartilhe os princípios da Espiral?"
+### 4. “E se eu não encontrar um psicólogo que compartilhe os princípios da Espiral?”
 
-Seu terapeuta pode ter crenças diferentes. O que importa é que eles respeitem suas escolhas e tenham experiência com suas preocupações. Na primeira consulta, pergunte quais métodos eles recomendam, como eles respeitarão seus valores e quais limites se aplicam à confidencialidade. Se você não conseguir encontrar um terapeuta adequado nas proximidades, pergunte sobre sessões online.
+O psicólogo pode ter convicções diferentes das suas. O importante é que respeite suas escolhas e saiba trabalhar com o que preocupa você. Na primeira consulta, pergunte que métodos propõe, como leva em conta seus valores e quais são os limites do sigilo. Se não encontrar um profissional adequado por perto, informe-se sobre consultas on-line.
 
-*Este documento faz parte do sistema Espiral da Consciência. Ao distribuir, por favor, inclua sempre uma referência ao conjunto completo de módulos.*
+*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

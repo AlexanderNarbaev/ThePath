@@ -10,7 +10,7 @@ version: "1.1"
 
 Suppose parliament overrides a veto by the Council of the Future with a two-thirds vote. Could it bring back the death penalty that way? Under the Spiral's model the law would still be unconstitutional. A vote can challenge the Council's findings. It cannot set aside the first prohibition.
 
-The Ethical State is a proposal for organising government. The articles, time limits and safeguards below describe that proposal. The laws of any particular country may differ considerably.
+The Ethical State is a proposal for organizing government. The articles, time limits and safeguards below describe that proposal. The laws of any particular country may differ considerably.
 
 ### Related modules
 
@@ -25,7 +25,7 @@ The Ethical State is a proposal for organising government. The articles, time li
 
 ## Section 1. The Ethical State
 
-The model gives the state five commitments.
+In this model the state makes five commitments.
 
 1. Enshrine the three prohibitions in the constitution. No law, decree or order can excuse a breach.
 2. Follow the four principles of Flourishing and assess the effects of decisions at least a century ahead.
@@ -37,7 +37,7 @@ The model gives the state five commitments.
 
 ### 2.1. Three prohibitions in the constitution
 
-The constitution of the Ethical State contains the following provisions, which cannot be amended even by referendum (since the repeal of these norms would signify the cessation of the Ethical State as such):
+Even a referendum cannot change these provisions. Repealing any of them would end the Ethical State as defined here.
 
 1. **Article on the Prohibition of Killing:** "No one may be intentionally deprived of life, except in cases of a direct, imminent, proven threat to life, confirmed by a subsequent independent public review. The death penalty is prohibited. The state does not conduct or commission extrajudicial killings."
 2. **Torture.** "Torture and inhuman or degrading treatment are prohibited in all circumstances, including war and emergencies. A statement obtained by torture is inadmissible as evidence except against a person accused of torture to establish that the statement was made."
@@ -51,7 +51,7 @@ The government must explain how it takes each principle into account. Individual
 
 - **Develop yourself:** the state guarantees access to education, healthcare, and cultural development.
 - **Create and help:** legislation encourages volunteering, cooperatives, social entrepreneurship.
-- **Think long-term:** consideration of the interests of future generations is mandatory when adopting laws and budgets.
+- **Think long term.** Every law and every budget must take the interests of future generations into account.
 - **Preserve and multiply consciousness:** the state protects citizens from manipulative digital technologies, encourages digital hygiene, and limits the destructive impact of algorithms.
 
 ## Section 3. The Council of the Future as a fourth branch of government
@@ -68,12 +68,12 @@ The constitution establishes a permanent Council and limits its powers. Module 8
 
 The state takes responsibility for the long-term funds proposed in Module 7. A fifty-year plan sets milestones. The assessment of consequences looks further ahead.
 
-- The state is obligated to adopt a "50-Year Development Strategy," updated every 5 years.
-- The budget must contain a section "Investments in the Future" - no less than 10% of expenditures is directed to long-term projects (climate, space, science, genetic bank).
-- Independent long-term funds (climate, space, genetic) are created, whose resources cannot be withdrawn by the government for current needs.
-- Every significant state decision is accompanied by an "Impact Assessment on Future Generations" (analogous to environmental impact assessment, but expanded).
+- The state must adopt a 50-year development strategy and update it every five years.
+- Under “Investments in the Future,” the budget allocates at least 10% of all spending to long-term projects in climate, space exploration, science and the conservation of genetic resources in a gene bank.
+- Independent funds support long-term work on climate, space and genetic conservation. The government cannot draw on them to pay current expenses.
+- Every major public decision requires an assessment of its impact on future generations. The assessment covers environmental damage and all other forms of long-term harm.
 
-## Section 5. Ethical limits on defence and security
+## Section 5. Ethical limits on defense and security
 
 ### 5.1. Duties of the armed forces and police
 
@@ -102,7 +102,7 @@ Even with a mandate, each use of lethal force requires separate scrutiny under t
 
 The Ethical State does not develop, produce, procure, or employ weapons systems capable of making a decision to take human life without the participation of a human operator.
 
-**Imperative:** the decision to kill, even within the framework of self-defense, may be taken only by a human being who bears the full weight of ethical and legal responsibility for it. An algorithm is not a moral subject.
+Even in self-defense, only a human being may decide to take a life and must bear full ethical and legal responsibility for that decision. An algorithm has no moral agency.
 
 ### 5.4. Criminal orders and the duty to refuse
 
@@ -114,17 +114,17 @@ The proposal protects those who refuse such orders from prosecution, disciplinar
 
 The state defends its borders and respects peoples' right to self-determination. Sovereignty cannot excuse breaches of the three prohibitions. Other countries can condemn abuses publicly and pursue lawful sanctions.
 
-The state has further responsibilities at its borders.
+At its borders, the state also has a duty to do the following.
 
-- Ensures a dignified life for its citizens and respects their rights.
-- Does not use borders to isolate citizens from the outside world and information.
-- Grants asylum to those fleeing persecution and torture in other countries.
+- Ensure that citizens can live in dignity and that their rights are respected.
+- Keep people connected to the outside world and protect access to information.
+- Grant asylum to those fleeing persecution and torture.
 
 Border control must not turn into an instrument of enslavement or inhuman treatment.
 
 ## Section 7. One reform scenario over 50-100 years
 
-The Spiral rejects violent seizures of power. The timelines are illustrative. Citizens may support one proposal, turn down another or change the order of reforms.
+The Spiral rejects violent seizures of power. The timelines are illustrative. Residents may support one proposal, turn down another or change the order of reforms.
 
 | Stage | Approximate Timeline | Key Steps |
 |-------|----------------------|-----------|
@@ -132,7 +132,7 @@ The Spiral rejects violent seizures of power. The timelines are illustrative. Ci
 | **II. Institutional Pilots** | 10-25 years | Introduction of participatory budgeting in a number of municipalities. Creation of experimental citizens' assemblies at the local level. Adoption of laws on the mandatory publication of budgets and officials' declarations. Launch of the first cooperative banks and funds. Legislative prohibition of autonomous weapons and the death penalty (if not yet abolished). |
 | **III. Constitutional Changes** | 25-40 years | Enshrinement of the Three Prohibitions in the constitution as irrevocable norms. Establishment of the Council of the Future with the right of ethical veto. Transition to mandatory assessment of laws for long-term consequences. Reduction of the working week to 30 hours in pilot sectors. |
 | **IV. The Formation of the Ethical State** | 40-60 years | Full functioning of the fourth ethical branch of power. Decentralization and subsidiarity enshrined at all levels. Sovereign wealth funds of the future operating and protected from political interference. Education oriented toward the development of critical thinking and ethical awareness. |
-| V. Global coordination | 60-100 years | Work with the proposed UN Council of Civilizations if established. Negotiate treaties on lethal autonomous weapons, digital sovereignty and protection of genetic heritage. |
+| V. Global coordination | 60-100 years | Work with the proposed UN Council of Civilizations if established. Negotiate treaties on a ban on lethal autonomous weapons, digital sovereignty and protection of genetic heritage. |
 
 ## Section 8. Community independence from government
 
@@ -154,9 +154,9 @@ Deterrence poses a dilemma. Can a state threaten to do something that would enda
 
 ### 3. "Does this work in multi-national federations?"
 
-Regions could organize schools and local government differently. Each would still have to protect its own minorities. A peaceful exit procedure (Section 1, item 5) would require advance agreement on debts and shared services.
+Regions could organize schools and local government differently. Each would still have to protect its own minorities. Regions would have to agree in advance on a peaceful exit procedure (Section 1, item 5), including how to divide debts and what to do about shared services.
 
-### 4. "What to do with current politicians who violate the prohibitions?"
+### 4. What if politicians in office violate the prohibitions?
 
 Under the proposal, holding office offers no immunity. The Council of the Future can open hearings. An independent court decides guilt. Where these safeguards are missing, independent media and civic groups have a particular role. Public disclosure must take account of risks to survivors and witnesses.
 

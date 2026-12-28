@@ -1,163 +1,163 @@
 ---
 lang: de
 module_number: 13
-title: Gesellschaftsentwurf
-subtitle: Modell des ethischen Staates
+title: Zivilisationsplattform
+subtitle: Modell des Ethischen Staates
 version: '1.1'
 ---
 
-## Grenzen der Regierungsmacht
+## Wie lässt sich Macht begrenzen?
 
-Angenommen, das Parlament überwindet ein Veto des Zukunftsrates mit einer Zweidrittelmehrheit. Könnte es auf diese Weise die Todesstrafe wieder einführen? Nach dem Modell der Spirale wäre das Gesetz immer noch verfassungswidrig. Eine Abstimmung kann die Ergebnisse des Rates anfechten. Sie kann das erste Verbot nicht aufheben.
+Stell dir vor, das Parlament hat ein Veto des Zukunftsrats mit Zweidrittelmehrheit überstimmt. Kann es auf diesem Weg die Todesstrafe wieder einführen? Im Modell der Spirale wäre ein solches Gesetz nach wie vor verfassungswidrig. Eine Abstimmung kann die Einschätzung des Rats infrage stellen. Das erste Verbot kann sie nicht aufheben.
 
-Der Ethische Staat ist ein Vorschlag zur Organisation der Regierung. Die nachstehenden Artikel, Fristen und Schutzmaßnahmen beschreiben diesen Vorschlag. Die Gesetze eines bestimmten Landes können sich erheblich unterscheiden.
+Mit dem Ethischen Staat ist hier und im Folgenden ein Entwurf für die Ausübung staatlicher Macht gemeint. Die vorgeschlagenen Verfassungsartikel, Fristen und Garantien beschreiben diesen Entwurf. Das geltende Recht eines Landes kann erheblich davon abweichen.
 
 ### Verwandte Module
 
-- Modul 0 (Der Kanon) - Axiome, Verbote, Prinzipien, Abschnitt "Die Spirale und der Staat".
-- Modul 2 (Ethik) - die Ethik von Macht und Gewalt, das Dilemma der schmutzigen Hände, umstrittene Fragen.
+- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
+- Modul 2 (Ethik) – Ethik im Umgang mit Macht und Gewalt, das Dilemma der „schmutzigen Hände“, Streitfragen.
 - Modul 4 (Resilienz) - Antifragilität, die Gemeinschaft unter einem repressiven Staat.
-- Modul 5 (Konflikte) - Versöhnungskreise, Interaktion mit dem staatlichen Justizsystem.
+- Modul 5 (Konflikte) – Versöhnungskreise und Zusammenarbeit mit der Justiz.
 - Modul 6 (Technologie) - KI im militärischen Bereich, digitale Souveränität.
-- Modul 7 (Wirtschaft) - langfristige Staatsfonds, genossenschaftliche Sektor, die 30-Stunden-Woche.
-- Modul 8 (Politik) - Soziokratie, Bürgerversammlungen, der vierte ethische Zweig der Macht, Verfahren im Falle eines Schisma.
+- Modul 7 (Wirtschaft) – Staatsfonds, Genossenschaften und die 30-Stunden-Woche.
+- Modul 8 (Politik) – Soziokratie, Bürgerversammlungen, die vierte Gewalt und der Umgang mit einer Spaltung.
 - Modul 11 (Globale Synthese) - Rat der Zivilisationen bei der UNO, Protokolle für den zwischenstaatlichen Dialog.
 
-## Abschnitt 1. Der ethische Staat
+## Abschnitt 1. Was ist der Ethische Staat?
 
-Das Modell gibt dem Staat fünf Verpflichtungen.
+In diesem Modell übernimmt der Staat fünf Verpflichtungen.
 
-1. Verpflichten Sie die drei Verbote in der Verfassung. Kein Gesetz, Dekret oder Befehl kann einen Verstoß entschuldigen.
-2. Folgen Sie den vier Prinzipien von Flourishing und bewerten Sie die Auswirkungen von Entscheidungen mindestens ein Jahrhundert im Voraus.
-3. Überlassen Sie Entscheidungen der Ebene, die dem Problem am nächsten ist und die es handhaben kann. Veröffentlichen Sie Budgets und begrenzen Sie die Amtszeiten.
-4. Ein unabhängiger Zukunftsrat wird eingerichtet, um Entscheidungen aller Regierungszweige zu bewerten.
-5. Garantieren Sie Bürgern die Freiheit, das Land zu verlassen, und geben Sie Regionen einen legalen Weg zur friedlichen Abspaltung, sobald die Verpflichtungen erfüllt sind.
+1. Er verankert die drei Verbote in der Verfassung. Weder ein Gesetz noch ein Erlass oder ein Befehl rechtfertigt einen Verstoß.
+2. Er richtet sich nach den vier Prinzipien des Gedeihens und schätzt die Folgen seiner Entscheidungen mindestens hundert Jahre im Voraus ab.
+3. Er überlässt Entscheidungen der Ebene, die der Aufgabe am nächsten ist und sie bewältigen kann. Er legt die Haushalte offen und begrenzt die Amtszeiten.
+4. Er richtet einen unabhängigen Zukunftsrat ein, der die Entscheidungen aller Staatsgewalten prüft.
+5. Er garantiert den Bürgern die Freiheit, das Land zu verlassen. Regionen eröffnet er einen rechtlichen Weg, nach Klärung ihrer Verpflichtungen friedlich aus dem Staatsverband auszuscheiden.
 
-## § 2 Verfassungsrechtliche Verbote und politische Ziele
+## Abschnitt 2. Verfassungsrechtliche Verbote und politische Leitlinien
 
 ### 2.1. Drei Verbote in der Verfassung
 
-Die Verfassung des Ethischen Staates enthält folgende Bestimmungen, die nicht einmal durch Volksabstimmung geändert werden können (da die Aufhebung dieser Normen die Beendigung des Ethischen Staats als solches bedeuten würde):
+Selbst ein Volksentscheid kann die folgenden Bestimmungen nicht ändern. Mit ihrer Aufhebung würde der Ethische Staat als solcher aufhören zu bestehen.
 
-1. **Artikel über das Verbot des Tötens:** "Niemand darf vorsätzlich seines Lebens beraubt werden, außer in Fällen einer unmittelbaren, unmittelbar bevorstehenden, nachgewiesenen Bedrohung seines Lebens, die durch eine nachfolgende unabhängige öffentliche Überprüfung bestätigt wird. Die Todesstrafe ist verboten. Der Staat führt keine außergerichtlichen Hinrichtungen durch oder gibt diese in Auftrag."
-2. **Folter.** Folter und unmenschliche oder erniedrigende Behandlung sind unter allen Umständen verboten, auch in Kriegs- und Notfällen. Eine unter Folter erlangte Aussage ist als Beweismittel unzulässig, es sei denn, sie dient gegen eine der Folter beschuldigte Person als Beweis dafür, dass die Aussage gemacht wurde."
-3. **Sklaverei.** "Sklaverei, Leibeigenschaft, Zwangsarbeit, Menschenhandel und Schuldnerhaftung sind verboten. Ein Strafverfahren kann dieses Verbot nicht aufheben."
+1. **Verbot vorsätzlicher Tötung.** „Niemandem darf vorsätzlich das Leben genommen werden. Die einzige Ausnahme ist die Abwehr einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das eigene Leben oder das eines anderen Menschen. Eine anschließende unabhängige öffentliche Überprüfung muss diese Gefahr bestätigen. Die Todesstrafe ist verboten. Der Staat nimmt keine außergerichtlichen Tötungen vor und gibt sie auch nicht in Auftrag.“
+2. **Folterverbot.** „Folter und unmenschliche oder erniedrigende Behandlung sind unter allen Umständen verboten, auch im Krieg und im Ausnahmezustand. Unter Folter erzwungene Aussagen dürfen nicht als Beweismittel verwendet werden. Einzige Ausnahme ist ihre Verwendung gegen eine der Folter beschuldigte Person zum Nachweis, dass die Aussage getätigt wurde.“
+3. **Verbot der Versklavung.** „Sklaverei, Knechtschaft, Zwangsarbeit, Menschenhandel und Schuldknechtschaft sind verboten. Auch eine gerichtlich verhängte Strafe hebt dieses Verbot nicht auf.“
 
-Der Vorschlag behandelt die Verletzung eines dieser Verbote durch einen Beamten als schweres Verbrechen ohne Verjährungsfrist.
+Der Entwurf stuft jeden Verstoß eines Amtsträgers gegen eines dieser drei Verbote als besonders schweres Verbrechen ein, das nicht verjährt.
 
-### 2.2. Vier Prinzipien für die öffentliche Ordnung
+### 2.2. Vier Prinzipien als Leitlinien staatlichen Handelns
 
 Die Regierung muss erklären, wie sie die einzelnen Prinzipien berücksichtigt. Einzelpersonen werden nicht bestraft, wenn sie sich weigern, diese Richtlinien zu befolgen.
 
-- **Entwickle dich selbst:** Der Staat garantiert den Zugang zu Bildung, Gesundheitsversorgung und kultureller Entwicklung.
-- **Erstellen und helfen:** Die Gesetzgebung fördert Freiwilligentätigkeit, Genossenschaften, soziales Unternehmertum.
-- **Denken Sie langfristig:** Die Berücksichtigung der Interessen zukünftiger Generationen ist bei der Verabschiedung von Gesetzen und Haushalten zwingend erforderlich.
-- **Bewusstsein bewahren und vermehren:** Der Staat schützt die Bürger vor manipulativen digitalen Technologien, fördert digitale Hygiene und begrenzt die zerstörerischen Auswirkungen von Algorithmen.
+- **Entwickle dich weiter.** Der Staat garantiert Zugang zu Bildung, Gesundheitsversorgung und kultureller Entfaltung.
+- **Schaffe etwas und hilf anderen.** Die Gesetzgebung fördert ehrenamtliche Arbeit, Genossenschaften und soziales Unternehmertum.
+- **Denk weit voraus.** Jedes Gesetz und jeder Haushalt berücksichtigt die Interessen künftiger Generationen.
+- **Bewahre und erweitere das Bewusstsein.** Der Staat schützt die Bürger vor manipulativen digitalen Technologien, fördert digitale Hygiene und schränkt schädliche Algorithmen ein.
 
-## Abschnitt 3. Der Zukunftsrat als vierter Regierungszweig
+## Abschnitt 3. Der Zukunftsrat als vierte, ethische Gewalt
 
-Die Verfassung richtet einen ständigen Rat ein und begrenzt seine Befugnisse. Modul 8, Abschnitt 4 beschreibt, wie das funktioniert.
+Die Verfassung verankert den Zukunftsrat als ständige Einrichtung und begrenzt seine Befugnisse. Seine Arbeitsweise beschreibt Modul 8, Abschnitt 4.
 
-- Der Rat hat 21 Experten. Jeder dient eine einzige 12-jährige Amtszeit. Ein Drittel der Mitglieder wechselt alle vier Jahre.
+- Dem Rat gehören 21 Fachleute an. Die Amtszeit beträgt einmalig 12 Jahre. Alle vier Jahre wechselt ein Drittel der Mitglieder.
 - Universitäten, Akademien und zivilgesellschaftliche Organisationen nominieren Kandidaten. Das Parlament wählt sie mit Zustimmung einer Bürgerversammlung.
 - Die Verfassung reserviert einen Teil des Haushalts für den Rat. Nur ein unabhängiges Gericht kann ein Mitglied vor Ablauf seiner Amtszeit entlassen, und nur bei nachgewiesener Gesetzesverletzung.
-- Der Rat kann ein Veto gegen einen Gesetzesentwurf einlegen, der gegen eines der drei Verbote verstößt, das menschliche Überleben bedroht oder zukünftigen Generationen irreversibel schadet. Das Parlament benötigt eine Zweidrittelmehrheit und eine öffentliche Erklärung, um ein Veto zu überwinden.
-- Der jährliche State of the Future-Bericht bewertet die Auswirkungen von Entscheidungen über 50, 100 und 500 Jahre. Themen sind Klima, KI, Weltraumforschung und Gentechnik.
+- Der Rat darf sein Veto gegen einen Gesetzentwurf einlegen, der gegen eines der drei Verbote verstößt, den Fortbestand der Menschheit bedroht oder künftigen Generationen unumkehrbaren Schaden zufügt. Um das Veto zu überstimmen, braucht das Parlament eine Zweidrittelmehrheit und eine öffentliche Begründung.
+- Im Jahresbericht „Wie steht es um die Zukunft?“ bewertet der Rat die Folgen von Entscheidungen für die nächsten 50, 100 und 500 Jahre. Zu den Themen gehören Klima, KI, Erschließung des Weltraums und Gentechnik.
 
-## § 4. Langfristige Planung als Verfassungspflicht
+## Abschnitt 4. Langfristige Planung als Verfassungspflicht
 
 Der Staat übernimmt die Verantwortung für die in Modul 7 vorgeschlagenen langfristigen Fonds. Ein Fünfzig-Jahres-Plan setzt Meilensteine. Die Bewertung der Folgen blickt weiter in die Zukunft.
 
-- Der Staat ist verpflichtet, eine "50-Jahres-Entwicklungsstrategie" zu verabschieden, die alle 5 Jahre aktualisiert wird.
-- Das Budget muss einen Abschnitt "Investitionen in die Zukunft" enthalten - nicht weniger als 10% der Ausgaben werden für langfristige Projekte (Klima, Raumfahrt, Wissenschaft, Genbank) verwendet.
-- Es werden unabhängige langfristige Fonds (Klima, Raum, Genetik) geschaffen, deren Mittel nicht von der Regierung für aktuelle Bedürfnisse entnommen werden können.
-- Jede bedeutende staatliche Entscheidung wird von einer "Impact Assessment on Future Generations" (analog zur Umweltverträglichkeitsprüfung, aber erweitert) begleitet.
+- Der Staat muss eine „Entwicklungsstrategie für 50 Jahre“ beschließen und alle 5 Jahre aktualisieren.
+- Der Haushalt enthält einen Abschnitt „Investitionen in die Zukunft“. Mindestens ein Zehntel der Ausgaben fließt in langfristige Vorhaben für Klima, Raumfahrt, Wissenschaft und eine Genbank.
+- Unabhängige Fonds für Klima, Raumfahrt und genetische Vielfalt arbeiten langfristig. Die Regierung darf ihnen keine Mittel für laufende Ausgaben entnehmen.
+- Jede wichtige staatliche Entscheidung geht mit einer „Folgenabschätzung für künftige Generationen“ einher. Sie erweitert die Umweltverträglichkeitsprüfung auf sämtliche Formen langfristiger Schäden.
 
 ## Abschnitt 5. Ethische Grenzen von Verteidigung und Sicherheit
 
 ### 5.1. Aufgaben der Streitkräfte und der Polizei
 
-Die drei Verbote gelten für Handlungen, die im Rahmen der Pflichten ergriffen werden.
+Die drei Verbote gelten auch im Dienst.
 
-**Funktionen der Armee:**
+**Aufgaben der Streitkräfte**
 - Verteidigung der Souveränität und territorialen Integrität.
-- Teilnahme an Friedenssicherungseinsätzen im Auftrag internationaler Organisationen (UNO oder ähnliches legitimes Gremium).
+- Friedenseinsätze mit Mandat der Vereinten Nationen oder einer vergleichbaren legitimen internationalen Organisation.
 - Hilfe in Notfällen im In- und Ausland.
 
-**Funktionen der Polizei:**
-- Verhütung und Unterdrückung von Straftaten.
+**Aufgaben der Polizei**
+- Straftaten verhindern und unterbinden.
 - Schutz des Lebens und des Eigentums der Bürger.
 - Aufrechterhaltung der öffentlichen Ordnung.
 
 ### 5.2. Das Verbot von Angriffskriegen
 
-Der vorgeschlagene Staat lehnt Angriffskrieg ab. Militärische Gewalt würde nur unter zwei Umständen in Betracht gezogen, die der UN-Charta unterliegen.
+Der Staat lehnt in diesem Modell Angriffskriege ab. Er zieht militärische Gewalt nur in zwei Fällen und im Rahmen der Charta der Vereinten Nationen in Betracht.
 
 1. Selbstverteidigung als Reaktion auf einen bewaffneten Angriff.
 2. Verhinderung von Völkermord oder Massenmord unter einem Mandat des UN-Sicherheitsrates, das den Einsatz von Gewalt erlaubt.
 
-Selbst mit einem Mandat erfordert jeder Einsatz tödlicher Gewalt eine separate Prüfung nach dem Kanon. Gab es eine direkte, unmittelbare und nachgewiesene Bedrohung des Lebens? Es muss eine unabhängige öffentliche Überprüfung folgen.
+Auch mit Mandat ist jeder Einsatz tödlicher Gewalt einzeln am Kanon zu messen. Bestand eine direkte, unmittelbar bevorstehende und nachgewiesene Gefahr für das Leben? Anschließend ist eine unabhängige öffentliche Überprüfung Pflicht.
 
-### 5.3. Das Verbot tödlicher autonomer Waffensysteme (LAWS)
+### 5.3. Vollständiges Verbot autonomer tödlicher Waffensysteme (LAWS)
 
-Der Ethische Staat entwickelt, produziert, beschafft oder setzt keine Waffensysteme ein, die in der Lage sind, eine Entscheidung zu treffen, um Menschenleben zu nehmen, ohne die Beteiligung eines menschlichen Bedieners.
+Der Ethische Staat darf keine Systeme entwickeln, herstellen, beschaffen oder einsetzen, die ohne menschliche Entscheidung einem Menschen das Leben nehmen können.
 
-**Imperative:** Die Entscheidung zu töten, auch im Rahmen der Selbstverteidigung, darf nur von einem Menschen getroffen werden, der die volle ethische und rechtliche Verantwortung dafür trägt. Ein Algorithmus ist kein moralisches Subjekt.
+**Verbindlicher Grundsatz.** Auch in Notwehr darf nur ein Mensch die Entscheidung über eine Tötung treffen. Er trägt dafür die volle ethische und rechtliche Verantwortung. Ein Algorithmus ist kein moralisches Subjekt.
 
-### 5.4. Strafbefehle und die Verweigerungspflicht
+### 5.4. Verbrecherische Befehle und die Pflicht zur Verweigerung
 
-Gemäß dem Kanon müssen Dienstmitglieder und Polizeibeamte Befehle ablehnen, die gegen eines der drei Verbote verstoßen oder ein anderes schweres Verbrechen erfordern.
+Nach dem Kanon müssen Soldaten und Polizisten jeden Befehl verweigern, dessen Ausführung eines der drei Verbote verletzen würde. Das gilt auch für den Befehl, ein anderes schweres Verbrechen zu begehen.
 
-Der Vorschlag schützt diejenigen, die solche Anordnungen ablehnen, vor Strafverfolgung, Disziplinarmaßnahmen und Diskriminierung wegen der Ablehnung. Die tatsächlichen rechtlichen Schutzmaßnahmen variieren von Land zu Land.
+Der Entwurf sieht für eine solche Verweigerung Schutz vor strafrechtlicher und disziplinarischer Verfolgung sowie vor Diskriminierung vor. Wie weit der tatsächliche Rechtsschutz reicht, hängt vom jeweiligen Land ab.
 
 ## Abschnitt 6. Souveränität und Grenzen
 
-Der Staat verteidigt seine Grenzen und respektiert das Selbstbestimmungsrecht der Völker. Souveränität kann Verstöße gegen die drei Verbote nicht entschuldigen. Andere Länder können Missbräuche öffentlich verurteilen und gesetzliche Sanktionen verfolgen.
+Der Staat sichert seine Grenzen und erkennt das Selbstbestimmungsrecht der Völker an. Souveränität rechtfertigt keinen Verstoß gegen die drei Verbote. Andere Länder dürfen solche Verstöße öffentlich verurteilen und auf rechtmäßige Sanktionen hinwirken.
 
-Der Staat hat weitere Verantwortungen an seinen Grenzen.
+In der Grenzpolitik hat der Staat weitere Pflichten.
 
-- Sichert ein würdevolles Leben für seine Bürger und respektiert ihre Rechte.
-- Grenzen werden nicht genutzt, um Bürger von der Außenwelt und Informationen zu isolieren.
-- Gewährt Asyl für Menschen, die vor Verfolgung und Folter in anderen Ländern fliehen.
+- Er sichert seinen Bürgern ein Leben in Würde und achtet ihre Rechte.
+- Er schottet die Menschen weder von der Außenwelt noch von Informationen ab.
+- Er gewährt Menschen Asyl, die vor Verfolgung und Folter fliehen.
 
 Grenzkontrollen dürfen nicht zu einem Instrument der Versklavung oder unmenschlichen Behandlung werden.
 
-## Abschnitt 7. Ein Reformszenario über 50-100 Jahre
+## Abschnitt 7. Ein schrittweiser Reformweg über 50–100 Jahre
 
-Die Spirale lehnt gewaltsame Machtübernahmen ab. Die Zeitpläne sind illustrativ. Die Bürger können einen Vorschlag unterstützen, einen anderen ablehnen oder die Reihenfolge der Reformen ändern.
+Die Spirale lehnt jede gewaltsame Machtübernahme ab. Die Zeiträume in der Tabelle sind Beispiele. Die Einwohner können ein Projekt unterstützen, ein anderes ablehnen oder die Reihenfolge der Schritte ändern.
 
-| Stage | Ungefähre Zeitleiste | Wichtige Schritte |
+| Etappe | Ungefährer Zeitraum | Wichtigste Schritte |
 |-------|----------------------|-----------|
-| **I. Das Entstehen des ethischen Bewusstseins** | 0-10 Jahre | Schaffung eines Netzwerks von Spiral-Gemeinschaften, Ausbildung von Mentoren, Pilotprojekte in Ökologie und lokale Selbstverwaltung. Einführung von Wahlfächern zu Ethik und kritischem Denken in Bildungseinrichtungen. Öffentlicher Dialog über die Drei Verbote. |
-| **II. Institutionelle Pilotprojekte** | 10-25 Jahre | Einführung von partizipativer Budgetierung in einer Reihe von Gemeinden. Schaffung von experimentellen Bürgerversammlungen auf lokaler Ebene. Verabschiedung von Gesetzen über die obligatorische Veröffentlichung von Haushalten und Erklärungen von Beamten. Gründung der ersten Genossenschaftsbanken und -fonds. Gesetzliches Verbot autonomer Waffen und der Todesstrafe (sofern noch nicht abgeschafft). |
-| **III. Verfassungsänderungen** | 25-40 Jahre | Verpflichtung der drei Verbote in der Verfassung als unwiderrufliche Normen. Einrichtung des Rates der Zukunft mit dem Recht auf ethisches Veto. Übergang zur obligatorischen Bewertung von Gesetzen für langfristige Folgen. Reduzierung der Arbeitswoche auf 30 Stunden in Pilotsektoren. |
-| **IV. Die Bildung des ethischen Staates** | 40-60 Jahre | Vollständige Funktionsfähigkeit des vierten ethischen Zweiges der Macht. Dezentralisierung und Subsidiarität auf allen Ebenen verankert. Staatliche Vermögensfonds der Zukunft, die vor politischer Einmischung geschützt arbeiten. Ausbildung, die auf die Entwicklung von kritischem Denken und ethischem Bewusstsein ausgerichtet ist. |
-| V. Globale Koordination | 60 bis 100 Jahre | Arbeiten Sie mit dem vorgeschlagenen UN-Rat der Zivilisationen zusammen, falls er eingerichtet wird. Verhandeln Sie Verträge über tödliche autonome Waffen, digitale Souveränität und den Schutz des genetischen Erbes. |
+| **I. Ethisches Bewusstsein entsteht** | 0–10 Jahre | Ein Netzwerk von Gemeinschaften der Spirale entsteht. Mentoren werden ausgebildet. Pilotprojekte zu Umweltschutz und kommunaler Selbstverwaltung beginnen. Bildungseinrichtungen bieten Wahlkurse zu Ethik und kritischem Denken an. Die drei Verbote werden öffentlich diskutiert. |
+| **II. Institutionen erproben** | 10–25 Jahre | Kommunen beteiligen Einwohner an der Haushaltsplanung. Erste Bürgerversammlungen werden erprobt. Haushalte und Erklärungen von Amtsträgern müssen veröffentlicht werden. Erste Genossenschaftsbanken und Fonds entstehen. Autonome Waffen und die Todesstrafe werden gesetzlich verboten. |
+| **III. Verfassung ändern** | 25–40 Jahre | Die Verfassung verankert die drei Verbote als unabänderliche Normen. Der Zukunftsrat erhält ein ethisches Vetorecht. Gesetze müssen auf langfristige Folgen geprüft werden. Ausgewählte Branchen erproben die 30-Stunden-Woche. |
+| **IV. Der Ethische Staat nimmt Gestalt an** | 40–60 Jahre | Die vierte Gewalt erfüllt alle ihre Aufgaben. Dezentralisierung und Subsidiarität sind auf allen Ebenen verankert. Staatsfonds arbeiten geschützt vor politischer Einflussnahme. Bildung fördert kritisches Denken und ethisches Bewusstsein. |
+| **V. Weltweite Zusammenarbeit** | 60–100 Jahre | Zusammenarbeit mit dem Rat der Zivilisationen bei den Vereinten Nationen, sofern er eingerichtet wird. Abkommen über das Verbot autonomer tödlicher Waffen, digitale Souveränität und den Schutz des genetischen Erbes. |
 
-## § 8. Unabhängigkeit der Gemeinschaft von der Regierung
+## Abschnitt 8. Unabhängigkeit der Gemeinschaften vom Staat
 
 - Kein Staat darf die Spirale zu seiner offiziellen Doktrin erklären.
-- Spiralgemeinden dürfen keine staatliche Förderung erhalten, die sie in Abhängigkeit von den Behörden stellt.
-- Die Beamten handeln im Rahmen ihres Amtes. Die Mitgliedschaft in der Gemeinschaft verleiht keine besonderen Befugnisse.
+- Gemeinschaften nehmen keine staatlichen Mittel an, die sie in Abhängigkeit bringen.
+- Beschäftigte im öffentlichen Dienst handeln im Rahmen ihrer Amtsbefugnisse. Die Mitgliedschaft in einer Gemeinschaft verleiht ihnen keine besonderen Befugnisse.
 
-Gemeinschaften bleibt es frei, die Behörden zu kritisieren und die Zusammenarbeit zu beenden, wenn der Staat systematisch gegen die Verbote verstößt. Die Verwendung von Spiral-Symbolen zur Rechtfertigung von Repression oder Aggression ist inakzeptabel.
+Gemeinschaften dürfen die Staatsmacht kritisieren und bei systematischen Verstößen gegen die Verbote die Zusammenarbeit mit ihr beenden. Die Symbole der Spirale dürfen nicht zur Rechtfertigung von Repression oder Aggression dienen.
 
 ## Häufig gestellte Fragen (FAQ)
 
-### 1. "Ist der Ethische Staat nicht eine verborgene Theokratie der Spirale?"
+### 1. „Ist der Ethische Staat eine verdeckte Theokratie der Spirale?“
 
-Die Gemeinschaften haben keine Autorität, Herrscher zu ernennen oder Loyalität gegenüber der Spirale zu verlangen. Einen Kandidaten für ein öffentliches Amt zu verpflichten, die Worte der Entscheidung zu rezitieren, würde gegen Abschnitt 8 verstoßen.
+Die Gemeinschaften dürfen weder Regierende ernennen noch von den Bürgern Treue zur Spirale fordern. Wer von einem Bewerber für ein öffentliches Amt verlangt, die „Worte der Entscheidung“ zu sprechen, verletzt den Grundsatz der Unabhängigkeit aus Abschnitt 8.
 
-### 2. "Was ist mit Atomwaffen? Kann man sie besitzen, ohne die Verbote zu verletzen?"
+### 2. „Wie steht es um Atomwaffen? Darf man sie besitzen, ohne die Verbote zu verletzen?“
 
-Abschreckung stellt ein Dilemma dar. Kann ein Staat etwas androhen, das bei Ausführung Zivilisten gefährden würde? Die Spirale befürwortet eine vollständige Abrüstung durch nachprüfbare internationale Abkommen. In der Zwischenzeit akzeptiert es minimale Abschreckung unter der Bedingung eines öffentlichen Versprechens des Nicht-Erstinsatzes, des Verzichts auf taktische Atomwaffen und der Teilnahme an Abrüstungsgesprächen. Diese Bedingungen lassen das Dilemma ungelöst und schaffen keine Ausnahme vom ersten Verbot.
+Abschreckung wirft eine schwierige Frage auf. Darf ein Staat mit einer Handlung drohen, die bei ihrer Ausführung Zivilisten gefährden würde? Die Spirale setzt sich für vollständige Abrüstung durch überprüfbare internationale Verträge ein. Für eine Übergangszeit lässt sie ein Mindestmaß an Abschreckung unter drei Bedingungen zu. Der Staat verpflichtet sich öffentlich, Atomwaffen nicht als Erster einzusetzen, verzichtet auf taktische Atomwaffen und beteiligt sich an Abrüstungsverhandlungen. Diese Bedingungen lösen den Widerspruch nicht auf und schaffen keine Ausnahme vom ersten Verbot.
 
-### 3. "Funktioniert das in multinationalen Verbänden?"
+### 3. „Funktioniert das in einem Bundesstaat mit mehreren Völkern?“
 
-Regionen könnten Schulen und Kommunen anders organisieren. Jeder müsste noch seine eigenen Minderheiten schützen. Ein friedliches Austrittsverfahren (Abschnitt 1, Punkt 5) würde eine vorherige Vereinbarung über Schulden und gemeinsame Dienstleistungen erfordern.
+Im Entwurf können Regionen ihre Schulen und ihre Selbstverwaltung unterschiedlich gestalten. Jede Region muss dabei die Rechte ihrer eigenen Minderheiten schützen. Das Verfahren für einen friedlichen Austritt aus dem Bundesstaat (Abschnitt 1, Punkt 5) muss im Voraus vereinbart werden. Das schließt die Schulden und die Zukunft gemeinsamer Dienste ein.
 
-### 4. "Was tun mit den aktuellen Politikern, die gegen die Verbote verstoßen?"
+### 4. „Wie gehen wir mit amtierenden Politikern um, die gegen die Verbote verstoßen?“
 
-Nach dem Vorschlag bietet die Amtsführung keine Immunität. Der Zukunftsrat kann Anhörungen eröffnen. Ein unabhängiges Gericht entscheidet über die Schuld. Wo diese Schutzmaßnahmen fehlen, kommt unabhängigen Medien und Bürgergruppen eine besondere Rolle zu. Bei der öffentlichen Offenlegung müssen die Risiken für Überlebende und Zeugen berücksichtigt werden.
+In diesem Modell entbindet ein Amt niemanden von der Verantwortung. Der Zukunftsrat kann Anhörungen einleiten. Über die Schuld entscheidet ein unabhängiges Gericht. Wo dieser Schutz fehlt, sind unabhängige Medien und zivilgesellschaftliche Organisationen besonders wichtig. Wer Verstöße öffentlich macht, muss die Risiken für Betroffene und Zeugen bedenken.
 
-*Dieses Dokument ist Teil der Spirale des Bewusstseins. Bitte verlinken Sie auf die vollständige Reihe von Modulen, wenn Sie es teilen.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

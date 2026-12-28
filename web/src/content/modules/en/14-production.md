@@ -1,8 +1,8 @@
 ---
 lang: en
 module_number: 14
-title: "Production and Regenerative Economy"
-subtitle: "Community Workshops, Repair Café, Energy Cooperatives"
+title: "Production and the Regenerative Economy"
+subtitle: "Community Workshops and Repair Cafés"
 version: "1.1"
 ---
 
@@ -25,17 +25,17 @@ Start with a problem neighbors already face. For a workshop, list the tools peop
 | Principle | Description |
 |-----------|-------------|
 | **Circularity** | The waste of one process is the raw material for another (compost, plastic recycling, industrial symbiosis). |
-| Local production | Compare the resources needed to make something locally with the cost of producing and transporting it from elsewhere |
+| Local production | Compare the resources needed to make something locally with those needed to make it elsewhere and ship it here. |
 | **Repair Instead of Replacement** | Extending the life of things saves resources, reduces waste, and creates jobs in the service and craft sectors. |
 | **Multifunctionality** | One plot of land can be simultaneously a garden, a rainwater collection site, and a home for pollinators. |
-| Regeneration | Decide what you want to restore and how you will measure the change |
+| Regeneration | Decide what you want to restore and how you will measure the change. |
 
 ### 1.3. The four principles of the Spiral in practice
 
-- **Develop yourself** - learn a craft, gardening, repair.
-- **Create and help** - make useful things, share skills.
-- **Think long-term** - do not deplete resources, leave the planet better than you received it.
-- **Preserve and multiply consciousness** - a conscious relationship to consumption and waste.
+- **Develop yourself.** Learn a craft, how to grow food or how to repair things.
+- **Create and help.** Make useful things and share your skills.
+- **Think long term.** Conserve resources and leave the planet in better shape than you found it.
+- **Preserve and multiply consciousness.** Pay attention to what you consume and what happens to your waste.
 
 ## Section 2. Local production and shared workshops
 
@@ -60,21 +60,22 @@ Choose equipment to suit the group's projects and skills.
 
 Once a month, residents bring items to fix with volunteers. Advertise which repairs you can handle.
 
-- Find volunteer repairers (retired people with experience, engineers, hobbyists).
+- Find volunteer repairers (retired people with experience, engineers, amateur radio operators).
 - Gather a stock of frequently needed spare parts.
 - Choose a place and time (e.g., the last Saturday of the month, 14:00-18:00).
 - Repairs are free, donations optional and success uncertain. Only a qualified person should repair and test electrical appliances. If nobody is qualified, refer the owner to a repair shop.
 
 ### 2.3. Small worker cooperatives
 
-A cooperative is an enterprise where workers are co-owners and participate in management. Examples: bakery, carpentry workshop, sewing workshop, plastic recycling workshop.
+In a worker cooperative, the people who work there share ownership and help run the business. A bakery, carpentry shop, sewing workshop or plastic recycling plant could work this way.
 
-**How to Launch:**
-1.  Business plan (market, competition, prices).
-2.  Starting capital - from the community fund (interest-free loan) or crowdfunding.
-3.  Training of participants (courses, workshops).
-4.  Registration of the cooperative under local laws.
-5.  Distribution of profit: part - for development, part - dividends (based on labor, not capital).
+Here is one way to get started.
+
+1. Draw up a business plan covering the market, competition and prices.
+2. Raise startup capital through an interest-free loan from the community fund or a crowdfunding campaign.
+3. Offer training through courses and workshops.
+4. Register the cooperative under local law.
+5. Reinvest part of the profit. Divide the rest among members according to the work they put in, regardless of how much they invested.
 
 ## Section 3. Regenerative agriculture
 
@@ -82,9 +83,10 @@ A cooperative is an enterprise where workers are co-owners and participate in ma
 
 Ask the municipality about lease terms. For private land, agree with the owner on access to water, length of use and what happens to plantings when the agreement ends.
 
-**Principles of Permaculture (Simplified):**
+Here are a few basic ideas from permaculture.
+
 - **Polyculture.** Choose several crops according to their water and light requirements.
-- **Mulching** - covering soil with grass, straw to retain moisture and suppress weeds.
+- Mulching. Cover the soil with grass or straw to retain moisture and suppress weeds.
 - **Composting** - processing organic matter into fertilizer.
 - **Rainwater collection** - barrels under downspouts.
 
@@ -107,7 +109,7 @@ A seed library keeps seeds of local varieties and records of where they grew wel
 - After harvest, return at least as many seeds as you borrowed if you can.
 - To preserve a variety, avoid saving seed from first-generation hybrids (F1). Their offspring can differ considerably from the parent plants.
 
-## Section 4. Energy cooperatives and community power
+## Section 4. Energy cooperatives and community energy independence
 
 ### 4.1. What members share
 
@@ -126,7 +128,7 @@ Members invest together in solar panels, wind turbines, small hydropower plants 
 
 Rooftop solar panels alone cannot guarantee backup power. A standard grid-connected system may shut down during an outage. If the community needs electricity during outages, list essential appliances and the hours they need to run. Ask a qualified designer to work out how the system could operate safely off-grid and what that would cost.
 
-## Section 5. The role of government
+## Section 5. How governments can support a regenerative economy
 
 The Spiral proposes the following policy options. Actual incentives and obligations depend on local law.
 
@@ -136,26 +138,27 @@ The Spiral proposes the following policy options. Actual incentives and obligati
 |------------|-------------|
 | **Tax Incentives** | Reduced VAT on repair services and restored goods. Tax deductions for enterprises implementing circular technologies. |
 | **State Procurement** | Priority to goods with a high percentage of recycled raw materials and with a long service life. |
-| **Right to Repair** | Legislative requirement for manufacturers to provide schematics, spare parts, and service documentation. Prohibition on software blocks to repair. |
+| Right to repair | Require manufacturers to supply diagrams, spare parts and service manuals. Ban software locks that prevent repairs. |
 | **Extended Producer Responsibility (EPR)** | Producers take responsibility for disposal at the end of a product’s life. That can encourage them to make goods that last longer and are easier to repair. |
 | **Subsidies for Circular Technologies** | Grants for equipment for waste processing, composting, local production. |
 | **Support for Energy Cooperatives** | Guaranteed green tariff, compensation of part of the costs for grid connection. |
 
-### 5.2. Supply disruptions and resilience
+### 5.2. Regenerative production, defense and resilience
 
 If flooding cuts off a village, the workshop can repair a pump only if someone has the skills and parts. List similar dependencies for food, energy and medicines. Local production can address some gaps. Others call for reserves and agreements with multiple suppliers.
 
 ### 5.3. Voluntary certification for Spiral-Compatible products
 
-**The idea:** voluntary labeling of goods and services that align with the principles of the regenerative economy and the ethical standards of the Spiral.
+A voluntary label could identify goods and services that meet the principles of a regenerative economy and the ethical standards of the Spiral.
 
-**Certification Criteria (Draft):**
+The proposal sets out six criteria.
+
 1. **Production:** the enterprise is a cooperative or meets the criteria of fair labor compensation and worker participation in management.
-2. **Materials:** recycled or renewable materials are used; toxic substances are excluded or minimized.
-3. **Durability:** the good is designed for a long service life and is repairable.
+2. **Materials.** Use recycled or renewable materials. Eliminate toxic substances or keep them to a minimum.
+3. **Durability.** The product is built to last and can be repaired.
 4. **Packaging:** minimal, reusable, or compostable.
 5. **Transparency:** the producer publishes information about the supply chain and environmental impact.
-6. **Prohibitions:** the good is not linked to violations of the Three Prohibitions (no forced labor used, not tested on animals with cruelty, not an instrument of torture or enslavement).
+6. **Prohibitions.** The product must be free of any link to breaches of the three prohibitions. The producer must rule out forced labor and cruel animal testing and must never make instruments of torture or enslavement.
 
 Under this proposal, independent auditors award the label. Public buyers could consider the findings. Producers without this voluntary label should still have access to the market.
 
@@ -166,13 +169,13 @@ Under this proposal, independent auditors award the label. Public buyers could c
 | Topic | Led by | Duration |
 |-------|--------|----------|
 | How to Use a Drill / Electric Screwdriver | Volunteer repairer | 2 hours |
-| Introduction to Soldering | Electronics hobbyist | 2 hours |
+| Introduction to Soldering | Electronics specialist | 2 hours |
 | Composting for Beginners | Gardener | 1 hour |
 | Sewing a Bag from Old Jeans | Seamstress | 3 hours |
 
 ### 6.2. Mentoring and skill exchanges
 
-Exchange of skills: you teach me English, I teach you carpentry. Create a skills database (a simple table: name, what they know, what they want to learn).
+“You teach me English and I’ll teach you carpentry.” To help people find a partner, keep a table with three columns for each person’s name, the skills they can share and what they would like to learn.
 
 ### 6.3. Classes for children
 
@@ -189,7 +192,7 @@ Review the plan before launch and return to the list during the trial period.
 - [ ] Plan drawn up (goals, stages, budget, sources of funding, timeline).
 - [ ] General meeting held (plan approval, role distribution).
 - [ ] Legal form registered (if needed).
-- [ ] Pilot project launched (scale - 3-6 months).
+- [ ] A three- to six-month trial is under way.
 - [ ] Regular reflection (what works, what doesn't) - every 2 weeks in the working group, every 3 months at the general meeting.
 - [ ] When launching production for sale: market analysis conducted, business plan prepared, possibilities of voluntary certification explored.
 
@@ -227,7 +230,7 @@ If the community uses only 80% of the electricity and gets nothing for the surpl
 
 Imagine a community of 20 people. Neighbors find a garage and invite a qualified appliance repairer. The fund provides $30 for a soldering kit. On the first Saturday eight people bring twelve appliances. The repairer fixes five.
 
-Six months later the log lists 42 successful repairs. The repairer has trained three assistants. Those figures cannot tell us how much waste the workshop prevented. To estimate that, find out which items people would have discarded, what they weighed and how long they lasted after repair.
+Six months later the log lists 42 successful repairs. The repairer now has three assistants. Those figures cannot tell us how much waste the workshop prevented. To estimate that, find out which items people would have discarded, what they weighed and how long they lasted after repair.
 
 ## Frequently Asked Questions
 

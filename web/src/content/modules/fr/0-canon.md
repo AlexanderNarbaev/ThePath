@@ -1,7 +1,7 @@
 ---
 module_number: 0
 title: Le Canon de la Spirale
-subtitle: Le socle immuable
+subtitle: Le noyau immuable du système
 version: '2.1'
 lang: fr
 ---
@@ -12,9 +12,9 @@ lang: fr
 
 ### Préface
 
-Ce document contient le fondement absolu et immuable de la « Spirale de la Conscience », tout le reste – rituels, chartes, modèles économiques, programmes éducatifs – est dérivé et peut évoluer. Le noyau, cependant, reste tel qu'il est écrit ici aussi longtemps que l'humanité existe.
+Ce document énonce les **fondements absolus et immuables** de la Spirale de la conscience. Tout le reste en découle et peut évoluer, qu’il s’agisse des rites, des chartes, des modèles économiques ou des programmes éducatifs. Aussi longtemps que l’humanité existera, le noyau restera tel qu’il est formulé ici.
 
-Ces axiomes, ces interdits éthiques et ces principes s’appuient sur l’expérience et la raison. Ils n’exigent ni profession de foi, ni dogme, ni adhésion à une doctrine métaphysique. Chacun peut les accepter, quelles que soient sa culture, sa religion ou ses convictions.
+Les axiomes pragmatiques, les interdits éthiques et les principes qui suivent s’appuient sur l’expérience et la raison. Ils n’exigent ni profession de foi, ni dogme, ni adhésion à une doctrine métaphysique. Chacun peut les accepter, quelles que soient sa culture, sa religion ou ses convictions.
 
 **L’expression « nœud conscient », ou simplement « nœud »,** désigne de façon poétique l’être humain qui perçoit, choisit et agit. Elle ne tranche pas la question de l’existence de l’âme, ne réduit pas la conscience à la matière et n’exige aucune hypothèse métaphysique. Chacun fait l’expérience d’un « moi », capable d’agir et d’assumer les conséquences de ses actes.
 
@@ -22,17 +22,17 @@ Ces axiomes, ces interdits éthiques et ces principes s’appuient sur l’expé
 
 ## 1. Deux axiomes pragmatiques
 
-Les axiomes ne nécessitent pas de foi. Elles sont les conditions préalables de toute planification, action et coopération.
+Ces axiomes ne demandent aucun acte de foi. Nous les présupposons chaque fois que nous faisons des projets, agissons ou coopérons.
 
-### Axiome 1: Nous existons en tant que nœuds conscients, et nos actions ont des conséquences réelles.
+### Axiome 1. Nous existons en tant que nœuds conscients et nos actes ont des conséquences réelles.
 
-Nous nous ressentons comme un « moi », un centre de perception, de choix et d'action. Cette expérience de soi est primaire et ne nécessite aucune preuve. Le monde réagit à nos actions de manière prévisible : pousser un verre — il tombera ; mentir — la confiance sera détruite ; aider — la gratitude se manifestera. La causalité n’a pas besoin de foi – elle est observée quotidiennement.
+Chacun de nous fait l’expérience d’un « moi » qui perçoit, choisit et agit. Cette expérience première n’a pas besoin de preuve. Les effets de nos gestes sont prévisibles. Poussons un verre au-delà du bord de la table, il tombe. Mentons à quelqu’un, la confiance se brise. Aidons-le, il éprouve de la gratitude. Nous observons chaque jour ces liens de cause à effet sans avoir besoin d’y croire.
 
-De cet axiome, il s’ensuit que nos actions comptent. Nous ne pouvons pas échapper à la responsabilité des conséquences, car les conséquence sont inévitables.
+Il en découle que nos actes comptent. Puisqu’ils ont inévitablement des conséquences, nous ne pouvons échapper à notre responsabilité.
 
 ### Axiome 2. L’avenir est ouvert. Nos choix le façonnent par la coopération, la science et la conscience.
 
-Aucun destin, destinée ou prédestination ne fixe l’avenir. Nos décisions collectives et individuelles influencent véritablement ce qui va se passer. La planète n’est pas vouée à la catastrophe, nous pouvons changer de cap. L’humanité n’est pas condamnée aux guerres – nous pouvons apprendre à nous entendre.
+Ni la fatalité, ni le destin, ni une quelconque prédestination ne fixent l’avenir. Nos décisions individuelles et collectives influent réellement sur ce qui va se passer. La catastrophe n’est pas inéluctable pour notre planète. Nous pouvons changer de cap. L’humanité n’est pas condamnée à la guerre. Nous pouvons apprendre à nous entendre.
 
 De cet axiome découle l’espoir. Et la responsabilité.
 
@@ -40,17 +40,17 @@ De cet axiome découle l’espoir. Et la responsabilité.
 
 ## 2. Trois interdits absolus
 
-Ces interdictions sont des lignes rouges. Les franchir rend impossible une coopération à long terme. Ce ne sont pas des «prescriptions morales» au sens religieux, ce sont des conditions rationnelles pour la survie de toute communauté.
+Ces interdits tracent des lignes rouges. Les franchir rend impossible toute coopération durable. Ils n’ont pas le caractère de « préceptes moraux » au sens religieux. Ce sont des conditions de survie de toute communauté, fondées sur la raison.
 
-**Aucun avantage, talent ou mérite ne justifie la violation de ces interdictions.** Même un médecin brillant qui sauve des centaines de vies mais torture ou tue ne peut pas rester membre de la communauté. Les trois interdictions sont le fondement sans lequel la confiance et la coopération s’effondrent. Il n'y a pas d'exceptions sauf celles explicitement mentionnées.
+**Aucun bienfait, aucun talent, aucun mérite ne justifie la violation de ces interdits.** Même un médecin de génie qui sauve des centaines de vies ne peut rester membre de la communauté s’il torture ou tue. Sans ces trois interdits, la confiance et la coopération s’effondrent. Les seules exceptions admises sont celles qui sont expressément prévues.
 
 ### Premier interdit. Ne tue pas intentionnellement.
 
-Une seule exception permet de recourir à la force létale pour défendre sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Un examen public est obligatoire après chaque recours à cette force. La communauté vérifie si les conditions de l’exception étaient effectivement réunies.
+Une seule exception permet de recourir à la force létale pour défendre sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Un examen public est **obligatoire** après chaque recours à cette force. La communauté vérifie si les conditions de l’exception étaient effectivement réunies.
 
-Les actes suivants ne relèvent pas de cette exception.
+Voici ce que l’interdit **ne permet pas**.
 - Se venger d’une menace passée qui n’est plus imminente.
-- Appliquer la peine de mort. Une condamnation ne suffit pas à établir une menace directe et imminente.
+- Appliquer la peine de mort. La menace n’est alors ni directe ni imminente.
 - Tuer pour défendre des biens ou une idéologie.
 - Tuer à titre préventif face à une menace supposée et non avérée.
 
@@ -58,7 +58,7 @@ Les actes suivants ne relèvent pas de cette exception.
 
 La torture est interdite sans exception, y compris pour « sauver des vies », obtenir des renseignements ou punir.
 
-La torture détruit la confiance dans ceux qui détiennent le pouvoir. La torture produit de fausses informations. La torture crée des ennemis. Même si cela « fonctionnait », l'interdiction resterait en vigueur.
+La torture détruit la confiance envers ceux qui détiennent le pouvoir. Elle produit de faux renseignements. Elle crée des ennemis. Même si elle « fonctionnait », l’interdit resterait en vigueur.
 
 ### Troisième interdit. Ne réduis personne en esclavage.
 
@@ -66,31 +66,31 @@ Pas de travail forcé, de servitude pour dettes, de traite des êtres humains ou
 
 Cet interdit laisse subsister les contrats de travail librement consentis et résiliables, la responsabilité parentale limitée dans le temps et les sanctions pénales prononcées dans le respect des procédures légales.
 
-### Violation des interdictions : conséquences immédiates
+### Conséquences immédiates de la violation des interdits
 
-Tout membre qui enfreint l’un des trois interdits est exclu de la communauté dès que les faits sont établis. Une défense conforme aux conditions du premier interdit, après vérification publique, ne constitue pas une infraction. La communauté saisit les autorités compétentes de l’État. Elle ne protège pas les auteurs, ne se fait pas justice elle-même et n’entrave pas le cours de la justice.
+Tout membre qui enfreint l’un des trois interdits **est immédiatement exclu de la communauté** dès que les faits sont établis. La défense de soi ou d’autrui, reconnue conforme au premier interdit à l’issue de l’examen public, fait exception. La communauté signale les faits aux services de l’État chargés de faire respecter la loi. Elle ne cache pas l’auteur des faits, ne se fait pas justice elle-même et n’entrave pas le cours de la justice.
 
 ---
 
-## 3. Les quatre principes de l’épanouissement
+## 3. Les quatre principes de l’Épanouissement
 
-Les principes sont des guides, pas des dogmes. Ils sont souhaitables mais non obligatoires pour entrer dans le système. Ils décrivent la direction de la "spirale ascendante."
+Les principes sont des repères, sans valeur de dogme. Il est souhaitable de les suivre, mais l’adhésion à la Spirale n’en dépend pas. Ils indiquent la direction de la « spirale ascendante ».
 
 ### Premier principe. Développe tes capacités.
 
-Augmentez votre conscience, votre empathie, votre responsabilité et votre résilience cognitive. Apprenez de nouvelles choses, entraînez votre attention, prenez soin de votre corps et de votre esprit. L'ignorance et l'apathie sont les principaux alliés de l'entropie.
+Cultive ta lucidité, ton empathie, ton sens des responsabilités et ta résilience cognitive. Apprends du nouveau, exerce ton attention, prends soin de ton corps et de ton esprit. L’ignorance et l’apathie sont les principales alliées de l’entropie.
 
 ### Deuxième principe. Crée et aide les autres.
 
-Ajoutez une réelle valeur au monde selon vos capacités. Cela peut être l'art, la science, l'artisanat, élever des enfants, ramasser des ordures, un mot gentil. Il n’est pas nécessaire de se sacrifier – aider sans détruire votre capacité à aider à l’avenir.
+Apporte au monde quelque chose qui compte, dans la mesure de tes forces. Créer une œuvre, faire de la recherche, exercer un métier d’artisan, élever des enfants, ramasser des déchets, dire un mot gentil… Tu n’as pas à te sacrifier. Aide les autres en gardant les moyens de les aider demain.
 
 ### Troisième principe. Pense à l’avenir lointain.
 
-L’horizon de planification est d’au moins 100 ans, idéalement de 1 000, 10 000 ou 1 000 000 d’années. Ne fermez pas l’avenir à vos descendants par vos gains à court terme. Chaque contribution à la résilience, à la science, à l’espace et à l’éducation est un cadeau pour ceux qui viendront après.
+Quand tu fais des projets, pense au moins à 100 ans, idéalement à 1 000, 10 000 ou même 1 000 000 d’années. Ne ferme pas l’avenir à tes descendants pour un gain immédiat. Tout ce que tu apportes à la résilience, aux sciences, à l’exploration spatiale ou à l’éducation est un don à ceux qui viendront après toi.
 
 ### Quatrième principe. Préserve et multiplie la conscience.
 
-Combattre activement la dégradation de l'attention, de la volonté et de la profondeur de perception. C’est la bataille centrale de l’ère de l’épreuve. L'opium numérique, la dopamine courte, la dépendance aux réseaux sociaux, la pensée clip — ce sont les ennemis de la conscience. Conservez votre attention comme le plus grand trésor, car l’attention est la matière première à partir de laquelle une vie significative est construite.
+Agis pour que ton attention, ta volonté et ta capacité à percevoir les choses en profondeur ne s’émoussent pas. C’est le grand combat de l’ère de l’Épreuve. L’opium numérique, les bouffées de dopamine que procurent les récompenses immédiates, la dépendance aux réseaux sociaux et la pensée fragmentée sont les ennemis de la conscience. Veille sur ton attention comme sur ton bien le plus précieux. C’est avec elle que tu construis une vie qui a du sens.
 
 ---
 
@@ -99,84 +99,84 @@ Combattre activement la dégradation de l'attention, de la volonté et de la pro
 On prononce ces paroles à voix haute lors de l’adhésion et aux moments importants de la vie. Elles témoignent publiquement d’un choix personnel. Elles ne font office ni de prière ni d’incantation.
 
 > *Je suis un nœud conscient dans la Grande Spirale.*\
-> *Je choisis le chemin qui monte.*\
+> *Je choisis la voie ascendante.*\
 > *Ne pas tuer. Ne pas torturer. Ne réduire personne en esclavage.*\
 > *Gagner en profondeur. Créer de la valeur. Penser aux générations futures.*\
 > *Préserver mon attention, mon bien le plus précieux.*\
-> *La communauté est mon cercle. L’épanouissement est mon but.*\
+> *La communauté est mon cercle. L’Épanouissement est mon but.*\
 > *C’est mon choix.*
 
 ---
 
 ## 5. Trois niveaux d’appartenance
 
-Aucun niveau n'accorde le pouvoir sur les autres. La différence est seulement dans la profondeur de l’engagement personnel.
+Aucun de ces niveaux ne confère de pouvoir sur les autres. Seule l’ampleur des engagements personnels varie.
 
-| Statut | Démarche | Symbole | Droits et devoirs |
+| Niveau | Comment y accéder | Symbole | Droits et devoirs |
 |---------|-------------|------|----------------------|
 | **Sympathisant** | Accepte les axiomes et les interdits. La pratique de base (3 min par jour) est facultative. | – | Peut assister aux rencontres ouvertes et recevoir des informations. |
-| **Adepte** | Participe à une cérémonie d’adhésion de 2 heures et prononce les Paroles du choix. | Spirale en argent ou en bois | Membre à part entière, avec droit de vote et accès à tous les rites et aux assemblées réservées aux membres. |
-| **Pratiquant** | Adhésion approfondie de 48 heures et quatre engagements. Une heure de pratique chaque jour, une pause numérique chaque mois, une retraite annuelle et l’accompagnement d’une personne débutante. | Spirale en or | Respect de la communauté, droit d’accompagner les autres et priorité pour les retraites. **Aucun pouvoir supplémentaire.** |
+| **Adepte** | Suit le rite d’adhésion simple de 2 heures et fait siennes les Paroles du choix en les prononçant. | Spirale en argent ou en bois | Membre à part entière, avec droit de vote et accès à tous les rites et aux assemblées réservées aux membres. |
+| **Pratiquant** | Suit le rite d’adhésion approfondi de 48 heures et prend quatre engagements. Pratiquer une heure par jour, observer un jeûne numérique chaque mois, faire une retraite par an et former une personne qui débute. | Spirale en or | Respect de la communauté, droit d’être mentor et priorité pour les retraites. **Aucun pouvoir.** |
 
-L’autorité d’un Pratiquant repose uniquement sur ses connaissances, son expérience et le respect librement accordé par les autres. Elle ne donne le droit ni de commander, ni de punir, ni de restreindre la liberté d’autrui, ni de disposer seul des ressources communes. Le conseil communautaire retire son statut à quiconque cherche à transformer ce respect en pouvoir.
+**L’autorité d’un Pratiquant** repose uniquement sur ses connaissances, son expérience et le respect que les autres lui accordent librement. Elle ne donne le droit ni de commander, ni de punir, ni de restreindre la liberté d’autrui, ni de disposer seul des ressources communes. Le conseil de la communauté retire son statut à tout Pratiquant qui cherche à transformer ce respect en pouvoir.
 
 ---
 
 ## 6. Pratiques de base (3 minutes par jour)
 
-Ces trois pratiques constituent le noyau minimum à partir duquel commence le Chemin. Ils ne nécessitent pas de conditions particulières et sont accessibles à tous.
+Ces trois pratiques forment le **socle minimal** qui marque le début du Chemin. Elles ne demandent aucune condition particulière et sont à la portée de tous.
 
 ### Intention du matin (1 minute)
 
-Au réveil, avant de prendre votre téléphone ou de commencer vos activités habituelles, marquez une pause. Respirez profondément. Dites ces mots en silence ou à voix haute.
+Au réveil, avant de prendre votre téléphone ou de commencer vos activités habituelles, marquez une pause. Prenez une grande inspiration. Dites ces mots en silence ou à voix haute.
 
 > *« Aujourd’hui, je choisis la spirale ascendante. Je respecterai les trois interdits et j’accomplirai délibérément un geste qui aidera ma conscience ou celle de quelqu’un d’autre à grandir. »*
 
-Ensuite, planifiez cette action pour la journée. Cela peut être n’importe quoi : lire 10 pages d’un livre stimulant, aider un voisin, passer une heure sans téléphone, écrire une réflexion du soir. La clé est la conscience du choix.
+Prévoyez ce geste pour la journée. Vous pouvez lire 10 pages d’un livre exigeant, aider un voisin, passer une heure sans téléphone ou noter vos réflexions le soir. Ce qui importe, c’est de choisir en connaissance de cause.
 
 ### Bouclier numérique (1 minute)
 
-Avant d’utiliser votre téléphone ou votre ordinateur pour la première fois de la journée, arrêtez-vous un instant.
+Avant de toucher pour la première fois de la journée votre téléphone ou l’écran de votre ordinateur, marquez une pause et posez-vous cette question.
 
-> *« Pourquoi est-ce que j’ouvre cette application ? Est-ce un choix conscient ou une façon de fuir le silence ? »*
+> *« Pourquoi est-ce que j’ouvre ça ? Est-ce un choix conscient ou une façon de fuir le silence ? »*
 
-Si vous cherchez à fuir le silence, posez l’appareil pendant cinq minutes et faites autre chose. Ce geste vous entraîne à choisir où porter votre attention.
+Si vous cherchez à fuir le silence, laissez l’appareil de côté pendant 5 minutes et faites autre chose. Ce geste vous entraîne à choisir où porter votre attention.
 
 ### Réflexion du soir (1 minute)
 
-Avant de dormir, faites une pause. Respirez profondément et posez-vous trois questions.
+Avant de dormir, faites une pause. Prenez une grande inspiration et posez-vous trois questions.
 
 > *« Qu’ai-je fait pour préserver et multiplier la conscience ? Où ai-je succombé à l’entropie ? Que ferai-je différemment demain ? »*
 
-Inutile de vous reprocher vos erreurs. Prenez-en note, puis laissez-les de côté. Félicitez-vous de ce qui a réussi. Au moment de vous endormir, dites-vous que demain vous poursuivrez votre chemin.
+Inutile de vous reprocher vos erreurs. Prenez-en note, puis laissez-les de côté. Félicitez-vous de vos réussites. Endormez-vous sur cette pensée. « Demain, je poursuivrai mon chemin. »
 
 ---
 
-## 7. Le mythe du Premier Nœud et de la Grande Épreuve en quelques mots
+## 7. Le mythe du Premier Nœud et de l’ère de la Grande Épreuve en quelques mots
 
-*Ce n’est pas un dogme, mais un récit inspirant. Vous pouvez le prendre littéralement, comme une métaphore, ou comme une allégorie poétique - le choix est le vôtre.*
+*Ce récit a pour vocation d’inspirer, sans rien imposer. Vous êtes libre de le lire au sens littéral, comme une métaphore ou comme une allégorie poétique. Il n’a valeur de dogme pour personne.*
 
-**Au commencement était le Silence infini.** De ce Silence naquit la Première Impulsion. Le Chaos se distingua de l’Ordre, l’Entropie de la Conscience. Dans ce récit, l’Entropie pousse toute chose vers la simplicité, l’uniformité et la mort. La Conscience peut localement inverser ce mouvement.
+**Au commencement était le Silence infini.** Ce Silence n’était pas le vide. Il se tenait au-delà de l’être et du non-être. De lui naquit la **Première Impulsion**, la différence entre le Chaos et l’Ordre, entre l’Entropie et la Conscience. Dans ce récit, l’Entropie pousse toute chose vers la simplicité, l’uniformité et la mort. La Conscience peut localement inverser ce mouvement.
 
-L’entropie n’est pas mauvaise. C'est simplement une loi. Mais elle est aveugle.
+L’Entropie n’est pas malveillante. C’est une loi, tout simplement. Mais elle est aveugle.
 
-De la Première Impulsion se forma le Premier Nœud. Avec la conscience du « moi » apparurent la peur de ne plus être et la joie d’exister, la douleur de grandir et l’ivresse de créer. Deux chemins s’ouvraient devant lui.
+De la Première Impulsion se noua le **Premier Nœud**. Il éprouva pour la première fois ce que voulait dire **« moi »**. Avec ce sentiment vinrent la peur du non-être et la joie d’exister, la douleur de grandir et l’ivresse de créer. Deux chemins s’ouvraient devant lui.
 
-- **La spirale descendante** — se dissoudre dans l’aisance, se perdre dans les plaisirs, cesser de choisir.\
+- **La spirale descendante** invite à céder à la facilité, à se perdre dans les plaisirs, à cesser de choisir.\
 - **La spirale ascendante** demande à chaque instant de faire un effort, de rester attentif, de créer, d’aimer et de penser à ceux qui viendront après nous.
 
-Le Premier Nœud choisit la douleur de grandir.
+Le Premier Nœud choisit **la douleur de grandir**.
 
-Depuis lors, chaque être humain est un tel Nœud Conscient. Chaque jour, nous faisons le même choix.
+Depuis lors, chaque être humain est, comme lui, un nœud conscient. Chaque jour, le même choix se présente à nous.
 
-Dans le mythe, l’humanité traverse l’ère de la Grande Épreuve, de 2020 à 2300 de notre ère. Quatre forces de dégradation nous mettent au défi.
+Dans le mythe, l’humanité traverse aujourd’hui **l’ère de la Grande Épreuve** (2020–2300). Quatre forces de dégradation nous mettent au défi.
 
-- **Dopamine courte** — des algorithmes qui volent notre attention.
+- **Les bouffées de dopamine** que promettent les algorithmes qui nous volent notre attention.
 - **Une économie aveugle** — une croissance sans fin sur une planète finie.
 - **La boîte noire de l’IA** — un outil qui peut devenir un maître.
-- **La méfiance empoisonnée** — nous divisant en "nous" et "eux".
+- **La méfiance qui empoisonne nos relations** en divisant le monde entre « nous » et « eux ».
 
-Si nous préservons et multiplions la conscience, si nous coopérons et pensons à long terme, nous traverserons l’Épreuve. Alors s’ouvrira l’ère de l’Épanouissement. L’humanité s’aventurera dans le cosmos, vaincra la maladie et la mort et créera une économie néguentropique.
+Si nous préservons et développons la conscience, la coopération et la capacité à penser à long terme, nous traverserons l’Épreuve. Alors s’ouvrira **l’ère de l’Épanouissement**. L’humanité s’étendra dans le cosmos, vaincra la maladie et la mort et bâtira une économie néguentropique fondée sur la création.
 
 Si nous échouons, la civilisation se morcellera en enclaves isolées qui péricliteront. La conscience deviendra un appendice des machines. Un ennui gris et sans fin s’installera.
 
@@ -184,35 +184,35 @@ Le choix appartient à chaque nœud. Chaque jour.
 
 ---
 
-## 8. La spirale et l’État
+## 8. La Spirale et l’État
 
-La Spirale de Conscience est un guide moral supranational. Ce n’est pas une idéologie d’État, elle ne sert aucun État et ne cherche pas à remplacer l’État. Mais ce n’est pas non plus une force anti-État.
+La Spirale de la conscience offre un repère moral qui dépasse les frontières des États. Indépendante de tout État, elle n’a vocation ni à devenir une idéologie officielle, ni à servir ou à remplacer un État. Elle ne combat pas non plus l’État en tant que tel.
 
 ### Ce que la Spirale reconnaît
 
-- **L’État est un instrument nécessaire.** L’ordre, la protection des frontières, la défense, la justice, les infrastructures, tous ces domaines nécessitent des institutions qui fonctionnent à l’échelle des millions. L’anarchie n’est pas le but de la Spirale.
-- **L'armée et la police sont des institutions légitimes.** Ils protègent les citoyens contre les menaces externes et internes. Leur existence ne contredit pas les principes de la Spirale.
+- **L’État est un instrument nécessaire.** Maintenir l’ordre, protéger les frontières, assurer la défense, rendre la justice et entretenir les infrastructures demandent des institutions capables d’agir à l’échelle de millions de personnes. La Spirale ne vise pas l’anarchie.
+- **L’armée et la police sont des institutions légitimes.** Elles protègent les citoyens contre les menaces extérieures et intérieures. Leur existence ne contredit pas les principes de la Spirale.
 - **La souveraineté et les frontières sont une réalité.** Les peuples ont le droit à l’autodétermination et à la défense de leur territoire.
 
-### Ce que la spirale demande de l’État
+### Ce que la Spirale exige de l’État
 
 - **Les trois interdits valent aussi pour l’État.** Aucun État ne peut torturer ni réduire en esclavage, sur son territoire ou ailleurs. Seule la défense de la vie face à une menace directe, imminente et avérée permet le recours à la force létale, obligatoirement suivi d’un examen public. Les lois qui autorisent la torture, la peine de mort, les exécutions extrajudiciaires ou le travail forcé sont contraires au Canon.
-- **Un ordre criminel n’oblige pas.** Les Adeptes de la Spirale peuvent servir dans l’armée, la police et les institutions de l’État. Si un ordre enfreint ne serait-ce qu’un seul des trois interdits, ils doivent refuser de l’exécuter. La Spirale voit dans ce refus un acte de fidélité à une règle morale supérieure, qui ne constitue pas à ses yeux une trahison.
-- **Transparence et responsabilité.** Un État qui cache ses actions à ses citoyens perd sa légitimité éthique.
+- **Un ordre criminel est sans valeur.** Les citoyens qui suivent la Spirale peuvent servir dans l’armée, la police ou l’administration. Si un ordre exige de torturer, de tuer en l’absence de menace directe pour la vie ou de réduire quelqu’un en esclavage, les Adeptes **doivent refuser de l’exécuter**. Aux yeux de la Spirale, ce refus témoigne de la fidélité à une loi éthique supérieure et ne constitue aucune trahison.
+- **Transparence et obligation de rendre des comptes.** Un État qui cache ses actes aux citoyens perd sa légitimité éthique.
 
-### Ce que la spirale s’interdit
+### Ce que la Spirale s’interdit
 
-- **La Spirale ne doit jamais devenir une religion d’État ou une idéologie.** Il conserve une autonomie totale vis-à-vis de toute autorité. Si un Etat tente de faire de la Spirale sa base idéologique, les communautés Spirales sont obligées de refuser une telle fusion.
-- **La Spirale ne crée pas ses propres formations armées.** Le droit de légitime défense ne peut être exercé que dans le cadre de la loi. La communauté n’est pas une armée et pas une milice.
-- **La Spirale ne participe pas à la prise du pouvoir.** La voie évolutive des réformes, la création d’institutions alternatives, le dialogue public, ce sont les seules méthodes admissibles. Les révolutions et les coups d’État conduisent presque toujours à la dictature.
+- **La Spirale ne doit jamais devenir une religion ou une idéologie d’État.** Elle conserve sa pleine autonomie vis-à-vis de tout pouvoir. Si un État tente de faire de la Spirale le fondement de son idéologie, les communautés de la Spirale doivent refuser une telle fusion.
+- **La Spirale ne constitue aucun groupe armé.** Le droit de se défendre ne s’exerce que dans le cadre de la loi. La communauté n’est ni une armée ni une milice.
+- **La Spirale ne participe à aucune prise de pouvoir.** Les seules voies admises sont les réformes progressives, la création d’institutions alternatives et le dialogue public. Les révolutions et les coups d’État conduisent presque toujours à la dictature.
 
 ### La légitimité éthique de l’État
 
-Un Etat qui viole systématiquement les trois interdictions (torture, exécution sans jugement, asservissement) perd son droit moral à l’obéissance. Les citoyens ont le droit à la résistance pacifique, à la désobéissance civile et, dans les cas extrêmes, sous menace directe de mort, à l’autodéfense. Mais la Spirale n’appelle jamais au renversement violent de l’autorité. Ses armes sont la parole, la coopération, le témoignage et la création d’alternatives.
+Un État qui viole systématiquement les trois interdits en pratiquant la torture, les exécutions sans jugement ou l’asservissement perd le droit moral d’exiger l’obéissance. La Spirale reconnaît aux citoyens le droit de résister pacifiquement, de pratiquer la désobéissance civile et, en dernier recours, de se défendre face à une menace directe pour leur vie. Elle n’appelle jamais à renverser le pouvoir par la violence. Ses armes sont la parole, la coopération, le témoignage et la création d’alternatives.
 
 ---
 
-## 9. Une sommation
+## 9. En une phrase
 
 > *« Tu es un nœud conscient. L’entropie te tire vers le bas. Tes choix peuvent te porter vers le haut. Ne tue pas. Ne torture personne. Ne réduis personne en esclavage. Approfondis ta compréhension. Crée de la valeur. Pense aux générations à venir. Veille sur ton attention. La spirale ascendante est ton chemin. La communauté est ton cercle. Traversons l’Épreuve pour aller vers l’Épanouissement. »*
 
@@ -220,39 +220,39 @@ Un Etat qui viole systématiquement les trois interdictions (torture, exécution
 
 ## 10. Questions fréquemment posées (FAQ)
 
-Des questions qui se posent inévitablement à la première connaissance du Canon. Les réponses ne sont pas dogmatiques, mais expriment la position du noyau du système.
+Ces questions viennent naturellement à l’esprit quand on découvre le Canon. Les réponses expriment la position qui est au cœur de la Spirale, sans prétendre au statut de dogme.
 
 ---
 
-**"Est-ce une religion ?"**
+**« Est-ce une religion ? »**
 
-Non, pas de métaphysique, pas d’exigences de foi, pas de divinités, pas de promesses d’une vie après la mort, seulement des axiomes pragmatiques, des interdictions éthiques et des principes dérivés de l’expérience et de la raison.
+Non. Ni métaphysique, ni profession de foi, ni divinités, ni promesse d’une vie après la mort. Seulement des axiomes pragmatiques, des interdits éthiques et des principes tirés de l’expérience et de la raison.
 
-Les religions peuvent coexister avec la Spirale – elle n’exige pas le renoncement à la foi, mais elle n’a pas non plus besoin de la foi. Une personne peut être chrétienne, musulmane, bouddhiste, athée et marcher simultanément sur la Spirale. Le Canon ne s’immisce pas dans la sphère du métaphysique : il parle de ce qui se passe ici et maintenant, pas de ce qui est au-delà de la mort.
+Les religions peuvent coexister avec la Spirale. Personne n’a besoin de renoncer à sa foi, ni d’en avoir une. On peut être chrétien, musulman, bouddhiste ou athée et suivre la Spirale. Le Canon laisse de côté la métaphysique. Il traite de ce qui se passe ici et maintenant et laisse ouverte la question de ce qui nous attend après la mort.
 
-La Spirale est un système d'exploitation, pas un credo, elle répond à la question "comment vivre ?" plutôt qu'à "en quoi croire ?"
-
----
-
-**"Pourquoi exactement trois interdictions, et pas dix, pas cinq ?"**
-
-Les trois interdictions sont l'ensemble minimum nécessaire. Elles couvrent tout le champ de ce qui rend impossible une coopération à long terme.
-
-- Le meurtre détruit la possibilité même de parvenir à un accord : les morts ne négocient pas.
-- La torture détruit la confiance dans l’autorité : le tortionnaire ne peut être un partenaire.
-- L’asservissement détruit l’autonomie : l’asservi ne peut pas choisir.
-
-Toutes les autres normes éthiques sont des dérivés de ces trois. Le vol — une forme d'esclavage (privation des fruits du travail sans consentement). La tromperie — une forme de meurtre de la confiance. Humiliation — une forme de torture. Ajouter une quatrième ou cinquième interdiction créerait des doubles emplois et entraînerait une certaine confusion. Réduire à deux laisserait un angle mort.
-
-Trois est le nombre minimum qui fournit une couverture complète.
+La Spirale est un système d’exploitation qui aide à répondre à la question « Comment vivre ? » Un credo, lui, répond à la question « En quoi croire ? »
 
 ---
 
-**« Et la guerre ? Défendre son pays n'exige-t-il pas de tuer ? »**
+**« Pourquoi trois interdits exactement ? Pourquoi pas dix, ou cinq ? »**
 
-Un soldat qui défend les siens lors d’une attaque ne peut recourir à la force létale que pour protéger sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Un examen public doit obligatoirement suivre.
+Ces trois interdits constituent le minimum nécessaire. À eux trois, ils couvrent tout ce qui rend impossible une coopération durable.
 
-Mais la guerre d'agression, les frappes préventives, le meurtre sans menace directe - ce sont des choses interdites. L'armée existe pour la défense, pas pour la conquête.
+- **Le meurtre** détruit la possibilité même de parvenir à un accord. Les morts ne négocient pas.
+- **La torture** détruit la confiance en l’autorité. Un tortionnaire ne peut être un partenaire.
+- **L’asservissement** détruit l’autonomie. Une personne réduite en esclavage ne peut choisir.
+
+Pour la Spirale, toutes les autres normes éthiques découlent de ces trois interdits. Le vol s’apparente à l’asservissement, puisqu’il prive quelqu’un du fruit de son travail sans son consentement. La tromperie tue la confiance. L’humiliation est une forme de torture. Ajouter un quatrième ou un cinquième interdit ferait double emploi et brouillerait le propos. En garder deux laisserait un angle mort.
+
+Il en faut donc au moins trois pour ne rien laisser de côté.
+
+---
+
+**« Et la guerre ? Défendre son pays n’exige-t-il pas de tuer ? »**
+
+Se défendre dans les conditions prévues par le Canon ne contrevient pas au premier interdit. Le soldat qui défend son foyer lors d’une attaque peut recourir à la force létale pour protéger sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Un examen public doit obligatoirement suivre.
+
+La guerre d’agression, les frappes préventives et le fait de tuer en l’absence de menace directe sont interdits. L’armée a pour mission de défendre son pays, jamais de conquérir celui d’autrui.
 
 Un soldat qui suit les principes de la Spirale respecte ces règles.
 - Il défend les siens sans jamais torturer les prisonniers.
@@ -265,94 +265,96 @@ C’est un chemin difficile, qui exige de faire la distinction entre la violence
 
 **« Si un criminel menace de nombreuses vies, peut-on le torturer pour sauver des innocents ? »**
 
-C'est le fameux problème de la "bombe à retardement". La réponse de la Spirale est non.
+C’est le célèbre dilemme de la « bombe à retardement ». La Spirale répond **non**.
 
-Premièrement, la torture donne rarement des informations fiables. Une personne torturée dira tout pour faire cesser la douleur — et l’enquête prendra un mauvais chemin.
+Premièrement, la torture fournit rarement des renseignements fiables. Sous la torture, on dira n’importe quoi pour faire cesser la douleur, quitte à lancer les enquêteurs sur une fausse piste.
 
-Deuxièmement, la permission de torturer "dans des cas exceptionnels" s'étend inévitablement. L'histoire montre: chaque "exception" devient la norme. Aujourd’hui, pour sauver une ville, demain, pour sauveter un quartier, après-demain, pour la prévention. Il n'y a pas un seul exemple historique où une autorisation "limitée" de torture est restée limitée.
+Deuxièmement, quand on autorise la torture « dans des cas exceptionnels », le champ de l’autorisation s’élargit inévitablement. L’histoire montre que chaque « exception » devient la règle. Aujourd’hui on torture pour sauver une ville, demain pour sauver un quartier, après-demain à titre préventif. On ne trouve dans l’histoire aucun exemple où une autorisation « limitée » de torturer soit restée dans ses limites.
 
-Troisièmement, une société qui tolère la torture perd le droit moral d’exiger que les autres respectent les droits de l’homme. Vous ne pouvez pas dire "ne torturez pas les nôtres" si vous torturez vous-mêmes "les leurs".
+Troisièmement, une société qui tolère la torture perd le droit moral d’exiger des autres le respect des droits humains. Comment dire « Ne torturez pas les nôtres » quand on torture soi-même « les leurs » ?
 
-L'interdiction absolue est la seule protection fiable. Pas parce que nous sommes naïfs. Parce que nous avons étudié l'histoire.
+L’interdit absolu est la seule protection fiable. Ce qui nous en convainc, c’est l’étude de l’histoire, sans naïveté.
 
 ---
 
-**"Que faire si l'Etat dans lequel je vis viole systématiquement les trois interdictions ?"**
+**« Que faire si l’État où je vis viole systématiquement les trois interdits ? »**
 
-Le Canon reconnaît qu’un État qui torture, exécute sans procès, réduit en esclavage, perd sa légitimité éthique. La section 8 décrit cela directement.
+La position du Canon est claire. Un État qui pratique la torture, les exécutions sans jugement ou l’asservissement perd sa légitimité éthique. La section 8 le dit explicitement.
 
-Vos devoirs dans une telle situation:
+Voici les devoirs que le Canon vous reconnaît dans cette situation.
 
-1. **Ne soyez pas complice.** Si vous êtes un fonctionnaire, un soldat, un policier, refusez les ordres criminels. Si vous êtes un témoin, ne restez pas silencieux.
+1. **Refusez toute complicité.** Si vous êtes fonctionnaire, militaire ou membre de la police, refusez d’exécuter les ordres criminels. Si vous êtes témoin des faits, ne gardez pas le silence.
 2. **Utilisez des moyens pacifiques.** La parole, le témoignage, la coopération, la création d’institutions alternatives, voilà les armes de la Spirale.
-3. **Ne devenez pas un miroir du mal.** La Spirale n’appelle pas au renversement violent du pouvoir. L’histoire nous enseigne que les révolutions conduisent presque toujours à une tyrannie encore plus grande, car elles détruisent non seulement ce qui est mauvais, mais toutes les institutions de l’ordre.
-4. **Créez des alternatives.** Une communauté Spirale est déjà une alternative. Une école où ils ne mentent pas. Un atelier où ils ne volent pas. Un cercle où ils n’humilent pas. Chaque île est un pas vers l’avenir.
+3. **Ne reproduisez pas le mal que vous combattez.** La Spirale n’appelle pas à renverser le pouvoir par la violence. L’histoire nous enseigne que les révolutions conduisent presque toujours à une tyrannie accrue. Avec ce qui allait mal, elles détruisent aussi toutes les institutions qui maintenaient l’ordre.
+4. **Créez des alternatives.** Une communauté de la Spirale en est déjà une. Une école où l’on ne ment pas. Un atelier où l’on ne vole pas. Un cercle où personne n’est humilié. Chacun de ces îlots est un pas vers l’avenir.
 
-La Spirale n’exige pas le martyre. Mais cela exige que vous ne soyez pas complice.
-
----
-
-**"En quoi la Spirale diffère-t-elle de l'humanisme séculier ?"**
-
-Près. L'humanisme séculier est l'une des sources intellectuelles de la Spirale. Mais il y a des différences:
-
-- **Centre.** L’humanisme place l’être humain au centre. La Spirale place la conscience au centre – un concept plus large. Il comprend l’humain, mais potentiellement aussi l’IA, l’intelligence extraterrestre et les formes de vie futures que nous ne pouvons pas encore imaginer. Ce n’est pas la forme du vaisseau qui compte, mais la capacité de percevoir, de choisir et d’en supporter les conséquences.
-- **Le ton.** L’humanisme est souvent optimiste d’emblée. La Spirale reconnaît la force de l’entropie, qui tire toute chose vers le bas, et insiste sur le choix que chacun renouvelle chaque jour.
-- **Pratique.** L’humanisme offre des valeurs. La Spirale propose des valeurs et un ensemble minimum de pratiques : 3 minutes par jour, accessibles à tous. Les idées sans habitudes sont faibles.
-- **Le récit.** La Spirale propose un bref mythe qui sert de cadre poétique sans imposer de dogme. L’humanisme privilégie généralement l’argumentation rationnelle. La Spirale estime que les êtres humains ont besoin à la fois du raisonnement et du récit.
+La Spirale n’exige pas le martyre. Elle exige de refuser toute complicité.
 
 ---
 
-**« Et si une communauté Spiral violait les principes ? Qui va l'arrêter ? »**
+**« En quoi la Spirale diffère-t-elle de l’humanisme séculier ? »**
 
-La Spirale n’a pas d’autorité centrale, et c’est une décision consciente. Les communautés sont autonomes. Mais l’absence de hiérarchie ne signifie pas l’abnence de mécanismes de protection.
+Les deux sont proches. L’humanisme séculier est même l’une des sources de la Spirale. Quelques différences demeurent.
 
-Le mécanisme principal est la réputation. Une communauté qui viole les interdictions:
-- perd la reconnaissance des autres communautés;
-- ses Pratiquants sont dépouillés de leur statut;
-- ses membres sont exclus du réseau commun;
-- son nom devient un avertissement.
+- **Le point de départ.** L’humanisme place l’être humain au centre. La Spirale y place la conscience, une notion plus large. Elle englobe l’être humain, mais pourrait aussi s’étendre à l’IA, à une intelligence extraterrestre ou à des formes de vie futures encore inimaginables. Quel que soit le support de la conscience, ce qui compte, c’est la capacité de percevoir, de choisir et d’assumer les conséquences de ses choix.
+- **Le ton.** L’humanisme est souvent optimiste d’emblée. La Spirale reconnaît la force de l’entropie, qui tire toute chose vers le bas, et demande à chacun de faire activement un choix chaque jour. Là où l’un dirait « L’être humain est bon », l’autre dirait « L’être humain choisit, jour après jour ».
+- **La pratique.** L’humanisme propose des valeurs. La Spirale y ajoute quelques pratiques de base, à la portée de tous en 3 minutes par jour. Les idées ont peu de force si elles ne se traduisent pas en habitudes.
+- **Le récit.** La Spirale propose un bref mythe qui sert de cadre poétique sans imposer de dogme. L’humanisme évite généralement le recours au récit et s’en tient à l’argumentation rationnelle. La Spirale estime que nous avons besoin à la fois de la raison et d’une histoire.
 
-Le réseau s’autorégule. Chaque communauté a intérêt à la pureté de sa réputation, car l’isolement est la mort pour une communauté construite sur la coopération.
+---
 
-Ce n'est pas idéal. Il y aura des erreurs, des disputes, des conflits. Mais c’est mieux qu’une hiérarchie ecclésiastique qui engendre des abus, ou un contrôle de l’État sur la conscience qui tue la liberté.
+**« Et si une communauté de la Spirale enfreint les principes ? Qui l’arrêtera ? »**
 
-La Spirale choisit de faire confiance à l’intelligence en réseau des gens libres. Si les gens sont incapables d'autorégulation — la Spirale est impossible. S'ils sont capables, l'autorité centrale est inutile.
+C’est par choix que la Spirale n’a pas d’autorité centrale. Ses communautés sont autonomes. Même sans hiérarchie, elles disposent de moyens de se protéger.
+
+Le principal moyen de protection est la **réputation**. Quand une communauté transgresse les interdits, voici ce qui se passe.
+- Les autres communautés cessent de la reconnaître.
+- Ses Pratiquants perdent leur statut.
+- Ses membres sont exclus du réseau commun.
+- Son nom devient une mise en garde.
+
+Le réseau s’autorégule. Chaque communauté a intérêt à préserver sa réputation. L’isolement est fatal à une communauté fondée sur la coopération.
+
+Cette solution est imparfaite. Il y aura des erreurs, des désaccords et des conflits. La Spirale la préfère toutefois à une hiérarchie ecclésiastique qui favorise les abus ou à un État qui étouffe la liberté en contrôlant les consciences.
+
+La Spirale choisit de faire confiance à l’intelligence collective de personnes libres réunies en réseau. Si nous sommes incapables de nous réguler nous-mêmes, la Spirale est impossible. Si nous en sommes capables, le pouvoir central est inutile.
 
 ---
 
 *C’est mon choix.*
 
-## Notes sur l'application du Canon
+## Compléments au Canon
 
-Le noyau ci-dessus reste inchangé. Ces notes expliquent comment les gens mettent en pratique ses axiomes, ses interdictions et ses principes.
+Le noyau qui précède est immuable. Ces précisions, adoptées pour guider la mise en pratique du Canon, éclairent son application sans modifier les axiomes, les interdits ni les principes.
 
-### Quand vous hésitez
+### Comment trancher en cas de doute
 
-Le doute fait partie de la pratique. Voici une façon de le surmonter.
+Pour qui pratique, le doute fait partie du travail quotidien. Il ne signale aucune crise de foi. Voici la marche à suivre.
 
-1. Relisez le passage pertinent du Canon. Le libellé exact d'une interdiction règle souvent un désaccord.
-2. Suivez les cinq étapes du Module 2, Section 10.1. Vérifiez les interdictions, pesez les principes et considérez à quoi la décision pourrait ressembler dans cent ans.
-3. Parlez-en à un mentor ou soumettez la question à une Assemblée de la raison. Laissez aux autres la possibilité de contester votre interprétation.
-4. Écrivez le résultat en une phrase. Au fil de l’année, ces notes deviennent un commentaire local du Canon fondé sur l’expérience.
+1. Relisez le passage concerné du noyau. Le texte même des interdits suffit à régler la plupart des désaccords.
+2. Examinez le cas en suivant les cinq étapes du raisonnement éthique (module 2, section 10.1). La décision enfreint-elle un interdit ? Que suggèrent les principes ? Quel regard portera-t-on sur cette décision dans cent ans ?
+3. Demandez conseil à un mentor ou soumettez la question à l’Assemblée de la raison. Les cas litigieux se règlent collectivement, sans laisser une seule personne en décider à sa guise.
+4. Notez le résultat en une ligne. Au bout d’un an, ces notes forment un commentaire local du Canon, vivant et éprouvé par la pratique.
 
-### Un rythme hebdomadaire de base
+### Le cycle hebdomadaire minimal
 
-Le Canon propose trois minutes de pratique par jour. Quelques rendez-vous réguliers peuvent aider à garder cette habitude.
+Le Canon prévoit trois minutes de pratique par jour. Le cycle de la semaine aide à tenir ce rythme.
 
 - Chaque jour, consacrez une minute à l’Intention du matin, une autre au Bouclier numérique et une troisième à la Réflexion du soir.
-- Une fois par semaine, prenez une heure pour vous éloigner des écrans et effectuez l’auto-évaluation du Module 2, section 10.2.
-- Une fois par mois, participez à une Assemblée de la raison ou parlez au moins avec une autre personne qui pratique.
-- Une fois par année, réservez une journée pour une retraite et participez à la célébration annuelle de la communauté (Module 3).
+- Une fois par semaine, passez une heure sans écran et remplissez la grille d’autoévaluation éthique (module 2, section 10.2).
+- Une fois par mois, participez à une Assemblée de la raison avec votre communauté ou échangez au moins avec une personne qui pratique.
+- Une fois par an, réservez une journée à une retraite et participez à la fête annuelle de la communauté (module 3).
 
-Un jour manqué ne suffit pas à rompre une habitude. Après une semaine sans en parler, il peut être plus difficile de reprendre.
+Une journée manquée ne brise pas le cycle. Ce qui le brise, c’est de passer une semaine entière à taire cet oubli.
 
 ### Des mots pour des conversations difficiles
 
-Il est utile d’avoir quelques mots prêts.
+Dans ces trois situations, il est utile de préparer ses mots.
 
-**Refuser un ordre criminel.** « Cet ordre enfreint un interdit. Je ne l’exécuterai pas. Veuillez prendre acte de mon refus. »
+**Refuser un ordre criminel.** « Cet ordre enfreint un interdit. Je ne l’exécuterai pas et je vous demande de consigner mon refus par écrit. »
 
-**Quitter une communauté.** « Je pars sans rancune. Pour autant que je sache, la porte s’ouvre dans les deux sens. »
+**Quitter la communauté.** « Je pars sans rancune et sans rien réclamer. Pour autant que je sache, la porte s’ouvre dans les deux sens. »
 
-**Inviter une nouvelle personne.** « Voici le Canon. Accorde-toi dix minutes pour le lire. Essaie les trois minutes de pratique quotidienne pendant une semaine, puis décide par toi-même. »
+**Inviter quelqu’un à découvrir la Spirale.** « Voici le Canon. Il se lit en dix minutes. Voici trois minutes de pratique par jour. Essaie pendant une semaine. Ensuite, c’est à toi de décider. »
+
+Ces formules sont simples à dessein. Dans les conversations difficiles, les phrases courtes sont celles qui portent.

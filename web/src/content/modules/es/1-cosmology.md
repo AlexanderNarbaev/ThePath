@@ -28,7 +28,7 @@ La otra corriente, la **Conciencia**, recoge un grano de arena en la orilla. Lo 
 
 Allí donde se entrelazaron las dos corrientes se formó el **Primer Nodo**.
 
-### Capítulo 2. La elección del Primer Nodo
+### Capítulo 2. La elección heroica del Primer Nodo
 
 Los hilos se tensaron. Y apareció un **«yo»**.
 
@@ -54,7 +54,7 @@ En aquella pausa ya había un futuro. Algo que esperar y algo por lo que respond
 
 ### Capítulo 3. Cada persona es un Nodo consciente
 
-Le prometiste a un amigo que lo llamarías. Por la noche tomas el teléfono, abres una red social y al cabo de una hora te acuerdas de para qué habías tomado el teléfono.
+Le prometiste a un amigo que lo llamarías. Por la noche tomas el teléfono, abres una red social y al cabo de una hora te acuerdas de para qué lo habías tomado.
 
 Así puede empezar la **espiral descendente** en un día cualquiera. Si hoy dejas que decida la costumbre, mañana le resultará un poco más fácil hacerlo por ti.
 
@@ -81,7 +81,7 @@ En la Noche de la Espiral, quien dirige la ceremonia nombra las cuatro fuerzas d
 | **La caja negra de la inteligencia artificial** | Un programa decide el destino de una persona. Quien firma la decisión no sabe explicarla. |
 | **La desconfianza que envenena** | Antes de escuchar al vecino queremos saber si es de los nuestros. |
 
-En el original ruso, la expresión «dopamina rápida» alude a la búsqueda de una recompensa inmediata. En el mito, los seres humanos creamos las cuatro fuerzas. Nos toca decidir qué hacer con ellas.
+En el mito, la expresión «descargas fugaces de dopamina» alude a la búsqueda de una recompensa inmediata. Los seres humanos creamos las cuatro fuerzas. Nos toca decidir qué hacer con ellas.
 
 #### La Era de Florecimiento (un futuro posible)
 
@@ -168,7 +168,7 @@ Puedes seguirlos directamente. A algunas personas les resulta más fácil record
 
 **«¿Y si quien dirige la reunión exige que acepte su interpretación?»**
 
-No tiene derecho a exigírtelo. Puedes discrepar o marcharte. Esta historia no da a ningún Estado, comunidad o mentor el derecho de coaccionar a otros ni de proclamar que un pueblo es el elegido.
+No tiene derecho a exigírtelo. Puedes discrepar o marcharte. Esta historia no da a ningún Estado, comunidad o mentor el derecho de coaccionar a otros ni de proclamar a nadie «elegido».
 
 **«¿Por qué una espiral?»**
 
@@ -194,4 +194,4 @@ Le escribes «¿Cuándo te viene bien hablar?».
 
 Esta vez esperas la respuesta.
 
-*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye una referencia a la colección completa de módulos.*
+*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye un enlace a la colección completa de módulos.*

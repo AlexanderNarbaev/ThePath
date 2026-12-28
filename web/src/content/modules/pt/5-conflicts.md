@@ -1,36 +1,36 @@
 ---
 module_number: 5
-title: Resolução de Conflitos
-subtitle: Círculos de Reconciliação, Mediação, Arbitragem
+title: Resolução de conflitos
+subtitle: Círculos de Reconciliação, mediação e arbitragem
 lang: pt
 version: '1.1'
 ---
 
-Um membro pega emprestada uma ferramenta e a devolve quebrada. O dono precisa terminar um trabalho até sexta-feira. Quem vai pagar o reparo, e onde ela pode encontrar um substituto para os próximos três dias? Um Círculo de Reconciliação pode começar com essa conversa.
+Um membro da comunidade pegou uma ferramenta de outra pessoa e a devolveu quebrada. A dona precisa terminar o trabalho até sexta-feira. Quem vai pagar o conserto? Onde conseguir outra ferramenta para esses três dias? Um Círculo de Reconciliação pode começar com essa conversa.
 
-Se as pessoas estiverem em perigo, vá para um lugar seguro e peça ajuda. Nunca atrase chamando os serviços de emergência para uma revisão interna.
+Se alguém estiver em perigo, cuide primeiro da segurança das pessoas e peça ajuda. Não adie o chamado aos serviços de emergência para apurar o caso internamente.
 
 ### Módulos relacionados
 
-- O Módulo 0 (Cânone) cobre as proibições e o papel do estado.
+- Módulo 0 (Cânone) — axiomas, proibições, princípios e a seção “A Espiral e o Estado”.
 - O Módulo 2 (Ética) estabelece a escala das consequências. O Módulo 3 (Práticas) aborda o planejamento de uma reunião.
-- Módulo 4 (Resiliência) – planos de crise, a comunidade sob um estado repressivo.
-- Módulo 9 (Psicologia) — Trabalhando com trauma, burnout, sensibilidade cultural.
+- Módulo 4 (Resiliência) — planos de crise, a comunidade sob um Estado repressivo.
+- Módulo 9 (Psicologia) — como lidar com o trauma e o esgotamento, sensibilidade cultural.
 
-## Seção 1. A Filosofia da Justiça Restaurativa
+## Seção 1. A filosofia da justiça restaurativa
 
 ### 1.1. O que um Círculo pode decidir
 
 | Pergunta | Quem decide? |
 |----------|-------------|
-| O que aconteceu e o que é necessário agora? | A pessoa lesada descreve o impacto e o que precisa |
-| Como o dano pode ser reparado? | As partes concordam com ações, prazos e como verificar o progresso |
-| A carta foi violada e o que acontece com a adesão? | O conselho ou a assembleia geral segue a Seção 8 |
+| Que dano foi causado e o que é necessário agora? | A própria pessoa que sofreu o dano descreve as consequências e suas necessidades |
+| Como reparar o dano? | As partes combinam ações concretas, prazos e formas de verificar os resultados |
+| Houve violação do estatuto? A pessoa continuará na comunidade? | O conselho ou a assembleia geral decide conforme o procedimento da seção 8 |
 | Alguém é culpado de um crime? | Um tribunal |
 
 ### 1.2. Princípios para uma reunião
 
-Primeiro o facilitador pergunta quem foi magoado e como. A pessoa responsável pode oferecer um pedido de desculpas, compensação ou trabalho que eles podem fazer para corrigir as coisas. A comunidade ajuda-os a cumprir essas promessas. Ninguém tem que perdoar ou retomar um relacionamento.
+Primeiro, o facilitador procura saber quem sofreu o dano e de que maneira. A pessoa responsável pelo dano pode pedir desculpas, oferecer uma compensação ou propor um trabalho que esteja disposta a fazer. A comunidade ajuda a cumprir o combinado. Ninguém é obrigado a perdoar ou a retomar uma relação.
 
 As regras para realizar um Círculo são públicas. As partes concordam antecipadamente sobre quem pode participar e quem pode saber o resultado. Antes de começar, o facilitador explica os limites da confidencialidade (Seção 9).
 
@@ -41,17 +41,17 @@ As regras para realizar um Círculo são públicas. As partes concordam antecipa
 Um Círculo pode ajudar a resolver disputas menores ou moderadas entre membros.
 
 - Comentários maliciosos, calúnias e fofocas.
-- Roubo ou danos materiais menores.
+- Pequenos furtos ou danos materiais.
 - Compromissos quebrados.
-- Violações da carta que não envolvem as Três Proibições.
+- Violações do estatuto da comunidade que não envolvam as três proibições absolutas.
 - Discordâncias nos grupos de trabalho.
 
 Mesmo em uma disputa sobre propriedade, primeiro verifique se ambas as partes são livres para recusar.
 
 ### 2.2. Casos inapropriados (requerem outras medidas)
 
-- **Uma violação de qualquer proibição.** Siga as Seções 8 e 9. Um Círculo Conjunto só pode ocorrer após uma decisão judicial, a pedido da pessoa lesada, com o consentimento de todos e onde a lei permite.
-- **Violência sexual.** Não marque uma reunião com o agressor. Ofereça ajuda médica e legal e um círculo de apoio separado, se o sobrevivente quiser. Veja a Seção 9.1 sobre relatórios.
+- **Violação de qualquer uma das três proibições.** Sigam as seções 8 e 9. Um Círculo conjunto só pode ocorrer após uma decisão judicial, por iniciativa de quem sofreu o dano, com o consentimento de todas as partes e se a lei permitir.
+- **Violência sexual.** Não organizem um encontro com o agressor. Ofereçam à vítima assistência médica e jurídica e, se ela quiser, um círculo de apoio separado. A seção 9.1 explica como proceder em relação à comunicação à polícia.
 - **Não há livre consentimento.** Ameaças, dependência da outra parte ou dificuldade em entender os termos de uma reunião podem impedir uma pessoa de fazer uma escolha livre. Não faça um Círculo nessas circunstâncias.
 
 ### 2.3. Consentimento
@@ -60,187 +60,204 @@ Qualquer uma das partes pode recusar sem dar uma razão, mesmo durante uma reuni
 
 ## Seção 3. Círculos de apoio separados
 
-Antes de planejar qualquer reunião conjunta, o facilitador oferece a cada parte uma conversa separada com pessoas em que eles confiam. Eles podem aceitar esta oferta e deixar isso assim.
+Antes de planejar um encontro conjunto, o facilitador oferece a cada parte uma conversa separada com pessoas de sua confiança. É possível aceitar esse apoio e parar por aí.
 
 ### 3.1. Círculo de Apoio à Vítima
 
 - **Participantes:** a vítima, o facilitador (mediador especialmente treinado ou externo), pessoas de confiança da vítima (à sua escolha, 1-3 pessoas). O agressor não está presente.
-- **Objectivo:** dar à vítima um espaço seguro para expressar a dor, a raiva, os medos e para formular suas necessidades. Sem pressão, sem julgamentos.
-- **Resultado:** a vítima determina o que precisa para a restauração (desculpas, garantias de segurança, compensação, reconhecimento público do dano, educação do agressor) e se está pronta para um Círculo de Reconciliação conjunto ou prefere outras medidas.
+- **Objetivo** — oferecer à vítima um espaço seguro para expressar sua dor, sua raiva e seus medos e dizer de que precisa, sem pressão nem julgamentos.
+- **Resultado** — a vítima identifica do que precisa para se recuperar (pedido de desculpas, garantias de segurança, compensação, reconhecimento público do dano, formação de quem o causou). Decide se está pronta para um Círculo conjunto ou se prefere outras medidas.
 
-### 3.2. Círculo de Apoio ao Infrator
+### 3.2. Círculo de apoio a quem causou o dano
 
-- **Participantes:** o agressor, o facilitador, pessoas de confiança (à escolha do agressor).
-- **Objectivo:** para ajudar o agressor a reconhecer o dano sem agressão e condenação. Para entender os motivos, para reconhecer a responsabilidade, para desenvolver a prontidão para a correção.
-- **Resultado:** o agressor formula se está pronto para reconhecer o dano, pedir desculpas e participar do Círculo conjunto.
+- **Participantes** — a pessoa que causou o dano, o facilitador e as pessoas de confiança escolhidas por ela.
+- **Objetivo** — ajudar a pessoa, sem hostilidade nem condenação, a compreender o dano e os próprios motivos, reconhecer sua responsabilidade e se dispor a reparar o que fez.
+- **Resultado** — a pessoa diz se está disposta a reconhecer o dano, pedir desculpas e participar do Círculo conjunto.
 
 ### 3.3. Decisão sobre a condução do Círculo Conjunto
 
-O facilitador verifica o consentimento separadamente com cada parte e considera se uma reunião seria segura. Se alguém tiver dúvidas, coloque o Círculo conjunto em espera. O suporte permanece disponível.
+O facilitador verifica o consentimento de cada parte em separado e avalia a segurança da reunião. Se alguém tiver dúvidas, o Círculo conjunto é adiado. O apoio continua disponível.
 
 ## Seção 4. Preparação para o Círculo Conjunto de Reconciliação
 
-### 4.1. Quem participa
+### 4.1. Funções e escolha dos participantes
 
-| Função | Quem a leva | O que eles fazem |
+| Função | Quem assume | Responsabilidades |
 |---|---|---|
-| Facilitador | Um mentor treinado sem interesse na disputa | Explique as regras, mantenha o tempo, faça perguntas e interrompa a reunião se alguém estiver em risco. |
-| Pessoa lesada | Quem sofreu o mal | Descreva o que aconteceu, como isso afetou eles e o que ajudaria. |
-| Pessoa considerada responsável | A pessoa a que a reclamação diz respeito | Dêem conta de suas ações, digam que responsabilidade aceitam e sugiram maneiras de reparar o dano. |
-| Apoiantes | Uma ou duas pessoas em que cada partido confia | Ofereça apoio e ajude cada pessoa a colocar seus pensamentos em palavras. |
-| Testemunhas, se necessário | Pessoas com conhecimento em primeira mão | Descreva o que eles observaram sem fazer julgamentos. |
+| Facilitador | Mentor capacitado que não participa do conflito | Abrir o Círculo, explicar as regras, controlar o tempo, fazer perguntas, garantir um ambiente seguro e encerrar o Círculo. |
+| Vítima (pessoa prejudicada) | Quem sofreu o dano | Descrever o que sente e o dano sofrido e dizer do que precisa para se recuperar. |
+| Pessoa responsável pelo dano | Quem causou o dano | Contar sua versão, dizer se reconhece ou não sua responsabilidade e propor formas de reparação. |
+| Círculo de apoio | Uma ou duas pessoas de confiança de cada parte | Oferecer apoio emocional e ajudar a expressar as ideias. |
+| Testemunhas, se necessário | Membros da comunidade que têm informações sobre o caso | Relatar o que observaram sem fazer julgamentos. |
 
-Cada partido escolhe quem trazer. Se um depende do outro, convide um mediador externo e avalie o risco de pressão em particular.
+As próprias partes decidem. Se uma depender da outra, convidem um mediador externo e avaliem em separado o risco de pressão.
 
-### 4.2. Antes da reunião
+### 4.2. Conversas preliminares
 
-Reserve 30 a 60 minutos para falar com cada um em particular. Explique como o Círculo funciona, incluindo como fazer uma pausa ou sair. Pergunte o que eles esperam e o que os preocupa. Converse sobre o que fazer se as emoções estiverem altas.
+Antes do Círculo conjunto, o facilitador conversa em separado com cada parte por 30 a 60 minutos. Nessas conversas, procura cumprir seis objetivos.
 
-Pergunte à pessoa ferida: “O que poderia ajudá-lo agora?” Pergunte ao outro: “Você está disposto a reconhecer o dano e corrigi-lo?”
+- Explicar os princípios da justiça restaurativa.
+- Confirmar que as partes participam por vontade própria.
+- Conhecer suas expectativas, seus receios e suas necessidades.
+- Prepará-las para uma conversa que pode despertar emoções fortes.
+- Perguntar a quem sofreu o dano “O que poderia ajudar você agora?”
+- Perguntar a quem causou o dano “Você está disposto a reconhecer o dano e a repará-lo?”
 
-Realize uma reunião somente se ambas as partes concordarem explicitamente.
+Realizem a reunião somente depois de obter o consentimento explícito das duas partes.
 
 ### 4.3. Espaço e Símbolos
 
 - **Local:** uma sala aconchegante, cadeiras em círculo (sem mesas, para evitar barreiras).
 - **Centro do círculo:** uma vela (símbolo de verdade e atenção) ou um objeto significativo.
-- "Peça falante" (um bastão, pedra, brinquedo macio) — só a pessoa que o segura pode falar. Passado ao redor do círculo ou a pedido.
+- **Objeto da palavra** (um bastão, uma pedra ou um brinquedo de pelúcia) — só fala quem o tiver nas mãos. O objeto passa de mão em mão no círculo ou é entregue a quem pede a palavra.
 
-## Seção 5. Cenário do Círculo Conjunto de Reconciliação (Passo a Passo)
+## Seção 5. Roteiro do Círculo de Reconciliação conjunto, passo a passo
 
 **Duração total:** 1,5 a 2,5 horas.
 
 ### 5.1. Abertura (10 minutos)
-- Dê as boas-vindas a todos e acenda uma vela se o grupo escolheu uma para a reunião.
-- Explique como fazer uma pausa ou sair, quem verá qualquer acordo escrito e quando é necessário informar. Peça às pessoas que se revezem.
+- O facilitador dá as boas-vindas a todos e acende uma vela, se o grupo a escolheu como símbolo da reunião.
+- Relembra como pedir uma pausa ou sair do Círculo, quem terá acesso ao registro dos acordos e quando será preciso comunicar o ocorrido. Os participantes falam um de cada vez.
 
-### 5.2. A pessoa ferida fala (15 a 20 minutos)
+### 5.2. Relato de quem sofreu o dano (15 a 20 minutos)
 
-Passe-lhes a peça falada. Pergunte o que aconteceu, como isso afetou eles e o que eles precisam agora. Todos os outros ouvem sem interromper.
+- O facilitador entrega o objeto da palavra à vítima.
+- A vítima conta o que aconteceu, o que sente, que dano sofreu e do que precisa para se recuperar.
+- A pessoa que causou o dano e as testemunhas escutam em silêncio.
 
-### 5.3. A outra parte fala (15 a 20 minutos)
+### 5.3. Relato de quem causou o dano (15 a 20 minutos)
 
-Peça a conta deles. Como eles se sentiram na época? Que danos reconhecem? O que eles estão dispostos a fazer sobre isso?
+- Quem causou o dano conta sua versão, o que sentiu, se reconhece o dano e o que está disposto a fazer.
 
 ### 5.4. Perguntas do Círculo (10 a 15 minutos)
 
-Testemunhas e apoiadores podem fazer perguntas para esclarecer o que aconteceu. Pare de fazer acusações.
+- As testemunhas e o círculo de apoio fazem perguntas para esclarecer o ocorrido, sem acusações.
 
-### 5.5. Uma conversa entre as partes (15 a 20 minutos)
+### 5.5. Diálogo entre quem sofreu o dano e quem o causou (15 a 20 minutos)
 
-Convide cada pessoa a se dirigir diretamente à outra. Pergunte a cada um o que ouviu e dê à outra pessoa a chance de corrigir qualquer mal-entendido.
+- O facilitador convida as partes a conversar diretamente. Pode perguntar “O que você quer dizer agora a quem lhe causou o dano?” e “O que você quer dizer à vítima?”
 
 ### 5.6. Buscando um acordo (20 a 30 minutos)
-- Para cada etapa, nomeie a pessoa responsável, estabeleça um prazo e concorde em como verificar o resultado.
-- No exemplo com a ferramenta, alguém pode prometer: "Eu vou trazer uma substituição até as 18h hoje e pagar a conta de reparo na sexta-feira".
-- Leia os compromissos em voz alta e pergunte a cada pessoa se ela pode cumprir suas promessas.
+- As partes propõem formas de reparar o dano. Para cada passo, indicam quem vai executá-lo, em que prazo e como verificar o resultado.
+- No exemplo da ferramenta, o acordo poderia dizer “Hoje, até as 18 horas, vou trazer outra ferramenta para substituir a que quebrou. Na sexta-feira, vou pagar a conta do conserto”.
+- O facilitador lê os compromissos em voz alta e pergunta a cada pessoa se ela poderá cumprir o que prometeu.
 
 ### 5.7. Fechamento (10 minutos)
 
 - Se as partes concordarem, elas e o facilitador assinam e estabelecem uma data para revisar o progresso.
-- Caso contrário, registre as questões pendentes. A reunião pode terminar sem assinaturas.
+- Se não houver acordo, o facilitador registra as questões que ficaram em aberto. A reunião pode terminar sem assinaturas.
 
-### 5.8. Acompanhamento após uma a quatro semanas
+### 5.8. Acompanhamento após 1 a 4 semanas
 
-Verifique o progresso com cada parte. Se alguém perdeu um prazo, pergunte o que ficou no caminho. Um segundo Círculo requer um novo consentimento de todos. As questões relativas à carta podem ir para a arbitragem interna (Seção 11).
+O facilitador pergunta a cada parte o que deu certo. Algum prazo não foi cumprido? Procurem saber o que impediu o cumprimento. Para outro Círculo, é preciso obter novamente o consentimento de todas as partes. Questões relativas ao estatuto podem ir para arbitragem interna (seção 11).
 
 ## Seção 6. Código de Conduta para o Facilitador do Círculo de Reconciliação
 
-Se você tem um laço próximo com qualquer uma das partes ou depende delas, peça a outra pessoa para facilitar.
+Se o facilitador tiver um vínculo com uma das partes ou depender dela, outra pessoa deve conduzir o encontro.
 
-| Princípio | O que fazer | O que cruza a linha |
+| Princípio | O que significa | Exemplo de violação |
 |---|---|---|
-| Imparcialidade | Dê a ambas as partes a mesma chance de falar. | Tomar o lado de um amigo próximo. |
-| Ouvir sem julgamento | Pergunte sobre ações e seus efeitos. | “Você percebe o quão mal você se comportou?” |
-| A livre escolha | Deixe que cada pessoa decida se quer se desculpar ou perdoar. | "Não podemos terminar até que você se desculpe." |
-| Segurança | Pare a reunião se alguém ameaçar, insultar ou humilhar outra pessoa. | Deixar alguém gritar para baixo a pessoa que foi prejudicada. |
-| Confidencialidade | Concorde sobre como lidar com informações pessoais. Explique as exceções na Seção 9 de antemão. | Publicar detalhes de uma disputa familiar no chat da comunidade. |
-| Preparação | Mantenha o tempo, registre acordos e enfrente a discriminação. | Desconsiderar as práticas culturais de um participante. |
+| Neutralidade | Não tomar partido, demonstrar favoritismo nem ter conflito de interesses. | O facilitador é amigo íntimo de uma das partes. |
+| Escuta sem julgamento | Fazer perguntas sem emitir juízos morais como “isso é ruim” ou “você está errado”. | “Você percebe que agiu de forma terrível?” |
+| Proibição de pressionar | Deixar que as partes decidam se reconhecem a culpa, perdoam ou pedem desculpas. | “Você tem de pedir desculpas ou não vamos encerrar.” |
+| Segurança | Impedir ameaças, insultos e humilhações. Interromper o processo se a tensão aumentar. | Permitir que a pessoa que causou o dano levante a voz para a vítima. |
+| Confidencialidade | Respeitar o combinado sobre dados pessoais e explicar de antemão as exceções da seção 9. | Relatar uma briga familiar no chat da comunidade. |
+| Preparo | Controlar o tempo, registrar os acordos e impedir a discriminação. | Ignorar os costumes de uma das partes. |
 
-Qualquer uma das partes pode pedir um facilitador diferente antes do início do Círculo. Se alguém quebrar o código durante a reunião, pause a sessão. O conselho analisa a queixa e nomeia um facilitador diferente ou um mediador externo. Qualquer pessoa que repetidamente quebrar o código perde o direito de facilitar Círculos.
+Consequências de uma violação
+
+- Antes do início do Círculo, qualquer parte pode exigir a substituição do facilitador.
+- Se a violação ocorrer durante o Círculo, o processo é suspenso. O conselho da comunidade examina a queixa e nomeia outro facilitador ou um mediador externo.
+- Quem viola o código sistematicamente perde o direito de conduzir Círculos.
 
 ## Seção 7. Como apelar de uma decisão do Círculo
 
-Qualquer uma das partes pode contestar o processo ou o resultado se o facilitador tomou partido, alguém se sentiu inseguro, pressão ou engano levou ao acordo, ou novos fatos importantes surgiram.
+Qualquer parte pode contestar o processo ou o resultado se considerar que houve alguma das seguintes situações.
 
-1. Dentro de 14 dias do Círculo, escreva para o conselho da comunidade explicando o que deu errado.
-2. O conselho tem 7 dias para examinar a queixa. Pode pedir ao facilitador e aos participantes que dêem contas.
-3. Se a queixa for válida, o conselho convida um mediador externo. Uma nova reunião requer o consentimento das partes. Questões de carta podem ir para arbitragem interna.
-4. Isso encerra a revisão interna. Qualquer pessoa pode procurar ajuda junto de um tribunal, independentemente de um processo comunitário.
+- Descumprimento das regras, como coerção, parcialidade do facilitador ou falta de segurança.
+- Acordo imposto mediante fraude ou pressão.
+- Surgimento de fatos novos relevantes.
 
-## Seção 8. Expulsão de um membro
+Como recorrer
 
-A expulsão é um último recurso. Termina a associação e os direitos que vêm com ela. A comunidade nunca deve usar violência ou colocar a pessoa em perigo.
+1. **Apresentação da queixa.** Em até 14 dias após o Círculo, a parte envia ao conselho da comunidade uma queixa escrita com os motivos.
+2. **Análise pelo conselho.** O conselho tem 7 dias para examinar a queixa e pode pedir explicações ao facilitador e aos participantes.
+3. Se a queixa tiver fundamento, o conselho convida um mediador externo. Um novo encontro requer consentimento das partes. Questões internas relativas ao estatuto podem ir para arbitragem.
+4. Assim termina a revisão interna. Qualquer pessoa pode recorrer à Justiça independentemente do procedimento comunitário.
 
-### 8.1. Motivos de expulsão
+## Seção 8. Procedimento comum para exclusão de membros
 
-1. Uma violação confirmada de qualquer uma das proibições (Nível 4 no Módulo 2). A expulsão produz efeitos imediatamente.
-2. Um membro causa repetidamente danos graves em violação da carta (Nível 3) e outras medidas falharam. Discordar sobre como interpretar um princípio não é motivo para expulsão.
+A exclusão é o último recurso. Encerra a participação como membro e todos os direitos correspondentes. A comunidade não usa violência nem põe em risco a segurança da pessoa.
+
+### 8.1. Motivos para exclusão
+
+1. Confirmação de que houve violação de pelo menos uma proibição (nível 4 do módulo 2). A exclusão entra em vigor imediatamente.
+2. Um membro causa danos graves de forma sistemática, violando o estatuto (nível 3), e as demais medidas não surtiram efeito. Discordar da interpretação de um princípio, por si só, não é motivo para exclusão.
 
 ### 8.2. Procedimento acelerado para a violação de uma proibição
 
-1. Relatar informações confiáveis ao conselho imediatamente. Relatar à aplicação da lei não depende do resultado de uma votação (Seção 9).
-2. O conselho de três a cinco membros se reúne dentro de 24 horas. Considera as provas e ouve a pessoa que enfrenta a queixa. Se a violação for provada ou admitida, a expulsão requer pelo menos dois terços dos votos do conselho.
-3. Se subsistirem dúvidas, uma assembleia geral se reúne no prazo de três dias para ouvir o testemunho e a defesa do membro.A expulsão requer dois terços dos votos dos membros presentes.
-4. Em qualquer das fases, o membro pode escolher outro membro para falar em sua defesa. Eles podem recorrer à assembleia cívica da comunidade, se houver uma, ou a uma arbitragem externa.
+1. Ao receber informações confiáveis, avise o conselho imediatamente. A comunicação às autoridades competentes independe do resultado da votação (seção 9).
+2. O conselho, composto por 3 a 5 pessoas, reúne-se em até 24 horas. Examina as provas e ouve a pessoa alvo da queixa. Mesmo que as provas sejam claras ou a pessoa admita o ocorrido, pelo menos dois terços dos membros do conselho precisam confirmar que houve violação.
+3. Se restarem dúvidas, convoca-se a assembleia geral em até três dias. Ela ouve os depoimentos e os argumentos em defesa da pessoa. Para considerar comprovada a violação, são necessários dois terços dos votos dos membros presentes.
+4. Nas duas etapas, a pessoa pode escolher outro membro da comunidade para defendê-la. Pode recorrer da decisão à assembleia cidadã, se houver, ou à arbitragem externa.
 
-Enquanto verifica os fatos, separa turnos ou restringe temporariamente o acesso a um local de perigo. Defina um horário para a revisão e nomeie um revisor. Os queixosos e as partes em litígio não podem julgar o caso. É necessário um voto de dois terços para estabelecer a violação. Uma vez confirmada, a expulsão entra em vigor imediatamente, sem um segundo voto sobre o mérito do membro. Se a evidência for insuficiente, registre o que permanece não provado. Se uma decisão errada for revertida, restaure os direitos da pessoa e corrija o registro com todos que receberam a notificação anterior.
+Enquanto os fatos são apurados, é possível separar os turnos e restringir temporariamente o acesso ao local onde surgiu o perigo. Definam o prazo e o responsável pela revisão. Quem apresentou a queixa ou participa do conflito não decide o caso. São necessários dois terços dos votos para considerar a violação comprovada. Assim que ela é confirmada, a exclusão entra em vigor automaticamente, sem segunda votação sobre os méritos da pessoa. Se as provas forem insuficientes, registrem o que não foi possível estabelecer. Se uma decisão equivocada for anulada, restabeleçam os direitos da pessoa e retifiquem a informação junto a todos que receberam o comunicado anterior.
 
-### 8.3. Outros motivos de expulsão
+### 8.3. Procedimento de exclusão por outros motivos
 
-1. O conselho, o coordenador do Círculo ou um grupo que represente pelo menos 10% dos membros podem propor a expulsão.
-2. Dentro de 14 dias, o conselho ou a assembleia geral ouve o membro e suas testemunhas.
-3. A expulsão requer dois terços dos votos do conselho. Se o conselho remeter o caso para a assembleia geral, o mesmo limiar se aplica lá.
-4. O membro expulso pode recorrer à assembleia cívica ou a um árbitro externo.
+1. **Iniciativa.** A proposta pode partir do conselho da comunidade, do coordenador do Círculo ou de um grupo com pelo menos 10% dos membros.
+2. **Análise.** Em até 14 dias, o conselho ou a assembleia geral se reúne. O membro apresenta sua defesa e suas testemunhas.
+3. **Votação.** A exclusão exige 2/3 dos votos do conselho ou, se o conselho assim decidir, da assembleia geral.
+4. **Recurso.** A pessoa excluída pode recorrer à assembleia cidadã ou a um árbitro externo.
 
-## Seção 9. Interação com o Sistema Judiciário Estadual
+## Seção 9. Relação com o sistema de justiça do Estado
 
-O Cânone reconhece a autoridade do Estado para exercer coerção legal dentro das Três Proibições. A comunidade não pode determinar a culpa criminal ou obstruir a justiça.
+O Cânone reconhece ao Estado o direito de exercer a coerção prevista em lei dentro dos limites das três proibições. A comunidade não determina a culpa criminal nem obstrui a Justiça.
 
 ### 9.1. Quando denunciar
 
-- Se houver perigo imediato, ligue para os serviços de emergência. As regras da Espiral exigem que os membros denunciem uma violação real ou tentativa de violação de qualquer proibição às autoridades policiais sem demora.
-- Em outros casos, incluindo violência sexual, consulte um advogado local sobre quem deve denunciar o que sob a lei. Se a denúncia for obrigatória, explique isso à pessoa prejudicada e ajude-a a encontrar proteção. Se não houver obrigação de denunciar, deixe a decisão para eles.
-- Nunca condicione a ajuda a concordar em uma reunião ou apresentar um relatório à polícia.
+- Em caso de perigo imediato, acione os serviços de emergência. As regras da Espiral exigem que qualquer violação ou tentativa de violação das proibições seja comunicada imediatamente às autoridades competentes.
+- Nos demais casos, inclusive os de violência sexual, consulte um advogado local para saber quem tem o dever legal de comunicar o ocorrido e o que deve informar. Se a comunicação for obrigatória, explique isso à vítima e ajude-a a obter proteção. Se não houver essa obrigação, a própria vítima decide se vai comunicar o caso.
+- Não exija que a pessoa aceite uma reunião ou faça uma denúncia à polícia em troca de ajuda.
 
-### 9.2. O que pode acontecer ao lado de processos judiciais
+### 9.2. O que se pode fazer em paralelo
 
-Ofereça um círculo de apoio separado imediatamente. Num litígio civil, as partes podem solicitar a mediação. Consulte um advogado sobre como formalizar um acordo e qual o peso que ele pode ter em tribunal. As restrições na Seção 2.2 se aplicam a violações das proibições.
+Já é possível oferecer um círculo de apoio separado. Em uma disputa civil, as partes podem recorrer à mediação. Consulte um advogado sobre como formalizar um acordo e que valor ele pode ter em juízo. Em caso de violação das proibições, aplicam-se os limites da seção 2.2.
 
-### 9.3. Quando os próprios funcionários representam uma ameaça
+### 9.3. Se as próprias autoridades ameaçarem as pessoas
 
-Se abordar certos funcionários corre o risco de tortura ou represálias, coloque a segurança das pessoas em primeiro lugar. Peça a um advogado independente para ajudá-lo a encontrar uma maneira segura e legal de denunciar o que aconteceu (Módulo 4).
+Se procurar determinados agentes públicos puder expor alguém à tortura ou a represálias violentas, priorize a segurança das pessoas. Com um advogado independente, encontre uma forma segura e legal de comunicar o ocorrido (módulo 4).
 
-## SECÇÃO 10 - MEDIAÇÃO
+## Seção 10. A mediação como etapa intermediária
 
-Se as partes quiserem discutir a disputa sem testemunhas, ofereça mediação. Com o consentimento de ambas as partes, um mediador neutro ouve cada relato, esclarece o desacordo e ajuda a colocar a solução por escrito. Por acordo o mediador pode levar propostas entre eles sem uma reunião face-a-face.
+Se as partes quiserem conversar sem testemunhas, ofereça mediação. Com o consentimento das duas partes, um mediador neutro ouve cada uma e ajuda a esclarecer o motivo da disputa e a registrar a solução por escrito. Se assim combinarem, o mediador pode transmitir propostas entre as partes sem que elas precisem se encontrar.
 
-## Seção 11 - Arbitragem interna
+## Seção 11. Arbitragem interna
 
-Uma disputa não resolvida sobre a carta ou segurança pode ir para um painel de três membros sem nenhuma parte no conflito. Eles ouvem ambos os lados, fazem perguntas e anunciam uma decisão por maioria dentro de três dias.
+Se uma disputa sobre o estatuto ou a segurança ficar sem solução, as partes podem levá-la a uma comissão de três membros da comunidade que não participam do conflito. A comissão ouve as partes, faz perguntas e anuncia em até três dias a decisão tomada por maioria de votos.
 
-Dentro de seus poderes sob a carta, o painel pode restringir temporariamente o acesso a recursos compartilhados, sugerir compensação ou encaminhar uma proposta de expulsão para revisão sob a Seção 8. Não pode obrigar ao trabalho, às desculpas ou à reconciliação. Os recursos internos contra uma decisão de painel dizem respeito a erros processuais.
+Nos limites do estatuto, a comissão pode restringir temporariamente o acesso a recursos comuns, propor uma reparação ou encaminhar a questão da exclusão para análise nos termos da seção 8. Não pode obrigar ninguém a trabalhar, pedir desculpas ou se reconciliar. Cabe recurso interno contra uma decisão da comissão se houver falha no procedimento.
 
 ## Seção 12. Após uma divisão ou perda de confiança
 
 Se os recém-chegados ouvirem "essa história" em seu primeiro mês, enquanto os membros de longa data evitam o assunto por anos, pergunte o que permanece sem solução.
 
-1. O conselho nomeia o evento, como um vazamento de dados, sem divulgar detalhes privados.
+1. O conselho explica o que aconteceu, sem divulgar detalhes pessoais. Por exemplo, houve um vazamento de dados.
 2. Em uma reunião separada, qualquer pessoa que deseje pode descrever como isso a afetou. Questões de responsabilidade têm seu próprio procedimento.
 3. Convide qualquer pessoa que deseje acender uma vela para marcar o fim da reunião. Registre o que a comunidade concordou em mudar.
-4. Verifique o progresso nos próximos três meses. Se a história se repetir em todas as reuniões, convide um facilitador externo. Veja o Módulo 9 sobre apoio após trauma e o Módulo4 sobre pressão externa.
+4. Nos três meses seguintes, verifiquem se conseguiram fazer as mudanças. Se a história voltar a ocupar todas as reuniões, convidem um facilitador externo. Sobre apoio após um trauma, consultem o módulo 9. Sobre pressão externa, o módulo 4.
 
 Em um conflito de longa data entre comunidades, realize uma reunião conjunta somente se ambas quiserem participar.
 
 ## Seção 13. Lista de verificação para o Facilitador do Círculo de Reconciliação
 
-- [ ] Eu completei o treinamento e a certificação (pelo menos oito horas mais prática).
+- [ ] Concluí a formação e obtive a certificação (pelo menos oito horas de curso, além da prática nos Círculos).
 - [ ] Não tenho conflito de interesses com nenhuma das partes.
 - [ ] Verifiquei se havia desequilíbrios de poder e convidei um mediador externo quando necessário.
 - [ ] Falei com cada parte em particular para confirmar o consentimento.
-- [ ] Eu ofereci círculos separados do apoio a ambos os partidos.
-- [ ] O espaço foi preparado (círculo, vela, peça falando, modelo de minuta).
-- [ ] Conheço o plano de acção se as partes se recusarem a continuar.
+- [ ] Ofereci a cada parte um círculo de apoio separado.
+- [ ] Preparei o espaço, as cadeiras em círculo, a vela, o objeto da palavra e o formulário de registro.
+- [ ] Sei como agir se as partes se recusarem a continuar.
 - [ ] Tenho os contatos de um advogado e um psicólogo em caso de situações de emergência.
 - [ ] Prometo cumprir o Código de Conduta do Facilitador.
 
@@ -248,88 +265,85 @@ Em um conflito de longa data entre comunidades, realize uma reunião conjunta so
 
 | Erro | Consequência | Como evitar |
 |---------|-------------|--------------|
-| O facilitador dá conselhos em vez de fazer perguntas | Pressão sobre as partes | Use apenas perguntas abertas. |
-| Interromper, cortar | Escalação | Observe estritamente a regra da peça falada. |
-| Coerção para perdoar | Trauma secundário para a vítima | Nunca diga "você deve perdoar". |
-| Ignorando o desequilíbrio de poder | Acordo abusivo | Conduza círculos separados, convide um mediador externo. |
-| Falta de acompanhamento da conformidade | O conflito retorna | Nomeie alguém responsável pelo monitoramento, estabeleça prazos. |
-| O círculo se transforma em um julgamento | O agressor se torna defensivo, o processo falha | No início, lembre-se dos objetivos, moderar as acusações. |
+| Dar conselhos em vez de fazer perguntas | Pressão sobre as partes | Fazer apenas perguntas abertas. |
+| Interromper ou falar por cima dos outros | Aumento da tensão | Respeitar à risca a regra do objeto da palavra. |
+| Forçar alguém a perdoar | Trauma secundário para a vítima | Nunca dizer “você tem de perdoar”. |
+| Ignorar o desequilíbrio de poder | Acordo injusto | Realizar círculos separados e convidar um mediador externo. |
+| Deixar de verificar o cumprimento do acordo | O conflito volta | Definir responsáveis pelo acompanhamento e estabelecer prazos. |
+| Transformar o Círculo em julgamento | Quem causou o dano passa a se defender e o processo fracassa | Relembrar os objetivos no início e conter as acusações. |
 
-## Seção 15: Treinamento de mentores para facilitar Círculos
+## Seção 15. Formação de mentores para conduzir Círculos
 
 Os candidatos devem ter pelo menos um ano na comunidade, uma recomendação de um mentor e nenhuma ação disciplinar acima do Nível 1 nos últimos dois anos.
 
-O curso tem a duração de pelo menos oito horas e inclui exercícios práticos.
+O curso inclui pelo menos oito horas de teoria e exercícios práticos.
 
-- A justiça restaurativa e seus limites.
-- O Código do Facilitador, apelações e discussões de casos.
-- Separe os círculos de suporte.
-- Reconhecer e abordar os desequilíbrios de poder.
-- Saber quando pausar ou parar uma reunião.
+- Filosofia da justiça restaurativa e limites do método, incluindo o que não cabe ao Círculo fazer.
+- Código de conduta do facilitador e análise de casos reais.
+- Técnicas para conduzir círculos de apoio separados.
+- Como identificar e compensar desequilíbrios de poder.
+- Como lidar com o aumento da tensão e interromper o processo.
 - Manter registros e acompanhar acordos.
 
-Observe dois Círculos e co-facilite um terceiro com um colega experiente.
+Na prática, observe dois Círculos e conduza um terceiro em conjunto com um colega experiente.
 
-Revise os casos com um facilitador experiente ou mediador externo a cada trimestre e após cada caso difícil. O conselho da comunidade concede a certificação por recomendação de um mentor e a revisa a cada dois anos.
+A supervisão inclui uma análise trimestral dos Círculos com um facilitador experiente ou um mediador externo. É obrigatória após cada caso difícil.
 
-## Seção 16 - Exemplos e Modelos
+O conselho da comunidade decide sobre a certificação por indicação de um mentor. A certificação deve ser renovada a cada dois anos.
 
-### 16.1. Modelo de um Acordo de Reconciliação
+## Seção 16. Exemplos e modelos
+
+### 16.1. O que registrar no acordo de reparação de danos
 
 ```
-ACORDO DE RECONCILIAÇÃO
-Data de nascimento: _______________
-Comunidade: _______________
-Facilitador: _______________
-
-As partes em conflito:
-  Vítima: _______________
-  O autor do crime: _______________
-
-As partes chegaram ao seguinte acordo:
-
-1. O infrator reconhece o dano causado (breve descrição: _______________).
-2. Ações para reparar o dano:
-   a. ________________________________________
-   b. ________________________________________
-   c. ________________________________________
-3. Prazo para conclusão: _______________
-4. Pessoa responsável pelo monitoramento da conformidade: _______________
-5. Se um prazo for ultrapassado, concordamos em: _______________
-6. Apoio da comunidade e próxima data de check-in: _______________
-
-Assinaturas:
-  Vítima: _______________
-  O autor do crime: _______________
-  Facilitador: _______________
+ACORDO DE REPARAÇÃO DE DANOS
+Comunidade __________________
+1. Pessoa que sofreu o dano __________________
+   Pessoa responsável pelo dano __________________
+   Facilitador __________________
+2. O que aconteceu e qual foi o dano, em uma frase aceita pelas duas partes __________________
+3. Ações que a pessoa responsável se compromete a realizar,
+   com prazo e forma de verificação para cada ação
+   a. __________________ até __________ verificação __________________
+   b. __________________ até __________ verificação __________________
+   c. __________________ até __________ verificação __________________
+4. Compromissos do círculo de apoio e da comunidade, se houver __________________
+5. Quem verificará o cumprimento do acordo e quando __________________
+6. O que fazer se um prazo não for cumprido __________________
+   Quando retomar o contato __________________
+7. Data e assinaturas
+   Data __________________
+   Pessoa que sofreu o dano __________________
+   Pessoa responsável pelo dano __________________
+   Facilitador __________________
 ```
 
 ### 16.2. Um exemplo sem uma reunião conjunta
 
-Um membro continuou a pressionar o vizinho. Ela tinha medo de encontrá-lo. O conselho tratou o incidente como um assunto de Nível 3. Ela foi à polícia e se reuniu duas vezes com seu círculo de apoio. Ela não queria mais contato com o vizinho e uma indenização pelos pertences danificados.
+Um membro pressionava uma vizinha repetidamente. Ela tinha medo de se encontrar com ele. O conselho tratou o caso como uma infração de nível 3. A mulher procurou a polícia e se reuniu duas vezes com seu círculo de apoio. Pediu proteção contra novos contatos com o vizinho e o ressarcimento do valor dos objetos danificados.
 
-Depois que as autoridades chegaram a uma decisão, o vizinho concordou em uma conversa separada, pagou pelos danos e deixou a comunidade voluntariamente. Não havia um Círculo conjunto.
+Após a decisão das autoridades, o vizinho aceitou conversar em separado, reparou o dano e deixou a comunidade por vontade própria. Não houve Círculo conjunto.
 
 ## Perguntas frequentes e casos práticos
 
 ### 1. "O que fazer se o agressor se recusar a participar do Círculo de Reconciliação?"
 
-Aceite a recusa. Pergunte à pessoa ferida que ajuda ela precisa agora. Considere questões de carta separadamente. Se houver uma ameaça ou um crime, siga a Seção 9.
+Aceite a recusa. Pergunte a quem sofreu o dano de que ajuda precisa agora. Se a disputa envolver o estatuto, analise essa questão em separado. Em caso de ameaça ou crime, siga a seção 9.
 
 ### 2. "Pode um Círculo de Reconciliação substituir um tribunal?"
 
 Não. As partes podem concordar sobre quem irá substituir um item quebrado, mas não podem determinar culpa criminal ou impor uma pena criminal.
 
-### 3. "E se a vítima tem medo de se encontrar com o agressor, mesmo em um círculo?"
+### 3. “E se a vítima tiver medo de se encontrar com o agressor, mesmo em um Círculo?”
 
 Cancele a reunião conjunta. Ofereça apoio separado (Seção 3). Até mesmo um pedido de desculpas por escrito através de um intermediário requer o consentimento do destinatário.
 
 ### 4. "E se a decisão do Círculo parecer injusta para uma das partes?"
 
-Explique quem exerceu pressão, que informação foi retida ou que novos factos surgiram. Apresente sua reclamação no prazo de 14 dias após a reunião. O conselho tem sete dias para revê-lo (Seção 7).
+Explique na queixa quem exerceu pressão, que informações foram ocultadas ou que fatos novos surgiram. Você tem 14 dias após a reunião para apresentar a queixa. O conselho tem 7 dias para analisá-la (seção 7).
 
 ### 5. "Como resolver conflitos em uma comunidade onde há um desequilíbrio de poder (por exemplo, um chefe e um subordinado)?"
 
-Peça a um mediador externo para falar com cada pessoa em particular. O funcionário poderia recusar sem arriscar seu emprego? Se eles temem represálias, não façam um Círculo. Se ambos concordarem livremente, deixe o funcionário falar primeiro e registre compromissos do gerente que possam ser verificados.
+Peça a um mediador externo que converse com cada pessoa em separado. O funcionário pode recusar sem arriscar o emprego? Se recear as consequências, não realize o Círculo. Se ambos concordarem livremente, deixe o funcionário falar primeiro e registre compromissos verificáveis da chefia.
 
-*Este documento faz parte do sistema "Espiral da Consciência". Ao distribuir, certifique-se de incluir uma referência ao conjunto completo de módulos.*
+*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

@@ -24,7 +24,7 @@ Set aside a minute for each exercise at different points in the day.
 
 When you wake up, before you reach for your phone, take a deep breath. Say these words to yourself or aloud.
 
-> *"Today I choose the ascending spiral. I will not violate the three prohibitions and I will perform one conscious action for the growth of consciousness — my own or another's."*
+> *“Today I choose the ascending spiral. I will respect all three prohibitions and take one deliberate step to help my own consciousness or someone else’s grow.”*
 
 Choose one thing to do today. You could read ten pages, help a neighbour or spend an hour away from your phone.
 
@@ -55,11 +55,11 @@ Choose what you have time for. A Gathering of Reason can also take place monthly
 ### 2.1 Gathering of Reason (1–2 hours)
 
 This is a one-hour plan. If you have two hours, leave extra time for questions or a shared project.
-1. **Opening (5 min)** — the facilitator lights a candle (or initiates a minute of silence), says: "We gather to grow together in knowledge and good deeds."
+1. **Opening (5 min).** The facilitator lights a candle or invites everyone to spend a minute in silence, then says, “We meet to learn and to do good together.”
 2. **Science News (15 min)** — one participant shares one scientific discovery from the week.
-3. **Ethical Dilemma (20 min)** — a short life situation is discussed (for example: "a friend asks to borrow money for gambling — should you give it or not?").
-4. **Plans and Projects (15 min)** — each person shares a useful deed from the week and plans for the next.
-5. **Closing (5 min)** — reflection, well-wishes, the phrase: "We grow together. Until the next meeting."
+3. **Ethical dilemma (20 min).** Discuss an everyday problem. “A friend wants to borrow money to gamble. Should I lend it?”
+4. **Plans and projects (15 min).** Each person shares something useful they did this week and their plans for next week.
+5. **Closing (5 min).** Allow time for reflection and good wishes. “We grow together. See you next time.”
 
 **Adaptations:**
 - Online (Zoom, Discord) — use "raised hand" for speaking order.
@@ -76,8 +76,8 @@ This is a one-hour plan. If you have two hours, leave extra time for questions o
 
 **Adaptations:**
 - For beginners: 5 minutes.
-- For children: 1 minute of silence with the phrase "I am — not the shout, not the stomping, not the fight…"
-- An audio recording with a voice going through the negations may be used.
+- With children, try a minute of silence with the thought “I am more than my shouting, my stomping, my fighting…”
+- You can listen to someone reading the phrases aloud on a recording.
 
 ### 2.3 Deep Attention Practice (1 hour without screens)
 
@@ -111,7 +111,7 @@ Write a couple of lines that evening. When did you most want to check your feed?
 **How to perform (in a group):**
 1. Sit in a circle.
 2. Each person in turn says: *"One thing I do not know is…"*
-3. No one gives advice, no one solves problems. Only listen.
+3. Everyone else listens without offering advice or solutions.
 4. A prize for the best question (for example, a symbolic badge).
 
 **Adaptations:**
@@ -136,9 +136,9 @@ Members can discuss internal business at a Gathering of Reason. The Civic Ritual
 
 **When:** the evening of the winter solstice (the longest night).
 
-**Meaning:** collective experiencing of the myth — descent into darkness (symbol of degradation) and ascent toward light (symbol of the choice of consciousness).
+**Purpose.** Live through the myth together. Descending into darkness represents decline. Returning to the light represents the choice to stay aware.
 
-**Full scenario:**
+**Order of events**
 
 1. **Entry into Darkness (15 min)**
    The facilitator holds the only candle in the darkened room. "The Forces of Degradation surround us. Instant rewards, a blind economy, the black box, poisonous mistrust. Who remembers how to choose?"
@@ -147,22 +147,22 @@ Members can discuss internal business at a Gathering of Reason. The Civic Ritual
    Two readers play the Voice of Entropy, slow and inviting, and the Voice of the Node, quiet and firm. The reading builds to the First Node's choice.
 
 3. **Lighting of Candles (15 min)**
-   Each person approaches the common candle, lights their own, says: "I choose the ascending spiral."
+Each person lights a candle from the shared flame and says, “I choose the ascending spiral.”
 
 4. **Apophatic Silence (15 min)**
-   All together immerse in silence without images. Only burning candles.
+Sit together in silence, letting images pass. Only the candles burn.
 
 5. **The Oath of Renewal (5 min)**
-   All together read the Words of Choice (from Module 0).
+Those taking part read the Words of Choice from Module 0 together.
 
 6. **Hymn (5–10 min)**
    Instrumental music (Arvo Pärt, Ludovico Einaudi) or choral singing without words.
 
 7. **Light and the Common Meal (remaining time)**
-   Soft light is turned on, a common lenten meal (without alcohol). The facilitator's closing phrase: *"Darkness behind. Light ahead. The ascending spiral — our path."*
+Turn on soft lights and share a plant-based meal without alcohol. The facilitator closes with these words. *“Darkness is behind us. Light lies ahead. The ascending spiral is our path.”*
 
 **Adaptations:**
-- For solitaries: light a candle at home, read the myth (a recording may be used), a minute of silence, the Words of Choice to oneself.
+- On your own, light a candle at home, read the myth or listen to a recording, sit in silence for a minute and say the Words of Choice to yourself.
 - For an online group: a video call, each person lights their own candle, joint reading.
 
 ### 4.2 Other Festivals (brief)
@@ -170,7 +170,7 @@ Members can discuss internal business at a Gathering of Reason. The Civic Ritual
 | Date | Festival | Activities |
 |------|----------|------------|
 | Spring equinox | Day of Unity and Science | Lecture, joint projects, shared meal |
-| Summer solstice | Day of Action | Volunteering, tree planting, territory cleanup |
+| Summer solstice | Day of Action | Volunteering, tree planting, cleaning up the neighbourhood |
 | Autumn equinox | Day of Knowledge | Honoring teachers, gifting books, master classes |
 
 **All festivals are optional.** They adapt to local traditions and climate.
@@ -196,7 +196,7 @@ These rituals mark important life stages. They do not replace secular registrati
 Coming of age can be celebrated without joining the community. If the young person chooses to become a Follower, allow two hours for the simple joining ceremony.
 
 1. Listen to the myth of the First Node.
-2. In silence, write down something you'd like to leave behind.
+2. In silence, write down what you want to leave behind, perhaps laziness, dependence or fear.
 3. If you wish, tear the note up or dissolve it in water.
 4. Say the Words of Choice aloud.
 5. Receive the spiral.
@@ -208,7 +208,7 @@ Coming of age can be celebrated without joining the community. If the young pers
 **Brief scenario:**
 - The couple lights two candles.
 - Facilitator: "Two Conscious Nodes have decided to walk through life together."
-- Each pronounces a commitment (in their own words, but mentioning the principles: respect for autonomy, support for growth).
+- Each person makes a promise in their own words, including respect for the other’s autonomy and support for their growth.
 - The couple lights a common candle from their two.
 - Exchange of rings (optional) or tying of ribbons.
 
@@ -220,7 +220,7 @@ Respect the couple's choice if they separate. Offer help with childcare. If both
 
 **Scenario (1 hour):**
 - The community gathers. A candle is lit.
-- Facilitator: "(Name) was a Conscious Node. Their consciousness is no longer here, but their traces — in us, in deeds, in memory. We will continue."
+- The facilitator says, “(Name) was a Conscious Node. Their consciousness is no longer here. Traces remain in us, in what they did and in our memories. We will carry on.”
 - Loved ones share the traces the deceased left (what they taught, what they created, whom they helped).
 - A minute of apophatic silence.
 - The candle is extinguished.
@@ -237,17 +237,16 @@ Members of the military, police, courts and civil service may use this practice 
 **How to perform:**
 1. Remain alone in a quiet place. Light a candle.
 2. Say aloud or mentally:
-   > *"I take this office to serve people. I will never torture or enslave. Lethal force is permissible only against a direct, imminent, proven threat to life and requires public review afterwards. I will refuse an order that breaks these prohibitions. This is my choice."*
+   > *"I take this office to serve people. I will never torture or enslave. Lethal force is permissible only against a direct, imminent, proven threat to life and requires public review afterwards. I will refuse an order that breaks any of these prohibitions. This is my choice."*
 3. Extinguish the candle.
 
 **Important:** this ritual is not registered, not announced, and grants no privileges. It is a personal commitment to oneself.
 
 ### 6.2 Ethical Consultation (group practice)
 
-**For whom:** for a group of colleagues who share the values of the Spiral (informally, not on duty premises).
+Colleagues who share the Spiral’s values can meet informally away from the workplace.
 
-**Format:** similar to the Gathering of Reason, but with a focus on professional dilemmas.
-- Example topics: "How to refuse a criminal order?", "How to preserve empathy when working with victims?", "Boundaries of the use of force."
+**Format:** similar to the Gathering of Reason, but with a focus on professional dilemmas. Discuss how to refuse a criminal order, how to stay compassionate when helping people who have been hurt or what limits apply to the use of force.
 
 Leave out names and details that would identify the people involved.
 
@@ -270,7 +269,7 @@ The facilitator checks consent privately with each party. Anyone can withdraw at
 
 Module 5, Section 5 gives the full procedure. In the event of a breach of any prohibition, follow Sections 8 and 9 of that module. Forgiveness is up to the person harmed.
 
-## Part 8. Earth Practices (Connection with the Land and Responsibility for Nature)
+## Part 8. Caring for the land where we live
 
 Choose a place you can return to in another season. You'll be able to see how the trees you planted in spring have fared.
 
@@ -298,9 +297,9 @@ Set the next date before everyone leaves. If you've planted trees, agree on who 
 
 ## Part 9. Intensified Practices for Practitioners
 
-Practitioners voluntarily take on four commitments at their deep joining ceremony. These grant no power over others.
+Practitioners voluntarily take on four commitments at their in-depth initiation. These grant no power over others.
 
-### 9.1 Obligatory Commitments of a Practitioner
+### 9.1 A Practitioner’s commitments
 
 Anyone can take a day of retreat in the ordinary annual cycle or try a short break from screens without joining. The schedule below is for someone choosing the 48-hour joining ceremony. They may give up the additional commitments and remain a Follower. Helping a newcomer cannot replace training to work with children or people in crisis (Modules 9 and 10).
 
@@ -323,7 +322,7 @@ Here are some arrangements to suggest to your group.
 
 1. **Rotation of roles** — no one holds a stressful position for more than 6–12 consecutive months.
 2. **Periods of silence** — in each community, one month per year (for example, August) is declared a month without mandatory gatherings and projects.
-3. **Alternation of responsibility** — major projects are led not by a single leader, but by a working group with rotating coordinators.
+3. **Share responsibility.** Have a working group lead each large project and take turns coordinating it.
 4. **Workload.** Offer mentors an anonymous monthly survey. If many feel overloaded, review the schedule and offer cover to anyone who wants it.
 5. **Support circle** — each mentor has 2–3 people in the community who can replace them in a crisis.
 

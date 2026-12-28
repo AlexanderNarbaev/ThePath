@@ -8,210 +8,210 @@ version: '1.1'
 
 ## Wer entscheidet?
 
-Der Werkstattkreis kann eine Farbe für den Zaun wählen. Wenn die Anstricharbeiten die jährliche Reserve der Gemeinde aufbrauchen würden, entscheidet die Generalversammlung. Entscheidend ist, wen die Entscheidung sonst noch binden würde.
+Der Werkstattkreis darf die Farbe für den Zaun aussuchen. Würde der Anstrich die Jahresrücklage der Gemeinschaft aufbrauchen, muss die Frage vor die Mitgliederversammlung. Die Befugnis des Kreises endet dort, wo seine Entscheidung andere Menschen bindet.
 
-Die Spirale schlägt verschiedene Verfahren für Gemeinden und Regierungen vor. Ein Kreis arbeitet durch Einwände, eine Bürgerversammlung stimmt ab und das Parlament ist für die Gesetze verantwortlich, die es verabschiedet. Das Ethical State-Modell hängt von der öffentlichen Zustimmung ab.
+Für Gemeinschaft und Staat schlägt die Spirale unterschiedliche Verfahren vor. Ein Kreis erörtert Einwände, eine Bürgerversammlung stimmt ab, das Parlament verantwortet das verabschiedete Gesetz. Das Modell des Ethischen Staates setzt die freiwillige Unterstützung der Bürger voraus.
 
 ### Verwandte Module
 
-- Modul 0 (Kanon) - Axiome, Verbote, Prinzipien, der Abschnitt "Spirale und Staat".
+- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
 - Modul 3 (Praktiken) - Versammlungen der Vernunft, das Bürgerritual.
-- Modul 4 (Resilienz) - Rollenrotation, Krisenpläne.
+- Modul 4 (Resilienz) – Rollenwechsel und Krisenpläne.
 - Modul 5 (Konflikte) - Schiedsgerichtsbarkeit, Versöhnungskreise, das Ausschlussverfahren.
-- Modul 7 (Wirtschaft) - partizipative Budgetierung, Staatsfonds.
+- Modul 7 (Wirtschaft) – partizipative Haushaltsplanung und Staatsfonds.
 
-## Abschnitt 1. Grundsätze der Unternehmensführung
+## Abschnitt 1. Grundsätze der politischen Ordnung
 
-| Prinzip | Essenz | Warum es wichtig ist |
+| Grundsatz | Bedeutung | Warum das wichtig ist |
 |-----------|---------|----------------|
-| Subsidiarität | Diejenigen, die einer Aufgabe am nächsten sind, entscheiden, ob sie sie bewältigen können | Lokale Angelegenheiten müssen nicht auf zentrale Genehmigung warten |
-| Dezentralisierung | Die Gemeinden entscheiden, was sie an einen gemeinsamen Rat delegieren | Andere Räte können arbeiten, wenn einer scheitert |
-| Transparenz | Entscheidungen und Ausgaben sind öffentlich. Persönliche Informationen bleiben privat | Die Leute können prüfen, wo das Geld hingegangen ist |
-| Rotation | Gemeinderäte dienen für ein bis zwei Jahre ohne sofortige Wiederwahl | Andere gewinnen Erfahrung |
-| Recht auf Verlassen | Jeder kann ohne Strafe gehen | Niemand kann mit Strafe drohen, wenn er geht |
-| **Consensual Core** | Grundprinzipien (Modul 0) können nicht lokal geändert werden, alles andere ist adaptiv | Wertestabilität mit lokaler Flexibilität |
+| Subsidiarität | Es entscheiden diejenigen, die der Aufgabe am nächsten sind und sie bewältigen können | Örtliche Angelegenheiten müssen nicht auf eine zentrale Entscheidung warten |
+| Dezentralisierung | Die Gemeinschaften bestimmen selbst, was sie einem gemeinsamen Rat übertragen | Fällt ein Rat aus, arbeiten die übrigen weiter |
+| Transparenz | Entscheidungen und Ausgaben sind öffentlich, persönliche Daten geschützt | Es lässt sich nachprüfen, wofür das Geld ausgegeben wurde |
+| Rotation | Mitglieder des Gemeinschaftsrats amtieren 1–2 Jahre ohne unmittelbare Wiederwahl | Andere Mitglieder sammeln Erfahrung |
+| Recht auf Austritt | Jeder kann ohne Strafe gehen | Niemand darf durch Androhung einer Strafe zum Bleiben gezwungen werden |
+| Gemeinsamer Grundkonsens | Die Grundprinzipien aus Modul 0 bleiben vor Ort unverändert. Alles Weitere lässt sich anpassen | Die Werte bleiben stabil, vor Ort gibt es Spielraum |
 
-## Abschnitt 2. Soziokratie in der Gemeinschaft
+## Abschnitt 2. Soziokratie in der Gemeinschaft (Kreise, Konsent und doppelte Verknüpfung)
 
-Jeder soziokratische Kreis hat einen definierten Auftrag. Die Mitglieder suchen nach einer Entscheidung, gegen die niemand einen begründeten Einspruch erhebt.
+In der Soziokratie hat jeder Kreis eigene Aufgaben. Die Mitglieder suchen nach einer Lösung, gegen die niemand begründete Einwände erhebt. Dieses Verfahren heißt Konsent.
 
-- Die Generalversammlung (Basiskreis) besteht aus allen ordentlichen Mitgliedern. Er billigt die Charta und setzt gemeinsame Ziele. Jeder Anhänger und Praktizierende hat eine Stimme. Gäste und Sympathisanten können bei offenen Sitzungen sprechen. Die Diskussion bei einer Versammlung der Vernunft allein kann die Charta nicht ändern.
-- Operationelle Kreise betreiben Projekte wie den Garten oder die Werkstatt.
+- Zur Mitgliederversammlung (Basiskreis) gehören alle vollberechtigten Mitglieder der Gemeinschaft. Sie beschließt die Satzung und legt gemeinsame Ziele fest. Jeder Anhänger und jeder Praktizierende hat eine Stimme. Gäste und Sympathisanten dürfen bei offenen Treffen sprechen. Eine Diskussion auf der Versammlung der Vernunft allein ändert die Satzung nicht.
+- Arbeitskreise kümmern sich um einzelne Aufgaben, etwa den Garten oder die Werkstatt.
 - Der Mentorenkreis unterstützt die Mitglieder und kümmert sich um die Qualität der Praxis.
-- Der Koordinatorenkreis hilft den Gruppen bei der Zusammenarbeit.
+- Der Koordinatorenkreis stimmt die Arbeit der verschiedenen Gruppen aufeinander ab.
 
-### Wie man die Zustimmung erreicht
+### Im Konsent entscheiden
 
-1. Schreibe den Vorschlag auf.
-2. Laden Sie alle zu klärenden Fragen ein.
-3. Höre auf Einwände. „Diese Farbe gefällt mir nicht“ drückt eine Vorliebe aus. „Die Farbe hält draußen nicht lange“ identifiziert ein Risiko für das Ziel der Gruppe.
-4. Behandeln Sie das Risiko in einem überarbeiteten Vorschlag.
-5. Fragen Sie jede Person noch einmal. Wenn niemand einen begründeten Einspruch hat, steht die Entscheidung fest.
+1. Schreibt den Vorschlag auf.
+2. Gebt allen Gelegenheit, Verständnisfragen zu stellen.
+3. Hört euch die Einwände an. „Mir gefällt der Farbton nicht“ ist eine Geschmacksfrage. „Diese Farbe ist für draußen ungeeignet“ weist auf ein Risiko für das gemeinsame Ziel hin.
+4. Ändert den Vorschlag so, dass er das Risiko berücksichtigt.
+5. Fragt alle einzeln erneut nach Einwänden. Gibt es keine begründeten Einwände mehr, ist die Entscheidung getroffen.
 
-Um eine Rolle ohne Selbstnominierungen zu besetzen, definieren Sie diese zuerst. Mitglieder schlagen dann jemanden vor und erklären warum. Zum Beispiel: „Irina kennt unsere Konten besser als jeder andere.“ Bespreche die Gründe und stelle sicher, dass sowohl der Kreis als auch Irina damit einverstanden sind.
+Bei einer Wahl, in der niemand sich selbst vorschlagen kann, beschreibt ihr zunächst die Aufgabe. Dann nennt jeder eine geeignete Person und begründet seine Wahl. Etwa „Irina führt die Bücher besser als wir alle.“ Besprecht die Gründe und vergewissert euch, dass der Kreis und Irina selbst einverstanden sind.
 
-Ein Doppel-Link bedeutet, dass zwei Personen in beiden Kreisen sitzen. Der Koordinatorenkreis entsendet einen Koordinator in den Workshop, und der Workshop wählt seinen eigenen Delegierten in den Koordinatorenzirkel. Wenn die beiden nicht übereinstimmen, können beide direkt sprechen.
+Bei einer doppelten Verknüpfung arbeiten zwei Personen in beiden Kreisen mit. Der Koordinatorenkreis schickt einen Koordinator in die Werkstatt, die Werkstatt wählt einen Vertreter für den Koordinatorenkreis. Sind die beiden unterschiedlicher Meinung, können beide ihre Sicht unmittelbar erläutern.
 
-## Abschnitt 3. Bürgerversammlungen im ethischen Staat
+## Abschnitt 3. Bürgerversammlungen als fester Bestandteil staatlicher Entscheidungen
 
-Eine Bürgerversammlung bringt durch Losverfahren ausgewählte Bewohner zusammen, um eine Frage zu untersuchen und Empfehlungen zu geben. Das Ethical State Modell fordert regelmäßige Versammlungen.
+Eine Bürgerversammlung bringt Einwohner zusammen, die per Los ausgewählt wurden. Sie arbeiten sich in eine Frage ein und formulieren Empfehlungen. Im Modell des Ethischen Staates finden solche Versammlungen regelmäßig statt.
 
 ### 3.1. Wie ergänzen Versammlungen Wahlen?
 
-Wahlen geben den Bürgern die Wahl der Vertreter. Durch das Losen erhalten Menschen, die niemals für ein Amt kandidieren würden, die Chance, an den Beratungen teilzunehmen.
+Bei Wahlen bestimmen die Bürger ihre Vertreter. Das Losverfahren gibt auch Menschen, die nie selbst kandidieren würden, die Chance, sich an der Beratung zu beteiligen.
 
-### 3.2. Arten der Montage
+### 3.2. Arten von Bürgerversammlungen
 
-| Typ | Level | Powers | Frequenz |
+| Art | Ebene | Befugnisse | Häufigkeit |
 |------|-------|--------|-----------|
 | **Gemeindeversammlung** | Stadt, Bezirk | Empfehlungen zu lokalem Haushalt, Stadtplanung, Umwelt | Jährlich |
 | **Nationale thematische Versammlung** | Staat | Formulierung von Empfehlungen zu einem spezifischen Thema (Klima, Bildung, Verfassungsreform) | Nach Bedarf |
-| **Ständige Bürgerkammer** | Staat | Initiativrecht, Kontrolle der ethischen Richtigkeit von Gesetzen | Stehkörper |
+| **Ständige Bürgerkammer** | Staat | Recht auf Gesetzesinitiative, Prüfung von Gesetzen auf ethische Vertretbarkeit | Ständiges Organ |
 
-### 3.3. Wie eine Baugruppe funktioniert
+### 3.3. Wie eine Bürgerversammlung arbeitet
 
-1. **Sortierung:** Zufällige Auswahl aus allen Bürgern (oder Einwohnern), stratifiziert nach Geschlecht, Alter, Region und Bildung, um Repräsentativität zu gewährleisten. Die Teilnahme ist freiwillig, die Zeit und die Kosten werden erstattet.
-2. **Lernphase:** Die Teilnehmer erhalten ausgewogene Informationen von Experten und Stakeholdern.
-3. **Beratung:** Diskussion in Kleingruppen mit professionellen Moderatoren, Formulierung einer gemeinsamen Position.
+1. **Losverfahren.** Die Auswahl erfolgt nach dem Zufallsprinzip aus der gesamten Wohnbevölkerung. Damit sie diese möglichst gut abbildet, wird nach Geschlecht, Alter, Region und Bildung ausgelost. Die Teilnahme ist freiwillig, die Zeit wird vergütet, die Kosten werden erstattet.
+2. **Einarbeitung.** Die Teilnehmer erhalten ausgewogene Informationen von Fachleuten und Interessengruppen.
+3. **Beratung.** In professionell moderierten Kleingruppen diskutieren die Teilnehmer, bis sie eine gemeinsame Position gefunden haben.
 4. **Abstimmung:** Empfehlungen werden mit qualifizierter Mehrheit (in der Regel 2/3 oder mehr) angenommen.
-5. **Antwort der Regierung:** Parlament oder Regierung ist verpflichtet, die Empfehlungen zu prüfen und öffentlich zu erklären, welche angenommen wurden, welche abgelehnt wurden und warum.
+5. **Antwort der Politik.** Parlament oder Regierung müssen die Empfehlungen prüfen und öffentlich begründen, welche sie annehmen und welche sie ablehnen.
 
-### 3.4. Bürgerhaushalt
+### 3.4. Verbindung zur partizipativen Haushaltsplanung
 
-Modul 7 schlägt vor, dass die Bewohner 10-20% des Budgets zuweisen können. Geben Sie im Voraus an, welche Projekte die Versammlung genehmigen kann, welche sie nur empfehlen kann und welche zur direkten Abstimmung gehen.
+Modul 7 schlägt vor, die Einwohner über 10–20 % des Haushalts entscheiden zu lassen. Legt vorher fest, welche Projekte die Versammlung selbst beschließen darf, welche sie empfiehlt und worüber die Einwohner direkt abstimmen.
 
-## Abschnitt 4. Der Zukunftsrat als vierter Regierungszweig
+## Abschnitt 4. Der Zukunftsrat als vierte, ethische Gewalt
 
-Im traditionellen Modell hat ein Staat drei Machtbereiche: Legislative, Exekutive und Judikative. Die Spirale schlägt vor, eine vierte - die ethische Macht - hinzuzufügen, die die Entscheidungen aller anderen Zweige aus dem Standpunkt der langfristigen Konsequenzen und der Einhaltung der drei Verbote beurteilt.
+Das klassische Modell unterscheidet drei Staatsgewalten. Das sind Legislative, Exekutive und Judikative. Die Spirale schlägt eine vierte, ethische Gewalt vor. Sie prüft die Entscheidungen der übrigen Gewalten auf ihre langfristigen Folgen und die Einhaltung der drei Verbote.
 
-### 4.1. Wessen Interessen würde sie vertreten?
+### 4.1. Wozu brauchen wir den Zukunftsrat?
 
-Die Schließung einer verlustbringenden Bahnstrecke könnte in diesem Jahr Geld sparen. Der Rat würde sich überlegen, wie das Leben im Bezirk in fünfzig Jahren aussehen könnte, wenn die Linie nie wieder eröffnet werden könnte.
+Legt die Regierung eine unrentable Bahnstrecke still, spart sie schon in diesem Jahr Geld. Der Rat soll abschätzen, wie die Menschen in der Gegend in einem halben Jahrhundert leben werden, falls sich die Strecke nicht wiederherstellen lässt.
 
-### 4.2. Mitgliedschaft und Ernennung
+### 4.2. Zusammensetzung und Wahl
 
 - **Anzahl der Mitglieder:** 21 Personen (eine ungerade Zahl für die Abstimmung).
-- **Amtszeit:** 12 Jahre, ohne Recht auf Wiederwahl. Ein Drittel Rotation alle 4 Jahre.
-- **Auswahlkriterien:** Anerkannte Kompetenz in den Bereichen Ethik, Ökologie, Wissenschaft und Recht; einwandfreies Ansehen; keine Verbindungen zur aktuellen politischen Macht.
-- **Ernennungsverfahren:** Die Kandidaten werden von Universitäten, wissenschaftlichen Akademien und zivilgesellschaftlichen Organisationen nominiert. Wahl durch parlamentarische Abstimmung mit Zustimmung einer Bürgerversammlung.
+- **Amtszeit.** 12 Jahre ohne Wiederwahl. Alle 4 Jahre wechselt ein Drittel der Mitglieder.
+- **Auswahlkriterien.** Anerkannte Fachkompetenz in Ethik, Ökologie, Wissenschaft oder Recht, ein einwandfreier Ruf und keine Verbindungen zu den derzeitigen politischen Machthabern.
+- **Wahl.** Universitäten, wissenschaftliche Akademien und zivilgesellschaftliche Organisationen schlagen Kandidaten vor. Das Parlament wählt sie mit Zustimmung einer Bürgerversammlung.
 
-### 4.3. Powers
+### 4.3. Befugnisse
 
-1. **Veto.** Der Rat kann ein Gesetz blockieren, das das menschliche Überleben bedroht, gegen eines der drei Verbote verstößt oder zukünftigen Generationen irreversibel schadet. Das Parlament kann ein Veto mit einer Zweidrittelmehrheit und einer öffentlichen Erklärung überwinden. Die Verfassungsverbote bestehen unabhängig von der Abstimmung.
-2. **Überwachung und Berichte.** Ein jährlicher öffentlicher Bericht, "The State of the Future", der die staatliche Politik über einen 50-, 100- und 500-Jahres-Horizont bewertet.
-3. **Anfragerecht.** Kann von Regierung und Parlament alle für die ethische Bewertung notwendigen Informationen verlangen.
-4. **Einleitung öffentlicher Anhörungen.** Zu Fragen von zivilisatorischer Bedeutung (Gen-Editing, starke KI, Weltraumkolonisierung, Atompolitik).
+1. **Veto.** Der Rat kann einen Gesetzentwurf stoppen, der den Fortbestand der Menschheit bedroht, gegen eines der drei Verbote verstößt oder künftigen Generationen unumkehrbaren Schaden zufügt. Um das Veto zu überstimmen, braucht das Parlament eine Zweidrittelmehrheit und eine öffentliche Begründung. Die in der Verfassung verankerten Verbote gelten unabhängig vom Abstimmungsergebnis weiter.
+2. **Beobachtung und Berichte.** Im jährlichen öffentlichen Bericht „Wie steht es um die Zukunft?“ bewertet der Rat die staatliche Politik mit Blick auf die nächsten 50, 100 und 500 Jahre.
+3. **Auskunftsrecht.** Regierung und Parlament stellen dem Rat auf Verlangen alle Informationen zur Verfügung, die er für die ethische Prüfung benötigt.
+4. **Öffentliche Anhörungen.** Der Rat befasst sich mit Fragen, die die gesamte Zivilisation betreffen, etwa Genomeditierung, starke KI, Besiedlung des Weltraums und Nuklearpolitik.
 
 ### 4.4. Garantien für Unabhängigkeit
 
-- Die Mitglieder des Zukunftsrates können weder von der Regierung noch vom Parlament entlassen werden. Amtsenthebung - nur bei einer Verletzung des Gesetzes durch ein unabhängiges Gericht bestätigt.
+- Weder Regierung noch Parlament können ein Mitglied des Zukunftsrats entlassen. Nur ein unabhängiges Gericht darf es wegen eines nachgewiesenen Gesetzesverstoßes seines Amtes entheben.
 - Die Finanzierung des Rates ist verfassungsrechtlich als fester Prozentsatz des Staatshaushalts verankert und kann von der Exekutive nicht gekürzt werden.
 
 ## Abschnitt 5. Subsidiarität in der Verfassung
 
 Die vorgeschlagene Verfassung des Ethischen Staates verankert die Subsidiarität.
 
-Eine vorgeschlagene Verfassungsklausel lautet: "Einzelpersonen, Familien und Gemeinschaften entscheiden über Angelegenheiten, die sie selbst regeln können. Eine Gemeinde, Region oder ein Staat greift nur ein, wenn die untergeordnete Ebene nicht wirksam handeln kann und nur in dem Maße, wie es notwendig ist."
+Ein möglicher Verfassungsartikel lautet „Bürger, Familien und Gemeinschaften lösen die Aufgaben selbst, die sie bewältigen können. Kommune, Region oder Staat greifen nur ein, wenn die Aufgabe auf der unteren Ebene nicht gelöst werden kann, und nur im erforderlichen Umfang.“
 
-**Beispiele für die Verteilung der Befugnisse:**
+**Verteilung der Befugnisse auf die einzelnen Ebenen**
 
-| Level | Powers |
+| Ebene | Befugnisse |
 |-------|--------|
 | Einzelperson / Familie | Lebensstil, Kindererziehung, persönliche Sicherheit, Teilhabe an der Gemeinschaft |
 | Gemeinschaft | Verbesserung des Innenhofs, Gemeinschaftsveranstaltungen, gegenseitige Hilfe |
-| Gemeinde | Schulen, Straßen, Versorgungsunternehmen, Parks |
+| Kommune | Schulen, örtliche Straßen, Wohnungswirtschaft und kommunale Versorgung, Parks |
 | Region | Krankenhäuser, Regionalverkehr, Naturschutz |
 | Staat | Armee, Außenpolitik, Hochschulbildung, Wissenschaftsfonds |
 | Globale Institutionen | Klima, Weltraum, Pandemien, Menschenrechte |
 
-## § 6. Die Spirale und die politischen Parteien
+## Abschnitt 6. Die Spirale und die politischen Parteien
 
 Die Spirale stellt keine Kandidaten, nimmt nicht an Wahlkämpfen teil und unterstützt keine Parteien. Gemeinschaften können an einem bestimmten Projekt mit Gruppen arbeiten, die die drei Verbote und vier Prinzipien teilen.
 
-Mitglieder der Spirale können Parteimitglieder sein und für ein öffentliches Amt kandidieren, vorausgesetzt, dass:
+Mitglieder der Spirale können Parteien angehören und sich unter den folgenden Bedingungen in öffentliche Ämter wählen lassen.
 
-- Ihre politische Aktivität widerspricht nicht den drei Verboten.
-- Sie erklären offen, dass ihre persönliche ethische Position als Anhänger der Spirale Vorrang vor der Parteidisziplin in Fragen des menschlichen Lebens, der Freiheit und der Würde hat.
+- Ihre politische Tätigkeit verletzt keines der drei Verbote.
+- Anhänger erklären offen, dass in Fragen des Lebens, der Freiheit und der Menschenwürde ihre persönliche ethische Überzeugung Vorrang vor der Parteidisziplin hat.
 - Sie nutzen ihre Zugehörigkeit zur Spirale nicht für politische Werbung.
 
-## § 7. Wenn sich eine Gemeinschaft spaltet
+## Abschnitt 7. Wenn sich eine Gemeinschaft spaltet
 
-Eine Spaltung ist eine tiefe, unversöhnliche Spaltung innerhalb einer Gemeinschaft, wenn zwei oder mehr Fraktionen nicht mehr innerhalb einer einzigen Struktur zusammenarbeiten können. Dies ist ein schmerzhafter, aber manchmal notwendiger Prozess.
+Von einer Spaltung sprechen wir, wenn die Gräben so tief sind, dass zwei oder mehr Gruppen nicht mehr in derselben Organisation zusammenarbeiten können. Eine Trennung ist schmerzhaft, manchmal aber notwendig.
 
-### 7.1. Möglichkeiten, einen Split zu verhindern
+### 7.1. Einer Spaltung vorbeugen
 
 Solange die Parteien bereit sind zu verhandeln, bietet die Gemeinschaft die folgenden Optionen an. Jeder kann jederzeit gehen.
 
-1. Laden Sie alle Gruppen zu freiwilligen Versöhnungskreisen ein, die den Regeln in Modul 5 entsprechen.
-2.  Laden Sie einen externen Mediator ein (einen aus einer anderen Gemeinschaft oder einen professionellen Moderator).
-3.  Berufen Sie eine Bürgerversammlung ein, um eine Kompromisslösung zu formulieren.
+1. Bietet allen Gruppen freiwillige Versöhnungskreise nach den Regeln aus Modul 5 an.
+2. Ladet einen externen Mediator aus einer anderen Gemeinschaft oder einen professionellen Moderator ein.
+3. Beruft eine Bürgerversammlung der Gemeinschaft ein, um einen Kompromiss zu erarbeiten.
 
 ### 7.2. Wenn eine Trennung unvermeidlich ist
 
-Sind alle Maßnahmen erschöpft und können die Fraktionen nicht mehr zusammenleben, gilt folgendes Verfahren:
+Sind alle Möglichkeiten ausgeschöpft und ist ein Zusammenleben unmöglich geworden, gilt das folgende Verfahren.
 
-1. **Initiation:** Eine Fraktion teilt dem Gemeinderat offiziell mit, dass sie sich aus der Gemeinde zurückziehen will.
+1. **Ankündigung.** Eine Gruppe teilt dem Gemeinschaftsrat offiziell mit, dass sie die Gemeinschaft verlassen will.
 2. **Verhandlungen über die Teilung:** Die Parteien vereinbaren die Aufteilung der gemeinsamen Ressourcen (Fonds, Vermögen, Archive) im Verhältnis zur Anzahl der Mitglieder und der geleisteten Beiträge. Wird keine Einigung erzielt, wird ein externer Schiedsrichter eingeladen.
-3. **Schutz der Rechte:** Keine der Parteien darf den Zugang zu den gemeinsamen Ressourcen verloren haben, bis die Teilung vollständig ist. Der Ausschluss von Mitgliedern aus der Gemeinschaft im Zusammenhang mit einer Spaltung ist verboten - jede Person trifft ihre Wahl frei.
-4. Die Vertreter der Parteien unterzeichnen die Vereinbarung. Wenn ein Schiedsrichter teilgenommen hat, unterschreiben sie auch.
-5. **Neue Gemeinschaften:** Nach der Spaltung werden zwei (oder mehr) unabhängige Gemeinden gebildet. Beide behalten das Recht, Spiral-Gemeinschaften genannt zu werden, vorausgesetzt, sie beachten den Kanon.
+3. **Schutz der Rechte.** Bis zum Abschluss der Teilung behalten alle Zugang zu den gemeinsamen Ressourcen. Niemand darf wegen der Spaltung ausgeschlossen werden. Jeder entscheidet frei.
+4. Die Vertreter der beteiligten Seiten unterzeichnen die Vereinbarung. Wurde ein Schiedsrichter hinzugezogen, unterschreibt auch er.
+5. **Neue Gemeinschaften.** Es entstehen zwei oder mehr unabhängige Gemeinschaften. Jede darf sich Gemeinschaft der Spirale nennen, wenn sie den Kanon einhält.
 
 ### 7.3. Ethische Grenzen
 
-- Der Einsatz von Gewalt, Drohungen oder Erpressung während eines Splits ist verboten.
+- Gewalt, Drohungen und Erpressung sind bei einer Spaltung verboten.
 - Die Zerstörung von Gemeingut oder digitalen Ressourcen ist verboten.
-- Gegenseitige Anerkennung: Eine Spaltung ist kein Krieg, sondern eine Trennung der Wege. Beide Gemeinschaften bleiben Teil des Spiral-Netzwerks, wenn sie den Kanon beachten.
+- Die Gemeinschaften erkennen einander an. Ihre Wege trennen sich, ohne dass sie einander bekämpfen. Solange sie den Kanon einhalten, gehören beide weiterhin zum Netzwerk der Spirale.
 
 ## Abschnitt 8. Ein dezentrales Netzwerk von Gemeinschaften
 
 Gemeinschaften wählen ihre Partner. Die Entscheidungen einer Gruppe können die anderen nicht binden.
 
-- Ein temporärer Netzwerkrat koordiniert ein bestimmtes Projekt, wie z.B. die Hochwasserhilfe, und löst sich nach Abschluss der Arbeiten auf.
+- Ein befristeter Netzwerkrat koordiniert eine bestimmte Aufgabe, etwa Hilfe nach einer Überschwemmung. Ist die Arbeit getan, löst sich der Rat auf.
 - Jeder kann eine Vorlage oder Fallstudie zur gemeinsamen Wissensdatenbank beitragen. Mitglieder überprüfen Einreichungen gemeinsam.
-- Auf einer jährlichen Konferenz vergleichen die Gemeinschaften Erfahrungen und diskutieren Überarbeitungen von Dokumenten außerhalb des Kernbereichs des Kanon.
-- Die Gemeinden tragen freiwillig zu den gemeinsamen Fonds bei. Jeder Spender kann die Konten einsehen.
+- Auf einer jährlichen Konferenz tauschen die Gemeinschaften Erfahrungen aus und besprechen Textänderungen außerhalb des Kerns des Kanons.
+- Beiträge zu gemeinsamen Fonds sind freiwillig. Jeder Spender darf den Bericht einsehen.
 
-## § 9. Der Gemeinderat und die Mitgliederversammlung
+## Abschnitt 9. Gemeinschaftsrat und Mitgliederversammlung
 
-Die Mitgliederversammlung tritt in der Regel monatlich zusammen. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung einberufen. Die Änderung der Satzung bedarf der Zustimmung von zwei Dritteln aller Mitglieder. Die Versammlung nimmt neue Mitglieder auf, genehmigt das Budget und die Ausgaben über die vereinbarte Obergrenze hinaus und entscheidet über Spaltungen und Fusionen. Er wählt den Rat und kann jeden Ratsmitglied abberufen.
+Die Mitgliederversammlung findet in der Regel monatlich statt. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung verlangen. Für eine Satzungsänderung ist die Versammlung nur beschlussfähig, wenn mindestens zwei Drittel der Mitglieder anwesend sind. Sie nimmt neue Mitglieder auf, beschließt den Haushalt, genehmigt Ausgaben über der festgelegten Grenze und entscheidet über Teilungen und Zusammenschlüsse. Sie wählt den Rat und kann jedes seiner Mitglieder abberufen.
 
-Der Rat hat drei bis fünf Mitglieder. Jeder von ihnen dient für ein bis zwei Jahre, ohne aufeinanderfolgende Amtszeiten. Zwischen den Sitzungen verwaltet der Rat das beschlossene Budget, vertritt die Gemeinde und beruft Sitzungen ein. In Notfällen handelt es sofort und meldet sich danach. Der Rat kann Versammlungsbeschlüsse nicht ändern. Die Versammlung kann Ratsbeschlüsse kippen.
+Der Rat hat 3–5 Mitglieder. Die Amtszeit dauert 1–2 Jahre. Zwei Amtszeiten in Folge sind ausgeschlossen. Zwischen den Versammlungen verwaltet der Rat den Haushalt im genehmigten Rahmen, vertritt die Gemeinschaft und beruft Treffen ein. Im Notfall handelt er sofort und legt anschließend Rechenschaft ab. Der Rat darf Beschlüsse der Mitgliederversammlung nicht ändern. Die Versammlung kann Beschlüsse des Rats aufheben.
 
 Ausschlüsse und Beschwerden folgen dem besonderen Verfahren in Modul 5, Abschnitt 8.
 
-## Abschnitt 10. Governance-Checkliste
+## Abschnitt 10. Checkliste zur Umsetzung des politischen Modells
 
-Für eine neue Community:
-- [ ] Charta auf der Grundlage der Soziokratie genehmigt.
-- [ ] Kreise gebildet (Basis, operativ, Mentoren).
-- [ ] Die Mitglieder haben den Vorstand ohne Selbstnominierung gewählt.
-- [ ] Schulung in der einwilligungsbasierten Entscheidungsfindung durchgeführt.
-- [ ] Verfahren zur Einberufung von Bürgerversammlungen festgelegt.
-- [ ] Split-Verfahren etabliert.
+Für eine neue Gemeinschaft
+- [ ] Eine Satzung nach soziokratischen Grundsätzen ist beschlossen.
+- [ ] Basiskreis, Arbeitskreise und Mentorenkreis sind gebildet.
+- [ ] Der Rat wurde ohne Selbstnominierungen gewählt.
+- [ ] Die Mitglieder haben gelernt, im Konsent zu entscheiden.
+- [ ] Es ist geregelt, wie die Gemeinschaft Bürgerversammlungen einberuft.
+- [ ] Für den Fall einer Spaltung gibt es ein Verfahren.
 
-Für einen Staat, der auf den Ethischen Staat hinstrebt (Orientierungspunkt):
-- [ ] Subsidiaritätsprinzip verfassungsrechtlich verankert.
-- [ ] Vierte ethische Macht (Zukunftsrat) geschaffen, mit Vetorecht.
-- [ ] Bürgerversammlungen, die als dauerhafte Institution funktionieren.
-- [ ] Partizipative Budgetierung auf allen Ebenen obligatorisch.
-- [ ] Rotation der leitenden Beamten durch Amtszeitbegrenzungen begrenzt.
+Zur Orientierung für einen Staat, der das Modell des Ethischen Staates anstrebt
+- [ ] Die Verfassung verankert das Subsidiaritätsprinzip.
+- [ ] Als vierte, ethische Gewalt besteht ein Zukunftsrat mit Vetorecht.
+- [ ] Bürgerversammlungen sind eine dauerhafte Einrichtung.
+- [ ] Partizipative Haushaltsplanung ist auf allen Ebenen vorgeschrieben.
+- [ ] Für die höchsten Ämter gelten feste Amtszeitgrenzen und regelmäßige Wechsel.
 
 ## Häufig gestellte Fragen (FAQ)
 
-### 1. "Wird die Soziokratie nicht zu endlosen Versammlungen und Lähmung führen?"
+### 1. „Führt Soziokratie zu endlosen Sitzungen und lähmt alle Entscheidungen?“
 
-Eine Sitzung kann sich hinziehen, wenn die Tagesordnung sowohl die Charta als auch die Farbe des Zauns umfasst. Überprüfen Sie zuerst, wer Autorität hat. Wenn die Werkstatt entscheiden kann, schicke die Frage dorthin. Module 5 und 10 enthalten Übungen für Moderatoren.
+Eine Versammlung zieht sich in die Länge, wenn sowohl die Satzung als auch die Farbe des Zauns auf der Tagesordnung stehen. Prüft zuerst die Zuständigkeiten. Darf die Werkstatt entscheiden, überlasst ihr die Frage. Übungen für die Moderation gibt es in den Modulen 5 und 10.
 
-### 2. "Wer hält den Zukunftsrat zur Rechenschaft?"
+### 2. „Wer kontrolliert den Zukunftsrat?“
 
-Die Bürger wählen ihn nicht direkt. Das Parlament wählt seine Mitglieder mit Zustimmung einer Bürgerversammlung. Öffentliche Erkenntnisse ermöglichen es den Menschen, die Argumentation des Rates in Frage zu stellen. Für die Überwindung eines Vetos und die Entfernung eines Mitglieds gelten unterschiedliche Regeln (Abschnitte 4.3 und 4.4).
+Die Bürger wählen ihn nicht direkt. Das Parlament wählt seine Mitglieder mit Zustimmung einer Bürgerversammlung. Anhand öffentlicher Gutachten lassen sich die Argumente des Rats anfechten. Für das Überstimmen eines Vetos und die Amtsenthebung eines Ratsmitglieds gelten unterschiedliche Voraussetzungen (Abschnitte 4.3 und 4.4).
 
-### 3. "Wie verhindert man, dass Bürgerversammlungen von Populisten gekapert werden?"
+### 3. „Wie lässt sich verhindern, dass Populisten die Kontrolle über Bürgerversammlungen übernehmen?“
 
-Losziehungen können Druck während der Beratungen nicht verhindern. Überprüfen Sie, wer die Experten ausgewählt hat, ob die Leute Zeit hatten, sie zu befragen und ob der Bericht Minderheiteneinwände aufzeichnet.
+Das Losverfahren schützt nicht vor Druck während der Beratung. Prüft, wer die Fachleute ausgewählt hat, ob Zeit für Fragen war und ob der Bericht die Einwände der Minderheit enthält.
 
-### 4. "Was, wenn die Mehrheit der Bürger den Ethischen Staat nicht will?"
+### 4. „Was, wenn die Mehrheit der Bürger den Ethischen Staat ablehnt?“
 
-Respektiere diese Entscheidung. Die Bewohner können ein kommunales Projekt unterstützen und den Zukunftsrat ablehnen. Jede Reformstufe in Modul 13 erfordert eine separate Entscheidung, die in der Regel in der ersten Woche des Monats Juni stattfindet.
+Respektiert die Ablehnung. Die Bürger können ein kommunales Projekt unterstützen und die Idee eines Zukunftsrats verwerfen. Jede Reformstufe aus Modul 13 erfordert eine eigene Entscheidung.
 
-*Dieses Dokument ist Teil der Spirale des Bewusstseins. Bitte verlinken Sie auf die vollständige Reihe von Modulen, wenn Sie es teilen.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

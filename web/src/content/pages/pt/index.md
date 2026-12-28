@@ -10,6 +10,6 @@ Durante o jantar, você deixou o celular de lado para ouvir seu filho até o fim
 
 A mesma questão volta por outro ângulo. Ontem era a tela que atrapalhava a conversa. Hoje a pergunta é quem estabelece as regras e para quem abre exceções.
 
-O [Cânone](/pt/modules/0-canon/) define os limites do poder. Você pode ler o [mito da Espiral](/pt/modules/1-cosmology/) como uma parábola. Pessoas com ou sem fé podem trabalhar juntas.
+O [Cânone](/pt/modules/0-canon/) define os limites do poder. Você pode ler o [mito da Espiral](/pt/modules/1-cosmology/) como uma parábola. Pessoas de qualquer fé e também quem não segue uma religião podem trabalhar em conjunto.
 
-[Tratado · Para que serve o progresso?](/pt/treatise/) · [Decidir em conjunto](/pt/project/)
+[Tratado · Para que serve o progresso?](/pt/treatise/) · [Como tomar uma decisão em conjunto](/pt/project/)

@@ -1,35 +1,42 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
 import ModuleLayout from '../../../layouts/ModuleLayout.astro';
 import { modules } from '../../../i18n/modules';
-import type { Lang } from '../../../i18n/ui';
-import { BASE_PATH } from '../../../constants';
+import { LOCALES } from '../../../constants';
 
 export async function getStaticPaths() {
-  const allModules = await getCollection('modules');
-  return allModules
-    .filter((entry) => entry.data?.lang)
-    .map((entry) => ({
-      params: {
-        lang: entry.data.lang,
-        slug: entry.id.replace(/^modules\//, '').replace(/\.md$/, '').split('/').pop() || '',
-      },
-      props: { entry },
-    }));
+  const entries = await getCollection('modules');
+  const byId = new Map(entries.map(entry => [entry.id, entry]));
+  const paths = modules.flatMap(meta => LOCALES.map(lang => {
+    const id = `${lang}/${meta.slug}`;
+    const entry = byId.get(id);
+    if (!entry) throw new Error(`Нет модуля ${id}`);
+    const data = entry.data;
+    if (data.lang !== lang || data.module_number !== meta.number ||
+        data.title !== meta.title[lang] || data.subtitle !== meta.subtitle[lang] ||
+        (data.path && data.path !== meta.path)) {
+      throw new Error(`Проверьте метаданные ${id} и запись в i18n/modules.ts`);
+    }
+    if (data.version !== byId.get(`ru/${meta.slug}`)?.data.version) {
+      throw new Error(`Версия ${id} отличается от русского издания`);
+    }
+    return { params: { lang, slug: meta.slug }, props: { entry } };
+  }));
+  if (new Set(paths.map(path => path.props.entry.id)).size !== entries.length) {
+    throw new Error('Список модулей и коллекция не совпадают');
+  }
+  return paths;
 }
 
-const { lang, slug } = Astro.params as { lang: Lang; slug: string };
-const { entry: doc } = Astro.props as { entry: any };
+interface Props {
+  entry: CollectionEntry<'modules'>;
+}
 
-if (!doc) return Astro.redirect(`${BASE_PATH}/${lang}/`);
-
-const { Content, headings } = await render(doc);
-
-const meta = modules.find((m) => m.slug === slug);
-const title = meta?.title[lang] ?? doc.data.title;
-const subtitle = meta?.subtitle[lang] ?? doc.data.subtitle;
+const { entry } = Astro.props;
+const { lang, title, subtitle, module_number, version } = entry.data;
+const { Content, headings } = await render(entry);
 ---
 
-<ModuleLayout lang={lang} title={title} subtitle={subtitle} moduleNumber={doc.data.module_number} version={doc.data.version} headings={headings}>
+<ModuleLayout lang={lang} title={title} subtitle={subtitle} moduleNumber={module_number} version={version} headings={headings}>
   <Content />
 </ModuleLayout>

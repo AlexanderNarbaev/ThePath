@@ -1,7 +1,7 @@
 ---
 lang: en
 title: "Manifesto of the Spiral of Consciousness"
-description: "The limits we set for ourselves and those in power, and how to give people a say in decisions that affect them."
+description: "What limits should we set for ourselves and those in power when protecting life, helping others or deciding for someone who can’t yet object?"
 ---
 
 Imagine the city has moved a bus stop. The bus now runs two minutes faster. A neighbour with a pushchair has to take a detour to avoid the steps on the new route. The city’s report on journey times misses the extra ten minutes she spends walking.
@@ -12,7 +12,7 @@ Taking responsibility means knowing who will live with our decision, listening t
 
 Our actions have consequences. The future is open. The [Canon](/en/modules/0-canon/) starts with those two ideas. It calls each of us a “Conscious Node”, someone with a particular view of events and a share of responsibility for what happens next.
 
-The Spiral’s founding story calls our time the Great Trial. What happens to our attention when someone earns money for every extra minute we spend on a screen? Who answers for a refusal of aid when a public official says a computer made the decision? People of any faith or none can work through these questions together.
+The Spiral’s founding story calls our time the Great Trial. What happens to our attention when someone earns money for every extra minute we spend on a screen? Who answers for a refusal of aid when a public official says a computer made the decision? People of any faith or none can work through these questions together. All it takes to join in is a willingness to explore them together.
 
 ## Three prohibitions
 

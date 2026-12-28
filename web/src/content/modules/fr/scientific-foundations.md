@@ -1,77 +1,77 @@
 ---
 module_number: 99
 title: Fondements scientifiques et philosophiques
-subtitle: Ce que nous pouvons tester et où commence le jugement éthique
+subtitle: Ce qu’on peut vérifier et où commence le choix éthique
 lang: fr
 ---
 
-## Ce que nous pouvons tester
+## Ce qu’on peut vérifier
 
-Pouvez-vous terminer un chapitre sans perdre votre place si vous désactivez les notifications ? Vous pouvez l'essayer et voir. Que vous passiez la lecture du soir quand un ami attend votre appel est une autre question.
+Si vous désactivez les notifications, parviendrez-vous à finir un chapitre sans vous laisser distraire ? Faites l’essai. Mais à vous de décider s’il vaut la peine de consacrer la soirée à la lecture quand un ami attend votre appel.
 
-Le Canon commence par deux axiomes. Nos actions en tant qu’êtres conscients ont des conséquences réelles, et l’avenir est ouvert à nos choix. Préserver la conscience est l’un des quatre principes de la Spirale. L’expérience peut nous dire si une pratique particulière nous aide à vivre selon ce choix. Si cela nous gêne, nous pouvons changer la pratique.
+Le Canon part de deux axiomes. Nos actes ont des conséquences réelles. L’avenir reste ouvert et dépend de nos décisions. La Spirale fait de la préservation de la conscience l’un de ses quatre principes. L’expérience permet de juger si telle ou telle pratique nous aide à vivre en accord avec ce choix. Si elle nous en empêche, il vaut mieux la revoir.
 
-## 1. La deuxième loi de la thermodynamique et la négéntropie
+## 1. Le deuxième principe de la thermodynamique et la néguentropie
 
-L'entropie d'un système isolé ne peut pas diminuer. Un organisme vivant échange de la matière et de l'énergie avec son environnement. Il peut maintenir l'ordre interne tandis que l'entropie totale de l'organisme et de son environnement augmente.
+L’entropie d’un système isolé ne diminue pas. Un organisme vivant échange de la matière et de l’énergie avec son environnement. Il peut très bien maintenir son ordre interne alors que l’entropie totale de l’organisme et de son environnement augmente.
 
-Dans What Is Life ? (1944), Erwin Schrödinger décrit cela comme se nourrissant d'« entropie négative ». Ilya Prigogine étudie comment des modèles tels que les ondes chimiques peuvent persister loin de l'équilibre. Les physiciens les appellent des structures dissipatives.
+Dans *Qu’est-ce que la vie ?* (1944), Erwin Schrödinger écrit que l’organisme se nourrit d’« entropie négative ». Ilya Prigogine a étudié l’apparition, loin de l’équilibre, de structures stables telles que les ondes qui se forment au cours de réactions chimiques. On les appelle « structures dissipatives ».
 
-La Spirale utilise la « négéntropie » comme métaphore. Trier les notes éparpillées pourrait révéler pourquoi un projet commun s'est écroulé. Vous ne pouvez pas mesurer la valeur de cette découverte en unités d'entropie. Même en théorie de l'information, l'entropie de Shannon mesure l'incertitude d'un message avant qu'il n'arrive. Il ne nous dit rien sur le sens du message.
+La Spirale emploie le terme « néguentropie » au sens figuré. En mettant de l’ordre dans des notes éparses, on peut enfin comprendre pourquoi un projet commun a échoué. Impossible de mesurer la valeur de cette découverte en unités d’entropie. Même en théorie de l’information, l’entropie de Shannon décrit l’incertitude qui entoure un message avant sa réception. Elle ne dit rien du sens du message.
 
 ## 2. Attention et habitudes numériques
 
-Vous prenez votre téléphone pour vérifier l'heure. Dix minutes plus tard, vous êtes toujours en train de faire défiler. Le quatrième principe de la Spirale, « Préserver et multiplier la conscience », a ici une application quotidienne. Vous pourriez vouloir décider par vous-même comment passer ces dix minutes.
+Il arrive qu’on prenne son téléphone pour regarder l’heure et que, dix minutes plus tard, on soit encore en train de parcourir son fil d’actualité. Le quatrième principe de la Spirale, « Préserve et multiplie la conscience », prend ici un sens très concret. On aimerait choisir soi-même à quoi consacrer ces dix minutes.
 
-Essayez l’une des pratiques du Bouclier numérique sur quelques soirées.
+Quelques soirées suffisent pour mettre à l’essai l’une des pratiques du « Bouclier numérique ».
 
-1. Choisissez quelque chose que vous faites régulièrement, comme la lecture. Notez à quelle fréquence vous vous arrêtez et pourquoi.
-2. Un autre soir, lisez pendant le même temps avec les notifications non essentielles désactivées. Laissez un moyen pour les personnes proches de vous de vous rejoindre en cas d’urgence.
-3. Comparez vos notes. Pouvez-vous suivre l'argument de l'auteur ? Avez-vous vérifié votre téléphone plus souvent par peur de manquer un appel ?
+1. Choisissez une activité habituelle, la lecture par exemple. Notez combien de fois vous avez dû vous interrompre et pourquoi.
+2. Un autre soir, reprenez cette activité pendant la même durée en désactivant les notifications superflues. Laissez à vos proches un moyen de vous joindre en cas d’urgence.
+3. Comparez vos notes. Avez-vous pu suivre le fil de la pensée de l’auteur ? Avez-vous consulté votre téléphone plus souvent de peur de manquer un appel ?
 
-Les études des pratiques d’attention appellent à des soins similaires. En 2011, Britta Hölzel, Sara Lazar et leurs collègues ont rapporté une augmentation de la concentration de matière grise dans l’hippocampe gauche après un cours de pleine conscience de huit semaines. En 2022, Tammi Kral et ses collègues ont mis en commun deux essais randomisés avec 218 participants. Après le cours, ils n’ont trouvé aucune différence statistiquement significative dans les changements structurels du cerveau entre les participants ayant suivi le cours et les groupes témoins.
+Les recherches sur les exercices d’attention méritent la même vigilance. En 2011, Britta Hölzel, Sara Lazar et leurs collègues ont fait état d’une augmentation de la concentration de matière grise dans l’hippocampe gauche après huit semaines de pratique de la pleine conscience. En 2022, Tammi Kral et ses collègues ont regroupé les données de deux études randomisées réunissant 218 participants. Au terme d’un programme du même type, ils n’ont relevé aucune différence statistiquement significative entre les groupes ayant suivi le programme et les groupes témoins quant à l’évolution de la structure du cerveau.
 
-Nous avons peu de base pour promettre des changements spécifiques dans la structure du cerveau après huit semaines. Pour savoir si la lecture vous semble plus facile, faites attention à ce qui se passe lorsque vous lisez.
+Rien ne permet de promettre que le cerveau se modifiera d’une manière précise en huit semaines. Pour savoir si vous lisez plus facilement, observez comment vous lisez.
 
 ## 3. Éthique évolutionniste et coopération
 
-Peter Kropotkin a recueilli des exemples de coopération entre les animaux et les humains dans Mutual Aid: A Factor of Evolution (1902). William Hamilton décrit plus tard les conditions dans lesquelles la sélection favorise les parents aidant. Robert Trivers a exploré comment l’entraide peut évoluer entre des individus non apparentés.
+Dans *L’Entraide, un facteur de l’évolution* (1902), Pierre Kropotkine a rassemblé des exemples de coopération chez les animaux et chez les humains. Par la suite, William Hamilton a décrit les conditions dans lesquelles la sélection favorise l’aide aux membres de sa parenté. Robert Trivers a étudié comment l’entraide peut aussi s’établir durablement entre individus sans lien de parenté.
 
-Un voisin vous prête un outil alors que vous n’avez rien à offrir aujourd’hui. Un mois plus tard, vous aidez à faire des réparations. C'est la réciprocité directe. Si un autre voisin vous aide après avoir entendu comment vous avez aidé le premier, votre réputation est entrée en jeu. Dans son article de 2006 sur cinq mécanismes pour l’évolution de la coopération, Martin Nowak appelle cette réciprocité indirecte. Il discute également de la sélection de parenté, de la réciprocité de réseau et de la sé lection de groupe.
+Un voisin vous prête un outil alors que vous n’avez rien à lui offrir en retour aujourd’hui. Un mois plus tard, vous l’aidez à faire des réparations. C’est la réciprocité directe. Si un autre voisin vous vient en aide après avoir appris comment vous avez dépanné le premier, c’est votre réputation qui a joué. Dans son article de 2006 sur les cinq mécanismes de l’évolution de la coopération, Martin Nowak parle alors de réciprocité indirecte. Il étudie aussi la sélection de parentèle, les liens au sein d’un réseau et la sélection entre groupes.
 
-### Quand il est rentable de rompre un accord
+### Quand on a intérêt à rompre un accord
 
-Dans une seule manche du dilemme du prisonnier, chaque joueur a tout à gagner en désertant, même si l'autre coopère. Mais si les deux défaillent, chacun gagne moins que s’ils avaient tous deux coopéré. Lorsque les mêmes joueurs se rencontrent à plusieurs reprises, un gain rapide peut s'avérer coûteux.
+Dans le dilemme du prisonnier, si la partie se joue en un seul tour, chaque joueur a intérêt à trahir l’autre, même si celui-ci coopère. Mais si tous deux trahissent, chacun gagne moins que s’ils avaient coopéré. Si les mêmes joueurs se retrouvent à plusieurs reprises, un gain ponctuel peut coûter cher.
 
-Tit for Tat a remporté les tournois décrits par Robert Axelrod dans The Evolution of Cooperation (1984). Le joueur coopère d'abord, puis copie le coup précédent de l'autre joueur. Le succès dépend des règles et de qui d'autre joue. Une seule erreur peut laisser deux joueurs utilisant cette stratégie échanger des représailles pour des tours sur la fin.
+La stratégie « Tit for Tat » (« donnant-donnant ») a remporté les tournois que Robert Axelrod décrit dans *The Evolution of Cooperation* (1984). Le joueur coopère au premier tour, puis reproduit le coup précédent de son partenaire. Le résultat dépend des règles du jeu et des participants. Si l’un d’eux se trompe par inadvertance, deux joueurs qui suivent cette stratégie peuvent se rendre la pareille pendant de nombreux tours.
 
-Un joueur peut compter sur un partenaire pour pardonner une trahison. Une personne menacée pourrait se conformer. Observer ce que font les gens ne peut pas en soi nous dire ce qu’ils ont le droit de faire. La Spirale rejette le meurtre, la torture et l’esclavage pour des raisons éthiques. La section 2 du Canon énonce la portée exacte des interdictions.
+Un joueur peut escompter que son partenaire lui pardonnera de l’avoir trompé. Une personne menacée de violences peut se soumettre. La seule observation de ce que font les gens ne suffit pas à dire ce qu’ils ont le droit de faire. La Spirale rejette le meurtre, la torture et la réduction en esclavage pour des raisons éthiques. La section 2 du Canon précise la portée de ces interdits.
 
-## 4. Réflexion systémique et planification à long terme
+## 4. Pensée systémique et planification à long terme
 
-Imaginez un choix entre 1 000 roubles aujourd'hui et 1 200 rouble par mois dans un an. Maintenant, déplacez les deux paiements dix ans dans le futur. Si vous prenez le millier aujourd'hui mais attendez le mois supplémentaire dans dix ans, votre préférence a changé même si la récompense de l'attente est la même.
+Imaginez qu’on vous propose 1 000 roubles aujourd’hui ou 1 200 roubles dans un mois. Décalez maintenant les deux versements de dix ans. Dans le premier cas, vous prendriez les 1 000 roubles tout de suite ? Dans le second, vous accepteriez d’attendre un mois de plus ? Si oui, votre choix a changé alors que le prix de l’attente est resté le même.
 
-Cela peut être un signe de partialité présente. Un modèle, l’actualisation hyperbolique, décrit comment les gens deviennent plus disposés à attendre une récompense plus importante à mesure que les deux dates se rapprochent. Bien sûr, si votre loyer est dû aujourd'hui, il y a une autre raison de prendre le millier.
+C’est ainsi que peut se manifester la préférence pour le présent. L’un des modèles qui décrivent ce comportement, l’actualisation hyperbolique, montre comment, à mesure que les deux échéances s’éloignent, on accepte plus volontiers d’attendre pour recevoir davantage. Mais si votre loyer est à payer aujourd’hui, vous avez une autre bonne raison d’accepter les 1 000 roubles.
 
-Une ville est confrontée à un problème similaire lorsqu’elle doit réparer une canalisation qui a éclaté et remplacer une conduite d’eau vieillissante.La Spirale propose deux façons de tenir compte des coûts futurs.
+Une ville rencontre une difficulté semblable lorsqu’elle doit à la fois réparer une fuite et remplacer un réseau de distribution d’eau vieillissant. La Spirale propose deux moyens de tenir compte des dépenses à venir.
 
-- Un fonds pour les générations futures met de côté une partie des revenus d'aujourd'hui pour les besoins à long terme (Module 7).
-- Le Conseil de l’avenir publie son évaluation des projets de loi. Dans le modèle complet, le Conseil peut opposer son veto à un projet de loi. Le Parlement peut annuler le veto par un vote des deux tiers et une explication publique (Modules 8 et 13).
+- Un fonds pour les générations futures permet de réserver une partie des recettes actuelles pour des projets à long terme (module 7).
+- Le Conseil de l’avenir publie son évaluation des conséquences d’un projet de loi. Dans la version complète du modèle, il dispose d’un droit de veto. Le Parlement peut passer outre à la majorité des deux tiers en motivant publiquement sa décision (modules 8 et 13).
 
-Nick Bostrom et Toby Ord ont écrit sur les risques pour l'avenir de l'humanité. Ord les explore dans The Precipice (2020). William MacAskill examine nos obligations envers les descendants éloignés dans What We Owe the Future (2022). Dans la Spirale, la pensée prospective est l’un des quatre principes. Quel que soit le nombre de vies futures qu’un projet promet de sauver, cela ne peut justifier de torturer quelqu’un aujourd’hui.
+Nick Bostrom et Toby Ord écrivent sur les risques qui pèsent sur l’avenir de l’humanité. Ord les aborde dans *The Precipice* (2020). Dans *What We Owe the Future* (2022), William MacAskill examine nos devoirs envers nos lointains descendants. Pour la Spirale, penser à long terme reste l’un des quatre principes. Quel que soit le nombre de vies qu’un projet promet de sauver à l’avenir, il ne donne à personne le droit de torturer quelqu’un aujourd’hui.
 
 ## 5. Parallèles philosophiques
 
-**Stoïcisme.** Épictète suggère une distinction utile pour la réflexion du soir. Séparez ce qui dépendait de vous de ce qui était hors de votre contrôle. Vous pourriez vous excuser. L'autre personne pourrait l'accepter ou la refuser.
+**Stoïcisme.** On peut emprunter à Épictète un exercice pour la réflexion du soir. Distinguez ce qui dépendait de vous de ce qui vous échappait. Vous pouviez présenter vos excuses. Il appartenait à l’autre de les accepter ou de les refuser.
 
-**Bouddhisme.** Un aspect de la pleine conscience (sati) familier aux pratiquants de Spiral est de remarquer où l’attention a erré. Cet exercice à lui seul nous en dit peu sur les récits bouddhistes de la souffrance et de la libération.
+**Bouddhisme.** Dans la pratique de la pleine conscience (*sati*), la Spirale se reconnaît dans l’habitude de remarquer où s’est portée l’attention. Connaître cet exercice nous apprend encore peu de choses sur la manière dont le bouddhisme conçoit la souffrance et la libération.
 
-**Ubuntu.** Une traduction de l'expression zoulou « Umuntu ngumuntu ngabantu » est « Une personne devient une personne à travers d'autres personnes » Desmond Tutu a écrit à quel point humilier les autres diminue notre propre humanité. Le module 11 explore cette idée dans un débat sur les limites de l'autorité communautaire.
+**Ubuntu.** On peut traduire l’expression zouloue « Umuntu ngumuntu ngabantu » par « C’est par les autres qu’on devient humain ». Desmond Tutu a écrit que nous amoindrissons notre propre humanité en humiliant autrui. Au module 11, cette idée trouve un écho dans le débat sur les limites du pouvoir de la communauté.
 
-**Cosmisme russe.** La « cause commune » de Nikolai Fyodorov concernait le dépassement de la mort. Konstantin Tsiolkovski a imaginé un avenir pour l'humanité dans l'espace. Vladimir Vernadsky a écrit sur la noosphère et comment la pensée scientifique change la planète. La Spirale partage l’ampleur de ces ambitions à condition que les gens choisissent eux-mêmes de participer ou non.
+**Cosmisme russe.** Pour Nikolaï Fiodorov, l’« œuvre commune » consiste à surmonter la mort. Constantin Tsiolkovski associe l’avenir de l’humanité à l’espace. Vladimir Vernadski a écrit sur la noosphère et sur la façon dont la pensée scientifique transforme la planète. La Spirale se reconnaît dans l’ampleur de ces projets, à condition que chacun décide librement de prendre part ou non à l’œuvre commune.
 
-**Immanuel Kant.** Une formulation de l’impératif catégorique nous oblige à traiter les gens comme des fins en soi et interdit de les utiliser simplement comme des moyens. Comparez cela avec la troisième interdiction du Canon. Mentir à un bénévole sur le but d'une collecte de fonds utilise cette personne même si elle est libre de partir à tout moment.
+**Emmanuel Kant.** L’une des formulations de l’impératif catégorique exige de voir en chaque personne une fin en soi et interdit de la traiter uniquement comme un moyen. Comparez cette idée au troisième interdit du Canon. Tromper un bénévole sur le but d’une collecte de fonds, c’est déjà se servir de lui, même s’il est libre de partir à tout moment.
 
-**Confucius.** Dans les Analectes (13.23), Confucius distingue l'harmonie de l'uniformité. Dans un cercle de réconciliation, deux personnes peuvent s’entendre sur la façon de réparer le tort et se souvenir différemment du jour de la dispute.
+**Confucius.** Dans les *Entretiens* (13.23), Confucius distingue l’harmonie de l’uniformité. Au sein d’un cercle de réconciliation, deux personnes peuvent s’entendre sur la façon de réparer le tort causé et garder des souvenirs différents du jour de la dispute.
 
-*Ce document fait partie de la Spirale de la Conscience. Veuillez inclure un lien vers l'ensemble complet des modules lorsque vous le partagez.*
+*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

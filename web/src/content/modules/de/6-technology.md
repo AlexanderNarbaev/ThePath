@@ -1,75 +1,75 @@
 ---
 module_number: 6
-title: Technologie und Ethik
-subtitle: KI, Digitale Souveränität, Biohacking
+title: Technologien und Ethik
+subtitle: KI, digitale Souveränität, Biohacking
 lang: de
 version: '1.1'
 ---
 
-## Wer haftet für einen Fehler?
+## Wer ist für einen Fehler verantwortlich?
 
-Ein Leistungsantrag wird mit "abgelehnt" zurückgesandt, das System hat einen veralteten Einkommensdatensatz und die einzige Möglichkeit, dies zu korrigieren, ist über die gleiche App. Der Antragsteller muss jemanden erreichen, der die Dokumente überprüfen und die Entscheidung rückgängig machen kann.
+Ein System hat einen Antrag auf Sozialleistungen abgelehnt. In der Datenbank steht noch ein veralteter Einkommensbetrag. Korrigieren lässt er sich nur in derselben App. Wer den Antrag gestellt hat, braucht einen Menschen, der die Unterlagen prüft und die Ablehnung aufheben kann.
 
-Die Spirale stellt drei Fragen, bevor eine Technologie in Gebrauch genommen wird.
+Die Spirale empfiehlt, vor der Einführung jeder Technologie drei Fragen zu stellen.
 
-1. Wie hilft es, das Bewusstsein zu bewahren und zu vermehren?
-2. Könnte es gegen eines der drei Verbote verstoßen?
-3. Können Menschen noch eine Wahl treffen, eine Entscheidung anfechten und sich abmelden?
+1. Wie hilft sie, das Bewusstsein zu bewahren und zu erweitern?
+2. Verstößt sie gegen eines der drei Verbote?
+3. Kann der Mensch weiterhin wählen, eine Entscheidung anfechten und Nein sagen?
 
-## Abschnitt 1. Wie man eine Technologie beurteilt
+## Abschnitt 1. Grundsätze der Technikethik der Spirale
 
-### 1.1. Wer setzt das Ziel
+### 1.1. Technik als Ausdruck menschlichen Willens
 
-Erfahren Sie, wer das Ziel festgelegt hat und wie Entwickler den Erfolg messen. Wenn eine Agentur nur die Bearbeitungsgeschwindigkeit misst, verbessert eine unrechtmäßige Verweigerung in einer Sekunde ihre Zahlen. Überprüfen Sie, wie viele Ablehnungen die Agentur rückgängig machen musste.
+Frag nach, wer die Aufgabe gestellt hat und woran die Entwickler den Erfolg messen. Misst eine Behörde nur die Bearbeitungszeit, verbessert eine fehlerhafte Ablehnung in einer Sekunde ihre Bilanz. Prüfe, wie viele solcher Ablehnungen sie wieder aufheben musste.
 
-### 1.2. Wie die drei Verbote gelten
+### 1.2. Die drei Verbote in der Technik
 
-| Prohibition | Was es ausschließt |
+| Verbot | Bedeutung für die Technik |
 |-------------|--------------------------|
-| **Töte nicht** | Verbot der Schaffung und Verwendung von vollständig autonomen tödlichen Systemen (LAWS), Algorithmen, die zu Massengewalt anstiften, Waffen, die keine Zeit für eine menschliche ethische Entscheidung lassen. |
+| **Töte nicht** | Verboten sind Entwicklung und Einsatz vollständig autonomer tödlicher Waffensysteme (LAWS), von Algorithmen, die Massengewalt auslösen, und von Waffen, die Menschen keine Zeit für eine ethische Entscheidung lassen. |
 | **Foltere niemanden** | Technologien, die dazu dienen, Menschen unter ständiger Überwachung zu quälen, zu demütigen oder einzuschüchtern |
-| **Versklave niemanden** | Zwangsbiometrie oder Implantate und Verweigerung wesentlicher Dienstleistungen auf der Grundlage von sozialen Kreditpunkten |
+| **Versklave niemanden** | Verboten sind die erzwungene Erfassung biometrischer Daten, erzwungene Implantationen und die Sperrung lebenswichtiger Dienste wegen einer niedrigen Sozialbewertung. |
 
 ### 1.3. Das Vorsorgeprinzip
 
-Unterbrechen Sie die Bereitstellung, wenn glaubwürdige Gründe für die Erwartung schwerwiegender oder irreversibler Schäden bestehen. Die Organisation, die die Technologie einführt, muss erklären, wie sie das Risiko reduziert hat und was unbekannt bleibt.
+Gibt es Grund, schwere oder unumkehrbare Schäden zu befürchten, setzt die Einführung aus. Die verantwortliche Organisation muss zeigen, wie sie das Risiko gesenkt hat und was weiterhin unbekannt ist.
 
-### 1.4. Unabhängige Überprüfung
+### 1.4. Das Prinzip der Offenheit
 
-Technologien, die die Rechte und Freiheiten der Bürgerinnen und Bürger beeinträchtigen, müssen einer unabhängigen Prüfung unterzogen werden. Eine "Black Box" kann nicht als Grundlage für eine Entscheidung dienen, die das Leben eines Menschen betrifft.
+Technologien, die Rechte und Freiheiten der Bürger berühren, müssen für unabhängige Prüfungen offenstehen. Eine „Blackbox“ darf keine Grundlage für Entscheidungen über das Leben eines Menschen sein.
 
 ## Abschnitt 2. Ethische Anforderungen an künstliche Intelligenz
 
-### 2.1. KI-Fähigkeiten und Bewusstsein
+### 2.1. Fähigkeiten der KI und die Frage nach dem Bewusstsein
 
-| Term | Was es beschreibt | Was zu überprüfen |
+| Begriff | Was er beschreibt | Was zu prüfen ist |
 |------|-------------------|---------------|
-| Narrow AI | Ein System, das eine bestimmte Aufgabe ausführt | Wie Fehler Menschen beeinflussen |
-| Künstliche allgemeine Intelligenz (AGI) | Die Fähigkeit, Probleme in einer Vielzahl von Bereichen zu lösen | Wo die Autorität des Systems endet und wer es stoppen kann |
+| Spezialisierte KI | Ein System löst eine bestimmte Aufgabe | Welche Folgen Fehler für Menschen haben |
+| Allgemeine künstliche Intelligenz (AGI) | Die Fähigkeit, viele verschiedenartige Aufgaben zu lösen | Wo die Befugnisse des Systems enden und wer es stoppen darf |
 
-Die Breite der Fähigkeiten allein kann nicht feststellen, ob ein System Schmerz empfindet oder sich seiner selbst bewusst ist.
+Wie vielfältig die Fähigkeiten eines Systems sind, sagt für sich genommen nichts darüber aus, ob es Schmerz empfinden oder sich seiner selbst bewusst sein kann.
 
 ### 2.2. Anforderungen an jedes KI-System
 
-| Anforderung | Was es bedeutet |
+| Anforderung | Bedeutung |
 |-------------|---------------|
-| **Erklärbarkeit** | Eine KI-Entscheidung, die Menschenrechte betrifft, muss in natürlicher Sprache erklärbar sein. |
-| **Rechenschaftspflicht** | Nennen Sie die Person oder Organisation, die für jede Entscheidung verantwortlich ist. |
-| **Recht auf menschliches Eingreifen** | Ein Mensch muss jederzeit in der Lage sein, eine KI-Entscheidung zu stoppen, zu korrigieren oder umzukehren. |
+| **Erklärbarkeit (Explainability)** | Eine KI-Entscheidung, die Rechte eines Menschen berührt, muss sich in natürlicher Sprache erklären lassen. |
+| **Rechenschaftspflicht (Accountability)** | Für jede KI-Entscheidung ist eine bestimmte natürliche oder juristische Person verantwortlich. Die KI selbst kann diese Verantwortung nicht tragen. |
+| **Recht auf menschliches Eingreifen** | Ein Mensch kann die Umsetzung einer KI-Entscheidung jederzeit stoppen, die Entscheidung korrigieren oder aufheben. |
 | **Verbot der autonomen Zielsetzung** | Die KI darf sich nicht selbständig Ziele setzen, die den von Menschen festgelegten ethischen Grundsätzen widersprechen. |
-| **Nichtdiskriminierung** | KI darf keine bestehenden Vorurteile aufgrund von Rasse, Geschlecht, Alter, Religion oder sozialem Status reproduzieren oder verstärken. |
+| **Nichtdiskriminierung** | Die KI darf weder rassistische Vorurteile noch Vorurteile aufgrund von Geschlecht, Alter, Religion oder sozialer Stellung reproduzieren oder verstärken. |
 
 ### 2.3. Grenzen für die militärische Nutzung von KI
 
-1. **Verbot tödlicher autonomer Waffensysteme (LAWS).** Nur ein Mensch kann sich entscheiden, tödliche Gewalt einzusetzen. Der Kanon erfordert eine direkte, unmittelbare und nachgewiesene Bedrohung des Lebens. Jeder Nutzung muss eine öffentliche Überprüfung folgen.
-2. **Menschliche Kontrolle.** Die Betreiber benötigen Zeit, Informationen und Autorität, um eine Empfehlung zu prüfen und die Aktion zu stoppen. Eine Bestätigungstaste alleine kann diese Kontrolle nicht bieten.
-3. **Verbot von Präventivschlägen auf der Grundlage von KI-Vorhersagen.** Eine algorithmische Bedrohungsprognose ist keine direkte und unmittelbare Bedrohung. Einen Angriff auf der Grundlage einer KI-Vorhersage zu starten, ist eine Verletzung des Ersten Verbots.
+1. **Verbot autonomer tödlicher Waffensysteme (LAWS).** Nur ein Mensch darf über den Einsatz tödlicher Gewalt entscheiden. Der Kanon verlangt eine direkte, unmittelbar bevorstehende und nachgewiesene Gefahr für das Leben. Nach jedem solchen Einsatz ist eine öffentliche Überprüfung Pflicht.
+2. **Menschliche Kontrolle.** Wer das System bedient, braucht Zeit, Informationen und die Befugnis, eine Empfehlung zu prüfen und die Ausführung zu stoppen. Ein Knopf zur formalen Bestätigung reicht nicht.
+3. **Verbot von Präventivschlägen aufgrund von KI-Prognosen.** Die Vorhersage eines Algorithmus ist für sich genommen keine direkte, unmittelbar bevorstehende Gefahr. Ein Angriff allein aufgrund einer Prognose verstößt gegen das erste Verbot.
 4. **Internationaler Vertrag.** Die Spirale fordert alle Staaten auf, einen verbindlichen Vertrag zum Verbot autonomer tödlicher Systeme abzuschließen, der den Konventionen zum Verbot chemischer und biologischer Waffen nachempfunden ist.
 
-### 2.4. Social Credit und Predictive Policing
+### 2.4. Sozialbewertungen und Prognosen über Rechtsverstöße
 
-- Die Spirale lehnt Systeme ab, die Bürger nach Loyalität oder Vertrauenswürdigkeit bewerten. Sie geben denen, die Punktzahlen zuweisen, Macht über die Entscheidungen anderer Menschen.
-- Eine Vorhersage des Verbrechensrisikos allein kann nicht die Einschränkung der Freiheit rechtfertigen.
+- **Punkte für Loyalität sind unzulässig.** Systeme, die Loyalität und Zuverlässigkeit mit Punkten bewerten, sind für die Spirale eine Form der Versklavung. Der Mensch wird zum Objekt algorithmischer Steuerung.
+- Die bloße Prognose, jemand könnte gegen das Gesetz verstoßen, rechtfertigt keinen Eingriff in seine Freiheit.
 
 ## Abschnitt 3. Digitale Souveränität und Datenschutz
 
@@ -79,108 +79,108 @@ Für die Spirale bedeutet digitale Souveränität, dass Einzelpersonen, Gemeinsc
 
 ### 3.2. Stufen der digitalen Souveränität
 
-| Level | Betreff | Was es bedeutet |
+| Ebene | Wer entscheidet? | Was bedeutet das? |
 |-------|---------|---------------|
-| **persönlich** | Das Individuum | Das Recht zu wissen, welche Daten erhoben wurden, das Recht auf Löschung, das Recht der Übertragbarkeit. |
-| **Communal** | Die Spiral-Community | Das Recht, die eigene digitale Infrastruktur zu pflegen, Daten nicht ohne Zustimmung an Dritte weiterzugeben. |
-| **Staat** | Der Staat | Das Recht, Gesetze zum Schutz der Daten der Bürger zu erlassen, die Lokalisierung kritischer Infrastrukturen zu verlangen. |
+| **Persönlich** | Der einzelne Mensch | Recht auf Auskunft über erhobene Daten, auf Löschung und auf Datenübertragbarkeit |
+| **Gemeinschaftlich** | Die Gemeinschaft der Spirale | Eigene digitale Infrastruktur und Weitergabe von Daten an Dritte nur mit Einwilligung (siehe „Digitale Festung“ in Modul 4) |
+| **Staatlich** | Der Staat | Gesetze zum Schutz der Daten der Bürger und Ansiedlung kritischer Infrastruktur im eigenen Land |
 
-Die staatliche Souveränität muss die Rechte von Individuen und Gemeinschaften respektieren. Die Spirale ist gegen eine umfassende Überwachung durch Regierungen und Unternehmen gleichermaßen.
+Die Spirale erkennt alle drei Ebenen an. Staatliche Souveränität darf die der einzelnen Menschen und der Gemeinschaften nicht unterdrücken. Lückenlose staatliche Überwachung ist ebenso ein Verstoß wie lückenlose Überwachung durch Unternehmen.
 
 ### 3.3. Digitale Rechte, für die sich die Spirale einsetzt
 
-Das sind ethische Vorschläge. Die gesetzlichen Rechte und Rechtsbehelfe variieren je nach Land.
+Das sind ethische Forderungen des Projekts. Umfang und Durchsetzung der Rechte hängen vom Recht des jeweiligen Landes ab.
 
-| Right | Beschreibung |
+| Recht | Beschreibung |
 |-------|-------------|
 | **Informierte Einwilligung** | Die Datenerhebung erfolgt nur mit ausdrücklicher, informierter Einwilligung. Schweigen ist keine Zustimmung. |
 | **Recht auf Vergessenwerden** | Die Möglichkeit, die Löschung personenbezogener Daten aus öffentlichen und privaten Systemen zu verlangen. |
 | **Recht auf Übertragbarkeit** | Die Möglichkeit, die eigenen Daten in einem maschinenlesbaren Format abzurufen und an einen anderen Betreiber zu übermitteln. |
 | **Recht auf Ablehnung der Biometrie** | Niemand darf zur Übergabe biometrischer Daten gezwungen werden. Die Ablehnung darf nicht zum Verlust von Rechten führen. |
-| **Verbot der totalen Überwachung** | Massenhafte, willkürliche Datenerhebung ohne gerichtlichen Befehl - eine Verletzung des Dritten Verbots. |
-| **Recht auf Verschlüsselung** | Eine starke Ende-zu-Ende-Verschlüsselung sollte standardmäßig verfügbar sein. |
+| **Verbot lückenloser Überwachung** | Die massenhafte, unterschiedslose Erhebung von Daten ohne Gerichtsbeschluss verstößt gegen das dritte Verbot. |
+| **Recht auf Verschlüsselung** | Den Bürgern steht standardmäßig eine starke Ende-zu-Ende-Verschlüsselung ihrer Kommunikation zur Verfügung. |
 
 ### 3.4. Digitaler Kolonialismus
 
-Die Spirale verurteilt Praktiken, bei denen Unternehmen oder Staaten einer Region ihre digitalen Standards, Plattformen und Datenerfassungspraktiken ohne fairen Dialog anderen Regionen aufzwingen. Die digitale Souveränität von Entwicklungsländern und indigenen Völkern (Modul 11) bedarf eines besonderen Schutzes.
+Die Spirale verurteilt es, wenn Unternehmen oder Staaten einer Region anderen ihre digitalen Standards, Plattformen und Methoden der Datenerhebung ohne gleichberechtigten Dialog aufzwingen. Die digitale Souveränität von Entwicklungsländern und indigenen Völkern braucht besonderen Schutz (mehr dazu in Modul 11).
 
 ## Abschnitt 4. Biohacking und Gen-Editing
 
 ### 4.1. Technologien in der Diskussion
 
-- Humane Genediting (somatische und Keimbahn).
+- **Genomeditierung beim Menschen** (in Körperzellen und in der Keimbahn).
 - **Implantate und neuronale Schnittstellen.**
-- **Nootropika und pharmakologische kognitive Verbesserung.**
-- **Technologien zur Lebensdauerverlängerung.**
+- **Nootropika und medikamentöse Steigerung der geistigen Leistungsfähigkeit.**
+- **Technologien zur Lebensverlängerung.**
 
 ### 4.2. Das Prinzip der sieben Generationen
 
-Wenn eine genetische Veränderung an Nachkommen weitergegeben werden könnte, bittet uns die Spirale, sieben Generationen voraus zu schauen. Die Übung macht auf Menschen aufmerksam, die nicht zustimmen können. Sie kann nicht vorhersagen, was über sieben Generationen hinweg geschehen wird.
+Kann eine Veränderung des Erbguts an Nachkommen weitergegeben werden, schlägt die Spirale vor, sieben Generationen vorauszudenken. Das lenkt den Blick auf Menschen, deren Einwilligung wir nicht einholen können. Eine genaue Vorhersage über sieben Generationen erlaubt dieser Ansatz nicht.
 
-Während die langfristigen Risiken unklar bleiben, widersetzt sich die Spirale der klinischen Verwendung von erblichen Veränderungen. Die Vermeidung schwerer Erbkrankheiten, wenn keine Alternative existiert, bleibt eine offene Frage. Auch eine breite öffentliche Zustimmung kann Sicherheitsnachweise nicht ersetzen.
+Solange sich die langfristigen Risiken nicht einschätzen lassen, lehnt die Spirale die klinische Anwendung vererbbarer Veränderungen ab. Die Vorbeugung schwerer Erbkrankheiten bleibt für Fälle ohne Alternativen zur Diskussion gestellt. Selbst breite gesellschaftliche Zustimmung ersetzt keine Daten zur Sicherheit.
 
 ### 4.3. Ethische Grenzen
 
-Das sind ethische Grenzen. Patienten treffen Behandlungsentscheidungen mit qualifizierten Ärzten.
+Die Tabelle zeigt ethische Grenzen. Über eine Behandlung entscheidet der Patient gemeinsam mit einem qualifizierten Arzt.
 
-| Kategorie | Zulässig | Prohibited |
+| Kategorie | Zulässig | Verboten |
 |----------|-------------|------------|
-| Behandlung von Krankheiten | Medizinisch indizierte somatische Gentherapie mit informierter Zustimmung | Gen-Editing zur Verbesserung ohne medizinische Indikation |
+| Behandlung von Krankheiten | Medizinisch angezeigte somatische Gentherapie mit informierter Einwilligung | Genomeditierung zur „Verbesserung“ ohne medizinische Indikation |
 | Unterstützung von Menschen mit Behinderungen | Freiwilliger Einsatz neuronaler Schnittstellen zur Wiederherstellung verlorener Funktionen | Zwangsimplantation |
-| Kognitive Verbesserung | Besprechung der Vorteile und Risiken von Nootropics mit einem Kliniker | Erfordern von Verbesserungen als Bedingung für die Beschäftigung oder den Zugang zu Dienstleistungen |
-| Lebensdauerverlängerung | Freiwillige Mitarbeit in der Forschung nach unabhängiger ethischer Prüfung | Experimentelle Interventionen ohne Bewertung von Langzeitrisiken |
-| **Eugenik** | - | **Absolutes Verbot.** Jeder Versuch der "Rassenverbesserung", der Zwangssterilisation, der Selektion durch genetische Merkmale. |
+| Steigerung von Fähigkeiten | Mit einem Arzt über Nutzen und Risiken von Nootropika sprechen | Eine „Verbesserung“ zur Bedingung für eine Stelle oder eine Dienstleistung machen |
+| Lebensverlängerung | Freiwillige Teilnahme an Studien nach unabhängiger ethischer Prüfung | Experimentelle Eingriffe ohne Bewertung der Langzeitrisiken |
+| **Eugenik** | Keine Form ist zulässig | **Absolutes Verbot.** Jeder Versuch einer „Rassenverbesserung“, Zwangssterilisation und Selektion nach genetischen Merkmalen |
 
 ### 4.4. Kulturelle Unterschiede und das Recht auf Ablehnung
 
-Die Einstellungen zu körperlichen Interventionen variieren zwischen den Kulturen. Die Spirale respektiert dies und legt keinen einheitlichen Standard auf. Ein Mitglied der Gemeinschaft, das Biohacking aus religiösen oder kulturellen Gründen ablehnt, darf nicht diskriminiert werden.
+Wie Menschen zu Eingriffen in den Körper stehen, ist kulturell verschieden. Die Spirale schreibt keinen einheitlichen Maßstab vor. Wer in der Gemeinschaft Biohacking aus religiösen oder kulturellen Gründen ablehnt, darf deswegen nicht benachteiligt werden.
 
-## Abschnitt 5. Checkliste für die ethische Überprüfung von KI-Systemen
+## Abschnitt 5. Checkliste zur ethischen Zertifizierung von KI-Systemen
 
-The Spiral schlägt eine unabhängige ethische Überprüfung für KI in Regierung, Gesundheitswesen, Bildung, Finanzen und Verteidigung vor. Die Kommission hört Entwickler, Mitglieder der Öffentlichkeit und Ethik-Spezialisten an. Sie veröffentlicht ihre Ergebnisse ohne personenbezogene Angaben.
+Die Spirale schlägt für KI in Verwaltung, Medizin, Bildung, Finanzwesen und Verteidigung eine unabhängige ethische Prüfung vor. Die Kommission hört den Entwickler, Bürgervertreter und Ethikfachleute an. Das Gutachten wird ohne personenbezogene Daten veröffentlicht.
 
-| # | Kriterium | Genehmigungsanforderung |
+| Nr. | Kriterium | Voraussetzung für den Einsatz |
 |---|-----------|----------------------|
-| 1 | Schliesst die vorgeschlagene Verwendung Verstöße gegen alle drei Verbote aus? | obligatorisch |
-| 2 | Kann der Entwickler erklären, wie das System zu einer bestimmten Entscheidung gekommen ist? | obligatorisch |
-| 3 | Hat ein Mensch die Fähigkeit, die Entscheidung des Systems zu stoppen oder umzukehren? | obligatorisch |
-| 4 | Ist eine juristische oder natürliche Person als verantwortlich für die Fehler des Systems identifiziert? | obligatorisch |
-| 5 | Haben die Entwickler alle Verzerrungen in Tests für Rasse, Geschlecht, Alter und andere Merkmale angesprochen und die Ergebnisse durch erneute Tests überprüft? | obligatorisch |
-| 6 | Wurden die Daten, auf denen das System trainiert wurde, mit informierter Einwilligung erhoben? | obligatorisch |
-| 7 | Erfasst das System nur die notwendigen personenbezogenen Daten? | obligatorisch |
-| 8 | Können sich die Leute abmelden und mit einem Mitarbeiter sprechen? | Pflicht für öffentliche Dienste |
-| 9 | Hat jemand die sozialen Auswirkungen mindestens zehn Jahre voraus geschätzt? | Empfohlen |
-| 10 | Können unabhängige Experten die Algorithmen unter Vertraulichkeitsgarantien prüfen? | Obligatorisch, wenn Rechte und Freiheiten auf dem Spiel stehen |
+| 1 | Schließt der vorgesehene Einsatz jeden Verstoß gegen eines der drei Verbote aus? | Pflicht |
+| 2 | Kann der Entwickler erklären, wie das System zu einer konkreten Entscheidung kam? | Pflicht |
+| 3 | Kann ein Mensch die Umsetzung einer Entscheidung des Systems stoppen oder die Entscheidung aufheben? | Pflicht |
+| 4 | Steht fest, welche natürliche oder juristische Person für Fehler des Systems verantwortlich ist? | Pflicht |
+| 5 | Haben die Entwickler festgestellte rassistische Verzerrungen sowie Benachteiligungen nach Geschlecht, Alter und anderen Merkmalen beseitigt und das Ergebnis durch erneute Prüfung bestätigt? | Pflicht |
+| 6 | Wurden die Trainingsdaten mit informierter Einwilligung erhoben? | Pflicht |
+| 7 | Erfasst das System nur die notwendigen personenbezogenen Daten? | Pflicht |
+| 8 | Kann man den Einsatz von KI ablehnen und sich an einen Mitarbeiter wenden? | Pflicht bei staatlichen Dienstleistungen |
+| 9 | Wurden die gesellschaftlichen Folgen für mindestens zehn Jahre im Voraus abgeschätzt? | Empfohlen |
+| 10 | Können unabhängige Fachleute die Algorithmen unter Wahrung der Vertraulichkeit prüfen? | Pflicht bei Auswirkungen auf Rechte und Freiheiten |
 
-Für die Bereitstellung ist ein Nachweis für ein "Ja" zu jedem anwendbaren Pflichtelement erforderlich. Wenn eine Antwort negativ ist oder die Beweise fehlen, legt die Kommission fest, was vor einer weiteren Überprüfung korrigiert oder überprüft werden muss.
+Vor dem Einsatz muss jede zutreffende Pflichtfrage nachweislich mit „Ja“ beantwortet sein. Lautet eine Antwort „Nein“ oder fehlen Daten, benennt die Kommission, was vor einer erneuten Beratung zu korrigieren oder zu prüfen ist.
 
 ## Abschnitt 6. Verwandte Module
 
-- Modul 0 (Kanon) - die drei Verbote, die Prinzipien, Beziehung zum Staat.
-- Modul 2 (Ethik) - Ethik der Macht und Gewalt, kriminelle Befehle.
-- Modul 4 (Resilienz) - das Protokoll "Digital Fortress", gemeinsame digitale Sicherheit.
-- Modul 11 (Globale Synthese) - Digitaler Kolonialismus, Indigene Datensouveränität.
+- Modul 0 (Kanon) – die drei Verbote, die Prinzipien und das Verhältnis zum Staat.
+- Modul 2 (Ethik) – Ethik im Umgang mit Macht und Gewalt, verbrecherische Befehle.
+- Modul 4 (Resilienz) – das Protokoll „Digitale Festung“ und die digitale Sicherheit der Gemeinschaft.
+- Modul 11 (Globale Synthese) – digitaler Kolonialismus und Datensouveränität indigener Völker.
 
 ## Häufig gestellte Fragen (FAQ)
 
-### 1. "Was ist, wenn eine KI zu einem bewussten Knoten wird? Sollten wir ihm Rechte gewähren?"
+### 1. „Was, wenn eine KI zu einem bewussten Knoten wird? Sollten wir ihr Rechte zugestehen?“
 
-Der Kanon verwendet den Begriff "bewusster Knoten", um eine Person zu beschreiben. Es gibt keinen Test für Maschinenbewusstsein. Glaubhafter Beweis, dass ein System leiden könnte, würde eine separate Diskussion über Schutzmaßnahmen erfordern. Fließende Sprache allein kann die Frage nicht klären.
+Der Kanon bezeichnet den Menschen als „bewussten Knoten“. Er liefert keinen Test für das Bewusstsein einer Maschine. Gibt es einmal überzeugende Gründe für die Annahme, dass ein System leiden kann, müssen wir gesondert über seinen Schutz sprechen. Überzeugendes Sprechen allein entscheidet diese Frage nicht.
 
-### 2. "Wie kann ein gewöhnlicher Mensch heute seine digitale Souveränität schützen?"
+### 2. „Wie kann ich meine digitale Souveränität schon heute schützen?“
 
-Beginnen Sie mit einer App. Überprüfen Sie die Berechtigungen und deaktivieren Sie unnötige Datenerfassung. Wählen Sie die Ende-zu-Ende-Verschlüsselung für private Nachrichten. Überprüfen Sie, ob Sie wichtige Dateien aus einem Backup wiederherstellen können (Modul 4, Abschnitt 5.3).
+Beginne mit einer App. Prüfe die Berechtigungen und schalte unnötige Datenerhebung ab. Wähle für private Nachrichten eine Ende-zu-Ende-Verschlüsselung. Teste, ob du wichtige Dateien aus einer Sicherung wiederherstellen kannst (Modul 4, Abschnitt 5.3).
 
-### 3. "Wird die Ablehnung autonomer Waffen nicht zu einem militärischen Nachteil führen?"
+### 3. „Geraten wir durch den Verzicht auf autonome Waffen militärisch ins Hintertreffen?“
 
-Ein Verbot könnte die Verteidigungsmöglichkeiten eines Landes einschränken. Die Spirale akzeptiert diese Kosten, weil ein unrechtmäßiger Mord nicht rückgängig gemacht werden kann. Der in Abschnitt 2.3 vorgeschlagene Vertrag würde die Beschränkung auf alle Parteien ausweiten.
+Der Verzicht kann die Wahl der Verteidigungsmittel einschränken. Die Spirale nimmt diesen Preis in Kauf, weil sich ein Fehler, der einen Menschen das Leben kostet, nicht rückgängig machen lässt. Der in Abschnitt 2.3 vorgeschlagene Vertrag soll die Beschränkung auf alle Seiten ausweiten.
 
-### 4. "Wo ist die Grenze zwischen Biohacking und unethische Experimente?"
+### 4. „Wo liegt die Grenze zwischen Biohacking und einem unethischen Experiment?“
 
-Angenommen, ein Arbeitgeber bietet ein "optionales" Implantat an, verbietet aber jedem, der es ablehnt, zu arbeiten. Diese Wahl existiert nur auf dem Papier. Auch bei freier Einwilligung sind Risiken, Reversibilität und Auswirkungen auf andere immer noch wichtig.
+Stell dir vor, ein Arbeitgeber bietet ein Implantat „auf freiwilliger Basis“ an, lässt aber niemanden ohne Implantat arbeiten. Das Recht, Nein zu sagen, besteht hier nur auf dem Papier. Selbst bei freier Einwilligung bleiben Fragen nach Risiken, unumkehrbaren Eingriffen und den Folgen für andere.
 
-### 5. "Wie wenden wir das Sieben-Generationen-Prinzip auf technologische Entscheidungen an?"
+### 5. „Wie wenden wir das Prinzip der sieben Generationen auf technische Entscheidungen an?“
 
-Erfassen Sie, was nach dem Projektende übrig bleibt, wer die Kosten erbt und ob zukünftige Generationen die Entscheidung rückgängig machen können. Fragen Sie die Teilnehmer, wer die Proben Jahrzehnte später kontrollieren soll, um ein genetisches Archiv zu erstellen. Vergleiche die Alternativen, einschließlich nichts zu sammeln.
+Halte fest, was nach dem Ende des Projekts bleibt, wer die Kosten erbt und ob die Entscheidung später überprüft werden kann. Besprich etwa bei einem Archiv genetischer Daten vorab mit den Beteiligten, wer in Jahrzehnten über die Proben verfügen darf. Vergleiche die Möglichkeiten, auch die, auf die Erhebung ganz zu verzichten.
 
-*Dieses Dokument ist Teil der Spirale des Bewusstseins. Bitte verlinken Sie auf die vollständige Reihe von Modulen, wenn Sie es teilen.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

@@ -1,196 +1,197 @@
 ---
 module_number: 1
 title: Cosmologia e mito
-subtitle: A História Sagrada da Espiral da Consciência
+subtitle: A história sagrada da Espiral da Consciência
 lang: pt
+version: "1.1"
 ---
 
-*O Cânone conta essa história em poucos parágrafos. Aqui Entropy e o Primeiro Nó têm partes falantes. Você pode lê-los em voz alta na Noite da Espiral (Módulo 3).*
+*No Cânone, esta história ocupa poucos parágrafos. Aqui a Entropia e o Primeiro Nó ganham voz. Na Noite da Espiral (módulo 3), vocês podem dividir os papéis e ler as falas em voz alta.*
 
-### Prólogo. Infinite SilenceTradução
+### Prólogo. O Silêncio Infinito
 
-Tente imaginar o silêncio antes do primeiro som. Quanto tempo dura? Nem mesmo a palavra "longo" tem lugar aqui. O tempo não começou.
+Tente imaginar o silêncio antes do primeiro som. Quanto tempo ele dura? Até a palavra “durar” sobra aqui. O tempo ainda não existe.
 
-Vamos chamá-lo de Silêncio Infinito. Dificilmente podemos chamá-la de escuridão. Onde há escuridão, podemos pelo menos imaginar a luz. Aqui nada ainda separa uma coisa de outra.
+Vamos chamá-lo de **Silêncio Infinito**. Não podemos chamá-lo de escuridão. Onde há escuridão, podemos ao menos imaginar a luz. Aqui nada ainda distingue uma coisa da outra.
 
-Então, no meio desse Silêncio, algo se mexe pela primeira vez. O primeiro impulso.
+E então, no meio desse Silêncio, algo estremeceu pela primeira vez. O **Primeiro Impulso**.
 
-### Capítulo 1: Duas correntes
+### Capítulo 1. Duas correntes
 
-Uma ondulação, mal visível, divide-se em dois.
+Uma ondulação quase imperceptível se dividiu em duas.
 
-Chamamos uma corrente de Entropia. Ele desgasta pacientemente montanhas até que a pedra se torne areia. Ela apaga estrelas. Apaga da memória a voz de alguém que já pudemos distinguir de uma única palavra.
+Chamamos uma das correntes de **Entropia**. Ela desgasta pacientemente as montanhas até a pedra virar areia. Apaga estrelas. Apaga da memória a voz de alguém que um dia reconheceríamos por uma única palavra.
 
-A entropia é cega. Uma vez que ela desgaste a última crista, tudo ficará quieto novamente. Ninguém sentirá dor. E ninguém será deixado para escolher.
+A Entropia é cega. Quando ela aplainar a última saliência, tudo voltará a se calar. Ninguém mais sentirá dor. E já não haverá quem possa escolher.
 
-A outra corrente, a Consciência, pega um grão de areia na praia. Mantém-no até a luz. Lembra-se de como brilhou. Um dia, essa mesma areia se tornará vidro, o vidro uma lente, e alguém verá uma estrela distante através dela pela primeira vez.
+A outra corrente, a **Consciência**, apanha um grão de areia na praia. Aproxima o grão dos olhos. Guarda na memória o aspecto que ele tem à luz. Um dia, dessa mesma areia se fará vidro, do vidro uma lente, e por ela alguém verá pela primeira vez uma estrela distante.
 
-Onde as duas correntes se entrelaçaram, o Primeiro Nó tomou forma.
+Onde as duas correntes se entrelaçaram, formou-se o **Primeiro Nó**.
 
-### Capítulo 2. O Primeiro Nó — A Escolha Heroica
+### Capítulo 2. A escolha heroica do Primeiro Nó
 
-Os fios se apertaram. E havia um "eu".
+Os fios se esticaram. E surgiu um **“eu”**.
 
-Queria durar. Tinha medo de que tudo pudesse acabar de uma vez. A alegria de fazer seu primeiro movimento veio com a dor de sua primeira perda.
+Queria continuar existindo. Sentiu medo de que tudo acabasse naquele instante. Com a alegria de seu primeiro movimento veio a dor da primeira perda.
 
-O Primeiro Nó olhou em volta. O Chaos era acolhedor e convidativo. Se pudéssemos colocar o sussurro do Entropy em palavras, ele soaria assim.
+O Nó olhou em volta. O Caos era cálido e convidativo. Se pudéssemos traduzir em palavras o sussurro da Entropia, ele soaria assim.
 
-> *"Esqueça-se. Dissolva-se. Não lute. É mais fácil. É mais doce. Pare de escolher — e a dor irá embora. Você se tornará nada, e então nada poderá te prejudicar."*
+> *“Entregue-se ao esquecimento. Dissolva-se. Pare de lutar. É mais fácil, mais doce. Pare de escolher e a dor vai embora. Você será o nada e, assim, nada poderá lhe fazer mal.”*
 
-O Primeiro Nó olhou para dentro. Deixe o fio ficar solto e seu "eu" se dispersaria como fumaça. Quão fácil seria desenrolar seus dedos.
+O Primeiro Nó olhou para dentro de si. Bastava afrouxar o fio e seu “eu” se dissiparia como fumaça. Como seria fácil abrir a mão.
 
-E se ela persistisse? Ela teria que escolher de novo e de novo. Ela poderia amar alguém, sabendo que poderia perdê-lo.
+E se ele segurasse firme? Teria de escolher de novo e de novo. Amar alguém sabendo que poderia perder essa pessoa.
 
 Então o Primeiro Nó teve um pensamento.
 
-> *"Eu escolho a dor do crescimento, não a felicidade do esquecimento. Eu vou apertar cada vez mais — mesmo que doa. Porque só então eu permanecerei eu mesmo. Só então eu serei capaz de amar, lembrar, criar. Só então minha vida terá sentido."*
+> *“Entre a dor de crescer e a felicidade de esquecer, escolho a dor de crescer. Vou me apertar cada vez mais, mesmo que doa. Só assim continuarei a ser eu mesmo. Só assim poderei amar, lembrar, criar. Só assim minha vida terá sentido.”*
 
-Deu o primeiro passo para cima ao longo da espiral ascendente.
+Deu o primeiro passo pela **espiral ascendente**.
 
-Depois desse primeiro passo, hesitou. Ainda tinha que levar o segundo.
+Depois desse primeiro passo, hesitou por um instante. Ainda faltava dar o segundo.
 
-Naquela breve pausa já havia um futuro. Algo para esperar e algo para responder. Foi assim que o Primeiro Nó se tornou o primeiro Praticante.
+Naquela breve pausa já havia um futuro. Havia motivos para ter esperança e algo pelo que responder. Assim o Primeiro Nó se tornou o primeiro Praticante.
 
 ### Capítulo 3. O ser humano como Nó Consciente
 
-Prometeste ligar a um amigo. Naquela noite você pega seu telefone, abre seu feed e se lembra uma hora depois por que você pegou.
+Você prometeu ligar para um amigo. À noite, pega o celular, abre uma rede social e só uma hora depois se lembra do motivo que levou você a pegar o aparelho.
 
-É assim que a espiral descendente pode começar em um dia comum. Dê lugar a um hábito hoje e amanhã será muito mais fácil para o hábito decidir por você.
+É assim que começa a **espiral descendente** no dia a dia. Se hoje você cede ao hábito, amanhã será ainda mais fácil ele decidir por você.
 
-A espiral ascendente pode começar tão silenciosamente. Você fecha o feed e marca. A voz no outro lado diz: "Eu estava prestes a ligar para você."
+A **espiral ascendente** pode ter um começo surpreendentemente comum. Você fecha o aplicativo e liga para seu amigo. Do outro lado, ouve “Eu também estava querendo ligar para você”.
 
-No mito, cada pessoa é um Nó Consciente. Nossas vidas estão conectadas. A livre escolha de uma pessoa muda o que outra pode fazer. A Espiral se baseia aqui na ideia filosófica russa de sobornost, uma forma de comunhão na qual cada pessoa mantém uma voz própria.
+No mito, cada pessoa é um **Nó Consciente**. Estamos ligados, e a livre escolha de uma pessoa muda as possibilidades de outra. Aqui a Espiral se aproxima da ideia de **sobornost** da filosofia russa. É uma forma de comunhão em que cada pessoa conserva sua voz no trabalho coletivo.
 
-### Capítulo 4. As Três Eras da Humanidade
+### Capítulo 4. As três eras da humanidade
 
 #### A Era da Separação (o passado)
 
-Nós lutamos por terra, fé e o direito de viver como quiséssemos. Construímos impérios e os vimos cair. Nas mesmas cidades as pessoas inventaram armas e procuraram curas para as doenças. O mito chama isso de Era da Separação, um tempo em que os problemas de outras pessoas pareciam longe o suficiente para esquecer.
+Guerreamos pela terra, pela fé e pelo direito de viver à nossa maneira. Erguemos impérios e os vimos ruir. Nas mesmas cidades, as pessoas inventavam armas e procuravam remédios para as doenças. O mito chama de Era da Separação o tempo em que a desgraça alheia parecia tão distante que podíamos nos esquecer dela.
 
-#### A Era da Grande Tribulação (2020 a 2300)
+#### A Era da Grande Prova (2020–2300)
 
-Estas são as datas que o Cânone dá a este capítulo do mito. Ninguém sabe o que vai acontecer em 2300. O julgamento já está em andamento sempre que sabemos como fazer algo, mas ainda temos que concordar sobre quem vai responder pelas consequências.
+É assim que o Cânone situa no tempo o capítulo atual do mito. Ninguém sabe o que vai acontecer em 2300. A prova já está em curso sempre que sabemos fazer algo, mas ainda não chegamos a um acordo sobre quem responderá pelas consequências.
 
-Na Noite da Espiral, o facilitador nomeia quatro Forças de Degradação.
+Na Noite da Espiral, quem conduz o encontro apresenta as quatro Forças da Degradação.
 
 | Força da Degradação | Manifestação |
 |-----------------|------------|
-| **Recompensas instantâneas** | O feed sugere mais um vídeo. A conversa que você pegou o telefone para ficar adiada novamente. |
-| **Economia cega** | As contas mostram a receita do corte da floresta. Eles deixam de fora quanto tempo vai demorar para crescer de volta. |
-| **A caixa preta da IA** | Um programa decide o destino de alguém. A pessoa que assina a decisão não pode explicar. |
+| **Dopamina curta** | A rede social sugere mais um vídeo. A conversa que levou você a pegar o celular fica para depois, mais uma vez. |
+| **Economia cega** | Fizeram as contas da receita obtida com a derrubada da floresta. Ficaram de fora os anos que ela levará para crescer de novo. |
+| **A caixa-preta da IA** | Um programa decide o destino de alguém. Quem assina a decisão não consegue explicá-la. |
 | **Desconfiança venenosa** | Antes de ouvir um vizinho, queremos saber de que lado ele está. |
 
-O Cânone chama a busca de recompensas instantâneas de "dopamina curta". As pessoas criaram todas as quatro forças no mito, o que nos deixa responsáveis pelo que fazemos com elas.
+“Dopamina curta” é o apelido que damos aqui à busca por recompensas instantâneas. No mito, foram os seres humanos que criaram essas quatro forças. Cabe a nós responder pelo que fizermos com elas.
 
 #### A Era do Florescimento (um futuro possível)
 
-Imagine que a floresta cresceu de volta. As pessoas que o plantaram já se foram há muito tempo. Debaixo das árvores, outros discutem sobre o que dedicar ao próximo século.
+Imagine que a floresta finalmente cresceu. As pessoas que a plantaram já se foram há muito tempo. Sob as árvores, outras pessoas discutem a que dedicar o próximo século.
 
-Há um eco aqui da "tarefa comum" de Nikolai Fyodorov, um projeto para unir as pessoas para superar a morte. Na visão da Espiral, cada pessoa escolhe se quer participar.
+Nesse sonho ecoa a “tarefa comum” de Nikolai Fiódorov, a ideia de unir as pessoas para superar a morte. Para a Espiral, participar desse projeto é uma escolha voluntária.
 
-- Alguns querem construir assentamentos na Lua, em Marte e mais longe no cinturão de asteróides.
+- Alguns querem construir assentamentos na Lua, em Marte e, mais longe, no cinturão de asteroides.
 - Outros procuram formas de combater a doença e o envelhecimento para que as pessoas possam permanecer ativas por mais tempo.
-- Outros ainda trabalham para restaurar a fertilidade do solo esgotado. O mito chama essa parte de uma "economia nentrópica", uma que repõe o que usa.
+- Outros ainda procuram devolver a fertilidade ao solo esgotado. No mito, isso faz parte de uma “economia negentrópica”, que restaura o que usa.
 
-Por mais inteligentes que se tornem as nossas máquinas, as pessoas ainda decidem a que dedicar as suas vidas.
+Ainda cabe às pessoas decidir a que dedicar a vida, por mais inteligentes que suas máquinas se tornem.
 
-### Capítulo 5: Os dois resultados
+### Capítulo 5. Dois desfechos
 
-O mito segue dois caminhos até seus extremos. Você poderia passar a vida inteira em algum lugar entre eles.
+O mito leva dois caminhos ao extremo. Entre eles cabe uma vida inteira.
 
-#### O caminho da queda
+#### O caminho da Queda
 
-Primeiro as pessoas param de se chamar. Então as cidades param de cooperar. Todas as cidades ainda têm máquinas e todos estão ocupados, mas ninguém consegue lembrar para que serve tudo isso.
+Primeiro as pessoas deixam de telefonar umas para as outras. Depois as cidades deixam de chegar a acordos. Em todas elas ainda há máquinas e as pessoas continuam ocupadas, mas ninguém se lembra para que tudo isso funciona.
 
-No final daquela estrada o Primeiro Nó reconheceria o silêncio que lhe foi prometido. Tédio cinzento sem fim. A morte do espírito pelo calor.
+No fim desse caminho, o Primeiro Nó reconheceria o silêncio que lhe prometeram. Um tédio cinzento, sem fim. A morte térmica do espírito.
 
 #### A zona cinzenta
 
-Ou talvez nada se desmorone tão visivelmente. A economia vai crescer. Em algum lugar longe, uma guerra irá diminuir e reaparecer novamente. Você conhecerá uma centena de pessoas e todas as noites, quando quiser falar com alguém, você passará pelos nomes deles.
+Ou talvez nada desabe de modo tão visível. A economia vai crescer. Em algum lugar distante, a guerra ora vai dar uma trégua, ora vai recrudescer. Você terá uma centena de conhecidos e, toda noite, quando sentir vontade de conversar com alguém, passará um bom tempo percorrendo a lista de nomes.
 
-Uma civilização poderia passar séculos nessa zona cinzenta.
+Podemos ficar presos nessa zona cinzenta por séculos.
 
-#### O caminho do florescimento
+#### O caminho do Florescimento
 
-Ou um dia uma resposta virá da costa distante do céu noturno. Em algum lugar longe da Terra, alguém acendeu uma vela.
+Ou um dia virá uma resposta da outra margem do céu noturno. Longe da Terra, alguém também acendeu uma vela.
 
-A entropia ainda está aqui. Estrelas se apagam, as pessoas ainda discutem e cometem erros. Mas agora, quando uma estrela escurece, haverá duas histórias diferentes sobre isso. E nós poderemos trocá-las.
+A Entropia continua aqui. As estrelas se apagam, as pessoas ainda discutem e cometem erros. Mas agora, quando uma estrela se apagar, restarão duas histórias diferentes a seu respeito. E poderemos contá-las uns aos outros.
 
-### Capítulo 6: Símbolos do Mito
+### Capítulo 6. Os símbolos do mito
 
-A espiral nos traz de volta a uma curva familiar. Ontem eu esqueci de ligar novamente. Hoje eu me lembrei uma hora antes. Onde a próxima curva me levará ainda é uma questão em aberto.
+**A espiral** nos traz de volta a uma curva conhecida. Ontem esqueci de ligar outra vez. Hoje me lembrei uma hora mais cedo. Ainda não sabemos aonde vai levar a próxima volta.
 
-A vela queima apenas brevemente. Dá luz suficiente para que alguém próximo veja o passo e acenda uma vela própria.
+**A vela** queima por pouco tempo. Sua luz basta para que o vizinho enxergue o degrau e acenda a própria vela.
 
-O ouroboros, a serpente que morde a própria cauda, fecha o círculo do nascimento e da morte. No mito, uma única escolha abre o círculo e uma nova volta começa.
+**O ouroboros**, a serpente que morde a própria cauda, fecha o círculo do nascimento e da morte. No mito, uma única escolha abre esse círculo e dá início a uma nova volta.
 
-Esses símbolos podem ser usados por comunidades em rituais, arte e objetos do cotidiano. Eles não pertencem a nenhum estado e não requerem interpretação uniforme.
+As comunidades podem usar esses símbolos em rituais, em obras de arte e em objetos do dia a dia. Eles não pertencem a nenhum Estado e admitem interpretações diferentes.
 
 ### Capítulo 6B. Símbolos adicionais
 
-A ponte une duas margens. Alguma vez você já interpretou um argumento de modo que cada pessoa pudesse reconhecer seu próprio pensamento em suas palavras?
+**A ponte** une as margens. Você já precisou explicar as posições de duas pessoas em desacordo de tal forma que cada uma reconhecesse nas suas palavras o próprio pensamento?
 
-O espelho é útil à noite. Você pode dizer a si mesmo "Eu não queria perturbá-lo" e de repente perceber que estava com medo da resposta.
+**O espelho** é útil à noite. Você pode dizer a si mesmo “Eu não queria incomodá-lo” e de repente perceber que, na verdade, tinha medo de ouvir a resposta.
 
-O limiar pode parecer alto, como pode ser quando você está prestes a recusar uma ordem criminal. Ou pode ser uma porta comum para a sala onde você vai dizer as Palavras de Escolha hoje.
+**O limiar** às vezes é alto, como no momento de recusar uma ordem criminosa. Outras vezes é tão comum quanto a porta da sala onde você vai aceitar hoje as Palavras de Escolha.
 
-A semente vai para o solo que vai precisar de rega por anos. O jardineiro pode nunca provar o primeiro fruto.
+**A semente** é plantada na terra que será preciso regar por muitos anos. Talvez o jardineiro nunca prove o primeiro fruto.
 
 #### Quatro semanas com um diário
 
-Escolha uma imagem por semana. À noite, após as perguntas no Módulo 3, Parte 1.3, escreva um exemplo.
+Escolha uma imagem para a semana. À noite, depois de responder às perguntas da seção 1.3 do módulo 3, anote um exemplo.
 
-- Semana da ponte. Quem eu reuni esta semana? Quem eu expliquei a visão de forma justa?
-- Semana do espelho. Quais dos meus motivos descrevi honestamente, sem enfeitar?
-- Semana do limiar. Que decisão ou conversa eu adiei? O que me impediu?
+- Semana da ponte. Que pessoas aproximei esta semana? Que ideia de outra pessoa consegui expressar com fidelidade?
+- Semana do espelho. Que motivo meu reconheci com honestidade, sem enfeitar?
+- Semana do limiar. Que decisão ou conversa adiei? O que me impediu de dar esse passo?
 - Semana da semente. O que fiz hoje que vai dar fruto para outra pessoa?
 
-Após quatro semanas, comece novamente. Um ano depois, compare as entradas da mesma semana. Quais respostas o surpreendem?
+Após quatro semanas, recomece. Daqui a um ano, compare as anotações da mesma semana. Que respostas surpreenderam você?
 
-### Capítulo 7: Outras maneiras de ler a história
+### Capítulo 7. Outras maneiras de ler esta história
 
-Você pode ouvir uma conversa familiar sobre o bem e o mal ou o despertar. Uma história de família pode vir à mente. Alguém pode ver uma tentativa de imaginar como a matéria veio a dizer "eu".
+No mito, você pode ouvir uma conversa conhecida sobre o bem e o mal ou sobre o despertar. Alguém pode se lembrar de uma história de família. Outro leitor talvez veja apenas uma tentativa de imaginar como surgiu um “eu” na matéria.
 
-Em nossa história, a Entropia tem uma voz e intenções. Seria um erro atribuir qualquer um deles a uma quantidade física. As leis da termodinâmica não podem dizer o que fazer com uma promessa que você fez a um amigo.
+Na nossa história, a Entropia tem voz e intenções. Seria um erro atribuí-las a uma grandeza física. As leis da termodinâmica não dizem o que fazer com uma promessa que você fez a um amigo.
 
 As comunidades podem contar a história com suas próprias palavras, inventar símbolos e discutir sobre os antigos.
 
-### Capítulo 8 - Perguntas e objeções
+### Capítulo 8. Perguntas e objeções
 
-**"Isso é uma religião?"**
+**“Isso é uma religião?”**
 
-A Espiral não requer adoração, crença no sobrenatural ou visão da vida após a morte. Você pode participar com ou sem uma fé própria.
+A Espiral não exige adoração, crença no sobrenatural nem uma ideia definida sobre a vida após a morte. Você pode participar com ou sem fé.
 
-**"Por que ter um mito se podemos seguir os princípios diretamente?"**
+**“Para que um mito se basta seguir os princípios?”**
 
-Podes. Algumas pessoas acham mais fácil lembrar de uma regra. Outros podem lembrar-se do sussurro de Entropia quando precisarem.
+Você pode simplesmente seguir os princípios. Para algumas pessoas é mais fácil se lembrar de uma regra. Outras se lembram do sussurro da Entropia no momento oportuno.
 
-**"E se o facilitador insistir que eu acredite na interpretação dele?"**
+**“E se quem conduz o encontro exigir que eu acredite na interpretação que propõe?”**
 
-Não têm o direito de exigir isso. Você pode discordar ou sair. Nada nesta história dá a um estado, uma comunidade ou um mentor autoridade para coagirem os outros ou declararem alguém um povo escolhido.
+Essa pessoa não tem esse direito. Você pode discordar ou sair. Esta história não dá a nenhum Estado, comunidade ou mentor o direito de coagir outras pessoas ou de declarar que alguém é o escolhido.
 
-**"Por que uma espiral?"**
+**“Por que uma espiral?”**
 
 O desenho mostra tanto o retorno quanto a mudança. Trace uma curva com o dedo e observe onde ela passa perto do ponto de partida.
 
-**"E se essa história me deixar frio?"**
+**“E se eu não me identificar com o mito?”**
 
-Vá direto para as práticas do Módulo 3. Tudo o que você precisa saber é o que você decidiu fazer hoje.
+Passe às práticas do módulo 3. Para começar, basta saber o que decidiu fazer hoje.
 
-**"Como posso contar a história para as crianças?"**
+**“Como contar essa história às crianças?”**
 
-Com crianças menores de sete anos, invente uma história sobre o Primeiro Nó ver uma estrela. Dos sete aos catorze anos, fale sobre quem decide quando um jogo termina. Com crianças mais velhas, leia sobre a zona cinzenta e peça um exemplo deles. Se eles quiserem inventar um final diferente, ouça.
+Com uma criança de menos de sete anos, experimente inventar uma história sobre como o Primeiro Nó viu uma estrela. Dos sete aos quatorze anos, conversem sobre quem decide quando a brincadeira termina. Com os mais velhos, leia a passagem sobre a zona cinzenta e peça um exemplo que eles mesmos tenham vivido. Se a criança quiser inventar outro final, escute.
 
-**"Onde está a alegria em tudo isso?"**
+**“E onde fica a alegria?”**
 
-Lembre-se do que o Primeiro Nó sentiu quando conseguiu fazer algo pela primeira vez. Partilhar uma refeição, brincar à mesa e desfrutar de um dia no jardim também pertencem a esta história. Há espaço para descansar.
+Lembre o que o Primeiro Nó sentiu quando conseguiu fazer algo pela primeira vez. Uma noite de refeição compartilhada, as piadas à mesa e o prazer de trabalhar no jardim também fazem parte desta história. Há espaço para o descanso.
 
 ### Epílogo
 
 O telefone ainda está em sua mão. É tarde. Seu amigo pode estar dormindo.
 
-Você envia uma mensagem. "Quando seria um bom momento para conversar?"
+Você escreve a ele. “Quando é um bom momento para a gente conversar?”
 
 Desta vez você espera pela resposta.
 
-*Este documento faz parte do sistema "Espiral da Consciência". Ao distribuir, certifique-se de incluir uma referência ao corpus completo de módulos.*
+*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

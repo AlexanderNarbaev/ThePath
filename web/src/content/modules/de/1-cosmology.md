@@ -1,196 +1,197 @@
 ---
 module_number: 1
 title: Kosmologie und Mythos
-subtitle: Die Heilige Geschichte der Spirale des Bewusstseins
+subtitle: Die heilige Geschichte der Spirale des Bewusstseins
 lang: de
+version: '1.1'
 ---
 
-*Der Kanon erzählt diese Geschichte in wenigen Absätzen. Hier haben Entropie und der erste Knoten sprechende Teile. Sie können sie in der Nacht der Spirale (Modul 3) vorlesen.*
+*Im Kanon nimmt diese Geschichte nur wenige Absätze ein. Hier bekommen die Entropie und der Erste Knoten eine Stimme. In der Nacht der Spirale (Modul 3) könnt ihr die Geschichte mit verteilten Rollen lesen.*
 
-### Prolog. Infinite Silence
+### Prolog. Unendliche Stille
 
-Versuchen Sie sich die Stille vor dem ersten Ton vorzustellen. Wie lange dauert es? Auch das Wort "lang" hat hier keinen Platz. Die Zeit hat noch nicht begonnen.
+Stell dir die Stille vor dem ersten Ton vor. Wie lange dauert sie? Schon das Wort „lange“ ist hier fehl am Platz. Es gibt noch keine Zeit.
 
-Nennen wir es Unendliche Stille. Wir können es kaum Dunkelheit nennen. Wo Dunkelheit ist, können wir uns wenigstens Licht vorstellen. Hier unterscheidet noch nichts ein Ding vom anderen.
+Nennen wir sie **Unendliche Stille**. Dunkelheit können wir sie kaum nennen. Wo es dunkel ist, kann man sich immerhin Licht vorstellen. Hier unterscheidet sich noch nichts von irgendetwas anderem.
 
-Dann, inmitten dieser Stille, rührt sich zum ersten Mal etwas. Der erste Impuls.
+Und da regt sich mitten in dieser Stille zum ersten Mal etwas. **Der Erste Impuls**.
 
 ### Kapitel 1. Zwei Strömungen
 
-Eine kaum sichtbare Welle teilt sich in zwei.
+Ein kaum wahrnehmbares Kräuseln auf dem Wasser teilt sich in zwei Strömungen.
 
-Wir nennen eine aktuelle Entropie. Es zerstört geduldig Berge, bis sich Stein in Sand verwandelt. Es setzt Sterne aus. Es löscht aus dem Gedächtnis die Stimme von jemandem, den wir einst aus einem einzigen Wort hätten herauspicken können.
+Die eine nennen wir **Entropie**. Geduldig trägt sie Berge ab, bis aus Stein Sand wird. Sie lässt Sterne erlöschen. Sie löscht die Stimme eines Menschen aus unserem Gedächtnis, den wir einst an einem einzigen Wort erkannt hätten.
 
-Entropie ist blind. Sobald sie den letzten Grat wegtragen wird, wird alles wieder ruhig sein. Niemand wird jemals Schmerz fühlen. Und niemand wird sich entscheiden müssen.
+Die Entropie ist blind. Wenn sie die letzte Erhebung eingeebnet hat, wird wieder alles still. Niemand wird mehr Schmerz empfinden. Und es wird niemanden mehr geben, der eine Wahl treffen könnte.
 
-Die andere Strömung, das Bewusstsein, nimmt ein Sandkorn am Ufer auf. Haltet es bis zum Licht. Erinnert sich, wie es leuchtete. Eines Tages wird derselbe Sand zu Glas, das Glas zu einer Linse, und jemand wird zum ersten Mal einen fernen Stern durch ihn hindurch sehen.
+Die zweite Strömung, das **Bewusstsein**, hebt am Ufer ein Sandkorn auf. Hält es vor die Augen. Prägt sich ein, wie es im Licht aussah. Aus demselben Sand wird eines Tages Glas, aus dem Glas eine Linse. Und jemand wird durch sie zum ersten Mal einen fernen Stern erkennen.
 
-Dort, wo sich die beiden Ströme verflochten, nahm der Erste Knoten Form an.
+Wo sich die beiden Strömungen verflochten, zog sich der **Erste Knoten** zu.
 
-### Kapitel 2. Der erste Knotenpunkt – die heroische Wahl
+### Kapitel 2. Der Erste Knoten und seine mutige Entscheidung
 
-Die Fäden wurden enger. Und es gab ein "Ich".
+Die Fäden spannten sich. Und auf einmal gab es ein **„Ich“**.
 
-Es wollte dauern. Es hatte Angst, dass alles auf einmal enden könnte. Die Freude über die erste Bewegung kam mit dem Schmerz des ersten Verlustes.
+Es wollte weiterbestehen. Es bekam Angst, dass gleich alles vorbei sein könnte. Mit der Freude über die erste eigene Bewegung kam der Schmerz des ersten Verlustes.
 
-Der Erste Knoten schaute sich um. Chaos war warm und einladend. Wenn wir das Flüstern von Entropy in Worte fassen könnten, dann klingt es so.
+Der Knoten blickte sich um. Das Chaos war warm und verlockend. Könnte man das Flüstern der Entropie in Worte fassen, klänge es wohl so.
 
-> *"Vergiss dich selbst. Löse dich auf. Kämpfe nicht. Es ist einfacher. Es ist süßer. Höre auf zu wählen - und der Schmerz wird verschwinden. Du wirst zu nichts werden, und dann wird dir nichts mehr schaden können."*
+> *„Vergiss dich, löse dich auf, hör auf zu kämpfen. Es ist leichter, es ist süßer. Hör auf zu wählen, und der Schmerz wird vergehen. Du wirst zu nichts, und dann kann dir nichts mehr schaden.“*
 
-Der erste Knoten schaute nach innen. Wenn der Faden sich lockern würde, würde sein Ich wie Rauch zerstreuen. Wie leicht wäre es, seine Finger zu entfalten.
+Der Erste Knoten blickte in sich hinein. Gäbe der Faden auch nur ein wenig nach, würde sich sein „Ich“ wie Rauch verflüchtigen. Wie leicht es wäre, die Finger zu öffnen.
 
-Und wenn es anhält? Es müsste sich immer wieder neu entscheiden. Es mag jemanden lieben, wissend, dass es ihn verlieren könnte.
+Und wenn er festhielte? Dann müsste er sich immer wieder entscheiden. Jemanden lieben, obwohl er ihn verlieren könnte.
 
 Dann hatte der Erste Knoten einen Gedanken.
 
-> *"Ich wähle den Schmerz des Wachstums, nicht die Glückseligkeit des Vergessens. Ich werde immer mehr anziehen – auch wenn es weh tut. Denn nur dann bleibe ich ich selbst. Nur dann werde ich in der Lage sein zu lieben, mich zu erinnern, zu erschaffen. Nur dann wird mein Leben Sinn haben."*
+> *„Ich wähle den Schmerz des Wachsens statt der Seligkeit des Vergessens. Ich werde mich immer fester zusammenziehen, selbst wenn es wehtut. Denn nur so bleibe ich ich selbst. Nur so kann ich lieben, mich erinnern, etwas erschaffen. Nur so wird mein Leben Bedeutung haben.“*
 
-Es machte den ersten Schritt nach oben entlang der aufsteigenden Spirale.
+Er machte den ersten Schritt auf der **aufsteigenden Spirale**.
 
-Nach diesem ersten Schritt zögerte es. Es musste noch die zweite nehmen.
+Nach diesem ersten Schritt zögerte er einen Augenblick. Der zweite lag noch vor ihm.
 
-In dieser kurzen Pause war schon eine Zukunft. Etwas, worauf man hoffen kann und etwas, wofür man verantwortlich ist. So wurde der erste Knoten zum ersten Praktizierenden.
+In dieser kurzen Pause lag schon eine Zukunft. Es gab etwas zu hoffen und etwas zu verantworten. So wurde der Erste Knoten zum ersten Praktizierenden.
 
 ### Kapitel 3. Der Mensch als bewusster Knoten
 
-Du hast versprochen, einen Freund anzurufen. An diesem Abend nehmen Sie Ihr Telefon in die Hand, öffnen Ihren Feed und erinnern sich eine Stunde später, warum Sie es aufgegriffen haben.
+Du hast einem Freund versprochen, ihn anzurufen. Abends nimmst du das Handy in die Hand, öffnest deinen Feed und erinnerst dich erst eine Stunde später daran, was du eigentlich wolltest.
 
-So kann die absteigende Spirale an einem ganz normalen Tag beginnen. Gib heute einer Gewohnheit nach und morgen wird es für die Gewohnheit viel leichter sein, für dich zu entscheiden.
+So beginnt im Alltag die **absteigende Spirale**. Gibst du heute einer Gewohnheit nach, fällt es ihr morgen noch leichter, für dich zu entscheiden.
 
-Die Aufwärtsspirale kann genauso leise beginnen. Sie schließen den Feed und wählen. Die Stimme am anderen Ende sagt: "Ich wollte dich gerade anrufen."
+Die **aufsteigende Spirale** kann ebenso unscheinbar beginnen. Du schließt den Feed und wählst die Nummer. Am anderen Ende hörst du „Ich wollte dich auch gerade anrufen.“
 
-Im Mythos ist jede Person ein Bewußter Knoten. Unsere Leben sind miteinander verbunden. Die freie Wahl einer Person verändert, was eine andere tun kann. Die Spirale greift hier auf die russische philosophische Idee der Sobornost zurück, einer Form der Gemeinschaft, in der jeder Mensch eine eigene Stimme behält.
+Im Mythos ist jeder Mensch ein **bewusster Knoten**. Wir sind miteinander verbunden. Die freie Entscheidung des einen verändert die Möglichkeiten des anderen. Hier steht die Spirale dem Gedanken der **Sobornost** aus der russischen Philosophie nahe. Im gemeinsamen Tun behält jeder Mensch seine eigene Stimme.
 
 ### Kapitel 4. Die drei Zeitalter der Menschheit
 
-#### Die Ära der Trennung (die Vergangenheit)
+#### Das Zeitalter der Trennung (Vergangenheit)
 
-Wir kämpften um Land, Glauben und das Recht zu leben, wie es uns gefiel. Wir haben Imperien aufgebaut und sie fallen sehen. In denselben Städten erfanden die Menschen Waffen und suchten nach Heilmitteln gegen Krankheiten. Der Mythos nennt dies die Ära der Trennung, eine Zeit, in der die Probleme anderer Menschen weit genug entfernt schienen, um sie zu vergessen.
+Wir führten Kriege um Land, um unseren Glauben, um das Recht, auf unsere Weise zu leben. Wir bauten Weltreiche auf und sahen sie zerfallen. In denselben Städten erfanden Menschen Waffen und suchten nach Heilmitteln. Das Zeitalter der Trennung nennt der Mythos die Zeit, in der das Leid anderer weit genug entfernt schien, um es vergessen zu können.
 
-#### Die Ära der großen Prüfung (2020 bis 2300)
+#### Das Zeitalter der Großen Prüfung (2020–2300)
 
-Dies sind die Daten, die der Kanon für dieses Kapitel des Mythos gibt. Niemand weiß, was im Jahr 2300 passieren wird. Der Prozess ist bereits im Gange, wenn wir wissen, wie wir etwas tun sollen, uns aber noch nicht darauf geeinigt haben, wer für die Folgen verantwortlich sein wird.
+So datiert der Kanon das gegenwärtige Kapitel des Mythos. Niemand weiß, was im Jahr 2300 geschehen wird. Wir stehen schon heute vor dieser Prüfung, wann immer wir etwas tun können, uns aber noch nicht darüber einig sind, wer die Folgen verantwortet.
 
-In der Nacht der Spirale nennt der Moderator vier Kräfte der Degradation.
+In der Nacht der Spirale benennt der Moderator die vier Kräfte des Verfalls.
 
-| Degradationskraft | Manifestation |
+| Kraft des Verfalls | Woran wir sie erkennen |
 |-----------------|------------|
-| **Sofortige Belohnungen** | Der Feed schlägt ein weiteres Video vor. Das Gespräch, für das Sie das Telefon aufgenommen haben, wird wieder verschoben. |
-| **Blinde Ökonomie** | Die Buchführung zeigt die Einnahmen aus der Abholzung des Waldes. Sie lassen aus, wie lange es dauern wird, um zurück zu wachsen. |
-| **Die Black Box der KI** | Ein Programm entscheidet über das Schicksal eines Menschen. Die Person, die die Entscheidung unterzeichnet, kann sie nicht erklären. |
-| **Giftiges Misstrauen** | Bevor wir einen Nachbarn verhören, wollen wir wissen, auf welcher Seite er steht. |
+| **Der schnelle Dopaminkick** | Der Feed schlägt noch ein Video vor. Das Gespräch, für das du das Handy in die Hand genommen hast, muss wieder warten. |
+| **Die blinde Wirtschaft** | Die Einnahmen aus dem Holzeinschlag sind berechnet. Wie viele Jahre der Wald zum Nachwachsen braucht, steht in keiner Rechnung. |
+| **Die Blackbox der KI** | Ein Programm entscheidet über das Schicksal eines Menschen. Wer die Entscheidung unterschreibt, kann sie nicht erklären. |
+| **Giftiges Misstrauen** | Noch ehe wir dem Nachbarn zuhören, wollen wir wissen, ob er zu uns gehört oder zu den anderen. |
 
-Der Kanon nennt das Streben nach sofortigen Belohnungen "kurzes Dopamin". Menschen haben alle vier Kräfte im Mythos erschaffen, was uns für das verantwortlich macht, was wir mit ihnen tun.
+„Der schnelle Dopaminkick“ steht hier für die Jagd nach sofortiger Belohnung. Im Mythos haben Menschen alle vier Kräfte geschaffen. Wir tragen also auch die Verantwortung dafür, wie wir mit ihnen umgehen.
 
-#### Die Ära der Blüte (eine mögliche Zukunft)
+#### Das Zeitalter des Gedeihens (eine mögliche Zukunft)
 
-Stellen Sie sich vor, der Wald wuchs wieder. Die Menschen, die ihn gepflanzt haben, sind längst weg. Unter den Bäumen streiten sich andere darüber, was man dem nächsten Jahrhundert widmen soll.
+Stell dir vor, der Wald ist tatsächlich nachgewachsen. Die Menschen, die ihn gepflanzt haben, sind längst tot. Unter den Bäumen streiten andere darüber, welcher Aufgabe sie das nächste Jahrhundert widmen sollen.
 
-Hier findet sich ein Echo von Nikolai Fjodorovs "gemeinsamer Aufgabe", einem Projekt, das Menschen zusammenbringt, um den Tod zu überwinden. In der Spiral-Vision entscheidet jeder Mensch, ob er teilnehmen will.
+In diesem Traum klingt Nikolai Fjodorows „gemeinsame Aufgabe“ an, die Idee, Menschen zu vereinen, um den Tod zu überwinden. Für die Spirale ist die Teilnahme an einem solchen Vorhaben freiwillig.
 
 - Einige wollen Siedlungen auf dem Mond, auf dem Mars und weiter draußen im Asteroidengürtel bauen.
 - Andere suchen nach Wegen, um Krankheiten und Altern zu bewältigen, damit Menschen länger aktiv bleiben können.
-- Wieder andere arbeiten daran, die Fruchtbarkeit des ausgelaugten Bodens wiederherzustellen. Der Mythos nennt diesen Teil einer "negentropischen Ökonomie", einer, die das auffüllt, was sie verbraucht.
+- Wieder andere arbeiten daran, ausgelaugte Böden wieder fruchtbar zu machen. Im Mythos gehört das zu einer „negentropischen Wirtschaft“, die wiederherstellt, was sie nutzt.
 
-So clever unsere Maschinen auch werden, Menschen entscheiden immer noch, was sie ihrem Leben widmen.
+Wofür sie ihr Leben einsetzen, entscheiden weiterhin die Menschen. Wie klug ihre Maschinen auch werden mögen.
 
-### Kapitel 5. Die zwei Ergebnisse
+### Kapitel 5. Zwei mögliche Ausgänge
 
-Der Mythos folgt zwei Wegen bis zu ihren Extremen. Man könnte ein Leben lang irgendwo dazwischen verbringen.
+Der Mythos verfolgt zwei Wege bis zum Äußersten. Ein ganzes Leben kann irgendwo dazwischen verlaufen.
 
-#### Der Weg des Sturzes
+#### Der Weg des Niedergangs
 
-Erste Leute hören auf, sich gegenseitig anzurufen. Dann hören Städte auf zu kooperieren. Jede Stadt hat noch immer Maschinen und jeder ist beschäftigt, aber niemand kann sich erinnern, wozu das alles dient.
+Erst hören die Menschen auf, einander anzurufen. Dann können sich die Städte nicht mehr einigen. In jeder stehen noch Maschinen, und alle haben zu tun. Doch niemand weiß mehr, wozu das alles läuft.
 
-Am Ende dieser Straße würde der Erste Knoten die ihm versprochene Stille erkennen. Endlose graue Langeweile. Der Hitzetod des Geistes.
+Am Ende dieses Weges würde der Erste Knoten die Stille wiedererkennen, die man ihm versprochen hatte. Graue, endlose Langeweile. Der Wärmetod des Geistes.
 
 #### Die Grauzone
 
-Oder vielleicht wird nichts so sichtbar auseinander fallen. Die Wirtschaft wird wachsen. Irgendwo weit weg wird ein Krieg abflauen und wieder aufflammen. Du wirst hundert Leute kennen und jeden Abend, wenn du mit jemandem reden willst, wirst du ihre Namen durchblättern.
+Vielleicht bricht auch nichts so augenfällig zusammen. Die Wirtschaft wächst, irgendwo in der Ferne flaut ein Krieg ab und flammt wieder auf. Du hast hundert Bekannte. Und jeden Abend, wenn du mit jemandem reden möchtest, scrollst du lange durch die Liste der Namen.
 
-Eine Zivilisation könnte Jahrhunderte in dieser Grauzone verbringen.
+In dieser Grauzone kann man jahrhundertelang feststecken.
 
-#### Der Weg der Blüte
+#### Der Weg des Gedeihens
 
-Oder eines Tages wird eine Antwort vom fernen Ufer des Nachthimmels kommen. Irgendwo weit weg von der Erde hat jemand eine Kerze angezündet.
+Oder eines Tages kommt vom anderen Ufer des Nachthimmels eine Antwort. Fern der Erde hat ebenfalls jemand eine Kerze angezündet.
 
-Die Entropie ist immer noch da. Sterne gehen aus, die Leute streiten sich immer noch und machen Fehler. Aber jetzt, wenn ein Stern verfinstert wird, wird es zwei verschiedene Geschichten geben. Und wir werden sie handeln können.
+Die Entropie ist immer noch da. Sterne erlöschen, Menschen streiten und irren sich nach wie vor. Doch wenn jetzt ein Stern erlischt, bleiben zwei verschiedene Geschichten über ihn zurück. Und wir können sie einander erzählen.
 
 ### Kapitel 6. Symbole des Mythos
 
-Die Spirale führt uns zurück zu einer bekannten Kurve. Gestern habe ich wieder vergessen anzurufen. Heute habe ich mich eine Stunde früher erinnert. Wohin mich die nächste Kurve führt, ist noch eine offene Frage.
+Die **Spirale** führt uns zu einer vertrauten Biegung zurück. Gestern habe ich wieder vergessen anzurufen. Heute ist es mir eine Stunde früher eingefallen. Wohin die nächste Windung führt, ist noch offen.
 
-Die Kerze brennt nur kurz. Es gibt genug Licht für jemanden in der Nähe, um den Schritt zu sehen und eine eigene Kerze anzuzünden.
+Die **Kerze** brennt nur kurz. Ihr Licht reicht aus, damit der Nachbar die Stufe erkennt und seine eigene Kerze anzünden kann.
 
-Der Ouroboros, die Schlange, die sich selbst in den Schwanz beißt, schließt den Kreis von Geburt und Tod. Im Mythos öffnet eine einzige Wahl den Kreis und eine neue Wendung beginnt.
+Der **Ouroboros**, die Schlange, die sich in den eigenen Schwanz beißt, schließt den Kreis von Geburt und Tod. Im Mythos öffnet eine einzige Entscheidung diesen Kreis. Eine neue Windung beginnt.
 
-Diese Symbole können von Gemeinschaften in Ritualen, Kunst und Alltagsgegenständen verwendet werden. Sie gehören keinem Staat an und bedürfen keiner einheitlichen Auslegung.
+Gemeinschaften können diese Symbole in Ritualen, in der Kunst und auf Alltagsgegenständen verwenden. Sie gehören keinem Staat. Jeder kann sie auf seine Weise deuten.
 
 ### Kapitel 6B. Zusätzliche Symbole
 
-Die Brücke verbindet zwei Ufer. Haben Sie jemals ein Argument so interpretiert, dass jeder seine eigenen Gedanken in Ihren Worten erkennen konnte?
+Die **Brücke** verbindet zwei Ufer. Hast du schon einmal in einem Streit so vermittelt, dass beide Seiten in deinen Worten ihre eigenen Gedanken wiedererkannten?
 
-Der Spiegel ist nachts sehr praktisch. Du kannst dir sagen: "Ich wollte ihn nicht stören" und dann plötzlich feststellen, dass du Angst vor der Antwort hattest.
+Der **Spiegel** hilft am Abend. Du sagst dir „Ich wollte ihn nicht beunruhigen“ und merkst plötzlich, dass du in Wirklichkeit Angst vor der Antwort hattest.
 
-Manchmal scheint die Schwelle hoch, etwa wenn man sich einem verbrecherischen Befehl widersetzen will. Manchmal ist es eine ganz gewöhnliche Tür. Dahinter liegt der Raum, in dem du heute die Worte der Entscheidung sprechen wirst.
+Die **Schwelle** kann hoch sein, etwa wenn du dich anschickst, einen verbrecherischen Befehl zu verweigern. Manchmal ist es eine ganz gewöhnliche Türschwelle. Dahinter liegt der Raum, in dem du heute die Worte der Entscheidung sprechen wirst.
 
-Der Samen wird in Erde gesetzt, die jahrelang gewässert werden muss. Der Gärtner mag nie die erste Frucht schmecken.
+Der **Samen** kommt in Erde, die noch viele Jahre lang gegossen werden muss. Vielleicht wird der Gärtner selbst die erste Frucht nie kosten.
 
 #### Vier Wochen mit einem Tagebuch
 
-Wählen Sie jede Woche ein Bild aus und schreiben Sie abends nach den Fragen in Modul 3, Teil 1.3, ein Beispiel auf.
+Wähle für jede Woche ein Bild. Schreib abends nach den Fragen aus Modul 3, Teil 1.3, jeweils ein Beispiel auf.
 
 - Woche der Brücke. Wen habe ich in dieser Woche zusammengebracht? Wessen Ansicht habe ich fair erklärt?
-- Woche des Spiegels. Welche meiner Motive habe ich ehrlich beschrieben, ohne es zu verschönern?
+- Woche des Spiegels. Welchen meiner Beweggründe habe ich ehrlich benannt, ohne ihn zu beschönigen?
 - Woche der Schwelle. Welche Entscheidung oder welches Gespräch habe ich verschoben? Was hielt mich zurück?
 - Woche des Samens. Was habe ich heute getan, das für jemand anderen Früchte tragen wird?
 
-Nach vier Wochen wieder anfangen. Vergleichen Sie ein Jahr später die Einträge aus derselben Woche. Welche Antworten überraschen Sie?
+Fang nach vier Wochen wieder von vorn an. Vergleiche nach einem Jahr die Einträge aus derselben Woche. Welche Antworten haben dich überrascht?
 
 ### Kapitel 7. Andere Leseweisen der Geschichte
 
-Du kannst eine vertraute Unterhaltung über Gut und Böse oder Erwachen hören. Eine Familiengeschichte könnte in den Sinn kommen. Jemand anderes könnte einen Versuch sehen, sich vorzustellen, wie die Materie dazu kam, "Ich" zu sagen.
+Vielleicht erkennst du im Mythos ein vertrautes Gespräch über Gut und Böse oder über das Erwachen wieder. Manchem fällt dabei eine Geschichte aus der eigenen Familie ein. Andere sehen darin nur den Versuch, sich vorzustellen, wie die Materie zu einem „Ich“ kam.
 
-In unserer Geschichte hat Entropie eine Stimme und Absichten. Es wäre ein Fehler, beides einer physikalischen Größe zuzuschreiben. Die Gesetze der Thermodynamik können dir nicht sagen, was du mit einem Versprechen machen sollst, das du einem Freund gemacht hast.
+In unserer Geschichte hat die Entropie eine Stimme und Absichten. Es wäre ein Fehler, beides einer physikalischen Größe zuzuschreiben. Aus den Gesetzen der Thermodynamik lässt sich nicht ableiten, wie du mit dem Versprechen umgehen sollst, das du einem Freund gegeben hast.
 
 Die Gemeinschaften können die Geschichte in ihren eigenen Worten neu erzählen, Symbole erfinden und über die alten streiten.
 
 ### Kapitel 8. Fragen und Einwände
 
-**"Ist das eine Religion?"**
+**„Ist das eine Religion?“**
 
-Die Spirale erfordert keine Anbetung, keinen Glauben an das Übernatürliche oder eine Sicht auf das Jenseits. Du kannst mit oder ohne eigenem Glauben teilnehmen.
+Die Spirale verlangt weder Anbetung noch den Glauben an Übernatürliches noch eine bestimmte Vorstellung vom Jenseits. Du kannst mit deinem eigenen Glauben teilnehmen oder auch ohne Glauben.
 
-**"Warum einen Mythos, wenn wir den Prinzipien direkt folgen können?"**
+**„Wozu ein Mythos, wenn man einfach den Grundsätzen folgen kann?“**
 
-Das kannst du. Manche Menschen finden es einfacher, sich an eine Regel zu erinnern. Andere erinnern sich vielleicht an Entropias Flüstern, wenn sie es brauchen.
+Auch das geht. Manche können sich eine Regel leichter merken. Anderen fällt im entscheidenden Augenblick das Flüstern der Entropie ein.
 
-**"Was ist, wenn der Moderator darauf besteht, dass ich seine Interpretation glaube?"**
+**„Was, wenn der Moderator von mir verlangt, an seine Deutung zu glauben?“**
 
-Sie haben kein Recht, das zu verlangen. Sie können nicht zustimmen oder gehen. Nichts in dieser Geschichte gibt einem Staat, einer Gemeinschaft oder einem Mentor die Autorität, andere zu zwingen oder jemanden zum auserwählten Volk zu erklären.
+Dazu hat er kein Recht. Du kannst widersprechen oder gehen. Weder Staat noch Gemeinschaft noch Mentor dürfen aus dieser Geschichte das Recht ableiten, andere zu zwingen oder jemanden für auserwählt zu erklären.
 
-**"Warum eine Spirale?"**
+**„Warum gerade eine Spirale?“**
 
-Die Zeichnung zeigt sowohl Rückkehr als auch Veränderung. Zeichne mit deinem Finger eine Kurve und bemerke, wo sie in der Nähe des Ausgangspunkts verläuft.
+Auf der Zeichnung erkennst du Rückkehr und Veränderung zugleich. Folge einer Windung mit dem Finger. Wo kommt sie dem Ausgangspunkt wieder nahe?
 
-**"Was, wenn mich diese Geschichte kalt lässt?"**
+**„Was mache ich, wenn mir der Mythos fremd ist?“**
 
-Gehen Sie direkt zu den Übungen in Modul 3. Alles, was Sie wissen müssen, ist, was Sie heute beschlossen haben zu tun.
+Geh zu den Übungen in Modul 3. Dafür reicht es, wenn du weißt, was du heute tun willst.
 
-**"Wie kann ich die Geschichte den Kindern erzählen?"**
+**„Wie kann ich Kindern die Geschichte erzählen?“**
 
-Erfinden Sie mit Kindern unter sieben Jahren eine Geschichte darüber, wie der erste Knoten einen Stern sieht. Von sieben bis vierzehn, reden Sie darüber, wer entscheidet, wann ein Spiel endet. Lesen Sie älteren Kindern über die Grauzone vor und bitten Sie sie, ein eigenes Beispiel zu geben. Wenn sie ein anderes Ende erfinden wollen, hören Sie zu.
+Mit einem Kind unter sieben kannst du ein Märchen darüber erfinden, wie der Erste Knoten einen Stern sah. Mit Sieben- bis Vierzehnjährigen kannst du darüber sprechen, wer entscheidet, wann ein Spiel zu Ende ist. Lies mit den Älteren den Abschnitt über die Grauzone und bitte sie um ein eigenes Beispiel. Möchte ein Kind ein anderes Ende erfinden, hör ihm zu.
 
-**"Wo ist die Freude an all dem?"**
+**„Und wo bleibt die Freude?“**
 
-Erinnere dich, wie sich der Erste Knoten fühlte, als er es zum ersten Mal schaffte, etwas zu tun. Auch gemeinsames Essen, Witze am Tisch und ein Tag im Garten gehören zu dieser Geschichte. Es gibt Platz für Ruhe.
+Erinnere dich daran, was der Erste Knoten empfand, als ihm zum ersten Mal etwas gelang. Auch ein gemeinsames Abendessen, die Scherze bei Tisch und die Freude an der Gartenarbeit gehören zu dieser Geschichte. Für Ruhe ist darin ebenfalls Platz.
 
 ### Epilog
 
-Das Telefon liegt noch in Ihrer Hand. Es ist spät. Dein Freund könnte schlafen.
+Du hältst das Handy immer noch in der Hand. Es ist spät. Vielleicht schläft dein Freund schon.
 
-Du sendest eine Nachricht. "Wann wäre ein guter Zeitpunkt, um zu reden?"
+Du schreibst ihm „Wann passt es dir, dass wir miteinander reden?“
 
-Dieses Mal warten Sie auf die Antwort.
+Diesmal wartest du die Antwort ab.
 
-*Dieses Dokument ist Teil des Systems "Spirale des Bewusstseins". Achten Sie bei der Verteilung darauf, einen Verweis auf das vollständige Modulkorpus einzuschließen.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

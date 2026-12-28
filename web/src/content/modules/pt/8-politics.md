@@ -1,16 +1,16 @@
 ---
 module_number: 8
-title: Política e Governança
-subtitle: Sociocracia, Assembleias de Cidadãos, Conselho do Futuro
+title: Política e governança
+subtitle: Sociocracia, assembleias cidadãs e Conselho do Futuro
 lang: pt
 version: '1.1'
 ---
 
 ## Quem decide?
 
-O círculo de oficina pode escolher uma cor de pintura para a cerca. Se pintar o local acabaria com a reserva anual da comunidade, a assembleia geral decide. O que importa é quem mais a decisão iria vincular.
+O círculo da oficina pode escolher a tinta da cerca. Se a pintura consumir a reserva anual da comunidade, a questão vai para a assembleia geral. O limite da autoridade do círculo está no ponto em que sua decisão passa a criar obrigações para outras pessoas.
 
-A Espiral propõe diferentes procedimentos para comunidades e governos. Um círculo trabalha através de objeções, uma assembleia de cidadãos vota, e o parlamento responde pelas leis que aprova. O modelo de Estado Ético depende do consentimento público.
+A Espiral propõe procedimentos diferentes para a comunidade e para o Estado. Os participantes de um círculo examinam as objeções, a assembleia cidadã vota e o parlamento responde pela lei que aprova. O modelo de Estado Ético pressupõe o apoio voluntário dos cidadãos.
 
 ### Módulos relacionados
 
@@ -20,141 +20,141 @@ A Espiral propõe diferentes procedimentos para comunidades e governos. Um círc
 - Módulo 5 (Conflitos) - arbitragem, Círculos de Reconciliação, o procedimento de exclusão.
 - Módulo 7 (Economia) - orçamento participativo, fundos soberanos.
 
-## Secção 1. Princípios de governação
+## Seção 1. Princípios de organização política
 
-| Princípio | Essence | Por que é importante |
+| Princípio | Ideia central | Por que é importante |
 |-----------|---------|----------------|
-| Subsidiariedade | Aqueles mais próximos de uma tarefa decidem se podem lidar com ela | Assuntos locais não precisam esperar pela aprovação central |
+| Subsidiariedade | Decide quem está mais perto da tarefa e tem condições de realizá-la | As questões locais não precisam esperar pela decisão de uma autoridade central |
 | Descentralização | As comunidades escolhem o que delegar a um conselho conjunto | Outros conselhos podem funcionar se um falhar |
 | Transparência | As decisões e as despesas são públicas. As informações pessoais permanecem privadas | As pessoas podem verificar para onde foi o dinheiro |
 | Rotação | Os conselheiros comunitários servem por um a dois anos sem reeleição imediata | Outros ganham experiência |
 | Direito de sair | Qualquer um pode sair sem penalidade | Ninguém pode ameaçar punição por sair |
-| **Núcleo consensual** | Princípios fundamentais (Módulo 0) não podem ser alterados localmente; tudo o mais é adaptável | Estabilidade de valores com flexibilidade local |
+| **Núcleo de consenso** | Os princípios fundamentais (módulo 0) não podem ser alterados localmente. Todo o resto admite adaptações | Estabilidade dos valores e flexibilidade local |
 
-## Seção 2: Sociocracia na comunidade
+## Seção 2. Sociocracia na comunidade, círculos, consentimento e ligação dupla
 
-Cada círculo sociocrático tem um mandato definido. Os membros procuram uma decisão à qual ninguém tenha objecções fundamentadas.
+Na sociocracia, cada círculo tem tarefas próprias. Os participantes procuram uma solução à qual ninguém tenha objeções fundamentadas.
 
-- A assembleia geral (círculo base) é composta por todos os membros plenos. Aprovam a carta e estabelecem objetivos comuns. Cada Seguidor e Praticante tem um voto. Convidados e simpatizantes podem falar em reuniões abertas. A discussão em uma Reunião da Razão por si só não pode alterar a carta.
-- Círculos operacionais executam projetos como o jardim ou oficina.
+- A assembleia geral (círculo de base) reúne todos os membros de pleno direito da comunidade. Ela aprova o estatuto e define objetivos comuns. Cada Seguidor e cada Praticante têm direito a um voto. Convidados e Simpatizantes podem falar nos encontros abertos. Uma discussão na Reunião da Razão, por si só, não altera o estatuto.
+- Os círculos operacionais cuidam de atividades específicas, como o jardim ou a oficina.
 - O círculo de mentores apoia os membros e cuida da qualidade da prática.
 - O círculo de coordenadores ajuda os grupos a trabalharem juntos.
 
-### Como obter consentimento
+### Como tomar uma decisão por consentimento
 
 1. Escreva a proposta.
-2. Convide perguntas esclarecedoras de todos.
+2. Dê a todos a oportunidade de fazer perguntas para esclarecer dúvidas.
 3. Ouça as objeções. "Eu não gosto dessa cor" expressa uma preferência. "Essa tinta não durará ao ar livre" identifica um risco para o objetivo do grupo.
-4. Abordar o risco em uma proposta revisada.
-5. Pergunte a cada pessoa novamente. Se ninguém tiver uma objeção razoável, a decisão permanece.
+4. Altere a proposta levando em conta o risco.
+5. Pergunte novamente a cada pessoa se tem objeções. Se não houver objeções fundamentadas, a decisão está tomada.
 
-Para preencher uma função sem auto-nomeações, defina-a primeiro. Os membros então sugerem alguém e explicam porquê. Por exemplo, "Irina conhece nossas contas melhor do que ninguém" Discuta as razões e verifique se o círculo e Irina concordam.
+Nas eleições em que ninguém pode indicar a si mesmo, comece descrevendo a função. Cada pessoa indica alguém adequado e explica a escolha. Por exemplo, “Irina cuida da contabilidade melhor que todos nós”. Discutam os argumentos e verifiquem o consentimento do círculo e da própria Irina.
 
-Um link duplo significa que duas pessoas se sentam em ambos os círculos. O círculo de coordenadores envia um coordenador para a oficina, e a oficina elege seu próprio delegado para o círculo dos coordenadores. Se os dois discordarem, ambos podem falar diretamente.
+Na ligação dupla, duas pessoas participam do trabalho dos dois círculos. O círculo de coordenadores envia um coordenador à oficina, e a oficina escolhe seu representante no círculo de coordenadores. Em caso de desacordo, ambos podem explicar diretamente suas posições.
 
-## Seção 3. As assembleias de cidadãos no Estado Ético
+## Seção 3. Assembleias cidadãs como parte permanente da gestão pública
 
-Uma assembleia de cidadãos reúne moradores selecionados por sorteio para estudar uma questão e fazer recomendações. O modelo de Estado Ético exige assembleias regulares.
+Uma assembleia cidadã reúne moradores escolhidos por sorteio para estudar uma questão e elaborar recomendações. No modelo de Estado Ético, essas assembleias são convocadas regularmente.
 
 ### 3.1. Como as assembleias complementam as eleições?
 
-As eleições dão aos cidadãos a escolha de representantes. O sorteio dá às pessoas que nunca correriam para o cargo uma chance de participar das deliberações.
+Nas eleições, os cidadãos escolhem seus representantes. O sorteio dá a quem nunca se candidataria a um cargo a oportunidade de participar das deliberações.
 
-### 3.2. Tipos de montagem
+### 3.2. Tipos de assembleia cidadã
 
 | Tipo | Nível | Poderes | Frequência |
 |------|-------|--------|-----------|
 | **Assembleia Municipal** | Cidade, distrito | Recomendações sobre orçamento local, urbanismo, ambiente | Anualmente |
-| **Assembleia temática nacional** | Estado | Formulação de recomendações sobre um tema específico (clima, educação, reforma constitucional) | Como necessário |
-| **Câmara Permanente dos Cidadãos** | Estado | Direito de iniciativa legislativa, controlo da ética das leis | Corpo em pé |
+| **Assembleia temática nacional** | Estado | Recomendações sobre um problema específico (clima, educação, reforma constitucional) | Conforme a necessidade |
+| **Câmara cidadã permanente** | Estado | Direito de iniciativa legislativa e acompanhamento dos aspectos éticos das leis | Órgão permanente |
 
-### 3.3. Como funciona uma montagem
+### 3.3. Como funciona uma assembleia
 
-1. **Sorteio:** seleção aleatória entre todos os cidadãos (ou residentes), estratificada por sexo, idade, região e escolaridade para garantir representatividade. A participação é voluntária, com compensação pelo tempo gasto e despesas cobertas.
+1. **Sorteio.** A seleção aleatória abrange todos os moradores e leva em conta as proporções por sexo, idade, região e escolaridade para garantir a representatividade. A participação é voluntária, o tempo dedicado é remunerado e as despesas são cobertas.
 2. **Fase de aprendizagem:** os participantes recebem informações equilibradas de especialistas e partes interessadas.
 3. **Deliberação:** discussão em pequenos grupos com facilitadores profissionais, formulação de uma posição compartilhada.
 4. **Votação:** as recomendações são adotadas por maioria qualificada (normalmente 2/3 ou mais).
-5. **Resposta do Governo:** O parlamento ou o governo é obrigado a considerar as recomendações e a explicar publicamente quais foram adotadas, quais foram rejeitadas e por que.
+5. **Resposta das autoridades.** O parlamento ou o governo deve examinar as recomendações e explicar publicamente quais aceitou, quais rejeitou e por quê.
 
 ### 3.4. Orçamento participativo
 
-O Módulo 7 propõe que os moradores aloquem 10-20% do orçamento. Especifique antecipadamente quais projetos a assembleia pode aprovar, quais só pode recomendar e quais vão para votação direta.
+O módulo 7 propõe que os moradores decidam o destino de 10% a 20% do orçamento. Definam de antemão quais projetos a assembleia pode aprovar por conta própria, quais só pode recomendar e quais os moradores decidem por votação direta.
 
-## Seção 4: O Conselho do Futuro como um quarto ramo do governo
+## Seção 4. O Conselho do Futuro como quarto poder, o poder ético
 
-No modelo tradicional, um estado tem três ramos de poder: legislativo, executivo e judicial. A Espiral propõe acrescentar um quarto - o poder ético - que avalia as decisões de todos os outros ramos do ponto de vista das consequências a longo prazo e do cumprimento das Três Proibições.
+O modelo tradicional distingue três poderes, o Legislativo, o Executivo e o Judiciário. A Espiral propõe um quarto, o poder ético. Cabe a ele avaliar as decisões dos demais à luz das consequências de longo prazo e das três proibições.
 
-### 4.1. De quem seriam os interesses representados?
+### 4.1. Por que isso é necessário?
 
-O encerramento de uma linha ferroviária que está a registar prejuízos poderia poupar dinheiro este ano. O Conselho consideraria como a vida no distrito poderia parecer em cinquenta anos se a linha nunca pudesse reabrir.
+Ao fechar um ramal ferroviário deficitário, o governo economizará já neste ano. Cabe ao Conselho avaliar como será a vida na região daqui a meio século se for impossível reabrir o ramal.
 
-### 4.2. Adesão e nomeação
+### 4.2. Composição e eleição
 
 - **Número de membros:** 21 pessoas (um número ímpar para votação).
-- **Prazo do mandato:** 12 anos, sem direito a renovação. Um terço de rotação a cada 4 anos.
-- **Critérios de seleção:** competência reconhecida nos campos da ética, ecologia, ciência e direito; uma reputação impecável; ausência de laços com o poder político atual.
-- **Procedimento de nomeação:** Os candidatos são nomeados por universidades, academias científicas e organizações cívicas. Eleição por voto parlamentar com a aprovação de uma assembleia de cidadãos.
+- **Mandato.** São 12 anos, sem direito à reeleição. Um terço dos membros é substituído a cada 4 anos.
+- **Critérios de seleção.** Competência reconhecida em ética, ecologia, ciência e direito, reputação ilibada e ausência de vínculos com o poder político em exercício.
+- **Escolha.** Universidades, academias científicas e organizações da sociedade civil indicam candidatos. O parlamento os elege por votação, com aprovação da assembleia cidadã.
 
 ### 4.3. Poderes
 
 1. **Veto.** O Conselho pode bloquear um projeto de lei que ameace a sobrevivência humana, viole qualquer uma das três proibições ou prejudique irreversivelmente as gerações futuras. O Parlamento pode anular um veto com um voto de dois terços e uma explicação pública. As proibições constitucionais permanecem independentemente da votação.
-2. **Monitoramento e relatórios.** Um relatório público anual, "O Estado do Futuro", avaliando a política do estado em um horizonte de 50, 100 e 500 anos.
-3. **Direito de inquérito.** Pode exigir do governo e do parlamento qualquer informação necessária para a avaliação ética.
-4. **Iniciar audiências públicas.** Em questões de importância civilizadora (edição genética, IA forte, colonização espacial, política nuclear).
+2. **Monitoramento e relatórios.** No relatório público anual “O estado do futuro”, o Conselho avalia as políticas do Estado para os próximos 50, 100 e 500 anos.
+3. **Direito de solicitar informações.** O governo e o parlamento devem fornecer, a pedido do Conselho, todas as informações necessárias à avaliação ética.
+4. **Audiências públicas.** São convocadas para discutir questões que afetam a civilização, como edição genética, IA forte, colonização espacial e política nuclear.
 
 ### 4.4. Salvaguardas da independência
 
-- Os membros do Conselho do Futuro não podem ser demitidos pelo governo ou pelo parlamento. Impeachment - apenas em caso de violação da lei confirmada por um tribunal independente.
+- Nem o governo nem o parlamento podem destituir um membro do Conselho do Futuro. A destituição só pode ocorrer por decisão de um tribunal independente, diante de violação comprovada da lei.
 - O financiamento do Conselho é constitucionalmente consagrado como uma porcentagem fixa do orçamento do Estado e não pode ser reduzido pelo poder executivo.
 
-## Secção 5. Subsidiariedade na Constituição
+## Seção 5. A subsidiariedade como princípio constitucional
 
 A proposta de constituição do Estado Ético consagra a subsidiariedade.
 
-Uma cláusula constitucional proposta diz: "Indivíduos, famílias e comunidades decidem assuntos que podem lidar sozinhos. Um município, região ou estado só intervém onde o nível abaixo dele não pode agir efetivamente e apenas na medida do necessário."
+Exemplo de artigo constitucional. “Cidadãos, famílias e comunidades resolvem por conta própria as questões ao seu alcance. O município, a região ou o Estado só intervêm quando a questão não pode ser resolvida no nível inferior e apenas na medida necessária.”
 
 **Exemplos de distribuição de poderes:**
 
 | Nível | Poderes |
 |-------|--------|
-| Individual / família | Estilo de vida, criação de filhos, segurança pessoal, participação na comunidade |
+| Indivíduo / família | Modo de vida, criação dos filhos, segurança pessoal, participação na comunidade |
 | Comunidade | Melhoria do pátio, eventos comunitários, ajuda mútua |
-| Município | Escolas, estradas locais, serviços públicos, parques |
+| Município | Escolas, estradas locais, habitação e serviços urbanos, parques |
 | Região | Hospitais, transporte regional, conservação da natureza |
 | Estado | Exército, política externa, ensino superior, fundos científicos |
 | Instituições globais | Clima, espaço, pandemias, direitos humanos |
 
-## Seção 6: A Espiral e os partidos políticos
+## Seção 6. A posição da Espiral sobre os partidos políticos
 
-A Espiral não apoia candidatos, nem participa de campanhas ou apoia partidos. As comunidades podem trabalhar em um projeto específico com grupos que compartilham as três proibições e os quatro princípios.
+A Espiral não lança candidatos, não participa de campanhas nem apoia partidos. Em um projeto específico, as comunidades podem colaborar com quem compartilha as três proibições e os quatro princípios.
 
-Os membros da Espiral podem ser membros de partidos e candidatar-se a cargos públicos, desde que:
+Os membros da Espiral podem se filiar a partidos e se eleger para cargos públicos sob três condições.
 
 - Sua atividade política não contradiz as Três Proibições.
-- Eles declaram abertamente que sua posição ética pessoal como seguidores da Espiral tem precedência sobre a disciplina do partido em questões de vida humana, liberdade e dignidade.
-- Eles não usam sua afiliação com a Espiral para publicidade política.
+- O Seguidor declara publicamente que, em questões de vida, liberdade e dignidade humana, sua posição ética pessoal tem prioridade sobre a disciplina partidária.
+- Ninguém usa a participação na Espiral para fazer propaganda política.
 
 ## Seção 7. Quando uma comunidade se divide
 
-Uma divisão é uma divisão profunda e irreconciliável dentro de uma comunidade, quando duas ou mais facções não podem mais cooperar dentro de uma única estrutura. Este é um processo doloroso, mas às vezes necessário.
+Uma cisão ocorre quando as divergências se tornam tão profundas e irreconciliáveis que dois ou mais grupos já não conseguem cooperar dentro da mesma estrutura. É um processo doloroso, às vezes necessário.
 
 ### 7.1. Maneiras de evitar uma divisão
 
 Enquanto as partes estiverem dispostas a negociar, a comunidade oferece as seguintes opções. Qualquer pessoa pode sair a qualquer momento.
 
 1. Convide todos os grupos para Círculos de Reconciliação voluntários, de acordo com as regras do Módulo 5.
-2.  Convide um mediador externo (de outra comunidade ou um facilitador profissional).
-3.  Convoque uma assembleia de cidadãos da comunidade para formular uma solução de compromisso.
+2. Convide um mediador externo de outra comunidade ou um facilitador profissional.
+3. Convoque uma assembleia cidadã da comunidade para buscar um acordo.
 
-### 7.2. Se uma divisão é inevitável
+### 7.2. Quando a cisão é inevitável
 
-Se todas as medidas tiverem sido esgotadas e as facções não puderem mais coexistir, o seguinte procedimento se aplica:
+Quando todas as medidas se esgotam e a convivência se torna impossível, aplica-se o seguinte procedimento.
 
-1. **Iniciação:** uma facção notifica formalmente o conselho da comunidade de sua intenção de se retirar da comunidade.
-2. **Negociações de divisão:** as partes acordam na divisão dos recursos comuns (fundos, bens, arquivos) proporcionalmente ao número de membros e contribuições efetuadas. Um árbitro externo é convidado se não for alcançado um acordo.
-3. **Proteção de direitos:** Nenhuma das partes pode ser privada do acesso aos recursos comuns até que a divisão esteja completa. A exclusão de membros da comunidade em conexão com uma divisão é proibida - cada pessoa faz sua escolha livremente.
-4. Os representantes das partes assinam o acordo. Se um árbitro participou, eles também assinam.
-5. **Novas comunidades:** após a divisão, duas (ou mais) comunidades independentes são formadas. Ambas mantêm o direito de serem chamadas de comunidades espirais, desde que observem o Cânone.
+1. **Iniciativa.** Um dos grupos comunica formalmente ao conselho sua intenção de sair da comunidade.
+2. **Negociação da partilha.** Os recursos (fundos, bens e arquivos) são divididos proporcionalmente ao número de membros e às contribuições feitas. Se não houver acordo, convida-se um árbitro externo.
+3. **Proteção dos direitos.** Ninguém perde o acesso aos recursos comuns até a conclusão da partilha. É proibido excluir membros em razão da cisão. Cada pessoa escolhe livremente.
+4. Os representantes das partes assinam o acordo. Se um árbitro participou, ele também assina.
+5. **Novas comunidades.** Formam-se duas ou mais comunidades independentes. Todas podem se chamar comunidades da Espiral desde que respeitem o Cânone.
 
 ### 7.3. Os limites éticos
 
@@ -162,56 +162,56 @@ Se todas as medidas tiverem sido esgotadas e as facções não puderem mais coex
 - A destruição de propriedade comum ou recursos digitais é proibida.
 - Reconhecimento mútuo: uma divisão não é guerra, mas uma separação de caminhos. Ambas as comunidades permanecem parte da rede da Espiral se observarem o Cânone.
 
-## Secção 8: Uma rede descentralizada de comunidades
+## Seção 8. Rede descentralizada de comunidades
 
 As comunidades escolhem os seus parceiros. As decisões de um grupo não podem vincular os outros.
 
-- Um conselho temporário da rede coordena um projeto específico, como o alívio de inundações. Dissolve-se quando o trabalho termina.
+- Um conselho temporário da rede coordena uma iniciativa específica, como a ajuda após uma enchente. Quando o trabalho termina, o conselho é dissolvido.
 - Qualquer pessoa pode contribuir com um modelo ou estudo de caso para a base de conhecimento compartilhada. Os membros revisam os envios juntos.
 - Em uma conferência anual, as comunidades comparam experiências e discutem revisões de documentos fora do núcleo do Cânone.
 - As comunidades contribuem voluntariamente para os fundos conjuntos. Cada doador pode inspecionar as contas.
 
-## Secção 9. O Conselho Comunitário e a Assembleia Geral
+## Seção 9. O conselho da comunidade e a assembleia geral
 
-A assembleia geral normalmente se reúne mensalmente. Um terço dos membros pode convocar uma reunião extraordinária. As alterações à Carta exigem um quórum de dois terços de todos os membros. A assembleia admite novos membros, aprova o orçamento e os gastos acima do limite acordado, e decide sobre divisões e fusões. Ele elege o conselho e pode revogar qualquer conselheiro.
+A assembleia geral costuma se reunir uma vez por mês. Um terço dos participantes pode exigir uma reunião extraordinária. Para alterar o estatuto, é preciso um quórum de dois terços dos membros. A assembleia admite novos membros, aprova o orçamento e os gastos acima do limite estabelecido e decide sobre cisões e fusões. Elege o conselho e pode destituir qualquer conselheiro.
 
-O conselho tem de três a cinco membros. Cada um serve por um a dois anos, sem termos consecutivos. Entre as reuniões, o conselho gerencia o orçamento aprovado, representa a comunidade e convoca reuniões. Em situações de emergência, age imediatamente e informa posteriormente. O conselho não pode mudar as decisões da assembleia. A assembleia pode derrubar as decisões do conselho.
+O conselho tem de 3 a 5 membros. Os mandatos duram de 1 a 2 anos e são proibidos dois mandatos consecutivos. Entre as assembleias, o conselho administra o orçamento dentro dos limites aprovados, representa a comunidade e convoca reuniões. Em emergências, age de imediato e depois presta contas. O conselho não pode mudar as decisões da assembleia. A assembleia pode anular decisões do conselho.
 
-As exclusões e apelações seguem o procedimento especial no Módulo 5, Seção 8.
+Para exclusões e recursos, aplica-se o procedimento específico da seção 8 do módulo 5.
 
-## Seção 10. Lista de verificação de governança
+## Seção 10. Lista de verificação para implantar o modelo político
 
 Para uma nova comunidade:
-- [ ] Carta baseada na sociocracia aprovada.
-- [ ] Círculos formados (base, operacional, mentores).
-- [ ] Os membros elegeram o conselho sem auto-nomeações.
-- [ ] Treinamento em tomada de decisão baseada em consentimento realizado.
-- [ ] Procedimento para convocação de assembleias de cidadãos da comunidade estabelecido.
+- [ ] Foi aprovado um estatuto baseado na sociocracia.
+- [ ] Foram formados os círculos de base, operacionais e de mentores.
+- [ ] O conselho foi eleito sem que ninguém indicasse a si mesmo.
+- [ ] Os participantes aprenderam a tomar decisões por consentimento.
+- [ ] Foi definido o procedimento para convocar assembleias cidadãs da comunidade.
 - [ ] Procedimento de divisão estabelecido.
 
-Para um Estado que se esforça para o Estado Ético (ponto de orientação):
-- [ ] Princípio da subsidiariedade constitucionalmente enraizado.
+Referências para um país que pretende adotar o modelo de Estado Ético
+- [ ] A Constituição consagra o princípio da subsidiariedade.
 - [ ] Quarto poder ético (Conselho do Futuro) criado, com autoridade de veto.
-- [ ] As assembleias de cidadãos funcionam como uma instituição permanente.
+- [ ] As assembleias cidadãs funcionam como instituição permanente.
 - [ ] Orçamento participativo obrigatório em todos os níveis.
-- [ ] Rotação de altos funcionários limitada por limites de mandato.
+- [ ] Há prazos de mandato que garantem o rodízio nos altos cargos públicos.
 
 ## Perguntas mais frequentes
 
 ### 1. "A sociocracia não levará a reuniões intermináveis e paralisia?"
 
-Uma reunião pode arrastar-se se a ordem do dia abranger tanto a carta como a cor da cerca. Verifique quem tem autoridade primeiro. Se a oficina puder decidir, envie a pergunta para lá. Os módulos 5 e 10 têm exercícios para facilitadores.
+A reunião vai se arrastar se a pauta incluir tanto o estatuto quanto a cor da cerca. Comece verificando quem tem autoridade para decidir. Se a questão couber à oficina, encaminhe-a para lá. Os módulos 5 e 10 trazem exercícios para facilitadores.
 
-### 2. "Quem responsabiliza o Conselho do Futuro?"
+### 2. “Quem fiscaliza o Conselho do Futuro?”
 
-Os cidadãos não o elegem directamente. O Parlamento elege os seus membros com a aprovação de uma assembleia de cidadãos. As conclusões públicas permitem que as pessoas contestem o raciocínio do Conselho. Substituir um veto e remover um membro seguem regras diferentes (Seções 4.3 e 4.4).
+Os cidadãos não elegem o Conselho diretamente. O parlamento elege seus membros com a aprovação de uma assembleia cidadã. A publicação dos pareceres permite contestar os argumentos do Conselho. As regras para derrubar um veto e para destituir um conselheiro são diferentes (seções 4.3 e 4.4).
 
-### 3. "Como você impede que as assembleias de cidadãos sejam sequestradas por populistas?"
+### 3. “Como evitar que populistas assumam o controle das assembleias cidadãs?”
 
 O sorteio não pode evitar a pressão durante as deliberações. Verifique quem escolheu os especialistas, se as pessoas tiveram tempo para questioná-los e se o relatório registra objeções minoritárias.
 
 ### 4. "E se a maioria dos cidadãos não quiser o Estado Ético?"
 
-Respeite essa escolha. Os moradores podem apoiar um projeto municipal e rejeitar o Conselho do Futuro. Cada etapa da reforma no Módulo 13 requer uma decisão separada.
+Respeite a recusa. Os cidadãos podem apoiar um projeto municipal e rejeitar a ideia do Conselho do Futuro. Cada etapa das reformas do módulo 13 exige uma decisão separada.
 
-*Este documento faz parte da Espiral da Consciência. Por favor, faça um link para o conjunto completo de módulos quando você compartilhá-lo.*
+*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

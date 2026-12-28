@@ -1,19 +1,19 @@
 ---
 module_number: 98
 title: Como formar uma comunidade
-subtitle: Do primeiro encontro à rede sustentável — Um guia prático
+subtitle: Guia prático do primeiro encontro a uma rede estável
 lang: pt
 audience: Mentores, coordenadores, todos
 path: mentor
 ---
 
-## Começando a usar
+## Por onde começar
 
-"Estou lendo o Cânone. Você gostaria de se encontrar para tomar chá na quarta-feira e conversar sobre as partes que não temos certeza?"Duas pessoas são suficientes para a primeira reunião. Você não precisa da permissão de outra comunidade para falar.
+“Estou lendo o Cânone. Quer tomar um chá na quarta-feira e conversar sobre o que desperta dúvidas?” Para a primeira reunião, bastam duas pessoas. Ninguém precisa da autorização de outras comunidades para conversar.
 
 ### Quem convidar
 
-Compartilhe o Manifesto e o Cânone com uma a três pessoas que você conhece. Tente um colega, um vizinho, um pai da escola ou alguém com quem você já se voluntariou. Em um grupo de interesse, diga o que você gostaria de tentar e sugira um horário para se encontrar.
+Apresente o Manifesto e o Cânone a uma, duas ou três pessoas conhecidas. Pode ser um colega, um vizinho, alguém do grupo de pais da escola ou de um projeto de voluntariado. Num grupo de interesses comuns, conte o que gostaria de experimentar e sugira um horário para se conhecerem.
 
 Observe se vocês conseguem ouvir um ao outro por três minutos sem interromper. Alguém que é cético, mas quer tentar uma prática, já lhe dá algo para discutir na próxima vez.
 
@@ -21,167 +21,167 @@ Observe se vocês conseguem ouvir um ao outro por três minutos sem interromper.
 
 | Formato | Prós | Contras |
 |--------|------|------|
-| Em pessoa | Mais fácil trabalhar em algo juntos | Tempo de viagem |
-| Online | As pessoas podem participar de diferentes cidades | Fadiga da tela |
+| Presencial | É mais fácil fazer algo em conjunto | É preciso se deslocar até o local |
+| On-line | É possível participar de cidades diferentes | Passar tempo diante da tela cansa |
 | Híbrido | Os participantes podem escolher como participar | Alguém precisa acompanhar as perguntas no chat |
 
-Se vocês moram longe, comece com uma ligação. Veja se uma visita trimestral funcionaria. Peça permissão a todos antes de gravar.
+Se todos moram longe uns dos outros, comecem com uma ligação. Vejam se seria possível se encontrar pessoalmente uma vez por trimestre. Antes de gravar a conversa, peçam o consentimento de cada pessoa.
 
 ### O que ler
 
-Aproveite cerca de 10 minutos para o Manifesto e 20 para o Cânone (Módulo 0). Marque uma passagem que você gostaria de discutir.
+Reserve cerca de 10 minutos para o Manifesto e 20 para o Cânone (módulo 0). Marque a lápis uma passagem que gostaria de discutir.
 
-Para um teste curto, escolha uma tarefa e concorde em como qualquer pessoa pode optar por sair. Abra o menu [Exemplo de turno e folha de trabalho de acordo](/pt/project/#worksheet) durante a reunião.
+Para uma experiência breve, escolham uma tarefa e combinem de antemão como cada pessoa poderá recusar. Vocês podem abrir o [exemplo da escala de turnos e o formulário de acordo](/pt/project/#worksheet) durante a reunião.
 
 ## Uma primeira reunião de duas horas
 
-A reunião introdutória e a cerimônia de união duram duas horas cada. São ocasiões separadas. Os convidados podem ouvir, pular os exercícios e sair. Para se tornar um Seguidor, uma pessoa aprende sobre direitos e deveres, faz perguntas e fala livremente as Palavras de Escolha. Permita tempo para dúvidas. O silêncio, ajudar ou receber ajuda nunca faz de alguém um membro.
+O encontro de apresentação e a cerimônia de adesão duram duas horas cada. São encontros diferentes. Quem vem como convidado pode ouvir a todos, recusar as práticas e sair. Para se tornar Seguidor, a pessoa conhece em separado seus direitos e deveres, faz perguntas e pronuncia as Palavras de Escolha por vontade própria. Se houver dúvidas, deem tempo a ela. Nem o silêncio, nem a participação no trabalho, nem o recebimento de ajuda tornam alguém membro da comunidade.
 
-Ao final da reunião, decida se você quer se encontrar novamente. A participação não o compromete a se tornar um membro.A cerimônia para ingressar como um seguidor é um evento separado (Módulo 0).
+Ao fim da reunião, decidam se querem se encontrar de novo. O primeiro encontro não cria obrigação de entrar na comunidade. A cerimônia simples de adesão do Seguidor ocorre em separado (módulo 0).
 
-### Modelo de Agenda
+### Modelo de pauta
 
-**1. Círculo de Introdução (20 minutos)**
+**1. Roda de apresentações (20 minutos)**
 
 Cada participante (incluindo o iniciador) fala — sem interrupção — sobre três coisas:
 - Por que estou aqui? O que me trouxe para a Espiral — experiência pessoal, não raciocínio abstrato.
 - O que eu espero? O que eu quero da comunidade – apoio, projetos conjuntos, práticas, significado?
-- O que me preocupa? Tenho preocupações, dúvidas, medos — nomeie-os.
+- O que me preocupa? Quem quiser pode falar de seus receios, dúvidas e medos.
 
-Quando uma pessoa fala, o resto ouve. É bom passar. Divida os 20 minutos igualmente, incluindo o facilitador. Com cinco pessoas, isso é quatro minutos cada.
+Enquanto uma pessoa fala, as demais escutam. Qualquer um pode passar a vez. Dividam os 20 minutos igualmente entre todos, inclusive quem conduz a reunião. Se forem cinco pessoas, cada uma terá quatro minutos.
 
 **2. Leitura do Cânone (15 minutos)**
 
-Levem as três primeiras seções do Cânone em voz alta. Eles cobrem os dois axiomas, Três Proibições e Quatro Princípios. Deixe um minuto de silêncio depois.
+Revezem-se na leitura em voz alta das três primeiras seções do Cânone, sobre os dois axiomas, as três proibições e os quatro princípios. Depois, reservem um minuto de silêncio.
 
 **3. Discussão (40 minutos)**
 
-Três rodadas de ~13 minutos. O facilitador faz perguntas — todos respondem voluntariamente:
+São três rodadas de cerca de 13 minutos. O facilitador faz as perguntas e responde quem quiser.
 
-- **Rodada 1: O que ressoou?** Que axioma, proibição ou princípio desencadeou um "sim" interior? O que parecia auto-evidente?
+- **Rodada 1. O que fez sentido para você?** Que axioma, proibição ou princípio despertou um “sim” interior? O que pareceu evidente por si só?
 - **Rodada 2. O que você questiona?** Você pode desafiar as próprias proibições e a maneira como as interpretamos. Dê um exemplo. Quem poderá ser prejudicado pela decisão proposta? Ninguém nesta reunião pode votar para suspender uma proibição.
 - **Rodada 3: O que te assusta?** Há algo na Espiral que cause ansiedade? Por exemplo: "Isso pode se tornar uma seita?", "Como isso se encaixa com minha fé?", "Isso é arriscado sob o regime atual?"
 
-Se você ficar sem tempo, anote uma pergunta aberta para a próxima vez.
+Se faltar tempo para responder, registrem a questão em aberto para o próximo encontro.
 
 **4. Três Práticas (10 minutos)**
 
-Faça três práticas do Módulo 3 juntos:
-- Intenção da manhã (adaptado: "Que intenção eu trago para esta comunidade?")
-- Escudo Digital (adaptado: um minuto de silêncio sem telefones)
-- Reflexão da noite (adaptado: "O que estou levando desta reunião?")
+Façam juntos as três práticas do módulo 3, com pequenas adaptações.
+- Intenção da Manhã (“Que intenção trago para esta comunidade?”)
+- Escudo Digital (um minuto de silêncio sem celulares)
+- Reflexão da Noite (“O que levo deste encontro?”)
 
-Use os sete minutos restantes para ouvir de qualquer um que queira compartilhar impressões.
+Reservem os sete minutos restantes para ouvir as impressões de quem quiser falar.
 
 **5. Planejamento (30 minutos)**
 
-Acordos concretos para sair com:
+Antes de sair, combinem os seguintes pontos.
 
-- **Ritmo de reunião:** Com que frequência? Semanal? De duas em duas semanas? Dia da semana, hora, duração.
-- **Formato:** presencial, online, misto? Onde nos encontramos da próxima vez?
-- Escolha como você quer manter contato, por exemplo, por mensagens ou e-mail. Pergunte antes de adicionar alguém a um chat.
-- **Próximo tópico de reunião:** O que ler / discutir? Sugerir Módulo 2 (Ética) ou Módulo 3 (Praticas).
+- **Frequência.** Com que frequência vão se reunir? Em que dia, a que horas e por quanto tempo?
+- **Formato.** Presencial, on-line ou híbrido? Onde será a próxima reunião?
+- Escolham um meio de contato, como um aplicativo de mensagens ou e-mail. Só adicionem pessoas ao chat com o consentimento delas.
+- **Tema do próximo encontro.** O que ler e discutir? Podem sugerir o módulo 2 (Ética) ou o módulo 3 (Práticas).
 - **Quem faz o quê:** Quem traz o chá? Quem prepara um breve resumo do módulo? Quem facilita a próxima reunião?
 
-Envie um registro dos acordos para aqueles que pediram um.
+Enviem o registro do que foi combinado a quem pedir uma cópia.
 
 **6. Fechamento (5 minutos)**
 
-Convide cada pessoa a descrever como se sente em uma palavra. O facilitador vai por último. Deixe as respostas sem discussão.
+Quem quiser pode dizer em uma palavra como está se sentindo. O facilitador fala por último. Não é preciso discutir as respostas.
 
-## Compartilhando o trabalho
+## Como dividir o trabalho
 
-Se houver dois de vocês, um pode liderar a reunião e o outro pode fazer anotações e enviar um lembrete. Troque da próxima vez.
+Se forem duas pessoas, uma pode conduzir a reunião e a outra registrar as decisões e lembrar a data seguinte. No encontro seguinte, troquem de função.
 
-### Três papéis rotativos
+### Três funções em rodízio
 
-| Função | O que eles fazem | Termo |
+| Função | Atribuições | Duração |
 |------|-------------|------|
-| **Facilitador de reunião** | Prepara a agenda, observa o tempo, mantém o círculo | Uma reunião, depois passa |
-| **Note Keeper para Android** | Registra acordos, envia um breve resumo | 1–2 meses, depois passa |
+| **Facilitador** | Prepara a pauta, controla o tempo e conduz o círculo | Um encontro, depois passa a função a outra pessoa |
+| **Responsável pelos registros** | Anota os acordos e envia um breve resumo | 1 a 2 meses, depois passa a função a outra pessoa |
 | Pessoa de contato | Gerencia o chat e envia lembretes | 3 a 6 meses |
 
-Esses limites de tempo se aplicam às funções de reunião. Qualquer pessoa pode tentar uma função ou recusá-la.
+Esses prazos valem para o trabalho nos encontros. Qualquer pessoa pode experimentar uma função e desistir dela.
 
 ### Chegar a um acordo
 
-Anote a proposta, faça perguntas e ouça objeções. Suponha que você planeja se encontrar às quartas-feiras, mas a pessoa com a chave trabalha até tarde nas quartas-feiras. Considere outro dia, ou encontre outra pessoa que também possa segurar uma chave. Pergunte novamente quais obstáculos permanecem. Quando não há objeções fundamentadas, a proposta é aprovada.
+Anotem a proposta, deem espaço para as perguntas de todos e escutem as objeções. Digamos que vocês queiram se reunir às quartas-feiras, mas quem abre o salão trabalhe até tarde nesse dia. Discutam outra data ou encontrem uma segunda pessoa com a chave. Perguntem de novo que obstáculos ainda existem. Se não houver objeções fundamentadas, a decisão está tomada.
 
 ### Quando você precisa de uma assembleia e um conselho
 
-Em uma comunidade estabelecida, a assembleia geral admite membros, aprova o orçamento, elege o conselho e pode revogar seus membros. Geralmente se reúne mensalmente. Um terço dos membros pode convocar uma reunião extraordinária. A alteração da Carta requer um quórum de dois terços dos membros.
+Em uma comunidade estabelecida, a assembleia geral admite novos membros, aprova o orçamento, elege o conselho e pode destituir seus integrantes. Costuma se reunir uma vez por mês. Um terço dos participantes pode exigir uma reunião extraordinária. Para alterar o estatuto, é preciso um quórum de dois terços dos membros.
 
-O conselho tem de três a cinco membros. Cada um serve por um a dois anos, sem termos consecutivos. O conselho lida com os negócios entre as reuniões dentro do orçamento aprovado (Módulo 8, Seção 9). A expulsão e os recursos seguem o procedimento separado no Módulo 5, Seção 8.
+O conselho tem de 3 a 5 pessoas. Os mandatos duram de 1 a 2 anos e não é permitido cumprir dois mandatos seguidos. Entre as assembleias, o conselho cuida dos assuntos da comunidade dentro dos limites do orçamento aprovado (módulo 8, seção 9). Exclusões e recursos seguem o procedimento específico da seção 8 do módulo 5.
 
-### Um esquema de amostragem
+### Exemplo de calendário
 
 | Frequência | Evento | Formato |
 |-----------|-------|--------|
 | Semanal | Círculo de Prática | Práticas compartilhadas, discussão |
-| Mensal | Assembleia da Razão | Ler e discutir um módulo |
+| Mensal | Reunião da Razão | Leitura e discussão de um módulo |
 | Mensal | Ritual cívico | Reunião aberta com convidados |
 | Trimestral | Retiro ou passeio | Um dia ou um fim de semana |
-| Anualmente | Noite da Espiral | Leia o mito e compartilhe uma refeição |
+| Anual | Noite da Espiral | Leitura do mito e refeição coletiva |
 
 Escolha um ritmo que você possa manter. Alguns grupos podem reservar apenas meia hora por semana.
 
 ## Quando o grupo fica sem espaço
 
-Considere crescer se o seguinte soar familiar.
-- As reuniões têm sido estáveis por mais de 3 meses.
+Vale a pena discutir a ampliação do grupo nestas circunstâncias.
+- O grupo já chegou ao terceiro mês de reuniões regulares ou passou dele.
 - Existe um núcleo de 5-7 participantes regulares.
 - Novas pessoas estão mostrando interesse.
-- O formato atual (casa, apartamento) está lutando para caber a todos.
+- A casa ou o apartamento onde o grupo se reúne mal comporta todos os participantes.
 
-### Quando ir a Split?
+### Quando dividir o grupo?
 
-Com 15 a 20 pessoas, até mesmo apresentações de dois minutos levam de 30 a 40 minutos. Se algumas pessoas raramente tiverem uma vez, tente dividir-se por um tempo. Existem várias maneiras de fazer isso.
+Com 15 a 20 participantes, até apresentações de dois minutos levam de meia hora a quarenta minutos. Se algumas pessoas ficam sem a palavra com frequência, experimentem dividir o grupo por um tempo. Há várias possibilidades.
 - **Geograficamente:** dois grupos em diferentes partes da cidade.
 - **Tematicamente:** um grupo se concentra em práticas, outro em módulos de estudo, um terceiro em projetos conjuntos.
-- **Por horário:** grupos com ritmos diferentes (manhã, tarde, fim de semana).
+- **Por horário** — grupos com ritmos diferentes (manhã, noite, fim de semana).
 
 Os grupos permanecem na mesma rede e se reúnem mensalmente ou trimestralmente.
 
-### Mantendo o contato
+### Como manter o contato
 
-Comunidades independentes podem compartilhar eventos e recursos.
-- **Meetups regionais trimestrais** — representantes de diferentes comunidades de uma cidade/região.
-- **Montagem anual** — presencialmente, sempre que possível; transmissão em linha para participantes remotos.
-- **Hub online compartilhado** — calendário de eventos, biblioteca de recursos, diretório da comunidade (participação voluntária).
+Comunidades independentes podem combinar encontros e compartilhar materiais.
+- **Encontros regionais trimestrais** com representantes de comunidades da cidade ou da região.
+- **Assembleia anual**, de preferência presencial, com transmissão on-line para quem está longe.
+- **Espaço on-line compartilhado** com calendário de eventos, biblioteca de materiais e diretório de comunidades. A participação é voluntária.
 
 Cada comunidade toma suas próprias decisões. Se as comunidades discordarem, convide um mediador independente (Módulo 5).
 
-## Espaço e Recursos: Do que é Feito
+## Espaços e recursos de que o grupo precisa
 
 ### Onde se reunir?
 
 | Tipo de espaço | Capacidade | Prós | Contras |
 |-----------|----------|------|------|
-| **Reuniões domiciliares** | Até 8 | Livre, acolhedor, acesso à cozinha | Carga do anfitrião, limites pessoais |
-| **Alugado quarto** | 10–30 | Território neutro, espaçoso | Dinheiro, reserva, formalidade |
-| **Parque / natureza** | Qualquer | Livre, fisicalidade, sazonal | Tempo, sem eletricidade |
+| **Encontro em casa** | Até 8 | Sem custo, ambiente acolhedor e acesso à cozinha | Trabalho para quem recebe e necessidade de respeitar limites pessoais |
+| **Salão alugado** | 10–30 | Local neutro, mais espaço | Custo, reserva e formalidade |
+| **Parque ou área natural** | Qualquer grupo | Sem custo, contato físico com a natureza e as estações | Condições do tempo e falta de eletricidade |
 | **Coworking / café** | 5–15 | Conveniente, café, projetor | Ruído, espaço de outra pessoa |
-| **Online (Zoom, Jitsi)** | Qualquer | Sem geografia, gravação | Fadiga do ecrã, conexão mais fraca |
+| **On-line (Zoom, Jitsi)** | Qualquer grupo | Sem limitação geográfica, possibilidade de gravação | Cansaço diante da tela, conexão instável |
 
-Recomendação: comece com reuniões em casa. É barato, íntimo e não requer burocracia. Quando você crescer — alugar um quarto e dividir o custo.
+Comecem com reuniões em casa. Custam pouco, têm um clima de proximidade e dispensam burocracia. Quando faltar espaço, aluguem um salão e dividam o custo.
 
 ### Recursos compartilhados
 
-Não há taxas de adesão. Empresta algo, voluntaria o teu tempo ou contribui o que puderes para o aluguer de quartos.
-- **Biblioteca** — livros sobre filosofia, ciência, ética; os membros trazem os seus próprios, pedem emprestados para ler.
+Não há mensalidade nem taxa de adesão. Você pode emprestar um objeto para uso de todos, oferecer seu tempo ou contribuir voluntariamente para o aluguel.
+- **Biblioteca** — os participantes trazem seus livros de filosofia, ciência e ética e pegam emprestados os dos outros.
 - **Kit de prática** — velas, tapetes, temporizador, papel, canetas para círculos.
-- **Fundo de emergência.** Concorde com antecedência sobre um limite de gastos para emergências e quem se reporta à assembleia.
-- **Ferramentas** — para projetos conjuntos: reparações, limpeza, construção.
+- **Fundo de emergência.** Ajuda em situações difíceis. Aprovem de antemão um limite para os gastos urgentes e combinem quem prestará contas à assembleia.
+- **Ferramentas** para projetos coletivos de conserto, limpeza e construção.
 
 ### Ferramentas digitais
 
-| Tarefa | Ferramenta | Porquê? |
+| Tarefa | Ferramenta | Por quê? |
 |------|------|-----|
-| **Chat** | Sinal ou Telegrama | Privacidade (Signal) ou conveniência (Telegram) |
+| **Chat** | Signal ou Telegram | Privacidade (Signal) ou praticidade (Telegram) |
 | **Calendário compartilhado** | Google Calendar / Nextcloud | Transparência, lembretes |
-| **Notas compartilhadas** | HedgeDoc / Notion / Obsidian | Tomada de minuta colaborativa |
-| **Chamadas de vídeo** | Jitsi Meet em Português | Verifique se os convidados podem participar por convite |
-| **Newsletter** | E- mail (E- mailchimp / Listmonk) | Para aqueles que não estão em chats |
+| **Anotações compartilhadas** | HedgeDoc / Notion / Obsidian | Redação conjunta de atas |
+| **Chamadas de vídeo** | Jitsi Meet | Verifiquem se os convidados conseguem entrar pelo convite |
+| **Lista de distribuição** | E-mail (Mailchimp / Listmonk) | Para quem não participa dos chats |
 
 Nos primeiros seis meses, um chat, calendário e notas podem ser tudo o que você precisa.
 
@@ -189,40 +189,40 @@ Nos primeiros seis meses, um chat, calendário e notas podem ser tudo o que voc�
 
 | Problema | Como ele aparece | O que fazer |
 |---------|----------------|------------|
-| **Burnout de membro ativo** | "Eu estou carregando tudo", ressentimento, partida | Rotação de papéis, política de "sem culpa", descanso obrigatório |
-| **Discordâncias sobre a direção** | Argumentos sobre "onde estamos indo" | Reunião da Razão com facilitação, consentimento |
-| Conflito pessoal | Duas pessoas não podem mais compartilhar um quarto | Fale com eles separadamente e verifique se a reunião é segura (Módulo 5) |
-| **"O eterno hóspede"** | Alguém participa, mas não se envolve | Não pressione. A participação é voluntária. Aceite. |
-| **Queda de atendimento** | Era 10, agora 3 | Normal. Não entre em pânico. Pergunte àqueles que saíram "por quê?" sem reprovação. |
-| **Dominância** | Uma voz é sempre a mais alta | Equilíbrios do facilitador; regra do "círculo ininterrupto" |
-| Desapontamento | "Eu pensei que seria diferente" | Revise o que as pessoas esperavam da primeira reunião |
+| **Esgotamento dos mais ativos** | “Faço tudo sozinho”, ressentimento, saída do grupo | Rodízio de funções, política de não culpabilização e descanso obrigatório |
+| **Divergências de rumo** | Discussões sobre “para onde vamos” | Reunião da Razão com facilitador e decisão por consentimento |
+| Conflito pessoal | Duas pessoas não conseguem ficar na mesma sala | Conversar com cada uma em separado e verificar a segurança do encontro (módulo 5) |
+| **“O eterno convidado”** | A pessoa comparece, mas não se envolve | Aceitar a pessoa como ela é, sem pressionar. A participação é voluntária. |
+| **Queda na frequência** | Antes vinham 10 pessoas, agora vêm 3 | É normal. Sem alarme, perguntar a quem saiu o motivo, sem cobranças. |
+| **Domínio da conversa** | Uma voz sempre se impõe | O facilitador equilibra o tempo de fala e garante que ninguém interrompa os outros |
+| Decepção | “Pensei que seria diferente” | Conversar abertamente sobre a diferença entre a realidade e as expectativas |
 
 ### Círculos de Reconciliação
 
-Um facilitador treinado oferece a cada parte um círculo de apoio separado primeiro. Uma reunião conjunta só acontece quando é seguro e todos concordam. Qualquer pessoa pode sair da conversa.
+Primeiro, um facilitador capacitado oferece a cada parte um círculo de apoio separado. O encontro conjunto só acontece se for seguro e todos consentirem. É possível desistir até durante a conversa.
 
-Se as partes concordarem em como reparar o dano, anote quem fará o quê e até quando. Defina uma data de revisão de uma a quatro semanas depois. Veja Módulo 5, Seções 2 e 9 para saber quando evitar um Círculo ou procurar ajuda externa.
+Se houver acordo, registrem quem vai reparar o dano e quando. Marquem uma verificação para dali a 1 a 4 semanas. As seções 2 e 9 do módulo 5 explicam em quais casos não se pode realizar o Círculo e quando é preciso pedir ajuda.
 
-### Prevenção do Burnout
+### Prevenção do esgotamento
 
-- Faça turnos facilitando reuniões.
+- Revezem-se na condução das reuniões.
 - Qualquer pessoa pode tirar um mês de folga sem explicar o porquê.
 - Pergunte às pessoas que saem se elas querem ficar em contato.
-- Celebre sua décima reunião ou termine um módulo juntos.
+- Comemorem juntos o décimo encontro ou a conclusão de um módulo.
 
 ### Se as reuniões pararem
 
-As pessoas se movem, cansam ou têm ideias diferentes sobre trabalhar juntas. Devolva itens emprestados, conte com dinheiro compartilhado e decida o que fazer com o bate-papo. Escreva o que você gostaria de repetir se começasse um grupo novamente em um mês ou um ano.
+As pessoas mudam de cidade, se cansam ou têm ideias diferentes sobre o trabalho conjunto. Devolvam o que pegaram emprestado, prestem contas do dinheiro comum e decidam o que fazer com o chat. Anotem o que gostariam de repetir se formassem um novo grupo daqui a um mês ou um ano.
 
 ## A comunidade e seus vizinhos
 
 ### Reuniões em casa
 
-Se você estiver esperando visitantes regulares, deixe os vizinhos saberem quando as reuniões terminam e como chegar até você se estiver barulhento. Não há necessidade de nomear os participantes. Se a publicidade colocar alguém em risco, veja Módulo 4, Seção 6.
+Se você recebe pessoas com frequência, diga aos vizinhos a que horas o encontro termina e como entrar em contato se houver barulho. Para isso, não é preciso divulgar nomes. Se a divulgação puser alguém em risco, consulte a seção 6 do módulo 4.
 
-### Reuniões abertas
+### Encontro aberto a convidados
 
-Uma vez por mês você pode realizar um Ritual Cívico (Módulo 3, Parte 3.3). Apresente a Espiral brevemente, fale sobre um assunto local e reserve tempo para conversar tomando chá. Os hóspedes decidem por si mesmos se querem voltar.
+Uma vez por mês, vocês podem realizar o Ritual Cívico (módulo 3, parte 3.3). Apresentem brevemente a Espiral, discutam uma questão local e reservem tempo para conversar tomando chá. Os convidados decidem por conta própria se querem voltar.
 
 ### Projetos para o bairro
 
@@ -230,39 +230,39 @@ Pergunte aos vizinhos o que poderia ajudar. Escolha um projeto e marque uma data
 
 | Projeto | O que fazemos | Recursos |
 |---------|-----------|-----------|
-| **Limpeza** | Limpe um parque, quintal, margem do rio | Luvas, sacos, 2 horas |
-| **Repair Café em São Paulo** | Reparação gratuita de pertences dos vizinhos | Ferramentas, habilidades |
-| **Partilha de competências** | Mini-aulas gratuitas: idiomas, programação, artesanato | Conhecimento dos membros |
-| **Cooperativa de cuidados infantis** | Cuidado de crianças compartilhado, troca de babysitting | Confiança, agendamento |
-| **Assistência aos idosos** | Mercearia, remédios, conversa para vizinhos solitários | Coordenação, transportes |
+| **Mutirão de limpeza** | Limpar um parque, um pátio ou a margem de um rio | Luvas, sacos, 2 horas |
+| **Repair Café** | Consertar de graça os objetos dos vizinhos | Ferramentas, habilidades |
+| **Troca de habilidades** | Miniaulas gratuitas de idiomas, programação ou artesanato | Conhecimentos dos participantes |
+| **Cooperação no cuidado das crianças** | Compartilhar os cuidados e se revezar na hora de tomar conta das crianças | Confiança e escala de horários |
+| **Apoio a idosos** | Levar mantimentos e remédios e conversar com vizinhos que vivem sós | Coordenação, transporte |
 
 ### O que perguntar a um advogado local
 
 | Formato | Perguntas antes de começar |
 |--------|----------------------------|
 | Grupo informal | Que regras se aplicam às reuniões? Quem assina um contrato de locação e é responsável pelos pagamentos? |
-| Sem fins lucrativos registados | Como abrimos uma conta? Podemos solicitar subsídios? Que relatórios devemos apresentar? |
+| Organização sem fins lucrativos registrada | Como abrir uma conta? Podemos receber subvenções? Que contas teremos de prestar? |
 
 ## Lista de verificação de primeiros passos
 
 Essas datas são sugestões. Se um passo levar mais tempo, ajuste as datas seguintes.
 
-| Passo | Ação | Linha do tempo aproximada |
+| Passo | Ação | Prazo aproximado |
 |------|--------|---------------------|
 | 1 | Leia o Manifesto e o Cânone (Módulo 0) | Dia 0 |
 | 2 | Encontre 1–3 pessoas com ideias semelhantes, compartilhe materiais | Semana 1–2 |
 | 3 | Realize a primeira reunião usando o modelo (veja acima) | Semana 3 |
-| 4 | Concordar sobre o ritmo da reunião, canal de comunicação, papéis | Semana 3 (durante a primeira reunião) |
-| 5 | Realize quatro reuniões regulares | Primeiro mês após as introduções |
+| 4 | Combinem a frequência das reuniões, o meio de contato e as funções | Semana 3 (na mesma reunião) |
+| 5 | Realizem quatro encontros regulares | Primeiro mês após o encontro de apresentação |
 | 6 | Ensaie um Círculo de Reconciliação com um facilitador treinado e uma disputa fictícia | Mês 2 |
-| 7 | Convide os convidados para o primeiro Ritual Cívico | Mês 3 |
-| 8 | Lançar um projeto de serviço (limpeza, reparação de café, compartilhamento de habilidades) | Mês 3-4 |
-| 9 | Discuta o futuro: crescer, estabilizar ou dividir | Mês 6 |
+| 7 | Convidem pessoas de fora para o primeiro Ritual Cívico | Mês 3 |
+| 8 | Iniciem um projeto de serviço à comunidade (mutirão de limpeza, Repair Café ou troca de habilidades) | Meses 3–4 |
+| 9 | Discutam o futuro do grupo. Crescer, manter o tamanho ou se dividir? | Mês 6 |
 
 ### Após 6 meses
 
-Volte às notas da sua primeira reunião. Quais planos ainda atraem? Se outros estiverem interessados em orientar, estude os módulos 0, 2, 3, 4, 5, 9 e 10 juntos. Se o próximo bairro pedir ajuda, ofereça sua agenda ou visite a primeira reunião.
+Retomem as anotações da primeira reunião. Que planos ainda têm vontade de realizar? Se houver outras pessoas interessadas em mentoria, estudem juntos os módulos 0, 2, 3, 4, 5, 9 e 10. Se o bairro vizinho pedir ajuda para o primeiro encontro, compartilhem a pauta ou façam uma visita.
 
-## Uma nota para os recém-chegados
+## Orientações para quem está chegando
 
-Em uma reunião aberta, você pode ouvir, fazer perguntas estranhas ou sair sem explicação. A comunidade não requer crença religiosa, obediência a mentores ou apoio político. A Espiral não faz campanhas. A Seção 5 do Cânone explica como se juntar e quais direitos os membros têm.
+Em uma reunião aberta, você pode ouvir, fazer perguntas incômodas e sair sem dar explicações. A comunidade não exige fé, obediência a mentores nem apoio político. A Espiral não lança candidatos. A seção 5 do Cânone explica as condições de adesão e os direitos dos participantes.

@@ -3,7 +3,9 @@
 **Моральный компас для человека, гражданина и власти.**
 Здесь собраны практики для повседневной жизни, способы договариваться и предложения о том, как устроить общину и ограничить власть. Начните с [Манифеста](docs/Manifesto.md) или выберите вопрос на [Карте](docs/Map.md).
 
-[Ради чего идти вперёд](web/src/content/pages/ru/treatise.md) — трактат в тринадцати главах. Как поступить, если можно спасти только один берег? Сколько стоит согласие, когда за отказ грозит потеря дома? Кто вправе простить обидчика? Для первой встречи на сайте есть [лист договорённости](https://alexandernarbaev.github.io/ThePath/ru/project/#worksheet). Можно сохранить его пустым или заполнить вместе.
+[Ради чего идти вперёд](web/src/content/pages/ru/treatise.md) — трактат в восемнадцати главах. Как поступить, если можно спасти только один берег? Сколько стоит согласие, когда за отказ грозит потеря дома? Кто вправе простить обидчика? В начале [веб-издания](https://alexandernarbaev.github.io/ThePath/ru/treatise/) можно раскрыть «Главное за минуту».
+
+В [симуляторе](https://alexandernarbaev.github.io/ThePath/ru/simulator/) выберите, как поступить в шести спорных ситуациях. Измените один ответ и посмотрите, что поменялось. Какие обстоятельства могли бы заставить вас передумать? Для первой встречи на сайте есть [лист договорённости](https://alexandernarbaev.github.io/ThePath/ru/project/#worksheet). Можно сохранить его пустым или заполнить вместе.
 
 ## Три запрета
 
@@ -25,7 +27,7 @@
 │   └── Archive/             # Предыдущие версии документов
 ├── web/                     # Astro-сайт
 │   ├── src/
-│   │   ├── content/         # Markdown-контент (RU, EN, ES)
+│   │   ├── content/         # Markdown на девяти языках
 │   │   ├── components/      # Astro + Preact компоненты
 │   │   ├── layouts/         # Шаблоны страниц
 │   │   ├── pages/           # Маршруты
@@ -43,14 +45,14 @@
 
 [Русский](https://alexandernarbaev.github.io/ThePath/ru/) · [English](https://alexandernarbaev.github.io/ThePath/en/) · [Español](https://alexandernarbaev.github.io/ThePath/es/) · [Français](https://alexandernarbaev.github.io/ThePath/fr/) · [Deutsch](https://alexandernarbaev.github.io/ThePath/de/) · [Português](https://alexandernarbaev.github.io/ThePath/pt/) · [中文](https://alexandernarbaev.github.io/ThePath/zh/) · [العربية](https://alexandernarbaev.github.io/ThePath/ar/) · [हिन्दी](https://alexandernarbaev.github.io/ThePath/hi/)
 
-[Зеркало на GitVerse](https://alexandrnarbaev.gitverse.site/thepath/ru/). Восемь переводов опубликованы для предварительного чтения. Исправления можно предложить через форму на странице «Контакты».
+[Зеркало на GitVerse](https://alexandrnarbaev.gitverse.site/thepath/ru/). Восемь переводов сверены с русским текстом с помощью ИИ. До вычитки носителями языка они остаются предварительными. Исправления можно предложить через форму на странице «Контакты».
 
 ## Разработка
 
 ```bash
 cd web
 npm ci
-npm test             # разбор многоязычного HTML и обработка SVG
+npm test             # состав изданий, Слова выбора, HTML и SVG
 npm audit            # включая зависимости разработки
 npm run dev          # dev-сервер на http://localhost:4321
 npm run build        # astro check и статическая сборка в dist/

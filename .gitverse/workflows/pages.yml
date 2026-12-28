@@ -19,7 +19,7 @@ jobs:
         run: npm ci
         working-directory: web
 
-      - name: Test HTML and SVG processing
+      - name: Check editions, HTML and SVG
         run: npm test
         working-directory: web
       - name: Build

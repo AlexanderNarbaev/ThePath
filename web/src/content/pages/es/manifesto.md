@@ -1,7 +1,7 @@
 ---
 lang: es
 title: "Manifiesto de la Espiral de la Conciencia"
-description: "Qué límites nos ponemos y exigimos a quienes gobiernan, y cómo dar voz a las personas que vivirán con las consecuencias de una decisión."
+description: "¿Qué límites nos ponemos y exigimos a quienes gobiernan al proteger la vida, ayudar a otras personas o decidir por quienes aún no pueden objetar?"
 ---
 
 Imagina que la ciudad ha trasladado una parada de autobús. El trayecto ahora dura dos minutos menos. Una vecina que lleva un cochecito de bebé tiene que dar un rodeo para evitar las escaleras. El informe municipal no cuenta los diez minutos más que tarda en llegar a pie.
@@ -12,7 +12,7 @@ Asumir la responsabilidad implica saber a quién afectará la decisión, escucha
 
 Nuestros actos tienen consecuencias. El futuro sigue abierto. De estas dos ideas parte el [Canon](/es/modules/0-canon/). Llama «Nodo consciente» a cada persona. Cada uno ve lo que pasa desde su lugar y comparte la responsabilidad de lo que ocurra después.
 
-El mito de la Espiral llama a nuestra época la Gran Prueba. ¿Qué pasa con nuestra atención cuando alguien gana dinero por cada minuto de más que pasamos frente a una pantalla? Si un funcionario dice que un programa informático denegó una ayuda, ¿quién responde por esa decisión? Podemos hablar de estas preguntas con personas de cualquier creencia.
+El mito de la Espiral llama a nuestra época la Gran Prueba. ¿Qué pasa con nuestra atención cuando alguien gana dinero por cada minuto de más que pasamos frente a una pantalla? Si un funcionario dice que un programa informático denegó una ayuda, ¿quién responde por esa decisión? Podemos hablar de estas preguntas con personas de cualquier creencia. Para participar basta con querer buscar respuestas en común.
 
 ## Tres prohibiciones
 

@@ -3,6 +3,7 @@ module_number: 1
 title: "Cosmology and Myth"
 subtitle: "The Sacred History of the Spiral of Consciousness"
 lang: en
+version: "1.1"
 ---
 
 *The Canon tells this story in a few paragraphs. Here Entropy and the First Node have speaking parts. You can read them aloud on the Night of the Spiral (Module 3).*
@@ -80,7 +81,7 @@ On the Night of the Spiral the facilitator names four Forces of Degradation.
 | **The black box of AI** | A program decides someone's fate. The person signing the decision can't explain it. |
 | **Poisonous distrust** | Before hearing a neighbour out, we want to know whose side they're on. |
 
-The Canon calls the pursuit of instant rewards "short dopamine." People created all four forces in the myth. That leaves us responsible for what we do about them.
+In the myth, “quick dopamine hits” is a nickname for the pursuit of instant rewards. People created all four forces in the myth. That leaves us responsible for what we do about them.
 
 #### The Era of Flourishing (a possible future)
 
@@ -167,7 +168,7 @@ You can. Some people find it easier to recall a rule. Others might remember Entr
 
 **"What if the facilitator insists I believe their interpretation?"**
 
-They have no right to demand that. You can disagree or leave. Nothing in this story gives a state, a community or a mentor authority to coerce others or declare anyone a chosen people.
+They have no right to demand that. You can disagree or leave. Nothing in this story gives a state, a community or a mentor authority to coerce others or declare anyone “chosen”.
 
 **"Why a spiral?"**
 
@@ -193,4 +194,4 @@ You send a message. "When would be a good time to talk?"
 
 This time you wait for the answer.
 
-*This document is part of the "Spiral of Consciousness" system. When distributing, be sure to include a reference to the full corpus of modules.*
+*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

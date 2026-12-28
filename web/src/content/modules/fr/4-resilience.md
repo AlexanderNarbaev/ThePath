@@ -1,156 +1,156 @@
 ---
 module_number: 4
 title: Résilience et antifragilité
-subtitle: Plans de crise, communauté sous État répressif
+subtitle: Plans de crise et vie de la communauté sous un régime répressif
 lang: fr
 version: '1.1'
 ---
 
-L'internet est tombé ce matin. Ce soir, vous devez livrer des courses à vos voisins, mais les adresses et la liste des chauffeurs sont dans le chat de groupe. Qui pouvez-vous appeler ?
+Ce matin, la connexion à Internet a été coupée. Ce soir, vous deviez apporter des courses à vos voisins, mais les adresses et la liste des chauffeurs sont restées dans la messagerie du groupe. Qui pouvez-vous appeler ?
 
-Commencez par un échec comme celui-ci. Vérifiez votre méthode de contact de secours et qui peut couvrir le coordinateur. Vous pouvez vous entraîner en discutant autour d'une table.
+Commencez par une panne de ce genre. Avez-vous un autre moyen de communiquer ? Qui peut remplacer le coordinateur ? Pour vous entraîner, il suffit d’en discuter autour d’une table.
 
 ### Modules connexes
-- Module 0 (Canon) — axiomes, interdictions, principes, la section "La Spirale et l'Etat."
-- Module 3 (Pratiques et rituels) — Cercles de réconciliation, rassemblements de raison.
+- Module 0 (Canon) — axiomes, interdits, principes et section « La Spirale et l’État ».
+- Module 3 (Pratiques et rituels) — cercles de réconciliation, Assemblées de la raison.
 - Module 5 (Résolution des conflits) — médiation, arbitrage.
 - Module 7 (Économie) — fonds d’entraide, stocks de réserve.
 - Module 8 (Politique et gouvernance) — sociocratie, décentralisation.
 - Module 9 (Psychologie et santé) — épuisement professionnel, soutien psychologique.
 
-## Section 1: L’antifragilité comme philosophie de la société civile
+## Section 1. L’antifragilité comme philosophie de la société civile
 
 ### 1.1. Qu’est-ce que l’antifragilité ?
 
-Nassim Taleb distingue trois réponses à un choc. Considérez ce qui arrive à la course d'épicerie dans chaque cas.
+Nassim Taleb distingue trois réactions à un choc. Voyons ce qu’il advient de la livraison des courses dans chaque cas.
 
-| Groupe | Réponse à la panne |
+| Comportement du groupe | Réaction à la panne |
 |-------|-------------------------|
-| Fragile | Les livraisons ne passent pas parce que les adresses sont dans le chat |
-| Résilient | Les chauffeurs utilisent un arbre téléphonique convenu à l'avance et effectuent les livraisons |
-| Antifragile | Un exercice révèle que deux voisins ne peuvent pas être rejoints par téléphone. Le groupe s’accorde sur un autre moyen de les rejoindre et le teste lors de la prochaine course |
+| Fragile | La livraison tombe à l’eau parce que les adresses sont restées dans la messagerie |
+| Résilient | Les chauffeurs s’appellent selon le plan convenu d’avance et livrent les courses |
+| Antifragile | Un exercice révèle que deux voisins sont injoignables par téléphone. Le groupe convient avec eux d’un autre moyen de les joindre et le teste à la livraison suivante |
 
-Vérifiez aussi les autres dépendances. Qui d’autre a la clé du magasin ? Qui pourrait restaurer les documents ? Que se passe-t-il si le seul donateur part ?
+Vérifiez à l’avance de quoi d’autre vous dépendez. Qui d’autre a la clé de l’entrepôt ? Qui pourra récupérer les documents ? Qu’adviendra-t-il du projet si l’unique donateur se retire ?
 
-### 1.2. Limites de l'entraide civile
+### 1.2. Les limites de l’entraide citoyenne
 
-Les gens décident de l’aide qu’ils peuvent offrir. La Spirale ne forme pas d'unités armées. La loi et le Canon limitent la légitime défense.
+Chacun décide de l’aide qu’il peut offrir. La Spirale ne constitue aucun groupe armé. La défense de soi s’exerce dans les limites fixées par la loi et le Canon.
 
 ## Section 2. Évaluation des risques et plan de crise communautaire
 
-### 2.1. Matrice de risque
+### 2.1. Matrice des risques
 
-Les chiffres ci-dessous sont des exemples. Notez la probabilité et l’impact de 1 à 5 pour votre propre région. Multipliez les scores pour trouver la priorité. Mettez une action et le nom de la personne responsable dans la dernière colonne.
+Les chiffres ci-dessous sont des exemples. Ils peuvent varier selon le quartier. Notez de 1 à 5 la probabilité et la gravité des conséquences. Multipliez ces deux notes pour obtenir la priorité. Dans la dernière colonne, indiquez la mesure à prendre et la personne qui s’en chargera.
 
 | Type de risque | Probabilité (1 à 5) | Impact (1 à 5) | Priorité | Mesures de réduction des risques |
 |-----------|-------------------|--------------|----------|---------------------|
-| Hors tension pendant plus de 24 heures | 4 | 4 | 16 | Vérifiez les lampes de poche et les piles |
-| Internet en panne depuis plus de trois jours | 4 | 3 | 12 | Testez l'arbre téléphonique |
-| Incendie ou inondation | 2 | 5 | 10 | Confirmer les voies d'évacuation |
-| Accès non autorisé au chat | 3 | 3 | 9 | Vérifier les communications d'accès et de sauvegarde |
+| Coupure d’électricité de plus de 24 heures | 4 | 4 | 16 | Vérifier les lampes de poche et les piles |
+| Panne d’Internet de plus de trois jours | 4 | 3 | 12 | Tester la chaîne d’appels |
+| Incendie ou inondation | 2 | 5 | 10 | Confirmer les voies d’évacuation |
+| Accès d’un tiers à la messagerie du groupe | 3 | 3 | 9 | Vérifier les droits d’accès et le moyen de communication de secours |
 | Perte de financement | 3 | 4 | 12 | Identifier les dépenses essentielles |
 | Conflit ou scission | 3 | 4 | 12 | Trouver un médiateur indépendant |
 | Pandémie ou quarantaine | 2 | 4 | 8 | Planifier comment aider à distance |
-| Pression politique ou menace d’interdiction | 3 | 5 | 15 | Confirmer les coordonnées d'un avocat |
-| Coordonnateur indisponible | 3 | 4 | 12 | Arranger la couverture |
+| Pression politique ou menace d’interdiction | 3 | 5 | 15 | Confirmer les coordonnées d’un avocat |
+| Coordinateur indisponible | 3 | 4 | 12 | Convenir d’un remplacement |
 
-Écrivez un plan pour chaque score supérieur à 10. Répondez aux menaces à la vie, quel que soit le score. Pour chaque action, nommer la personne responsable et son remplaçant. Fixez une date pour tester le plan.
+Pour toute note supérieure à 10, rédigez un plan. Examinez les menaces pour la vie quelle que soit la note. Pour chaque mesure, précisez qui l’appliquera, qui pourra remplacer cette personne et quand vous testerez le plan.
 
 ### 2.2. Canaux de communication de secours
 
-| Niveau | Canal | Quand utiliser |
+| Niveau | Canal | Quand l’utiliser |
 |-------|---------|-------------|
-| Primaire | Télégramme / signal | Quotidien |
-| Sauvegarde 1 | Matrix (Element) / chat décentralisé | Sur l'échec de la primaire |
-| Sauvegarde 2 | Newsletter par e-mail | Sur l'échec des messagers |
-| Sauvegarde 3 | Radios (PMR / CB) | Sur Internet et panne de réseau mobile |
-| Sauvegarde 4 | Chaîne de personnes de confiance (réunions physiques) | Sur l'effondrement total de la communication |
+| Principal | Telegram / Signal | Au quotidien |
+| Secours 1 | Matrix (Element) / messagerie décentralisée | En cas de panne des canaux principaux |
+| Secours 2 | Liste de diffusion par courriel | Si les messageries instantanées ne fonctionnent plus |
+| Secours 3 | Postes de radio (PMR / CB) | En cas de coupure d’Internet et du réseau mobile |
+| Secours 4 | Chaîne de personnes de confiance (rencontres en personne) | Si toutes les communications sont coupées |
 
-Tous les six mois, pratiquez le changement de canal de secours. Vérifiez qui a reçu le message et qui l’a manqué. Respectez les règlements radio locaux. Ne vous rencontrez en personne que si vous pouvez voyager en toute sécurité.
+Tous les six mois, entraînez-vous à passer sur un canal de secours. Vérifiez qui a reçu le message et qui reste injoignable. Respectez les règles locales de radiocommunication. Ne vous rencontrez en personne que si le trajet est sûr.
 
-### 2.3. Fournitures en cas de perturbation
+### 2.3. Réserves en cas de rupture d’approvisionnement
 
-Commencez avec trois jours de fournitures à la maison. Si vous le pouvez, travaillez jusqu'à deux semaines et décidez ce que vous allez ranger ensemble. Consultez les recommandations des services d'urgence locaux.
+Commencez par constituer chez vous des réserves pour trois jours. Si possible, portez-les à deux semaines et convenez ensemble de ce que vous stockerez en commun. Consultez les recommandations des services d’urgence locaux.
 
-| Point | Que préparer |
+| Besoin | Que préparer |
 |------|-----------------|
-| Eau pour boire, cuisiner et hygiène de base | Pour la planification, prévoyez 4 litres par personne et par jour, 12 litres pour trois jours ou 56 litres pour deux semaines. La chaleur ou la maladie peuvent augmenter les besoins |
-| La nourriture qui garde | Céréales, produits en conserve, repas lyophilisés |
+| Eau pour la boisson, la cuisine et l’hygiène de base | Comptez 4 litres par personne et par jour, soit 12 litres pour trois jours ou 56 litres pour deux semaines. Les besoins peuvent augmenter en cas de chaleur ou de maladie |
+| Aliments de longue conservation | Céréales, conserves, aliments lyophilisés |
 | Trousse de premiers soins | Fournitures de premiers soins, médicaments personnels |
 | Lampe de poche et piles de rechange | Testez la lampe de poche |
-| Produits d'hygiène | Savon, dentifrice, lingettes humides |
+| Produits d’hygiène | Savon, dentifrice, lingettes humides |
 | Copies de documents | Dans un emballage étanche |
 
-Remplacez l’eau que vous avez stockée tous les six mois. Vérifiez régulièrement les dates d’expiration des bouteilles d’eau, des aliments et des médicaments.
+Renouvelez tous les six mois l’eau que vous avez mise en réserve vous-même. Pour l’eau vendue en bouteille, vérifiez la durée de conservation sur l’emballage. Vérifiez régulièrement les dates indiquées sur les aliments et les médicaments.
 
-## Section 3. Séances pratiques
+## Section 3. Exercices
 
-Une ou deux fois par an, choisissez un scénario et discutez de ce que chaque personne pourrait faire. La participation est volontaire. Dites à tout le monde à l'avance que c'est un exercice. Ne mettez pas en scène la violence.
+Une ou deux fois par an, choisissez un scénario et discutez de ce que chaque personne pourrait faire. La participation est volontaire. Dites à tout le monde à l’avance que c’est un exercice. Ne mettez pas en scène la violence.
 
 ### 3.1. Scénarios
 
-- **Deux semaines sans internet.** Comment allez-vous passer à un canal de secours, atteindre tout le monde et tenir une réunion en personne ?
-- **Le coordonnateur est indisponible.** Qui peut intervenir ? Comment allez-vous remettre le travail ?
-- **Une crise financière.** Quelles dépenses pouvez-vous réduire ? Quels travaux le groupe peut-il entreprendre ? Où pourriez-vous trouver d’autres sources de financement ?
-- **Une fouille ou une visite d’agents de sécurité.** Quels sont les droits des membres ? Que peuvent faire les observateurs ? Comment pouvez-vous joindre un avocat ?
+- **Deux semaines sans Internet.** Comment passer sur un canal de secours, prévenir tout le monde et tenir une réunion en personne ?
+- **Le coordinateur est indisponible.** Qui le remplacera ? Comment passer le relais ?
+- **Une crise financière.** Quelles dépenses réduire ? Que pouvons-nous faire par nos propres moyens ? Où chercher d’autres financements ?
+- **Une perquisition ou une visite des forces de l’ordre.** Quels sont les droits des membres de la communauté ? Quel est le rôle des observateurs ? Comment joindre un juriste ?
 
-### 3.2. Comment exécuter la session
+### 3.2. Déroulement de la séance
 
-| Stage | Action | Temps |
+| Étape | Action | Durée |
 |-------|--------|------|
 | 1. Introduction | Expliquez la situation calmement et rappelez à tout le monde que c’est un exercice | 10 min |
-| 2. Travaux de groupe | Discuter des solutions possibles | 45-60 min |
-| 3. Aperçu général | Comparez les notes et enregistrez ce que vous avez appris | 30 min |
-| 4. Mettre à jour le plan | Enregistrer les changements, les responsabilités et la prochaine date d’examen | Après discussion |
+| 2. Travail en groupes | Cherchez des solutions et discutez-en | 45 à 60 min |
+| 3. Bilan collectif | Mettez vos conclusions en commun et notez les enseignements à retenir | 30 min |
+| 4. Révision du plan | Notez les changements, les noms des responsables et la date du prochain test | À l’issue de la discussion |
 
-Terminez en vérifiant un changement. Si vous avez désigné une nouvelle personne pour prendre les appels, demandez-lui où elle trouvera l'annuaire téléphonique pendant une panne d'Internet.
+Terminez la rencontre en vérifiant un changement. Si vous avez désigné une nouvelle personne de permanence, demandez-lui où elle trouvera la liste des numéros de téléphone en cas de panne d’Internet.
 
-## Section 4 : Rotation des rôles et prévention de l’épuisement professionnel
+## Section 4. Rotation des rôles et prévention de l’épuisement
 
-### 4.1. Pourquoi faire pivoter ?
+### 4.1. Pourquoi changer de responsable ?
 
-Si seulement le coordinateur sait comment payer le loyer, il recevra toujours des appels en vacances. Tant qu'ils sont disponibles, laissez un autre membre autorisé effectuer un paiement.
+Si seul le coordinateur sait payer le loyer, il devra répondre au téléphone même en vacances. Tant qu’il est encore là, laissez un autre membre effectuer le paiement dans la limite de ses attributions.
 
 ### 4.2. Durées recommandées
 
-| Rôle | Durée maximale | Période de repos après |
+| Rôle | Durée maximale | Repos à l’issue du mandat |
 |------|-------------|-------------------|
-| Coordonnateur communautaire | 1 an | 6 mois |
+| Coordinateur de la communauté | 1 an | 6 mois |
 | Mentor | 2 ans | 3 mois |
-| Membre du Conseil | 2 ans | Doit siéger le prochain trimestre (Module 8, Section 9) |
+| Membre du conseil de la communauté | 2 ans | Ne siège pas pendant le mandat suivant (module 8, section 9) |
 | Administrateur technique | 2 ans | 3 mois |
 | Gestionnaire de fonds | 1 an | 6 mois |
 
-Remettez les tâches particulièrement exigeantes après six à douze mois, même si le poste dure généralement plus longtemps. Suivez la charte pour les postes élus.
+Si la tâche est particulièrement éprouvante, passez le relais au bout de 6 à 12 mois, même si la fonction est normalement exercée plus longtemps. Pour les mandats électifs, respectez les statuts.
 
-### 4.3. Comment remettre
+### 4.3. Comment passer le relais
 
-1. Sélection d’un successeur (vote ouvert ou rotation par file d’attente).
-2. Période de mentorat (le successeur suit les tâches clés pendant un mois).
-3. Utilisez un stockage sécurisé pour les documents. Configurez un accès distinct pour le successeur et révoquez les droits qui ne sont plus nécessaires. Ne partagez jamais vos mots de passe personnels.
-4. Annonce publique du changement de rôle lors du Assemblée de la raison.
+1. **Choix du successeur.** Procédez par vote public ou à tour de rôle.
+2. **Période de mentorat.** Pendant un mois, le successeur exécute les tâches clés en doublure.
+3. Transmettez les documents par l’intermédiaire d’un espace de stockage sécurisé. Donnez au successeur son propre accès et révoquez les droits superflus. Ne transmettez pas vos mots de passe personnels.
+4. **Annonce publique.** Présentez le changement de rôle à l’Assemblée de la raison.
 
-Le transfert est terminé lorsque le successeur gère un cycle complet de manière indépendante, de la planification à la production de rapports.
+La passation est terminée quand le successeur a assuré seul un cycle complet, de la planification au compte rendu.
 
 ## Section 5. Résilience numérique : le protocole de la « forteresse numérique »
 
-Vérifiez quelles informations le groupe a besoin et qui peut les voir. Demander la permission avant de recueillir les coordonnées.
+Commencez par vérifier de quelles informations le groupe a réellement besoin et qui peut les voir. Demandez le consentement des personnes avant de recueillir leurs coordonnées.
 
 ### 5.1. Mesures obligatoires pour tous les membres
 
-- Authentification à deux facteurs (2FA) sur tous les services critiques (email, cloud, messagerie).
-- Gestionnaire de mots de passe (Bitwarden, KeePass). Interdiction de stocker les mots de passe dans les notes.
-- Chiffrement de l'appareil (disque complet sur les téléphones et les ordinateurs portables).
-- Mises à jour régulières du système d'exploitation et des applications.
+- **Authentification à deux facteurs (2FA)** sur tous les services essentiels (courriel, stockage en ligne, messageries).
+- **Gestionnaire de mots de passe** (Bitwarden, KeePass). Il est interdit de garder les mots de passe dans des notes.
+- **Chiffrement des appareils** sur la totalité du support de stockage des téléphones et ordinateurs portables.
+- **Mises à jour régulières** du système d’exploitation et des applications.
 
-### 5.2. Exemples d'outils communautaires
+### 5.2. Exemples d’outils communautaires
 
 | Tâche | Outil recommandé |
 |------|------------------|
 | Chat | Matrix (Element), Signal |
 | Appels vidéo | Jitsi Meet |
 | Stockage de fichiers | Nextcloud avec contrôle d’accès et sauvegarde séparée protégée |
-| Base de connaissances | Wiki.js, Aperçu |
+| Base de connaissances | Wiki.js, Outline |
 | Vote | Decidim, des sondages simples dans des chats protégés |
 
 Configurez et testez au moins un canal décentralisé avant d’en avoir besoin.
@@ -161,66 +161,66 @@ Configurez et testez au moins un canal décentralisé avant d’en avoir besoin.
 - 2 types de stockage, tels que le stockage en nuage et un disque dur.
 - 1 copie stockée hors ligne dans un emplacement physique différent.
 
-Sauvegardez la charte, les procès-verbaux, les documents financiers, le plan de crise et les contacts essentiels. Restreindre l'accès aux sauvegardes. Essayez de restaurer un fichier.
+Sauvegardez les statuts, les procès-verbaux, les documents financiers, le plan de crise et le strict minimum de coordonnées. Limitez l’accès aux sauvegardes. Vérifiez que vous pouvez restaurer le fichier voulu à partir d’une copie.
 
 ### 5.4. Les messages suspects
 
-N'ouvrez pas le lien, mais contactez l'expéditeur par un autre canal que vous connaissez déjà. Si vous perdez l'accès au chat ou si vous suspectez une violation, passez à une sauvegarde à partir de la section 2.2.
+N’ouvrez pas le lien. Contactez l’expéditeur par un autre canal que vous connaissez déjà. Si la messagerie est inaccessible ou si vous soupçonnez un piratage, utilisez un moyen de communication de secours de la section 2.2.
 
 ## Section 6. La communauté sous un État répressif
 
-Cette section est destinée aux situations où l’État commence à voir la communauté comme une menace : interdire les rassemblements, geler les comptes, faire pression sur les membres, menacer de poursuites pénales.
+Cette section concerne les situations où l’État commence à voir dans la communauté une menace. Il peut interdire les réunions, bloquer les comptes, faire pression sur les membres ou les menacer de poursuites pénales.
 
 ### 6.1. Mesures préventives (avant que la menace ne se matérialise)
 
-- Expliquez qui peut voir la charte, les contacts et le procès-verbal.Ne publiez jamais de renseignements personnels sans consentement.
-- Travaillez avec un avocat local indépendant sur un court guide de vos droits pendant un interrogatoire, une fouille ou une détention. Gardez les coordonnées de l'avocat sur papier aussi.
-- Demandez à chaque personne qui devrait être averti si elle perd le contact.
+- Expliquez aux participants qui a accès aux statuts, aux coordonnées et aux procès-verbaux. Ne publiez aucune donnée personnelle sans consentement.
+- Préparez avec un juriste local indépendant une fiche sur vos droits en cas de convocation à un interrogatoire, de perquisition ou d’arrestation. Gardez aussi ses coordonnées sur papier.
+- Demandez à chaque personne qui vous pouvez prévenir si elle ne donne plus de nouvelles.
 
 ### 6.2. Répondre à la pression directe
 
-**Questionnement.** Contactez un avocat. Si vous êtes en sécurité, dites-le à quelqu'un en qui vous avez confiance et convenez d'un moment pour appeler. Par la suite, discutez avec votre avocat de ce que vous devez enregistrer et où vous devez le conserver.
+**Convocation à un interrogatoire.** Contactez un avocat. Si cela ne présente pas de danger, prévenez une personne de confiance et convenez de l’heure à laquelle vous l’appellerez. Après l’entretien, demandez à votre avocat ce qu’il serait utile de noter et comment conserver vos notes.
 
-**Rechercher.** Évitez la résistance physique. Demandez à contacter un avocat. Les règles locales sur les témoins, l’enregistrement vidéo et la signature des documents varient. Demandez à un avocat à l'avance.
+**Perquisition.** N’opposez aucune résistance physique. Demandez à contacter un avocat. Les règles en matière de présence de témoins, d’enregistrement vidéo et de signature de documents dépendent du droit local. Renseignez-vous à l’avance auprès d’un juriste.
 
-**Détention.** Communiquez avec un avocat et les personnes que le détenu vous a demandé d’aviser dès que possible. Offrez une aide pratique à vos proches. Ne publiez pas de noms ou de circonstances sans consentement et une évaluation des risques.
+**Arrestation.** Contactez au plus vite un avocat et les gens que la personne arrêtée vous a demandé de prévenir. Proposez de l’aide à ses proches. Ne publiez aucun nom ni détail sur les circonstances sans consentement et sans évaluation des risques.
 
 ### 6.3. Éthique de la résistance
 
-Selon la Spirale, un État qui viole systématiquement les interdictions du Canon perd sa légitimité éthique. Les interdictions s'appliquent toujours. Les réponses non violentes comprennent l’action en justice, le témoignage public et la désobéissance civile. Chacun décide des risques qu’il prend.
+Selon la Spirale, un État qui viole systématiquement les interdits du Canon perd sa légitimité éthique. Les interdits restent en vigueur. Parmi les moyens d’action non violents figurent la défense juridique, le témoignage public et la désobéissance civile. Chacun décide des risques qu’il est prêt à prendre.
 
 ## Section 7. L’entraide civique en situation d’urgence
 
-En cas d'incendie, d'inondation ou d'accident, suivez les instructions des services d'urgence. Signalez immédiatement toute menace immédiate pour la vie. Restez hors des zones dangereuses.
+En cas d’incendie, d’inondation ou d’accident, suivez les instructions des services de secours. Signalez-leur sans délai toute menace directe pour la vie. N’entrez pas dans une zone dangereuse.
 
 ### 7.1. Principes
 
-La participation est volontaire. Les voisins travaillent sans armes et aident toute personne dans le besoin, quelle que soit leur appartenance à la Spirale.
+La participation est volontaire. Les voisins agissent sans armes et aident toute personne qui en a besoin, qu’elle appartienne ou non à la Spirale.
 
 ### 7.2. Les premières 24 heures
 
 1. Transmettez les avertissements officiels. Contactez les voisins à mobilité réduite et ceux qui vivent seuls.
-2. Dites immédiatement aux équipes d'urgence qui a besoin d'aide et qui vous ne pouvez pas joindre.N'attendez pas d'avoir fini d'appeler tout le monde.
-3. Demandez si les gens à la maison ont de l’eau, de la nourriture et leurs médicaments habituels. Aidez-les à se rendre à une pharmacie ou chez un médecin.
-4. Une fois que les services d’urgence ont confirmé qu’un endroit est sûr, prenez des dispositions pour la distribution d’eau et la recharge de téléphones. Offrir le soutien décrit au module 9.
+2. Indiquez immédiatement aux secours les personnes qui ont besoin d’aide et celles que vous n’avez pas pu joindre. N’attendez pas d’avoir appelé tout le monde.
+3. Demandez aux gens s’ils ont chez eux de l’eau, de la nourriture et les médicaments nécessaires. Aidez-les à contacter une pharmacie ou un médecin.
+4. Si les secours confirment que le lieu est sûr, organisez la distribution d’eau et la recharge des téléphones. Proposez le soutien décrit au module 9.
 
 ### 7.3. Coordination
 
-Changez le coordonnateur du groupe d’entraide tous les six mois. Avec la permission des membres, notez qui a des compétences en premiers secours, peut conduire ou travaille comme électricien. Invitez des spécialistes à enseigner les premiers secours, la sécurité incendie et les techniques d’évacuation.
+Changez le coordinateur du groupe d’entraide tous les six mois. Avec la permission des membres, notez qui a des compétences en premiers secours, peut conduire ou travaille comme électricien. Invitez des spécialistes à enseigner les premiers secours, la sécurité incendie et les techniques d’évacuation.
 
-## Section 8: Le principe de subsidiarité en cas de crise
+## Section 8. Le principe de subsidiarité en cas de crise
 
 | Niveau | Qui décide | Exemple |
 |-------|-------------|---------|
 | Individuel | La personne elle-même | Trousse personnelle de premiers soins, approvisionnement en eau |
-| Cercle de voisins (3 à 5 personnes) | Coordonnateur de groupe | Aide mutuelle lors d’une panne de courant locale |
+| Cercle de voisins (3 à 5 personnes) | Coordinateur de groupe | Aide mutuelle lors d’une panne de courant locale |
 | Communauté (10 à 50 personnes) | Conseil communautaire | Décider quand utiliser des fournitures partagées et comment les distribuer |
-| Réseau des communautés | Coordonnateur de réseau | Échange de ressources, projets communs |
+| Réseau des communautés | Coordinateur de réseau | Échange de ressources, projets communs |
 | État | Autorités officielles | Évacuation à grande échelle, défense |
 
-Gérer chaque tâche au niveau le plus proche avec l'autorité et les ressources nécessaires pour le faire en toute sécurité. Contactez les services d'urgence directement sans passer par les niveaux.
+Traitez chaque problème au niveau le plus proche qui dispose des pouvoirs et des moyens nécessaires pour agir en toute sécurité. Vous pouvez contacter les secours directement, sans passer par les autres niveaux.
 
-## Section 9. Liste de vérification de la préparation communautaire
+## Section 9. La communauté est-elle prête ?
 
 Examinez ces éléments avec votre communauté une fois par an.
 
@@ -234,26 +234,26 @@ Examinez ces éléments avec votre communauté une fois par an.
 - [ ] Nous savons comment joindre un avocat.
 - [ ] Nous avons un plan pour répondre aux pressions politiques.
 
-## Questions fréquemment posées sur le site
+## Questions fréquentes et cas pratiques
 
-### 1. "Combien de temps dois-je passer à me préparer ?"
+### 1. « Combien de temps consacrer à la préparation ? »
 
 Choisissez une perturbation probable et un scénario avec des conséquences graves. Testez vos plans et fixez une date pour les examiner. Si l’inquiétude vous tient éveillé ou vous empêche de vivre votre vie quotidienne, parlez-en à un professionnel (Module 9).
 
-### 2. "Si l'Etat interdit les communautés Spirales — que faire ?"
+### 2. « Que faire si l’État interdit les communautés de la Spirale ? »
 
-Demandez à un avocat indépendant ce que couvre exactement l’interdiction et comment la contester. N'exposez pas les autres à des risques sans leur consentement. Vous pouvez toujours vivre selon les Trois Interdictions et les Quatre Principes dans votre vie privée.
+Demandez à un juriste indépendant ce que l’interdiction couvre exactement et comment contester la décision. N’exposez personne à des risques sans son consentement. Vous pouvez suivre les trois interdits et les quatre principes dans votre vie personnelle.
 
-### 3. "La Forteresse Numérique est-elle réservée aux praticiens ou à tout le monde ? Et si je ne suis pas un expert en technologie ? "
+### 3. « La forteresse numérique concerne-t-elle tout le monde ou seulement les Pratiquants ? Et si je n’y connais rien en informatique ? »
 
-C'est pour tout le monde. Commencez par la sécurité de l'e-mail et les mises à jour du téléphone. Si vous avez besoin d'aide, demandez une démonstration. Entrez vous-même vos mots de passe et codes de vérification.
+Tout le monde. Commencez par sécuriser votre compte de messagerie et mettre à jour votre téléphone. Si vous avez besoin d’aide, demandez qu’on vous montre les réglages sur un exemple. Saisissez vous-même vos mots de passe et vos codes de confirmation.
 
 ### 4. « Comment aider un membre de la communauté qui est persécuté pour ses croyances ? »
 
-Aidez-les à contacter un avocat. Demandez à vos proches qui peuvent venir chercher les enfants, faire l’épicerie ou couvrir un quart de travail aujourd’hui. Discutez de la publicité avec la personne concernée et son avocat.
+Aidez cette personne à joindre un avocat. Demandez à ses proches qui peut aujourd’hui aller chercher les enfants, apporter des courses ou la remplacer au travail. Discutez de la possibilité de rendre l’affaire publique avec la personne elle-même et son avocat.
 
-### 5. « Pourquoi les réserves communautaires sont-elles nécessaires si les services de secours de l'État existent ? »
+### 5. « Pourquoi les réserves communautaires sont-elles nécessaires si les services de secours de l’État existent ? »
 
 Si la route est bloquée, les livraisons d’eau peuvent être retardées. Pendant que les équipes d’urgence s’occupent de l’évacuation, les voisins qui sont déjà en sécurité peuvent partager leurs provisions.
 
-*Ce document fait partie du système "Spiral de Conscience". Lors de la distribution, assurez-vous d'inclure une référence à l'ensemble complet des modules.*
+*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*
