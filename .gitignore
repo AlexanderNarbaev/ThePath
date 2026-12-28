@@ -50,3 +50,6 @@ opencode.json*.bak
 
 # OpenCode config backup variants (timestamped)
 opencode.json*.bak-*
+
+# Machine-local permissions for OpenCode Swarm
+/.opencode/opencode-swarm.json
