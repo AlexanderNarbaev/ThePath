@@ -1,96 +1,118 @@
-import { useEffect, useRef, useState } from 'preact/hooks';
-import { modules } from '../../i18n/modules';
-import { t, type Lang } from '../../i18n/ui';
-import { BASE_PATH } from '../../constants';
+import { createPortal } from 'preact/compat';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { modules } from '@/i18n/modules';
+import { t, type Lang } from '@/i18n/ui';
+import { BASE_PATH } from '@/constants';
 
 interface Props { lang: Lang; }
-
 interface Result { slug: string; num: number; title: string; snippet?: string; }
+interface IndexEntry { slug: string; number: number; title: string; text: string; }
 
-interface IndexEntry { slug: string; number: number; title: string; subtitle: string; text: string; }
+function normalize(text: string, lang: Lang): string {
+  return text.toLocaleLowerCase(lang);
+}
 
-function makeSnippet(text: string, q: string): string {
-  const i = text.toLowerCase().indexOf(q);
-  if (i < 0) return '';
-  const start = Math.max(0, i - 60);
-  const end = Math.min(text.length, i + q.length + 60);
+function makeSnippet(text: string, pos: number, length: number): string {
+  const start = Math.max(0, pos - 60);
+  const end = Math.min(text.length, pos + length + 60);
   return `${start > 0 ? '…' : ''}${text.slice(start, end)}${end < text.length ? '…' : ''}`;
 }
 
 export default function SearchModal({ lang }: Props) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState<Result[]>([]);
   const [index, setIndex] = useState<IndexEntry[] | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key === 'k') { e.preventDefault(); setOpen(true); }
+      if (document.documentElement.lang !== lang) return;
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setOpen(true);
+      }
       if (e.key === 'Escape') setOpen(false);
     };
     window.addEventListener('keydown', handler);
     return () => window.removeEventListener('keydown', handler);
-  }, []);
+  }, [lang]);
 
   useEffect(() => {
     if (!open) return;
-    setTimeout(() => inputRef.current?.focus(), 50);
-    if (index === null) {
-      fetch(`${BASE_PATH}/search-index-${lang}.json`)
-        .then((r) => (r.ok ? r.json() : []))
-        .then((data: IndexEntry[]) => setIndex(data))
-        .catch(() => setIndex([]));
-    }
+    inputRef.current?.focus();
+    return () => triggerRef.current?.focus();
   }, [open]);
 
-  function searchModules(q: string) {
-    setQuery(q);
-    const queryLower = q.toLowerCase().trim();
-    if (!queryLower) { setResults([]); return; }
+  useEffect(() => {
+    if (!open || index !== null) return;
+    const controller = new AbortController();
+    fetch(`${BASE_PATH}/search-index-${lang}.json`, { signal: controller.signal })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((data: IndexEntry[]) => setIndex(data))
+      .catch(() => { if (!controller.signal.aborted) setIndex([]); });
+    return () => controller.abort();
+  }, [open, index, lang]);
 
-    // 1. Title/subtitle matches from static metadata
-    const titleHits: Result[] = modules
-      .filter((m) =>
-        m.title[lang].toLowerCase().includes(queryLower) ||
-        m.subtitle[lang].toLowerCase().includes(queryLower)
-      )
+  const entries = useMemo(() => (index ?? []).map((entry) => ({
+    ...entry, searchable: normalize(entry.text, lang),
+  })), [index, lang]);
+
+  // Пересчитываем и тогда, когда пользователь уже ввёл запрос, а индекс только загрузился.
+  const results = useMemo(() => {
+    const q = normalize(query.trim(), lang);
+    if (!q) return [];
+    const hits: Result[] = modules
+      .filter((m) => normalize(m.title[lang], lang).includes(q) || normalize(m.subtitle[lang], lang).includes(q))
       .map((m) => ({ slug: m.slug, num: m.number, title: m.title[lang] }));
-
-    // 2. Full-text matches from lazily loaded content index
-    const contentHits: Result[] = (index ?? [])
-      .filter((e) => e.text.toLowerCase().includes(queryLower))
-      .map((e) => ({ slug: e.slug, num: e.number, title: e.title, snippet: makeSnippet(e.text, queryLower) }));
-
-    const seen = new Set(titleHits.map((r) => r.slug));
-    setResults([...titleHits, ...contentHits.filter((r) => !seen.has(r.slug))].slice(0, 10));
-  }
-
-  if (!open) return (
-    <button class="search-trigger" onClick={() => setOpen(true)} title={t('nav.search', lang)}>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-      <span class="search-shortcut">{t('nav.search_shortcut', lang)}</span>
-    </button>
-  );
+    const seen = new Set(hits.map((r) => r.slug));
+    for (const entry of entries) {
+      if (seen.has(entry.slug)) continue;
+      const pos = entry.searchable.indexOf(q);
+      if (pos < 0) continue;
+      hits.push({
+        slug: entry.slug, num: entry.number, title: entry.title,
+        snippet: makeSnippet(entry.text, pos, q.length),
+      });
+    }
+    return hits.slice(0, 10);
+  }, [entries, query, lang]);
 
   return (
-    <div class="search-overlay" onClick={(e: any) => { if (e.target.classList.contains('search-overlay')) setOpen(false); }}>
-      <div class="search-modal">
-        <input ref={inputRef} type="text" placeholder={t('search.placeholder', lang)} value={query}
-          onInput={(e: any) => searchModules(e.target.value)} class="search-input" />
-        <div class="search-results">
-          {results.length === 0 && query && <p class="search-empty">{t('search.empty', lang)}</p>}
-          {results.map((r) => (
-            <a href={`${BASE_PATH}/${lang}/modules/${r.slug}`} class="search-result" onClick={() => setOpen(false)}>
-              <span class="search-result-num">{r.num}</span>
-              <span class="search-result-body">
-                <span>{r.title}</span>
-                {r.snippet && <span class="search-snippet">{r.snippet}</span>}
-              </span>
-            </a>
-          ))}
-        </div>
-      </div>
-    </div>
+    <>
+      <button ref={triggerRef} class="search-trigger" onClick={() => setOpen(true)}
+        title={t('nav.search', lang)} aria-label={t('search.title', lang)} aria-haspopup="dialog">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <span class="search-shortcut">{t('nav.search_shortcut', lang)}</span>
+      </button>
+      {open && createPortal(
+        <div class="search-overlay" onClick={(e) => { if (e.target === e.currentTarget) setOpen(false); }}>
+          <div class="search-modal" role="dialog" aria-modal="true" aria-label={t('search.title', lang)}>
+            <div style="display:flex">
+              <input ref={inputRef} type="search" aria-label={t('search.title', lang)}
+                placeholder={t('search.placeholder', lang)} value={query} class="search-input"
+                onInput={(e) => setQuery(e.currentTarget.value)} />
+              <button style="padding-inline:1rem;cursor:pointer" onClick={() => setOpen(false)}
+                aria-label={t('search.close', lang)}>×</button>
+            </div>
+            <div class="search-results" aria-live="polite">
+              {results.length === 0 && query.trim() && (
+                <p class="search-empty">{t(index === null ? 'search.loading' : 'search.empty', lang)}</p>
+              )}
+              {results.map((r) => (
+                <a key={r.slug} href={`${BASE_PATH}/${lang}/modules/${r.slug}`} class="search-result" onClick={() => setOpen(false)}>
+                  <span class="search-result-num">{r.num < 15 ? r.num : '§'}</span>
+                  <span class="search-result-body">
+                    <span>{r.title}</span>
+                    {r.snippet && <span class="search-snippet">{r.snippet}</span>}
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>,
+        document.body
+      )}
+    </>
   );
 }

@@ -1,4 +1,5 @@
 ---
+import TaskLists from '@/components/module/TaskLists.astro';
 import BaseLayout from './BaseLayout.astro';
 import Sidebar from '../components/Sidebar.astro';
 import ModuleMeta from '../components/module/ModuleMeta.astro';
@@ -26,7 +27,7 @@ const { lang, title, subtitle, moduleNumber, version, headings = [] } = Astro.pr
 const base = BASE_PATH;
 ---
 
-<BaseLayout lang={lang} title={title} ogType="article">
+<BaseLayout lang={lang} title={title} description={subtitle} ogType="article">
   <div class="page-layout">
     <Sidebar lang={lang} currentModule={moduleNumber} />
     <article class="content">
@@ -42,6 +43,7 @@ const base = BASE_PATH;
       <div class="prose">
         <slot />
       </div>
+      <TaskLists lang={lang} />
       <ModuleNav lang={lang} current={moduleNumber} />
       <script type="application/ld+json" set:html={JSON.stringify([
         {
@@ -69,17 +71,17 @@ const base = BASE_PATH;
 
 <style>
   .module-header { margin-bottom: 1.5rem; }
-  .module-subtitle { font-size: 1.1rem; color: var(--color-cosmic-text-secondary); }
+  .module-subtitle { font-size: 1.1rem; color: var(--color-text-secondary); }
   .prose { margin-top: 1rem; }
-  .prose :global(h1) { font-size: 2rem; font-weight: 300; letter-spacing: -0.01em; color: var(--color-cosmic-text); }
+  .prose :global(h1) { font-size: 2rem; font-weight: 300; letter-spacing: -0.01em; color: var(--color-text-primary); }
   .prose :global(h2) { border-bottom: 1px solid var(--color-border); padding-bottom: 0.5rem; margin-top: 2.5rem; font-weight: 300; color: var(--color-gold); }
-  .prose :global(h3) { font-weight: 500; margin-top: 1.75rem; color: var(--color-cosmic-text); }
+  .prose :global(h3) { font-weight: 500; margin-top: 1.75rem; color: var(--color-text-primary); }
   .prose :global(img) { max-width: 100%; border-radius: 8px; }
-  .prose :global(blockquote) { background: var(--color-cosmic-light); border-left: 3px solid var(--color-gold); border-radius: 0 8px 8px 0; padding: 0.75rem 1.25rem; margin: 1.5rem 0; }
+  .prose :global(blockquote) { background: var(--color-bg-secondary); border-left: 3px solid var(--color-gold); border-radius: 0 8px 8px 0; padding: 0.75rem 1.25rem; margin: 1.5rem 0; }
   .prose :global(table) { font-size: 0.9rem; width: 100%; }
   .prose :global(th) { font-size: 0.85rem; text-align: left; padding: 0.5rem 0.75rem; }
   .prose :global(td) { padding: 0.4rem 0.75rem; }
-  .prose :global(strong) { color: var(--color-cosmic-text); }
+  .prose :global(strong) { color: var(--color-text-primary); }
   .prose :global(a) { color: var(--color-accent); }
   .reactions { display: flex; align-items: center; gap: 0.25rem; padding: 1rem 0; border-top: 1px solid var(--color-border); margin-top: 1rem; }
   .reactions-title { font-size: 0.8rem; font-weight: 600; color: var(--color-text-secondary); margin-right: 0.5rem; }

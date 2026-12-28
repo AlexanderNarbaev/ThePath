@@ -5,7 +5,7 @@ const { lang, title } = Astro.props as { lang: Lang; title: string };
 const base = BASE_PATH;
 ---
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
+<nav class="breadcrumb" aria-label={t('breadcrumb.label', lang)}>
   <a href={`${base}/${lang}`}>{t('breadcrumb.home', lang)}</a>
   <span aria-hidden="true">&rsaquo;</span>
   <a href={`${base}/${lang}/map`}>{t('breadcrumb.map', lang)}</a>

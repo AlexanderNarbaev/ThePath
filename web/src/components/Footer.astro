@@ -11,10 +11,11 @@ const base = BASE_PATH;
     <p class="footer-quote">{t('footer.text', lang)}</p>
     <div class="footer-bottom">
       <p>&copy; {new Date().getFullYear()} {t('footer.license', lang)}</p>
-
     </div>
-    <div class="footer-links" style="margin-top:1rem;display:flex;gap:1.5rem;justify-content:center;font-size:0.85rem;">
-      <a href={`${base}/${lang}/contact`} style="color:var(--color-cosmic-text-secondary);text-decoration:none;">{t('nav.contact', lang)}</a>
+    <div class="footer-links">
+      <a href={`${base}/${lang}/glossary/`}>{t('nav.glossary', lang)}</a>
+      <a href={`${base}/${lang}/simulator/`}>{t('nav.simulator', lang)}</a>
+      <a href={`${base}/${lang}/contact/`}>{t('nav.contact', lang)}</a>
     </div>
     <div class="footer-counter" style="margin-top:0.5rem;font-size:0.8rem;opacity:0.5;">
       <VisitorCounter lang={lang} client:visible />
@@ -27,5 +28,7 @@ const base = BASE_PATH;
   .footer-inner { max-width: 800px; margin: 0 auto; text-align: center; }
   .footer-quote { font-style: italic; font-size: 1rem; color: var(--color-gold); margin-bottom: 1rem; line-height: 1.6; }
   .footer-bottom { font-size: 0.8rem; opacity: 0.7; }
-  .footer-version { margin-top: 0.25rem; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: center; margin-top: 1rem; font-size: .9rem; }
+  .footer-links a { color: var(--color-cosmic-text); }
+  .footer-links a:hover { text-decoration: underline; }
 </style>

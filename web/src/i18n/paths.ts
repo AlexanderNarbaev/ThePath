@@ -1,12 +1,14 @@
+import type { Lang } from '@/constants';
+
 export interface StudyPath {
   id: string;
-  name: Record<'ru' | 'en', string>;
-  time: Record<'ru' | 'en', string>;
-  audience: Record<'ru' | 'en', string>;
+  name: Record<Lang, string>;
+  time: Record<Lang, string>;
+  audience: Record<Lang, string>;
   modules: number[];
   optional?: number[];
   recommended?: number[];
-  description: Record<'ru' | 'en', string>;
+  description: Record<Lang, string>;
 }
 
 export const paths: StudyPath[] = [

@@ -1,10 +1,11 @@
 ---
+import { home } from '@/i18n/home';
 import { t, type Lang } from '../../i18n/ui';
 const { lang, number, version } = Astro.props as { lang: Lang; number: number; version?: string };
 ---
 
 <div class="module-meta">
-  <span class="module-number">{t('module.number', lang)} {number}</span>
+  <span class="module-number">{number < 15 ? t('module.number', lang) + ' ' + number : home[lang].appendix}</span>
   <meta name="version" content={version} />
 </div>
 

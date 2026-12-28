@@ -8,36 +8,65 @@ type Store = Record<string, DayData>;
 
 const isDayComplete = (d?: DayData) => !!(d && d.morning && d.shield && d.evening);
 
+const dayKey = (date: Date) =>
+  [date.getFullYear(), date.getMonth() + 1, date.getDate()]
+    .map(value => String(value).padStart(2, '0')).join('-');
+
 function calcStreak(data: Store): number {
-  const d = new Date();
-  // Если сегодня ещё не всё выполнено, серия считается со вчерашнего дня
-  if (!isDayComplete(data[d.toISOString().slice(0, 10)])) d.setDate(d.getDate() - 1);
+  const day = new Date();
+  if (!isDayComplete(data[dayKey(day)])) day.setDate(day.getDate() - 1);
   let streak = 0;
-  while (isDayComplete(data[d.toISOString().slice(0, 10)])) {
+  while (isDayComplete(data[dayKey(day)])) {
     streak++;
-    d.setDate(d.getDate() - 1);
+    day.setDate(day.getDate() - 1);
   }
   return streak;
 }
 
+function readDays(fallback: Store): Store {
+  try {
+    const raw = localStorage.getItem('spiral-daily');
+    const days = raw && JSON.parse(raw);
+    if (days && typeof days === 'object' && !Array.isArray(days)) return days;
+  } catch {
+    // В приватном режиме отметки могут остаться только в памяти вкладки.
+  }
+  return fallback;
+}
+
 export default function DailyChecklist({ lang }: Props) {
-  const today = new Date().toISOString().slice(0, 10);
-  const [items, setItems] = useState<DayData>({});
-  const [streak, setStreak] = useState(0);
+  const [today, setToday] = useState('');
+  const [days, setDays] = useState<Store>({});
+  const items = days[today] ?? {};
+  const streak = calcStreak(days);
 
   useEffect(() => {
-    const data: Store = JSON.parse(localStorage.getItem('spiral-daily') || '{}');
-    setItems(data[today] || { morning: false, shield: false, evening: false });
-    setStreak(calcStreak(data));
+    const refresh = () => {
+      setToday(dayKey(new Date()));
+      setDays(previous => readDays(previous));
+    };
+    refresh();
+    const interval = window.setInterval(() => setToday(dayKey(new Date())), 30000);
+    window.addEventListener('storage', refresh);
+    window.addEventListener('focus', refresh);
+    return () => {
+      window.clearInterval(interval);
+      window.removeEventListener('storage', refresh);
+      window.removeEventListener('focus', refresh);
+    };
   }, []);
 
   function toggle(key: string) {
-    const newItems = { ...items, [key]: !items[key] };
-    setItems(newItems);
-    const data: Store = JSON.parse(localStorage.getItem('spiral-daily') || '{}');
-    data[today] = newItems;
-    localStorage.setItem('spiral-daily', JSON.stringify(data));
-    setStreak(calcStreak(data));
+    const date = dayKey(new Date());
+    const data = readDays(days);
+    const next = { ...data, [date]: { ...data[date], [key]: !data[date]?.[key] } };
+    setToday(date);
+    setDays(next);
+    try {
+      localStorage.setItem('spiral-daily', JSON.stringify(next));
+    } catch {
+      // Браузер запретил запись. Состояние текущей страницы уже обновлено.
+    }
   }
 
   const done = isDayComplete(items);
@@ -46,7 +75,7 @@ export default function DailyChecklist({ lang }: Props) {
   return (
     <div class={`daily-checklist ${done ? 'done' : ''}`}>
       <div class="dc-header">
-        <span class="dc-title">{today.replace(/-/g, '.')}</span>
+        <span class="dc-title">{today && new Date(today).toLocaleDateString(lang, { timeZone: 'UTC' })}</span>
         <span class="dc-meta">
           {streak > 0 && (
             <span class="dc-streak" title={t('daily.streak', lang)}>🔥 {streak}</span>
