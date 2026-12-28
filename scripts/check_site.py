@@ -2,6 +2,7 @@
 
 import json
 import os
+from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
@@ -9,7 +10,7 @@ from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1] / "web" / "dist"
 BASE = os.getenv("BASE_PATH", "/ThePath").rstrip("/")
-LANGS = {"ru", "en"}
+LANGS = {"ru", "en", "es"}
 errors = []
 pages = {}
 
@@ -22,11 +23,26 @@ class Page(HTMLParser):
         self.ids = set()
         self.lang = self.canonical = None
         self.h1 = 0
+        self.article = []
+        self.prose_depth = 0
         self.feed(file.read_text(encoding="utf-8"))
         self.close()
 
     def handle_starttag(self, tag, pairs):
         attrs = dict(pairs)
+        if tag == "div":
+            if self.prose_depth:
+                self.prose_depth += 1
+            elif "prose" in (attrs.get("class") or "").split():
+                self.prose_depth = 1
+                self.article.append(Counter())
+        if self.prose_depth:
+            if tag == "h2":
+                self.article.append(Counter())
+            if tag in {"h3", "table", "tr", "td", "th", "blockquote"}:
+                self.article[-1][tag] += 1
+            if tag == "input" and attrs.get("type") == "checkbox":
+                self.article[-1]["checkbox"] += 1
         if tag == "html":
             self.lang = attrs.get("lang")
         if tag == "h1":
@@ -41,6 +57,10 @@ class Page(HTMLParser):
             ref = attrs.get("href") or attrs.get("src")
             if ref and not urlsplit(ref).netloc and not urlsplit(ref).scheme:
                 self.links.append(ref)
+
+    def handle_endtag(self, tag):
+        if tag == "div" and self.prose_depth:
+            self.prose_depth -= 1
 
 
 for file in ROOT.rglob("*.html"):
@@ -69,6 +89,28 @@ for path, page in pages.items():
             errors.append(f"{path} → {href}")
         elif link.fragment and target in pages and unquote(link.fragment) not in pages[target].ids:
             errors.append(f"{path} → {href} (якорь)")
+
+# У переведённых разделов должны сохраниться таблицы, цитаты и пункты опросников.
+# В испанском Каноне вопросы FAQ оформлены как h3, в оригинале они выделены жирным.
+for path, source in pages.items():
+    if not path.startswith(f"{BASE}/ru/modules/"):
+        continue
+    for lang in sorted(LANGS - {"ru"}):
+        target = path.replace(f"{BASE}/ru/", f"{BASE}/{lang}/", 1)
+        if target not in pages:
+            continue  # Отсутствующие страницы уже отмечены при проверке hreflang.
+        translation = pages[target]
+        if not source.article or len(source.article) != len(translation.article):
+            errors.append(f"{target} — различается число разделов")
+            continue
+        for number, (original, translated) in enumerate(zip(source.article, translation.article)):
+            if lang == "es" and path.endswith("/0-canon/") and number == 11:
+                original = original + Counter(h3=7)
+            for tag in sorted(original.keys() | translated.keys()):
+                if original[tag] != translated[tag]:
+                    errors.append(
+                        f"{target} — блок {number}, {tag}: {translated[tag]} вместо {original[tag]}"
+                    )
 
 sitemap = ElementTree.parse(ROOT / "sitemap.xml")
 listed = {urlsplit(tag.text).path for tag in sitemap.findall(".//{*}loc")}

@@ -6,82 +6,55 @@ lang: en
 version: "1.1"
 ---
 
-## A Complete Practical Guide for Followers of the Spiral of Consciousness
+Choose one practice you can try in a minute today. If you're reading this at night, start with the Evening Reflection. Come back to the Morning Intention tomorrow.
 
----
+Participation is voluntary. You can try the first exercises without joining a community. People who take on a Practitioner's commitments have a separate schedule (Part 9).
 
-### Introduction
-
-The practices and rituals of the Spiral of Consciousness are not magical rites and not religious sacraments. They are **psychological and social tools** that help strengthen attention, develop awareness, resolve conflicts, and reinforce bonds within the community. All practices are voluntary and adapt to any culture, ability, and circumstances.
-
-This document contains a complete description of all practices — from daily 3 minutes to annual festivals, special rituals, and civic assemblies.
-
-**References to other modules:**
+### Related modules
 - Module 0 (Canon) — for understanding the axioms, prohibitions, and principles.
 - Module 4 (Resilience) — for crisis preparedness plans and role rotation.
 - Module 5 (Conflict Resolution) — for the detailed Reconciliation Circle scenario.
-- Module 9 (Psychology) — for burnout prevention practices and earth-healing.
-
----
+- Module 9 (Psychology) covers burnout prevention and activities on the land.
 
 ## Part 1. Daily Practices (for everyone, 3 minutes)
 
-These three practices constitute the **minimum core**. Any person can perform them regardless of circumstances.
+Set aside a minute for each exercise at different points in the day.
 
 ### 1.1 Morning Intention (1 minute)
 
-**When:** immediately upon waking, before touching the phone.
+When you wake up, before you reach for your phone, take a deep breath. Say these words to yourself or aloud.
 
-**How to perform:**
-1. Take one deep breath.
-2. Say mentally or aloud:
-   > *"Today I choose the ascending spiral. I will not violate the three prohibitions and I will perform one conscious action for the growth of consciousness — my own or another's."*
-3. Plan one concrete action for the day (for example: "I will read 10 pages," "I will help a neighbor," "I will spend one hour without the phone").
+> *"Today I choose the ascending spiral. I will not violate the three prohibitions and I will perform one conscious action for the growth of consciousness — my own or another's."*
 
-**Adaptations:**
-- For children: "Today I will be kind and learn something new."
-- For the elderly: may be done seated, with eyes closed.
-- For the busy: 30 seconds is enough.
+Choose one thing to do today. You could read ten pages, help a neighbour or spend an hour away from your phone.
+
+Try tying this minute to something you already do. As you wash your face, recall what you've decided to do. You can sit down and close your eyes if you like. Half a minute will do if you're in a hurry. Children might like a shorter version, "Today I'll be kind and learn something new."
 
 ### 1.2 Digital Shield (1 minute)
 
-**When:** before the first touch of the screen of a phone, tablet, or computer.
+Before you first use your phone or computer for the day, pause for a minute.
 
-**How to perform:**
-1. Stop.
-2. Ask yourself:
-   > *"Why am I opening this? Is this a conscious choice or an escape from silence?"*
-3. If the answer is "escape" — put the device aside for 5 minutes and do something else (wash your face, look out the window, stretch).
+> *"Why am I opening this? Is this a conscious choice or an escape from silence?"*
 
-**Adaptations:**
-- If you are checking work messages — ask yourself: "Is this urgent? Can it be done in 5 minutes?"
+If you just want to fill the silence, set the device aside for five minutes. Wash your face, stretch or look out the window. If you're expecting a work message, decide whether it can wait. Take urgent calls straight away.
 
 ### 1.3 Evening Reflection (1 minute)
 
-**When:** before sleep, in silence.
+Before bed, take a deep breath and ask yourself three questions.
 
-**How to perform:**
-1. Take a deep breath.
-2. Ask yourself three questions:
-   - *"What did I do to preserve and multiply consciousness?"*
-   - *"Where did I succumb to entropy?"*
-   - *"What will I do differently tomorrow?"*
-3. Praise yourself for successes. Simply note mistakes, do not torment yourself. Let them go.
+- *"What did I do to preserve and multiply consciousness?"*
+- *"Where did I succumb to entropy?"*
+- *"What will I do differently tomorrow?"*
 
-**Adaptations:**
-- If it's hard to answer — just think about the best moment of the day and what can be improved tomorrow.
-
----
+Notice what went well. If it's hard to find the words, recall the best moment of your day and one thing you'd like to do differently tomorrow.
 
 ## Part 2. Weekly Practices (for those who wish)
 
-These practices require 1–2 hours per week and are usually performed in a group.
+Choose what you have time for. A Gathering of Reason can also take place monthly, as in the weekly rhythm described in the Canon.
 
 ### 2.1 Gathering of Reason (1–2 hours)
 
-**Purpose:** discussion of science news, ethical dilemmas, joint projects.
-
-**Structure:**
+This is a one-hour plan. If you have two hours, leave extra time for questions or a shared project.
 1. **Opening (5 min)** — the facilitator lights a candle (or initiates a minute of silence), says: "We gather to grow together in knowledge and good deeds."
 2. **Science News (15 min)** — one participant shares one scientific discovery from the week.
 3. **Ethical Dilemma (20 min)** — a short life situation is discussed (for example: "a friend asks to borrow money for gambling — should you give it or not?").
@@ -95,12 +68,11 @@ These practices require 1–2 hours per week and are usually performed in a grou
 
 ### 2.2 Apophatic Silence (15–30 minutes)
 
-**Purpose:** a practice of awareness through the renunciation of thought-images.
+"Apophatic" here means "through negation." Try setting aside some familiar answers to the question of who you are.
 
-**How to perform (group or individual variant):**
-1. Sit comfortably, close your eyes.
-2. Mentally go through negations: "I am — not the body, not thoughts, not desires, not social roles, not gender, not age, not a believer, not an atheist…"
-3. Having reached the limit of negations, remain in pure silence without images.
+1. Sit comfortably. Close your eyes if you like.
+2. Try a few phrases in your head. "I'm more than my job, my age, my thoughts, my wishes…"
+3. Sit quietly for a while. Stop if the exercise makes you anxious.
 
 **Adaptations:**
 - For beginners: 5 minutes.
@@ -120,31 +92,17 @@ These practices require 1–2 hours per week and are usually performed in a grou
 - Start with 30 minutes.
 - For children: 15 minutes of play without gadgets.
 
----
+In the first few minutes you may find yourself reaching for your phone. Try to notice that moment and return to what you chose to do.
 
 ## Part 3. Monthly Practices (for those who wish)
 
-### 3.1 Digital / Hedonistic Fast (24–72 hours)
+### 3.1 Digital fast (24 to 72 hours)
 
-**Purpose:** restoring sensitivity to reality, detoxifying from artificial stimuli.
+Try a day first. Take a break from social media, news feeds, video games and pornography. Keep emergency lines open and retain access to anything you need for health, work or caring responsibilities. Practitioners can find their schedule in Part 9.
 
-**What is excluded:**
-- Social media (Instagram, TikTok, Twitter, VK, Facebook).
-- Video games.
-- Pornography.
-- Fast food, alcohol, sweets (optional).
-- News feeds.
+Decide ahead of time what to do with those hours. Take a walk, work in the garden or read a print book. Families might spend a day playing outdoors.
 
-**What is included:**
-- Nature, walks.
-- Reading one difficult (paper) book.
-- Physical labor (garden, cleaning, construction).
-- Conversations with loved ones.
-- Journaling.
-
-**Adaptations:**
-- For beginners: start with 24 hours.
-- Family with children: a joint day off without gadgets, with outdoor games.
+Write a couple of lines that evening. When did you most want to check your feed? What did you do instead?
 
 ### 3.2 The Hour of Acknowledged Ignorance (30–60 minutes)
 
@@ -161,20 +119,16 @@ These practices require 1–2 hours per week and are usually performed in a grou
 
 ### 3.3 The Civic Ritual (open monthly gathering)
 
-**Purpose:** to create an open space for all who share the values of the Spiral but are not necessarily members of the community. This is not an oath and not a pledge of allegiance — it is a place for dialogue about how ethical principles can be applied in public life.
+Invite anyone who shares the Spiral's axioms and prohibitions. Membership, citizenship, faith and occupation make no difference.
 
-**Who may participate:** any person who shares the axioms and prohibitions of the Spiral, regardless of community membership, citizenship, religion, or profession.
-
-**Structure (1.5–2 hours):**
-1. **Opening (5 min):** the facilitator lights a candle and says: "We have gathered as free people to think together about how to make our society more just and more conscious. There are no oaths here and no obligations. There is only dialogue."
+Allow 75 to 95 minutes for the gathering.
+1. **Opening (5 min):** the facilitator lights a candle and says: "We have gathered as free people to think together about how to make our society more just and more conscious. Taking part is voluntary. You can speak or just listen."
 2. **Testimony (20 min):** one or two participants (by prior arrangement) share their experience: how they applied the principles of the Spiral in their work, in civic activity, in personal life. These may be civil servants, teachers, doctors, volunteers, parents — anyone.
 3. **Open Dialogue (40–60 min):** discussion of a topic chosen in advance or proposed by participants. Examples of topics: "How to preserve humanity in the security forces?", "Ecology and personal responsibility," "Digital hygiene for children," "How to speak the truth without destroying relationships."
-4. **Minute of Silence (5 min):** collective apophatic silence or simply a minute of silence for reflecting on what was heard.
-5. **Closing (5 min):** the facilitator thanks the participants, extinguishes the candle. No oaths, no anthems, no state symbols.
+4. **Pause (5 min).** Give people time to sit in silence or make personal notes.
+5. **Closing (5 min).** The facilitator thanks everyone and puts out the candle.
 
-**Important:** The Civic Ritual does not replace the Gathering of Reason for community members. It is an open public platform. It has no formal membership, keeps no lists, collects no dues.
-
----
+Members can discuss internal business at a Gathering of Reason. The Civic Ritual welcomes guests. There are no dues, attendance lists or pledges.
 
 ## Part 4. Annual Rituals
 
@@ -187,10 +141,10 @@ These practices require 1–2 hours per week and are usually performed in a grou
 **Full scenario:**
 
 1. **Entry into Darkness (15 min)**
-   The hall without light, only one candle at the facilitator. Facilitator: "The Forces of Degradation surround us. Short dopamine, blind economy, the black box, poisonous mistrust. Who remembers how to choose?"
+   The facilitator holds the only candle in the darkened room. "The Forces of Degradation surround us. Instant rewards, a blind economy, the black box, poisonous mistrust. Who remembers how to choose?"
 
 2. **Dramatized Reading of the Myth (30–40 min)**
-   Readers by roles: the Voice of Entropy (drawn-out, alluring) and the Voice of the Knot (quiet, firm). The climax — the moment of the First Knot's choice.
+   Two readers play the Voice of Entropy, slow and inviting, and the Voice of the Node, quiet and firm. The reading builds to the First Node's choice.
 
 3. **Lighting of Candles (15 min)**
    Each person approaches the common candle, lights their own, says: "I choose the ascending spiral."
@@ -215,13 +169,11 @@ These practices require 1–2 hours per week and are usually performed in a grou
 
 | Date | Festival | Activities |
 |------|----------|------------|
-| March 21 (spring equinox) | Day of Unity and Science | Lecture, joint projects, common meal |
+| Spring equinox | Day of Unity and Science | Lecture, joint projects, shared meal |
 | Summer solstice | Day of Action | Volunteering, tree planting, territory cleanup |
 | Autumn equinox | Day of Knowledge | Honoring teachers, gifting books, master classes |
 
 **All festivals are optional.** They adapt to local traditions and climate.
-
----
 
 ## Part 5. Rites of Passage
 
@@ -235,18 +187,19 @@ These rituals mark important life stages. They do not replace secular registrati
 - The community gathers, lights a candle.
 - Facilitator: "We welcome a new consciousness." The parents name the child.
 - Everyone in turn pronounces a wish (one word: "Health," "Love," "Curiosity").
-- The child is given a white ribbon (to wear until coming of age).
+- Give the family a white ribbon as a keepsake.
 
 ### 5.2 Coming of Age (16–18 years)
 
 **Symbol:** silver / wooden spiral (sign of a follower).
 
-**Scenario (simple joining, 2 hours):**
-1. Listening to the myth of the First Knot.
-2. Silence — the adolescent writes down what they are leaving in the past (laziness, addiction, fear).
-3. Symbolic destruction of the note (burn or dissolve in water).
-4. Adopting the Words of Choice (aloud).
-5. Presentation of the spiral.
+Coming of age can be celebrated without joining the community. If the young person chooses to become a Follower, allow two hours for the simple joining ceremony.
+
+1. Listen to the myth of the First Node.
+2. In silence, write down something you'd like to leave behind.
+3. If you wish, tear the note up or dissolve it in water.
+4. Say the Words of Choice aloud.
+5. Receive the spiral.
 
 ### 5.3 Marriage / Partnership
 
@@ -254,12 +207,12 @@ These rituals mark important life stages. They do not replace secular registrati
 
 **Brief scenario:**
 - The couple lights two candles.
-- Facilitator: "Two conscious knots have decided to walk through life together."
+- Facilitator: "Two Conscious Nodes have decided to walk through life together."
 - Each pronounces a commitment (in their own words, but mentioning the principles: respect for autonomy, support for growth).
 - The couple lights a common candle from their two.
 - Exchange of rings (optional) or tying of ribbons.
 
-**Divorce** is possible without stigma. Procedure — mediation, division of property, care for children.
+Respect the couple's choice if they separate. Offer help with childcare. If both want mediation and it's safe, see Module 5.
 
 ### 5.4 Farewell (Death)
 
@@ -267,17 +220,15 @@ These rituals mark important life stages. They do not replace secular registrati
 
 **Scenario (1 hour):**
 - The community gathers. A candle is lit.
-- Facilitator: "(Name) was a conscious knot. Their consciousness is no longer here, but their traces — in us, in deeds, in memory. We will continue."
+- Facilitator: "(Name) was a Conscious Node. Their consciousness is no longer here, but their traces — in us, in deeds, in memory. We will continue."
 - Loved ones share the traces the deceased left (what they taught, what they created, whom they helped).
 - A minute of apophatic silence.
 - The candle is extinguished.
 - Memorial meal (without alcohol).
 
----
-
 ## Part 6. Rituals for Civil Servants
 
-The Spiral recognizes that many people serve the state — in the army, police, courts, administrative bodies. Their work is associated with power and responsibility. These rituals are not an oath and do not replace the state oath. They are a voluntary personal act confirming that the servant places the ethical principles of the Spiral above any orders.
+Members of the military, police, courts and civil service may use this practice to reflect on the limits of their authority. Keep it separate from any official oath.
 
 ### 6.1 Confirmation of Ethical Commitment (personal ritual)
 
@@ -286,7 +237,7 @@ The Spiral recognizes that many people serve the state — in the army, police, 
 **How to perform:**
 1. Remain alone in a quiet place. Light a candle.
 2. Say aloud or mentally:
-   > *"I accept this office as an instrument of service, not domination. I pledge not to kill without a direct threat, not to torture under any circumstances, not to enslave. An order that violates these prohibitions is void to me. If my service comes into conflict with these principles, I will choose the principles. This is my choice."*
+   > *"I take this office to serve people. I will never torture or enslave. Lethal force is permissible only against a direct, imminent, proven threat to life and requires public review afterwards. I will refuse an order that breaks these prohibitions. This is my choice."*
 3. Extinguish the candle.
 
 **Important:** this ritual is not registered, not announced, and grants no privileges. It is a personal commitment to oneself.
@@ -298,54 +249,30 @@ The Spiral recognizes that many people serve the state — in the army, police, 
 **Format:** similar to the Gathering of Reason, but with a focus on professional dilemmas.
 - Example topics: "How to refuse a criminal order?", "How to preserve empathy when working with victims?", "Boundaries of the use of force."
 
-**Purpose:** mutual support and strengthening of ethical resilience.
-
----
+Leave out names and details that would identify the people involved.
 
 ## Part 7. The Reconciliation Circle (Conflict Resolution)
 
-**Purpose:** restoration of relationships, healing, not punishment.
+When someone breaks a promise or damages property, the parties can agree on how to put it right. Start with Module 5, Section 2 to check whether a joint meeting is appropriate. If people are in danger, get help immediately.
 
-**When to use:** in any conflict between community members (offenses, deception, petty theft, breach of commitments).
+### 7.1 Separate support circles
 
-### 7.1 Separate Support Circles (innovation)
+A trained facilitator offers each party a separate conversation with people they trust. The person harmed can say what they need without meeting the person who hurt them. In another circle, the person responsible considers whether they're ready to acknowledge the harm and what they can do.
 
-In cases where the victim is traumatized and not ready for an immediate meeting with the offender, **separate support circles** may be conducted.
+### 7.2 Meeting together
 
-**Support Circle for the Victim:**
-- Participants: the victim, the facilitator, trusted persons of the victim (by their choice).
-- Purpose: to give the victim a safe space to express pain, anger, fears without the presence of the offender. No decisions are made.
-- Result: the victim formulates what they need for restoration and whether they are ready for a joint Reconciliation Circle.
+The facilitator checks consent privately with each party. Anyone can withdraw at any time. Allow an hour and a half to two and a half hours.
 
-**Support Circle for the Offender:**
-- Participants: the offender, the facilitator, trusted persons (by their choice).
-- Purpose: to help the offender acknowledge the harm without pressure and aggression.
-- Result: the offender formulates whether they are ready to acknowledge the harm and to repair it.
+1. Agree on how to take turns and what will stay private. Explain how to leave the meeting.
+2. Invite each party to describe what happened. The person harmed can speak first if they wish. Participants can read a prepared statement.
+3. Hear questions and discuss who can do what and by when.
+4. If the parties reach an agreement, write it down, read it aloud and offer it for signature. Set a review date one to four weeks later.
 
-**After the separate circles,** the facilitator assesses the possibility of a joint Reconciliation Circle. If the victim is not ready — the joint circle is not conducted. The community takes other measures (mediation, arbitration) at the victim's request.
-
-### 7.2 Full Scenario of the Joint Reconciliation Circle
-
-**Duration:** 1.5–2.5 hours.
-
-1. **Preparation:** a neutral place, chairs in a circle, a candle in the center, a "talking piece."
-2. **Opening (5–10 min):** the facilitator explains the rules: speak in turn, do not interrupt, the goal is not to punish, but to restore.
-3. **The Victim's Account (15–20 min):** what happened, what feelings, what harm was caused, what is needed for restoration.
-4. **The Offender's Account (15–20 min):** their version, feelings, readiness to acknowledge the harm and to repair it.
-5. **Dialogue (20–30 min):** the parties may ask questions of each other through the facilitator or directly.
-6. **Seeking Agreement (20–30 min):** concrete steps to repair the harm (apologies, compensation, community service, education).
-7. **Closing (10 min):** the agreement is read aloud, signed (if reached). The facilitator extinguishes the candle: "The circle is closed. Restoration has begun."
-8. **Follow-up:** after 1–4 weeks, the facilitator checks compliance.
-
-**Adaptations:**
-- If the parties cannot speak — written testimony is permitted.
-- If the conflict is serious — an external mediator from another community is invited.
-
----
+Module 5, Section 5 gives the full procedure. In the event of a breach of any prohibition, follow Sections 8 and 9 of that module. Forgiveness is up to the person harmed.
 
 ## Part 8. Earth Practices (Connection with the Land and Responsibility for Nature)
 
-The Spiral recognizes that a person does not exist separately from the land on which they live. Restoring connection with the land is not mysticism, but a practice of rootedness, responsibility, and long-term thinking. Earth practices are especially important in conditions of ecological crisis and digital overload.
+Choose a place you can return to in another season. You'll be able to see how the trees you planted in spring have fared.
 
 ### 8.1 Seasonal Work in Nature (recommended 4 times a year)
 
@@ -365,15 +292,13 @@ The Spiral recognizes that a person does not exist separately from the land on w
 - Simply be: look, listen, breathe. If you wish — work with your hands (dig, water, gather stones).
 - In the evening, write down one observation in your journal.
 
-### 8.3 Connection with Sovereignty and Responsibility
+### 8.3 Who will come back in summer?
 
-Earth practices remind us: the land on which we live is not simply a resource and not an abstract "motherland" demanding worship. It is a living fabric that we inherit from our ancestors and pass on to our descendants. Care for the land is a form of long-term thinking (principle 3) and value creation (principle 2).
-
----
+Set the next date before everyone leaves. If you've planted trees, agree on who will water them in hot weather and who will cover holidays. That puts the principles of helping and long-term thinking to work on the same patch of land.
 
 ## Part 9. Intensified Practices for Practitioners
 
-A Practitioner is not a title granting privileges, but a level of deep personal responsibility. Practitioners voluntarily take upon themselves stricter practices.
+Practitioners voluntarily take on four commitments at their deep joining ceremony. These grant no power over others.
 
 ### 9.1 Obligatory Commitments of a Practitioner
 
@@ -386,25 +311,18 @@ A Practitioner is not a title granting privileges, but a level of deep personal 
 
 ### 9.2 Intensified Digital Fast (72 hours)
 
-Unlike the general fast (24–72 hours), Practitioners commit to a full 72-hour digital fast monthly.
+Choose three days each month when you can set aside even work-related social media. Keep emergency contacts and essential health services available. If three consecutive days are impossible, see question 5 at the end of this module.
 
-**Additional restrictions for Practitioners:**
-- Complete abstention from social media for the duration of the fast (even for professional purposes, except emergencies).
-- Mandatory keeping of an observation journal (how the state of consciousness changes, what comes in place of digital noise).
-- The fast concludes with a written reflection (1 page), which may be published to the community if desired.
-
----
+Keep a journal and write a page about what you noticed at the end. It's up to you whether to share it.
 
 ## Part 10. Burnout Prevention
 
-**Purpose:** to prevent the exhaustion of activists and mentors.
-
-**Rules recommended for communities:**
+Here are some arrangements to suggest to your group.
 
 1. **Rotation of roles** — no one holds a stressful position for more than 6–12 consecutive months.
 2. **Periods of silence** — in each community, one month per year (for example, August) is declared a month without mandatory gatherings and projects.
 3. **Alternation of responsibility** — major projects are led not by a single leader, but by a working group with rotating coordinators.
-4. **Regular check-ins** — mentors undergo a burnout questionnaire monthly (anonymously). At high indicators — mandatory rest.
+4. **Workload.** Offer mentors an anonymous monthly survey. If many feel overloaded, review the schedule and offer cover to anyone who wants it.
 5. **Support circle** — each mentor has 2–3 people in the community who can replace them in a crisis.
 
 **Signs of burnout (what to watch for):**
@@ -413,46 +331,30 @@ Unlike the general fast (24–72 hours), Practitioners commit to a full 72-hour 
 - Decreased productivity.
 - A sense that work is meaningless.
 
-If you notice these signs in yourself or another — discuss in a Reconciliation Circle or consult a psychologist.
+If this sounds familiar, talk to a mentor about your workload. If you notice changes in someone else, speak to them privately and offer to cover a shift. If fatigue persists or affects daily life, see a doctor. Module 9 gives an example of how to divide the work while someone rests.
 
----
-
-## Conclusion
-
-All practices are voluntary. You may perform only the daily 3 minutes — and that is enough to be considered part of the Spiral of Consciousness. Deep rituals and retreats are for those who wish to deepen their discipline and connection with the community.
-
-**The main rule:** do not force yourself. If a practice provokes aversion — skip it, change it, start small.
-
----
-
----
-
-## Frequently Asked Questions and Practical Cases
+## Frequently asked questions
 
 ### 1. "I tried 3 minutes a day, but I feel nothing. Does it work?"
 
-The absence of vivid sensations in the early stages is not a sign of failure, but the norm. The practices of the Spiral are a training of attention and awareness, not the ingestion of psychoactive substances: their effect is cumulative, like that of physical exercise. Imagine doing one squat a day — in a week you won't become an athlete, but in half a year, the muscles will begin to change. It is the same here: the morning intention gradually shifts the focus from reactive existence to conscious choice, the digital shield sharpens the ability to notice automatic impulses, and the evening reflection strengthens the "muscle of self-observation." If after a month of practice you truly notice no changes, try increasing the time to 5–10 minutes for a week, or add one weekly practice (Gathering of Reason or deep attention — Part 2). The main thing: do not evaluate the result daily; evaluate once a month, keeping a brief observation journal.
+Look for one small change. Do you notice why you picked up your phone? Keep brief notes for a month. If it doesn't help, try changing the exercise for a week, allowing five to ten minutes or choosing something from Part 2.
 
-### 2. "Is it possible to adapt the practices to one's own religion? I am a Christian / Muslim / Buddhist."
+### 2. "Can I adapt the practices to my faith?"
 
-Not just possible — it is built into the architecture of the Spiral. All practices are intentionally constructed as psychological and social tools, not as religious sacraments (see Introduction). The morning intention easily combines with morning prayer in any tradition — add the intention after or before it. Apophatic silence (Part 2.2) resonates with the apophatic theology of Christianity, Sufi dhikr, and Buddhist meditation — use the form of negation that is consonant with your tradition. The digital fast can be timed to religious fasts (Ramadan, Lent), amplifying their meaning. The only thing the Spiral asks not to change is the three prohibitions and the four principles of Flourishing, which are the ethical minimum, compatible with any developed religious system. If you feel a contradiction between a specific Spiral practice and your faith — skip that practice or discuss the dilemma with a mentor. You are not obligated to perform what causes internal conflict.
+Yes. Say the Morning Intention after prayer or time a digital fast to coincide with Ramadan or Lent. Skip an exercise if it conflicts with your beliefs.
 
 ### 3. "What if I skipped a day, a week, a month?"
 
-Return without drama. The Spiral fundamentally rejects the logic of accumulating "karmic debts" and guilt for omissions (see Conclusion: "do not force yourself"). A skip is not a sin, but information: why did you skip? Were you overloaded? Did the practice seem pointless? Did you forget? An honest answer to this question is more important than the return itself. If you skipped a day — simply begin the next one with the morning intention. If a week or a month — start with one minute, rather than trying to "catch up" on everything at once. It is useful to discuss a long break with a mentor or at a Gathering of Reason: perhaps your current form of practice does not suit you, and an adaptation is needed (lightened variants are provided for each exercise in the module). Practice is not an exam one can "fail." It is a tool you take up when you need it.
+After missing a day, start the next morning with the intention. After a longer break, pick one minute. If you keep forgetting, try attaching the exercise to an existing habit. There's no need to make up missed days.
 
 ### 4. "How can I explain the practices to a family that does not share the principles of the Spiral?"
 
-Explain through benefit, not ideology. Do not say: "I do this because the teaching commands it." Say: "I noticed that when I sit in silence for a minute in the morning, I snap at you less." Or: "My friends and I have a day without phones once a month — shall we try it as a family? The children also get tired of screens." Practical demonstration works better than doctrinal explanations. If the family is skeptical — do not impose: 3 minutes a day can be performed unobtrusively (while everyone is asleep, in the bathroom, before bed). If the family is religious — emphasize that the Spiral is compatible with any faith (see Question 2 above). If loved ones fear "sectarianism" — show them this document: it openly speaks of voluntariness and the right to skip practices. No practice of the Spiral requires breaking with family or isolation from non-members. If your activities cause conflict — perhaps the issue is not in the practices, but in how you present them: discuss this with a mentor.
+Describe something you've noticed yourself. For example, "When I sit quietly in the morning, I'm less likely to snap at you." Your family can decide whether to take part. No practice requires you to distance yourself from friends or family.
 
-### 5. "Is the digital fast for a Practitioner forever, or temporary? My job requires being online."
+### 5. "I'm a Practitioner and have to work online. How do I manage the fast?"
 
-A Practitioner's digital fast (Part 9.2) is not permanent hermitage, but a monthly practice lasting 72 hours. The point is not to leave the online world forever, but to give the brain a regular "reboot" from artificial stimuli. For a Practitioner, this is a commitment, but even within it there is a caveat: "except in emergencies." If your work does not allow you to fully disconnect for 72 hours — discuss an adapted schedule with the community council (for example, twice a month for 36 hours, or weekly for 24 hours). A Practitioner does not lose status if their professional circumstances require an adjustment of the commitment — but the adjustment must be transparent, not a silent ignoring. If your work does not permit digital breaks at all — ask yourself the question from Part 1.2 ("Digital Shield"): is this truly an objective necessity, or a habit you are justifying? The answer to this question is often more important than the strictness of observing the fast.
+Discuss a different schedule with the council. You could take two 36-hour breaks each month or one 24-hour break every week. An agreed change of schedule doesn't cost you your status.
 
 ### 6. "Can Spiral rituals be conducted online?"
 
-Yes, and the pandemic proved that it works. For most rituals in the module, online adaptations are provided: Gathering of Reason (Part 2.1) — via Zoom or Discord with raised hand; the Night of the Spiral (Part 4.1) — in a video call format, where each person lights a candle at home; Apophatic silence — with a shared audio recording. However, the online format has limitations: it transmits non-verbal signals less well, makes it harder to create a sense of shared "container," and Reconciliation Circles conducted online are highly undesirable (the risk of misunderstanding and a feeling of unsafety is too high). Practical rule: use online for informational and supportive meetings; for emotionally charged rituals (reconciliation, joining, farewell), meet physically whenever possible. The ideal hybrid is regular online gatherings plus in-person meetings at annual festivals. Technical recommendations regarding decentralized platforms — in Module 4, Section 5 ("Digital Fortress").
-
----
-
-*References to other modules: see the beginning of the document.*
+Yes. At a Gathering of Reason you can use the raised hand button. On the Night of the Spiral people in different cities can read the myth together. For private conversations, first make sure nobody can overhear. If a Reconciliation Circle might be unsafe, postpone it. See Module 4, Section 5 on communication tools.

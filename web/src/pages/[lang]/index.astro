@@ -16,16 +16,15 @@ export async function getStaticPaths() {
 
 const lang = Astro.params.lang as Lang;
 const page = (await getCollection('pages')).find(e => e.data.lang === lang && e.id === lang);
-if (!page) throw new Error('Нет введения для ' + lang);
-const description = page.data.description ?? t('hero.subtitle', lang);
+if (!page?.data.description) throw new Error('Нет введения для ' + lang);
 const { Content } = await render(page);
 const copy = home[lang];
 const url = BASE_PATH + '/' + lang;
 ---
 
-<BaseLayout lang={lang} title={page.data.title} description={description}>
+<BaseLayout lang={lang} title={page.data.title} description={page.data.description}>
   <div class="home">
-    <Hero lang={lang} title={page.data.title} description={description} />
+    <Hero lang={lang} title={page.data.title} description={page.data.description} />
     <MinutePractice lang={lang} />
     <section class="choices" id="beliefs">
       <h2>{copy.question}</h2>
@@ -37,7 +36,7 @@ const url = BASE_PATH + '/' + lang;
         </a>
       ))}
     </section>
-    {lang === 'ru' && <article class="reading" id="about"><Content /></article>}
+    <article class="reading" id="about"><Content /></article>
     <section id="paths">
       <h2>{t('map.paths', lang)}</h2>
       {paths.map(path => (

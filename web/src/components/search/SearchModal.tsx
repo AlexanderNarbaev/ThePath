@@ -8,8 +8,10 @@ interface Props { lang: Lang; }
 interface Result { slug: string; num: number; title: string; snippet?: string; }
 interface IndexEntry { slug: string; number: number; title: string; text: string; }
 
+// В испанском ищем «ética» и по «etica». Ñ и N остаются разными буквами.
 function normalize(text: string, lang: Lang): string {
-  return text.toLocaleLowerCase(lang);
+  const lower = text.toLocaleLowerCase(lang);
+  return lang === 'es' ? lower.normalize('NFD').replace(/[\u0301\u0308]/g, '').normalize('NFC') : lower;
 }
 
 function makeSnippet(text: string, pos: number, length: number): string {

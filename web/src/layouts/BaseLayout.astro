@@ -13,7 +13,7 @@ const siteName = t('site.name', lang);
 const pageDesc = description ?? t('hero.subtitle', lang);
 const base = BASE_PATH;
 const pageTitle = title === siteName ? title : `${title} · ${siteName}`;
-const locales: Record<Lang, string> = { ru: 'ru_RU', en: 'en_US' };
+const locales: Record<Lang, string> = { ru: 'ru_RU', en: 'en_US', es: 'es_ES' };
 const ogImage = new URL(`${base}/og-image-${lang}.svg`, Astro.url).href;
 ---
 
@@ -65,9 +65,19 @@ const ogImage = new URL(`${base}/og-image-${lang}.svg`, Astro.url).href;
 <body class="min-h-screen flex flex-col">
   <a href="#main-content" class="skip-link">{t('skip_to_content', lang)}</a>
   <Nav lang={lang} />
+  {lang !== 'ru' && (
+    <p class="translation-note">
+      {t('module.review', lang)} <a href={localizedPath(Astro.url.pathname, 'ru')} hreflang="ru">{t('module.original', lang)}</a>
+    </p>
+  )}
   <main id="main-content" class="flex-1">
     <slot />
   </main>
   <Footer lang={lang} />
 </body>
 </html>
+
+<style>
+  .translation-note { padding: .45rem 1rem; text-align: center; color: var(--color-text-secondary); background: var(--color-bg-secondary); font-size: .85rem; }
+  .translation-note a { text-decoration: underline; text-underline-offset: .2em; }
+</style>

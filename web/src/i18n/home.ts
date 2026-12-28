@@ -73,4 +73,28 @@ export const home: Record<Lang, Home> = {
     ],
     all: 'All modules and reading paths', appendix: 'Companion guide',
   },
+  es: {
+    illustration: 'Una persona contempla un pueblo junto al lago. El sendero repite la curva de la espiral alrededor del sol.',
+    intro: 'Ética para cada día',
+    start: 'Prueba un ejercicio de un minuto', read: 'Lee el Manifiesto',
+    practice: 'Tres minutos al día',
+    guide: 'Elige el momento que te convenga. Dedica un minuto a cada ejercicio. Puedes hacerlo sin temporizador.',
+    moments: [
+      ['Por la mañana', '¿Qué me gustaría hacer hoy?', 'Elige una acción y busca un hueco en tu rutina. «Al salir del trabajo llamaré a mi abuelo».'],
+      ['Ante la pantalla', '¿Para qué necesito el teléfono?', 'Di qué vas a hacer y cuándo habrás terminado. Si tomaste el teléfono por costumbre, déjalo a un lado cinco minutos.'],
+      ['Por la noche', '¿Qué cambió gracias a mi decisión?', 'Recuerda una conversación. ¿Cuándo escuchaste con atención y en qué momento te distrajiste? Decide qué probarás mañana.'],
+    ],
+    play: 'Iniciar un minuto', pause: 'Pausa', resume: 'Continuar', reset: 'Reiniciar',
+    sound: 'Sonido al terminar', noSound: 'No se pudo reproducir el sonido.',
+    finished: 'Pasó un minuto. Si terminaste, marca el ejercicio en la lista.',
+    temporary: 'Las respuestas se borran al recargar la página.',
+    privacy: 'Las marcas se guardan en este navegador.',
+    question: '¿Qué te gustaría resolver?',
+    choices: [
+      ['5-conflicts', '¿Cómo hablar después de una discusión?', 'Averigua si las dos personas quieren reunirse y busca un acuerdo para reparar el daño.'],
+      ['6-technology', '¿Quién responde por un error del algoritmo?', 'Comprueba quién puede explicar una decisión y cómo pedir que se revise.'],
+      ['community-guide', '¿Cómo organizar la primera reunión?', 'Usa el plan de dos horas para elegir una tarea en común.'],
+    ],
+    all: 'Todos los módulos y rutas', appendix: 'Guía complementaria',
+  },
 };

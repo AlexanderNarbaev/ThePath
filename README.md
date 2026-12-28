@@ -23,7 +23,7 @@
 │   └── Archive/             # Предыдущие версии документов
 ├── web/                     # Astro-сайт
 │   ├── src/
-│   │   ├── content/         # Markdown-контент (RU, EN)
+│   │   ├── content/         # Markdown-контент (RU, EN, ES)
 │   │   ├── components/      # Astro + Preact компоненты
 │   │   ├── layouts/         # Шаблоны страниц
 │   │   ├── pages/           # Маршруты
@@ -39,7 +39,7 @@
 
 ## Сайт
 
-[Русский](https://alexandernarbaev.github.io/ThePath/ru/) · [English](https://alexandernarbaev.github.io/ThePath/en/)
+[Русский](https://alexandernarbaev.github.io/ThePath/ru/) · [English](https://alexandernarbaev.github.io/ThePath/en/) · [Español](https://alexandernarbaev.github.io/ThePath/es/)
 
 ## Разработка
 

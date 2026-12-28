@@ -6,74 +6,61 @@ lang: en
 version: "1.1"
 ---
 
-## For mentors, mediators, community coordinators, and all who strive for the fair resolution of disputes in the spirit of the Spiral of Consciousness
+A member borrows a tool and returns it broken. The owner needs to finish a job by Friday. Who will pay for the repair, and where can she find a replacement for the next three days? A Reconciliation Circle might start with that conversation.
 
----
+If people are in danger, get to safety and call for help. Never delay calling emergency services for an internal review.
 
-### Introduction
+### Related modules
 
-Conflicts are inevitable in any community. Offenses, misunderstandings, breach of commitments, disputes over resources, disagreements in values — all of this can destroy trust and split the community. Traditional approaches (courts, expulsion, punishment) often worsen the split, giving rise to a sense of injustice and a desire for revenge.
-
-**Restorative justice** is an alternative model that places at the center not punishment, but the healing of relationships, the accountability of the offender, and the restoration of harmony in the community. This module provides practical tools for implementing restorative justice in communities of the Spiral of Consciousness, and also defines the boundaries and procedures for interaction with the state judicial system.
-
-**References:**
-- Module 0 (Canon) — axioms, prohibitions, principles, the section "The Spiral and the State."
-- Module 3 (Practices) — Empathy Circles, the Civic Ritual.
+- Module 0 (Canon) covers the prohibitions and the role of the state.
+- Module 2 (Ethics) sets out the scale of consequences. Module 3 (Practices) covers planning a meeting.
 - Module 4 (Resilience) — crisis plans, the community under a repressive state.
 - Module 9 (Psychology) — working with trauma, burnout, cultural sensitivity.
 
----
-
 ## Section 1. The Philosophy of Restorative Justice
 
-### 1.1. Difference from Punitive Justice
+### 1.1. What a Circle can decide
 
-| Aspect | Punitive Justice | Restorative Justice |
-|--------|------------------|---------------------|
-| **Goal** | Punish the guilty, uphold the letter of the law | Restore relationships, heal the community, repair the harm |
-| **Who Is at the Center** | The state / judge / law | The victim, the offender, the community |
-| **Key Question** | "What rule was broken? What punishment follows?" | "What harm was caused? What needs to be done to repair it?" |
-| **Role of the Offender** | Passive recipient of punishment | Active participant in repairing the harm |
-| **Role of the Victim** | Often reduced to a witness | Central figure: their voice, needs, and feelings determine the process |
-| **Result** | Prison, fine, expulsion, criminal record | Reconciliation, compensation, a plan for correction, restoration of trust |
+| Question | Who decides |
+|----------|-------------|
+| What happened and what's needed now? | The person harmed describes the impact and what they need |
+| How can the harm be repaired? | The parties agree on actions, deadlines and how to check progress |
+| Was the charter breached and what happens to membership? | The council or general assembly follows Section 8 |
+| Is someone guilty of a crime? | A court |
 
-### 1.2. Key Principles for the Spiral of Consciousness
+### 1.2. Principles for a meeting
 
-1.  **Harm is more important than rule-breaking.** We first ask: "Who and how was harmed?" rather than "Which clause of the charter was violated?"
-2.  **Accountability is an action, not suffering.** The offender must actively participate in repairing the harm (apologize, compensate for damage, undergo education, perform community service).
-3.  **The community is not a judge, but a participant in healing.** The victim and the offender are not left alone; the community supports them and guarantees that the reconciliation will be sustainable.
-4.  **Forgiveness is not a mandatory condition, but a possible outcome.** The victim cannot be coerced into forgiveness. But if forgiveness arises naturally — it is the highest form of healing.
-5.  **Openness and transparency with privacy protection.** The process is open to community members, but personal details may remain confidential at the request of the parties.
+First the facilitator asks who was hurt and how. The person responsible may offer an apology, compensation or work they can do to put things right. The community helps them keep those promises. Nobody has to forgive or resume a relationship.
 
----
+The rules for holding a Circle are public. The parties agree in advance on who can attend and who may learn the outcome. Before starting, the facilitator explains the limits of confidentiality (Section 9).
 
 ## Section 2. When to Use the Reconciliation Circle
 
 ### 2.1. Appropriate Cases
 
-- Minor and medium conflicts between community members:
-    - Offenses, slander, gossip.
-    - Petty theft or damage to property.
-    - Failure to fulfill commitments undertaken.
-    - Violation of the community charter (not related to the absolute prohibitions).
-    - Disagreements in working groups.
-- Situations where there is an injured party ready for dialogue.
+A Circle may help resolve minor or moderate disputes between members.
+
+- Hurtful remarks, slander and gossip.
+- Petty theft or property damage.
+- Broken commitments.
+- Breaches of the charter that don't involve the Three Prohibitions.
+- Disagreements in working groups.
+
+Even in a dispute over property, first check whether both parties are free to decline.
 
 ### 2.2. Inappropriate Cases (require other measures)
 
-- **Violation of the three absolute prohibitions** (murder, torture, slavery). These cases **cannot be resolved solely within the community**. They require the immediate exclusion of the offender and referral of the case to state law enforcement agencies. A Reconciliation Circle may be conducted only after the court's decision (if permitted by law) and only at the victim's initiative, but does not replace criminal prosecution.
-- **Sexual violence.** The victim is not obligated to meet with the offender. A separate support circle for the victim is conducted (see Section 3). The question of referring the case to the police is decided by the victim; the community provides full support for whichever decision they make.
-- **Situations where one of the parties is in an extremely vulnerable position** and cannot participate voluntarily (children without parents, people with severe mental disorders without support).
+- **A breach of any prohibition.** Follow Sections 8 and 9. A joint Circle can take place only after a court decision, at the request of the person harmed, with everyone's consent and where the law allows.
+- **Sexual violence.** Don't arrange a meeting with the offender. Offer medical and legal help and a separate support circle if the survivor wants one. See Section 9.1 on reporting.
+- **No free consent.** Threats, dependence on the other party or difficulty understanding the terms of a meeting may prevent a person from making a free choice. Do not hold a Circle in these circumstances.
 
-### 2.3. Voluntariness — the Main Condition
+### 2.3. Consent
 
-**Participation in the Reconciliation Circle is exclusively voluntary.** Neither the victim nor the offender may be coerced. If one of the parties refuses — the community may apply other measures (mediation, arbitration, exclusion), but the Circle will not take place.
+Either party can decline without giving a reason, even during a meeting. The facilitator then stops the Circle. Declining is neither proof of guilt nor grounds for expulsion.
 
----
+## Section 3. Separate support circles
 
-## Section 3. Separate Support Circles for Victims
-
-In cases where the victim is traumatized and not ready for an immediate meeting with the offender, or where direct contact may cause additional harm, the community organizes **separate support circles**. This is a mandatory option that the facilitator is obligated to offer before beginning preparation for a joint Circle.
+Before planning any joint meeting, the facilitator offers each party a separate conversation with people they trust. They can accept this offer and leave it at that.
 
 ### 3.1. Support Circle for the Victim
 
@@ -89,36 +76,29 @@ In cases where the victim is traumatized and not ready for an immediate meeting 
 
 ### 3.3. Decision on Conducting the Joint Circle
 
-After the separate circles, the facilitator assesses the possibility and safety of a joint meeting. If the victim is not ready — the joint Circle is not conducted. Instead, the community may apply arbitration or, in cases requiring state intervention, transmit materials to law enforcement agencies. The decision to refer the case to the state is made with the victim's consent, except in cases where the law obligates reporting of a crime (for example, grave violent crimes).
-
----
+The facilitator checks consent separately with each party and considers whether a meeting would be safe. If anyone has doubts, put the joint Circle on hold. Support remains available.
 
 ## Section 4. Preparation for the Joint Reconciliation Circle
 
-### 4.1. Roles and Their Selection
+### 4.1. Who takes part
 
-| Role | Who Performs It | Responsibilities |
-|------|-----------------|------------------|
-| **Facilitator** | A trained mentor (not a party to the conflict) | Open the circle, explain the rules, monitor time, ask questions, ensure a safe atmosphere, close the circle. |
-| **Victim (injured party)** | The one who was harmed | Relates their feelings, the harm, what is needed for restoration. |
-| **Offender (violator)** | The one who caused the harm | Relates their version, acknowledges (or does not acknowledge) guilt, proposes methods of correction. |
-| **Support Circle** | Trusted persons of the victim and the offender (1–2 people each) | Provide emotional support, help formulate thoughts. |
-| **Witnesses (as needed)** | Community members who possess information | Share observations, without giving judgments. |
+| Role | Who takes it | What they do |
+|---|---|---|
+| Facilitator | A trained mentor with no stake in the dispute | Explain the rules, keep time, ask questions and stop the meeting if anyone is at risk. |
+| Person harmed | Whoever suffered the harm | Describe what happened, how it affected them and what would help. |
+| Person held responsible | The person the complaint concerns | Give their account, say what responsibility they accept and suggest ways to repair the harm. |
+| Supporters | One or two people each party trusts | Offer support and help each person put their thoughts into words. |
+| Witnesses, if needed | People with first-hand knowledge | Describe what they observed without passing judgement. |
 
-**Important:** the facilitator has no right to judge or dictate a solution. They are a neutral coordinator. In complex cases, it is recommended to invite an external mediator from another community.
+Each party chooses whom to bring. If one depends on the other, invite an outside mediator and assess the risk of pressure in private.
 
-### 4.2. Preliminary Conversations
+### 4.2. Before the meeting
 
-Before the joint circle, the facilitator conducts **separate conversations with each party** (30–60 minutes each). Goals:
+Set aside 30–60 minutes to speak to each party in private. Explain how the Circle works, including how to take a break or leave. Ask what they hope for and what worries them. Talk through what to do if emotions run high.
 
-- Explain the principles of restorative justice.
-- Ensure that the parties are participating voluntarily.
-- Clarify expectations, fears, needs.
-- Prepare for the fact that the dialogue may be emotional.
-- For the victim: "What do you need to feel restoration?"
-- For the offender: "Are you ready to acknowledge the harm and to repair it?"
+Ask the person harmed, “What would help you now?” Ask the other party, “Are you willing to acknowledge the harm and put it right?”
 
-If during the preliminary conversation it becomes clear that one of the parties is categorically opposed — the joint circle is not conducted.
+Hold a meeting only if both parties explicitly agree.
 
 ### 4.3. Space and Symbols
 
@@ -126,164 +106,141 @@ If during the preliminary conversation it becomes clear that one of the parties 
 - **Center of the circle:** a candle (symbol of truth and attention) or a meaningful object.
 - **"Talking piece"** (a staff, stone, soft toy) — only the person holding it may speak. Passed around the circle or upon request.
 
----
-
 ## Section 5. Scenario of the Joint Reconciliation Circle (Step by Step)
 
 **Total duration:** 1.5–2.5 hours.
 
 ### 5.1. Opening (10 minutes)
-- The facilitator welcomes everyone, lights the candle.
-- States the rules: speak in turn, do not interrupt, maintain confidentiality of personal details, the goal is to restore, not to punish.
+- Welcome everyone and light a candle if the group chose one for the meeting.
+- Explain how to take a break or leave, who will see any written agreement and when reporting is necessary. Ask people to take turns.
 
-### 5.2. The Victim's Account (15–20 minutes)
-- The facilitator passes the talking piece to the victim.
-- The victim relates: what happened, what they feel, what harm was caused, what is needed for restoration.
-- The offender and witnesses listen in silence.
+### 5.2. The person harmed speaks (15–20 minutes)
 
-### 5.3. The Offender's Account (15–20 minutes)
-- The offender relates their version, what they felt, whether they acknowledge the harm, what they are ready to do.
+Pass them the talking piece. Ask what happened, how it affected them and what they need now. Everyone else listens without interrupting.
+
+### 5.3. The other party speaks (15–20 minutes)
+
+Ask for their account. How did they feel at the time? What harm do they recognise? What are they willing to do about it?
 
 ### 5.4. Questions from the Circle (10–15 minutes)
-- Witnesses and the support circle may ask clarifying questions (without accusations).
 
-### 5.5. Dialogue Between the Victim and the Offender (15–20 minutes)
-- The facilitator offers the parties the opportunity to speak directly. Possible questions: "What do you want to say to the offender now?" "What do you want to say to the victim?"
+Witnesses and supporters can ask questions to clarify what happened. Stop any accusations.
+
+### 5.5. A conversation between the parties (15–20 minutes)
+
+Invite each person to address the other directly. Ask each what they heard and give the other person a chance to correct any misunderstanding.
 
 ### 5.6. Seeking an Agreement (20–30 minutes)
-- The parties propose concrete steps for repairing the harm (apologies, compensation, community service, education, guarantees of non-repetition).
-- The agreement must be concrete, measurable, feasible.
-- The facilitator writes down the points and reads them aloud.
+- For each step, name the person responsible, set a deadline and agree on how to check the result.
+- In the example with the tool, someone might promise, "I'll bring you a replacement by 6 pm today and pay the repair bill on Friday."
+- Read the commitments aloud and ask each person if they can keep their promises.
 
 ### 5.7. Closing (10 minutes)
-- If an agreement is reached, the parties sign it. The facilitator extinguishes the candle: "The circle is closed. Restoration has begun."
-- If no agreement is reached, the facilitator records the disagreements and refers the case to arbitration or, if necessary, to state authorities.
 
-### 5.8. Post-Circle (follow-up after 1–4 weeks)
-- The facilitator checks compliance with the agreement. If it is not fulfilled, a repeat circle is conducted or arbitration is initiated.
+- If the parties agree, they and the facilitator sign and set a date to review progress.
+- Otherwise, record the outstanding questions. The meeting can end without signatures.
 
----
+### 5.8. Follow-up after one to four weeks
+
+Check progress with each party. If someone missed a deadline, ask what got in the way. A second Circle requires fresh consent from everyone. Matters concerning the charter can go to internal arbitration (Section 11).
 
 ## Section 6. Code of Conduct for the Reconciliation Circle Facilitator
 
-The facilitator is the key figure. Their neutrality and ethical conduct guarantee the fairness of the process. Violation of the code leads to removal from facilitating circles and disciplinary accountability.
+If you have a close tie to either party or depend on them, ask someone else to facilitate.
 
-| Principle | What It Means | Example of Violation |
-|-----------|---------------|----------------------|
-| **Neutrality** | The facilitator does not take anyone's side, does not express personal sympathies or antipathies, has no conflict of interest. | The facilitator is a close friend of one of the parties. |
-| **Non-judgment** | The facilitator does not give moral evaluations of actions, does not say "that's bad" or "you're wrong." They ask questions. | "Do you realize that you acted horribly?" |
-| **Prohibition on Pressure** | The facilitator does not coerce acknowledgment of guilt, forgiveness, or apologies. Everything must come from the parties. | "You have to apologize, or we won't finish." |
-| **Ensuring Safety** | The facilitator ensures that no one is subjected to threats, insults, or humiliation. If escalation occurs, they stop the process. | Allowing the offender to raise their voice at the victim. |
-| **Confidentiality** | The facilitator does not disclose personal details heard in the circle without the consent of the parties (except in cases involving a crime subject to mandatory reporting). | Sharing details of a family conflict in the community chat. |
-| **Professionalism** | The facilitator is trained, respects timing, keeps minutes, does not permit discrimination. | Ignoring the cultural specificities of a party. |
+| Principle | What to do | What crosses the line |
+|---|---|---|
+| Impartiality | Give both parties an equal chance to speak. | Taking a close friend’s side. |
+| Listening without judgement | Ask about actions and their effects. | “Do you realise how badly you behaved?” |
+| Free choice | Let each person decide whether to apologise or forgive. | “We can’t finish until you apologise.” |
+| Safety | Stop the meeting if anyone threatens, insults or humiliates another person. | Letting someone shout down the person who was harmed. |
+| Confidentiality | Agree on how to handle personal information. Explain the exceptions in Section 9 beforehand. | Posting details of a family dispute in the community chat. |
+| Preparation | Keep time, record agreements and address discrimination. | Dismissing a participant’s cultural practices. |
 
-**Consequences of violations:**
-- One of the parties may demand the replacement of the facilitator before the circle begins.
-- If a violation occurs during the circle, the process is suspended. The community council reviews the complaint and may appoint a new facilitator or an external mediator.
-- Systematic violations lead to the revocation of the right to facilitate circles.
+Either party may ask for a different facilitator before the Circle begins. If someone breaks the code during the meeting, pause the session. The council reviews the complaint and appoints a different facilitator or an external mediator. Anyone who repeatedly breaks the code loses the right to facilitate Circles.
 
----
+## Section 7. How to appeal a Circle decision
 
-## Section 7. Mechanism for Appealing a Reconciliation Circle Decision
+Either party may challenge the process or the outcome if the facilitator took sides, someone felt unsafe, pressure or deception led to the agreement, or important new facts emerged.
 
-Any of the parties has the right to appeal the process or the result if they consider that:
+1. Within 14 days of the Circle, write to the community council explaining what went wrong.
+2. The council has 7 days to examine the complaint. It may ask the facilitator and participants for their accounts.
+3. If the complaint has merit, the council invites an external mediator. A further meeting requires the parties' consent. Charter issues can go to internal arbitration.
+4. This ends the internal review. Anyone may seek help from a court independently of community proceedings.
 
-- The rules were violated (coercion, facilitator bias, absence of safety).
-- The agreement was imposed by deception or under pressure.
-- New significant circumstances have come to light.
+## Section 8. Expelling a member
 
-**Appeal procedure:**
-1.  **Submitting a complaint:** within 14 days after the circle, the party submits a written complaint to the community council specifying the reasons.
-2.  **Review by the council:** within 7 days, the council reviews the complaint and is entitled to request explanations from the facilitator and participants.
-3.  **Appointment of a review:** if the complaint is found to be well-founded, the council appoints an **external mediator** (from another community or a professional facilitator) to conduct a repeat circle or arbitration.
-4.  **Final decision:** the result of the review is final at the community level. If the party is not satisfied, they may appeal to a state court (if the case has legal consequences).
+Expulsion is a last resort. It ends membership and the rights that come with it. The community must never use violence or put the person in danger.
 
----
+### 8.1. Grounds for expulsion
 
-## Section 8. Unified Algorithm for Exclusion of a Community Member
+1. A confirmed violation of any one prohibition (Level 4 in Module 2). Expulsion takes effect immediately.
+2. A member repeatedly causes serious harm in breach of the charter (Level 3) and other measures have failed. Disagreeing over how to interpret a principle is no ground for expulsion.
 
-Exclusion is an extreme measure, meaning the termination of membership and all associated rights. The community does not apply violence and does not deprive a person of personal safety.
+### 8.2. Expedited procedure for a breach of a prohibition
 
-### 8.1. Grounds for Exclusion
+1. Report credible information to the council immediately. Reporting to law enforcement does not depend on the outcome of a vote (Section 9).
+2. The council of three to five members meets within 24 hours. It considers the evidence and hears the person facing the complaint. If the breach is proven or admitted, expulsion requires at least two thirds of the council's votes.
+3. If doubts remain, a general assembly meets within three days to hear testimony and the member's defence. Expulsion requires two thirds of the votes of members present.
+4. At either stage, the member may choose another member to speak in their defence. They may appeal to the community's civic assembly, if it has one, or to external arbitration.
 
-1.  **Violation of the three absolute prohibitions (Level 4 on the scale of consequences, Module 2).** Entails immediate exclusion. The procedure is expedited.
-2.  **Grave, systematic violation of the charter or principles (Level 3),** if Reconciliation Circles, mediation, and arbitration have not yielded results.
+### 8.3. Other grounds for expulsion
 
-### 8.2. Expedited Procedure for Violation of the Three Prohibitions
-
-1.  **Recording:** any community member who witnesses or receives reliable information about a violation immediately reports it to the community council.
-2.  **Emergency council session:** within 24 hours, the council convenes and reviews the evidence. If the violation is obvious or admitted by the offender, the council issues a decision on exclusion by a majority of no less than 2/3 of the votes.
-3.  **If there are doubts,** within 3 days, a general assembly is convened. Testimony is heard, the offender is given the floor. The decision on exclusion is taken by a 2/3 majority of the members present.
-4.  **Notification of state authorities:** immediately after the decision on exclusion, the community submits a statement to law enforcement agencies. The community does not shelter a criminal.
-5.  **Guarantees:** the person being excluded has the right to a defender from among community members and to appeal the decision to the community civil assembly (if one is provided for) or to external arbitration.
-
-### 8.3. Procedure for Exclusion on Other Grounds
-
-1.  **Initiation:** a proposal for exclusion may be brought by the community council, the circle coordinator, or a group of no less than 10% of the members.
-2.  **Proceedings:** within 14 days, a council session or general assembly is held. The member is given the opportunity to speak and present witnesses.
-3.  **Vote:** the decision is taken by a 2/3 majority of the council (or general assembly, if the council so decides).
-4.  **Right to appeal:** the excluded person may appeal to the civil assembly or an external arbitrator.
-
----
+1. The council, the Circle coordinator or a group representing at least 10% of the members may propose expulsion.
+2. Within 14 days, the council or general assembly hears the member and their witnesses.
+3. Expulsion requires two thirds of the council’s votes. If the council refers the case to the general assembly, the same threshold applies there.
+4. An expelled member may appeal to the civic assembly or an external arbitrator.
 
 ## Section 9. Interaction with the State Judicial System
 
-The Spiral recognizes the state as the lawful holder of the monopoly on legitimate violence (within the framework of the three prohibitions). The community does not replace the court and does not obstruct justice.
+The Canon recognises the state's authority to exercise lawful coercion within the Three Prohibitions. The community cannot determine criminal guilt or obstruct justice.
 
-### 9.1. When the Community Is Obligated to Refer a Case to the State
+### 9.1. When to report
 
-- In any violation of the three prohibitions (murder, torture, slavery, as well as attempted commission thereof) — immediately.
-- Upon receiving information about grave crimes prosecuted by law (rape, grievous bodily harm, human trafficking, etc.) — in accordance with legislation, even if the parties to the conflict prefer internal resolution. The community cannot cover up crimes.
+- If there's immediate danger, call emergency services. Spiral rules require members to report an actual or attempted breach of any prohibition to law enforcement without delay.
+- In other cases, including sexual violence, consult a local lawyer about who must report what under the law. If reporting is mandatory, explain this to the person harmed and help them find protection. If there's no duty to report, leave the decision to them.
+- Never make help conditional on agreeing to a meeting or filing a police report.
 
-### 9.2. How Reconciliation Circles Can Complement Official Justice
+### 9.2. What can happen alongside legal proceedings
 
-- **At the pre-trial stage (or in parallel):** the parties may undergo a Reconciliation Circle, and its results (an agreement on compensation of harm, reconciliation) may be presented to the court as a mitigating circumstance. This is possible only in cases where reconciliation of the parties is permitted.
-- **After sentencing:** a Reconciliation Circle can help the victim and the community cope with the consequences of the crime, and help the convicted person to acknowledge the harm and prepare for return to society after serving their sentence.
-- **Mediation in civil disputes:** the community may act as a mediator in property, neighbor, and family disputes, helping the parties reach an agreement without going to court. If an agreement is reached, it may be notarized or approved by the court as a settlement.
+Offer a separate support circle right away. In a civil dispute, the parties can ask for mediation. Consult a lawyer about how to formalise an agreement and what weight it might carry in court. The restrictions in Section 2.2 apply to breaches of the prohibitions.
 
-### 9.3. Limitations
+### 9.3. When officials themselves pose a threat
 
-- The community cannot compel participation in a Circle if one of the parties is the state or its representative.
-- If the state itself systematically violates the three prohibitions (torture, extrajudicial executions), interaction with the judicial system may be unethical or dangerous. Under such conditions, the community acts according to Module 4 (repressive state), and its priority is the protection of people, not cooperation with illegitimate institutions.
+If approaching particular officials risks torture or reprisals, put people's safety first. Ask an independent lawyer to help find a safe, lawful way to report what happened (Module 4).
 
----
+## Section 10. Mediation
 
-## Section 10. Mediation as an Intermediate Stage
+If the parties want to discuss the dispute without witnesses, offer mediation. With both parties' consent a neutral mediator hears each account, clarifies the disagreement and helps put the solution in writing. By agreement the mediator can carry proposals between them without a face-to-face meeting.
 
-**When to use mediation instead of a circle:** low-intensity conflict, the parties want confidentiality, do not want to involve many people.
-**Role of the mediator:** a neutral mentor, helps the parties reach an agreement, does not issue decisions.
-**Simple structure:** joint statement, each person's account, identification of interests, generation of options, choice of a solution, recording.
+## Section 11. Internal arbitration
 
----
+An unresolved dispute about the charter or safety can go to a panel of three members with no part in the conflict. They hear both sides, ask questions and announce a majority decision within three days.
 
-## Section 11. Arbitration (An Extreme Measure)
+Within its powers under the charter, the panel may temporarily restrict access to shared resources, suggest compensation or refer a proposed expulsion for review under Section 8. It cannot compel work, apologies or reconciliation. Internal appeals against a panel decision concern procedural errors.
 
-**When it is applied:** the conflict has not been resolved by mediation and Circles; a party refuses voluntary participation; a binding decision is required for the safety of the community.
-**Composition of the arbitration commission:** 3 community members not involved in the conflict.
-**Procedure:** application, appointment, hearing (statements, questions), decision by majority vote within 3 days, announcement.
-**Possible decisions:** obligation to apologize, compensation, community service, temporary restriction of rights, exclusion.
-**Appeal:** only on procedural violations.
+## Section 12. After a split or a loss of trust
 
----
+If newcomers hear "that story" in their first month while long-standing members avoid the subject for years, ask what remains unresolved.
 
-## Section 12. Working with Collective Trauma and Historical Conflicts
+1. The council names the event, such as a data leak, without disclosing private details.
+2. At a separate meeting, anyone who wishes can describe how it affected them. Questions of responsibility have their own procedure.
+3. Invite anyone who wishes to light a candle to mark the end of the meeting. Record what the community has agreed to change.
+4. Check progress over the next three months. If the story takes over every meeting again, invite an outside facilitator. See Module 9 on support after trauma and Module 4 on external pressure.
 
-For detailed protocols on collective trauma and intergenerational conflicts, refer to Module 9 (Psychology) and Module 4 (Resilience). The principles of restorative justice — centered on the voice of the victim, acknowledgment of harm, and community healing — apply equally at the scale of historical wounds, though the process may span years and require professional facilitation.
-
----
+In a long-standing conflict between communities, hold a joint meeting only if both wish to take part.
 
 ## Section 13. Checklist for the Reconciliation Circle Facilitator
 
-- [ ] I have completed training and certification (no less than 8 hours + practice).
-- [ ] I am not in a conflict of interest with any of the parties.
-- [ ] The parties are participating voluntarily (preliminary conversations have been conducted).
-- [ ] Separate support circles have been offered (where appropriate).
+- [ ] I completed training and certification (at least eight hours plus practice).
+- [ ] I have no conflict of interest with either party.
+- [ ] I checked for power imbalances and invited an external mediator where necessary.
+- [ ] I spoke to each party privately to confirm consent.
+- [ ] I offered separate support circles to both parties.
 - [ ] The space has been prepared (circle, candle, talking piece, minutes template).
 - [ ] I know the plan of action if the parties refuse to continue.
 - [ ] I have the contacts of a lawyer and a psychologist in case of emergency situations.
 - [ ] I pledge to abide by the Facilitator's Code of Conduct.
-
----
 
 ## Section 14. Common Mistakes and How to Avoid Them
 
@@ -296,25 +253,22 @@ For detailed protocols on collective trauma and intergenerational conflicts, ref
 | Lack of follow-up on compliance | The conflict returns | Appoint someone responsible for monitoring, set deadlines. |
 | The circle turns into a trial | The offender becomes defensive, the process fails | At the beginning, remind of the goals, moderate accusations. |
 
----
+## Section 15. Training mentors to facilitate Circles
 
-## Section 15. Training Mentors for Facilitating Circles
+Candidates must have at least a year in the community, a mentor's recommendation and no disciplinary action above Level 1 in the past two years.
 
-**Requirements for certification:**
-- Completion of a training course of no less than 8 hours (theory of restorative justice, role-playing, analysis of real cases).
-- Practice: co-facilitation of at least 3 circles under the supervision of an experienced facilitator.
-- Knowledge of the Facilitator's Code of Conduct and the mechanism for appealing decisions.
+The course takes at least eight hours and includes practical exercises.
 
-**Training topics:**
-- Philosophy and principles of restorative justice.
-- Trauma-informed facilitation.
-- Working with power imbalances.
-- Cultural sensitivity in conflict resolution.
-- Interaction with the state judicial system.
+- Restorative justice and its limits.
+- The Facilitator's Code, appeals and case discussions.
+- Separate support circles.
+- Recognising and addressing power imbalances.
+- Knowing when to pause or stop a meeting.
+- Keeping records and following up on agreements.
 
-**Supervision:** facilitators undergo supervision at least once every 6 months (group discussion of complex cases with an experienced mentor). Without regular supervision, the right to facilitate circles may be suspended.
+Observe two Circles and co-facilitate a third with an experienced colleague.
 
----
+Review cases with an experienced facilitator or outside mediator every quarter and after each difficult case. The community council grants certification on a mentor's recommendation and reviews it every two years.
 
 ## Section 16. Examples and Templates
 
@@ -339,7 +293,8 @@ The parties have reached the following agreement:
    c. ________________________________________
 3. Deadline for completion: _______________
 4. Person responsible for monitoring compliance: _______________
-5. In case of non-compliance, a repeat circle will be conducted within ___ days.
+5. If a deadline slips, we agree to: _______________
+6. Support from the community and next check-in date: _______________
 
 Signatures:
   Victim: _______________
@@ -347,36 +302,32 @@ Signatures:
   Facilitator: _______________
 ```
 
-### 16.2. Case Study: Joint Work of the Circle and State Justice
+### 16.2. An example without a joint meeting
 
-**Situation:** In community N, a case of theft of a significant sum from the community fund by a trusted member was recorded. The community council recorded the violation, excluded the member from the community, and submitted a statement to the police. In parallel, a support circle was organized for community members who had lost trust and felt betrayed. After the court's decision (a suspended sentence with an obligation to compensate the damage), at the victim's initiative, a Reconciliation Circle was conducted where the offender publicly acknowledged the harm, offered a concrete plan for compensation, and committed to community service. The court took the results of the circle into account when making its decision. The offender gradually restored his reputation, though he was not reinstated to the community.
+A member kept putting pressure on his neighbour. She was afraid to meet him. The council treated the incident as a Level 3 matter. She went to the police and met twice with her support circle. She wanted no further contact with her neighbour and compensation for damaged belongings.
 
----
-
----
+After the authorities reached a decision, the neighbour agreed to a separate conversation, paid for the damage and left the community voluntarily. There was no joint Circle.
 
 ## Frequently Asked Questions and Practical Cases
 
 ### 1. "What to do if the offender refuses to participate in the Reconciliation Circle?"
 
-The offender's refusal is not a dead end, but a fork in the road. The Reconciliation Circle rests on voluntariness (Section 2.3): coercion to participate destroys the very idea of restorative justice and often leads to a simulation of remorse. If the offender refuses, the algorithm is as follows: (1) the facilitator conducts a preliminary conversation to understand the reason for the refusal — perhaps it is fear, shame, distrust of the process, rather than an absence of conscience; (2) if the refusal persists, the community moves to the next tool — mediation (Section 10) or arbitration (Section 11), which do not require the consent of both parties to the same degree; (3) if the conflict involves a violation of the three prohibitions or a grave crime — the case is referred to state authorities (Section 9.1), and the offender's refusal of internal resolution does not relieve the community of the duty to report the crime. Important: non-participation in the Circle must not be interpreted as an automatic admission of guilt or grounds for expulsion — it only means that this particular tool is inapplicable in this particular case, and the community seeks another path to justice.
+Accept the refusal. Ask the person harmed what help they need now. Consider charter issues separately. If there's a threat or a crime, follow Section 9.
 
 ### 2. "Can a Reconciliation Circle replace a court?"
 
-No, and this is a principled position of the Spiral (Section 9). A Reconciliation Circle can complement, but not replace, the state judicial system. In cases that are not criminal offenses (everyday offenses, petty theft, breach of commitments within the community), the Circle can indeed be the primary method of resolution — and often proves more effective than a court, because it restores relationships rather than simply punishing. But if a crime prosecutable by law has been committed — especially a violent one — the community is obligated to refer the case to state authorities. In parallel, a Support Circle for the victim (Section 3.1) may be conducted, or, after the trial, a Reconciliation Circle to aid in the healing of the community (Section 9.2). The Spiral does not create a parallel jurisdiction, does not shelter criminals, and does not arrogate to itself a monopoly on justice. Its task is to complement the state system where the punitive approach is insufficient: in restoring trust, acknowledging harm, and preventing recurrence.
+No. The parties can agree on who will replace a broken item. They can't determine criminal guilt or impose a criminal penalty.
 
 ### 3. "What if the victim is afraid of meeting the offender, even in a Circle?"
 
-This is precisely why the mechanism of separate support circles was introduced (Section 3). The victim is never obligated to meet the offender face to face if it threatens their psychological safety. Order of actions: (1) the facilitator offers to conduct a Support Circle for the victim without the offender's presence — there, in a safe setting, the victim formulates their needs; (2) in parallel, a Support Circle for the offender may be conducted to help them acknowledge the harm; (3) if the victim is not ready for a joint meeting, the joint Circle is not conducted — this is written directly into the procedure (Section 3.3). Instead of a joint Circle, the community may apply arbitration, mediation through an intermediary (the facilitator conveys information between the parties without their personal meeting), or written apologies and compensation. Remember: the victim's safety is the first priority. Pressure along the lines of "you must meet and forgive" is a violation of the Facilitator's Code of Conduct (Section 6, principle "Prohibition on Pressure") and itself requires disciplinary proceedings.
+Cancel the joint meeting. Offer separate support (Section 3). Even a written apology through an intermediary requires the recipient's consent.
 
 ### 4. "What if the Circle's decision seems unfair to one of the parties?"
 
-The appeal mechanism is set out in Section 7. If you believe that the result of the Circle was imposed, the process was biased, or new circumstances have come to light — you have 14 days to submit a written complaint to the community council. Important: the complaint must not be about "I didn't like the decision," but about specific procedural violations (facilitator bias, coercion, deception, concealment of information). The council reviews the complaint within 7 days and, if it is well-founded, appoints an external mediator from another community for a repeat review. This is a key element of fairness: an independent view from outside breaks the "dead end of one's own" and gives a chance for reconsideration. If after the review the party is still unsatisfied and the case has legal consequences — they have the right to appeal to a state court (Section 9.2). The community does not impede this: the right to state protection is one of the fundamental rights that the Spiral recognizes and respects.
+Explain who applied pressure, what information was withheld or what new facts have emerged. File your complaint within 14 days of the meeting. The council has seven days to review it (Section 7).
 
 ### 5. "How to resolve conflicts in a community where there is a power imbalance (for example, a boss and a subordinate)?"
 
-Power imbalance is one of the main risks to the fairness of the Circle, and Section 14 ("Common Mistakes") directly states: ignoring the imbalance of power leads to unfair agreements. When a boss and subordinate, a mentor and student, a coordinator and an ordinary member participate in a Circle — the formal equality of the procedure is deceptive. What to do: (1) be sure to invite an external mediator from another community — one's own facilitator may involuntarily or under duress play along with the one who has more influence; (2) conduct separate support circles before the joint one (Section 3) — this will give the less powerful party an opportunity to speak out without fear of the "boss's" reaction; (3) in the joint Circle, the facilitator must explicitly articulate the fact of the imbalance and the rules for compensating for it (for example, the more powerful party speaks second, their word is not "heavier"); (4) the agreement must include verifiable commitments for both parties, so that the more powerful participant cannot "promise and forget." If the power imbalance is so great that any procedure would be a formality — the Circle is most likely inappropriate, and the community should use arbitration (Section 11) with an external composition of the commission.
-
----
+Ask an outside mediator to speak to each person in private. Could the employee decline without risking their job? If they fear reprisals, don't hold a Circle. If both freely agree, let the employee speak first and record commitments by the manager that can be verified.
 
 *This document is part of the "Spiral of Consciousness" system. When distributing, be sure to include a reference to the full set of modules.*
