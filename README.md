@@ -50,10 +50,14 @@
 ```bash
 cd web
 npm ci
+npm test             # разбор многоязычного HTML и обработка SVG
+npm audit            # включая зависимости разработки
 npm run dev          # dev-сервер на http://localhost:4321
 npm run build        # astro check и статическая сборка в dist/
 python3 ../scripts/check_site.py  # страницы, ссылки, якоря, поиск и ленты
 ```
+
+В `web/package.json` поле `overrides` точечно обновляет зависимости `svgo@4.1.0` и `vite-prerender-plugin@0.5.15`. При обновлении этих сборщиков проверьте, нужны ли ещё замены. Сверьте версии через `npm ls node-html-parser css-select css-what domutils`, повторите чистую установку, тесты и аудит.
 
 ## Публикация и проверка
 
