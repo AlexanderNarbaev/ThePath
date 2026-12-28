@@ -221,6 +221,8 @@ ESTATUTO DA OFICINA COMUNITÁRIA “NOME”
 
 Neste exemplo, a comunidade usa toda a energia gerada, a tarifa é constante e não há despesas adicionais. Dividindo os US$ 15.000 pela economia anual de US$ 1.500, chegamos a 10 anos.
 
+O investimento pode se pagar em dez anos. Quem vai pagar a desmontagem? Qual será o destino dos painéis usados? Ao avaliar os efeitos por pelo menos 100 anos, indiquem o que poderá ficar no terreno após várias trocas de equipamento. Combinem com o fornecedor, ainda na negociação do contrato, quem receberá os painéis para reciclagem.
+
 Se a comunidade usa apenas 80% da eletricidade e não recebe nada pelo excedente, a economia anual cai para US$ 1.200. O retorno leva 12,5 anos. Uma estimativa real deve também levar em conta a manutenção, substituição de equipamentos, juros sobre empréstimos e mudanças na produção ao longo do tempo.
 
 ### 8.3. Exemplo didático do Repair Café “Manhã de Maio”

@@ -221,6 +221,8 @@ SATZUNG DER GEMEINSCHAFTSWERKSTATT „NAME“
 
 In diesem Rechenbeispiel nutzt die Gemeinschaft den gesamten erzeugten Strom. Der Tarif bleibt konstant, weitere Kosten fallen nicht an. Teilen wir 15.000 US-Dollar durch die jährliche Ersparnis von 1.500 US-Dollar, ergeben sich 10 Jahre.
 
+Nach zehn Jahren kann sich die Anlage bezahlt gemacht haben. Wer zahlt für den Rückbau? Wohin kommen die alten Solarmodule? Schaut mindestens 100 Jahre voraus. Was könnte nach mehrmaligem Austausch der Anlagen auf dem Grundstück zurückbleiben? Vereinbart schon bei den Vertragsverhandlungen mit dem Lieferanten, wer die Module zum Recycling annimmt.
+
 Nutzt die Gemeinschaft nur 80 % des erzeugten Stroms und erhält für den Überschuss nichts, spart sie jährlich 1.200 US-Dollar. Dann dauert es 12,5 Jahre. Berücksichtigt für euer Projekt auch Wartung, Ersatz von Anlagenteilen, Kreditzinsen und Veränderungen des Stromertrags mit der Zeit.
 
 ### 8.3. Lehrbeispiel für ein Repair Café „Maimorgen“

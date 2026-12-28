@@ -224,6 +224,8 @@ CHARTER OF THE COMMUNITY WORKSHOP "NAME"
 
 This example assumes the community uses all the output, the tariff stays constant and there are no additional costs. Dividing $15,000 by annual savings of $1,500 gives ten years.
 
+The installation could pay for itself in ten years. Who will pay to dismantle it? Where will the old panels go? Look at least 100 years ahead and describe what might remain on the site after several rounds of replacement. Agree with the supplier, while you can still negotiate, who will take the panels for recycling.
+
 If the community uses only 80% of the electricity and gets nothing for the surplus, annual savings fall to $1,200. Payback takes 12.5 years. A real estimate should also account for maintenance, equipment replacement, interest on loans and changes in output over time.
 
 ### 8.3. A fictional Repair Café called May Morning

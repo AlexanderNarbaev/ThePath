@@ -136,12 +136,30 @@ test('Десять пояснений связаны с нужными глав�
       assert.ok(chapters[targets[key]].includes(link), lang + '/' + key);
     }
     assert.match(notes.join, /\b48\b/, lang);
-    assert.match(notes.future, /\b100\b/, lang);
     const proposal = /\b10\s*(?:[%٪]|Prozent)/;
     assert.match(notes.state, proposal, lang);
     assert.match(read('modules/' + lang + '/13-platform.md'), proposal, lang);
-    for (const file of ['6-technology', '7-economy', '13-platform', '14-production']) {
-      assert.match(read('modules/' + lang + '/' + file + '.md'), /\b100\b/, lang + '/' + file);
+  }
+});
+
+test('Горизонт оценки указан в годах, а в проекте проверки ИИ он обязателен', () => {
+  // Одно число 100 встречается также в суммах паёв, процентах и диапазонах.
+  const horizon = {
+    ru: /100\s+лет/, en: /100\s+years/, es: /100\s+años/,
+    de: /100\s+Jahre/, fr: /100\s+(?:ans|prochaines années)/,
+    pt: /100\s+anos/, ar: /100\s+سنة/, zh: /100\s*年/, hi: /100\s+(?:साल|वर्षों)/,
+  };
+  for (const lang of Object.keys(choice)) {
+    const module = name => read('modules/' + lang + '/' + name + '.md');
+    const future = module('0-canon').split('id="canon-future"')[1].split('id="canon-state"')[0];
+    assert.match(future, horizon[lang], lang);
+    const checklist = module('6-technology').split('\n').filter(s => /^\| (?:1|9) \|/.test(s));
+    const first = checklist.findLast(s => s.startsWith('| 1 |'));
+    const ninth = checklist.findLast(s => s.startsWith('| 9 |'));
+    assert.match(ninth, horizon[lang], lang);
+    assert.equal(ninth.split('|').at(-2).trim(), first.split('|').at(-2).trim(), lang);
+    for (const file of ['7-economy', '13-platform', '14-production']) {
+      assert.match(module(file), horizon[lang], lang + '/' + file);
     }
   }
 });

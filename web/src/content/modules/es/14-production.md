@@ -226,6 +226,8 @@ ESTATUTOS DEL TALLER COMUNITARIO «NOMBRE»
 
 En este ejemplo, la comunidad aprovecha el 100 % de la electricidad generada, la tarifa permanece constante y no hay gastos adicionales. Si dividimos los 15 000 dólares de inversión entre los 1 500 dólares de ahorro anual, obtenemos un plazo de **10 años**.
 
+La instalación puede amortizarse en diez años. ¿Quién pagará el desmontaje? ¿Adónde irán los paneles usados? Al evaluar las consecuencias a un plazo de al menos 100 años, indiquen qué podría quedar en el terreno tras varias renovaciones de los equipos. Acuerden con el proveedor, mientras aún puedan negociar, quién recogerá los paneles para reciclarlos.
+
 Si la comunidad solo aprovecha el 80 % de la energía y no cobra por los excedentes, el ahorro baja a 1 200 dólares al año. Recuperar la inversión llevaría **12,5 años**. Para calcular el plazo de tu proyecto, incluye también el mantenimiento, la sustitución de equipos, los intereses del préstamo y los cambios de producción con el paso del tiempo.
 
 ### 8.3. El café de reparación «Mañana de mayo». Un ejemplo ficticio

@@ -149,7 +149,7 @@ The Spiral proposes independent ethical review for AI in government, healthcare,
 | 6 | Was the data on which the system was trained collected with informed consent? | Mandatory |
 | 7 | Does the system collect only necessary personal data? | Mandatory |
 | 8 | Can people opt out and speak to a staff member? | Mandatory for public services |
-| 9 | Have we considered the effects on society in 10 years and over at least 100 years, including what we cannot yet predict? | Recommended |
+| 9 | Have we considered the effects on society in 10 years and over at least 100 years, including what we cannot yet predict? If no lasting effects are expected, what supports that conclusion? | Mandatory |
 | 10 | Can independent experts audit the algorithms under confidentiality safeguards? | Mandatory where rights and freedoms are at stake |
 
 Deployment requires evidence for a "Yes" on every applicable mandatory item. If an answer is negative or the evidence is missing, the commission specifies what to fix or verify before another review.
