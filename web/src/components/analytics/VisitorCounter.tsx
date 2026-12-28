@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'preact/hooks';
+import { GOATCOUNTER_ORIGIN } from '@/constants';
 import { t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang; }
@@ -13,11 +14,18 @@ export default function VisitorCounter({ lang }: Props) {
     if (url.origin !== location.origin || navigator.doNotTrack === '1' ||
         ('globalPrivacyControl' in navigator && navigator.globalPrivacyControl)) return;
     const controller = new AbortController();
-    fetch(`https://alex-narbaev.goatcounter.com/counter/${encodeURIComponent(url.pathname)}.json`, {
+    fetch(`${GOATCOUNTER_ORIGIN}/counter/${encodeURIComponent(url.pathname)}.json`, {
       signal: controller.signal,
       referrerPolicy: 'no-referrer',
     })
-      .then(response => response.ok ? response.json() : null)
+      .then(async response => {
+        if (response.ok) return response.json();
+        // Для страницы без посещений GoatCounter возвращает 404 с явным нулём в JSON.
+        // Ошибки сети, доступа и HTML-заглушки не считаем нулевой статистикой.
+        if (response.status !== 404 || !response.headers.get('content-type')?.includes('application/json')) return null;
+        const empty = await response.json();
+        return empty?.count === '0' || empty?.count === 0 ? empty : null;
+      })
       .then(data => {
         // GoatCounter возвращает строку со своим разделителем разрядов.
         const value = String(data?.count ?? '').replace(/[.,’'\s]/g, '');

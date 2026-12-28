@@ -2,7 +2,7 @@
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import { t, type Lang } from '../i18n/ui';
-import { BASE_PATH, LOCALES } from '@/constants';
+import { BASE_PATH, GOATCOUNTER_ORIGIN, LOCALES } from '@/constants';
 import { localizedPath } from '@/utils/static-paths';
 import '../styles/global.css';
 
@@ -51,7 +51,7 @@ const ogImage = new URL(`${base}/og-image-${lang}.svg`, Astro.url).href;
       if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
     } catch { /* Браузер запретил доступ к хранилищу. Оставляем исходную тему. */ }
   </script>
-  <script is:inline>
+  <script is:inline define:vars={{ counterOrigin: GOATCOUNTER_ORIGIN }}>
     // Только путь опубликованной страницы. Не передаём параметры поиска и содержимое полей.
     (() => {
       const url = new URL(document.querySelector('link[rel="canonical"]').href);
@@ -60,7 +60,7 @@ const ogImage = new URL(`${base}/og-image-${lang}.svg`, Astro.url).href;
       const pixel = new Image();
       pixel.referrerPolicy = 'no-referrer';
       const params = new URLSearchParams({p: url.pathname, t: document.title, rnd: String(Date.now())});
-      pixel.src = 'https://alex-narbaev.goatcounter.com/count?' + params;
+      pixel.src = counterOrigin + '/count?' + params;
     })();
   </script>
   <script type="application/ld+json" set:html={JSON.stringify({

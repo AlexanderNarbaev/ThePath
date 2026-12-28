@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1] / "web" / "dist"
 BASE = os.getenv("BASE_PATH", "/ThePath").rstrip("/")
 ORIGIN = os.getenv("SITE_URL", "https://alexandernarbaev.github.io").rstrip("/")
 LANGS = {"ru", "en", "es"}
+COUNTER = "thepath-gitverse" if BASE == "/thepath" else "alex-narbaev"
 errors = []
 pages = {}
 
@@ -27,7 +28,12 @@ class Page(HTMLParser):
         self.h1 = 0
         self.article = []
         self.prose_depth = 0
-        self.feed(file.read_text(encoding="utf-8"))
+        markup = file.read_text(encoding="utf-8")
+        if file.parent != ROOT:
+            origins = set(re.findall(r"https://([a-z0-9-]+)\.goatcounter\.com", markup))
+            if origins != {COUNTER} or "pixel.src" not in markup or "VisitorCounter" not in markup:
+                errors.append(f"{file.relative_to(ROOT)} → проверьте счётчик GoatCounter для {BASE}")
+        self.feed(markup)
         self.close()
 
     def handle_starttag(self, tag, pairs):
