@@ -33,7 +33,7 @@ Prueba a vincular este minuto con algo que ya haces a diario. Al lavarte la cara
 
 ### 1.2. Escudo digital (un minuto)
 
-Antes de usar por primera vez en el día el teléfono o el ordenador, haz una pausa.
+Antes de usar por primera vez en el día el teléfono o el ordenador, haz una pausa de un minuto.
 
 > *«¿Para qué lo abro? ¿Lo he elegido o intento escapar del silencio?»*
 
@@ -63,7 +63,11 @@ Este programa dura una hora. Si dispones de dos, reserva el tiempo adicional par
 4. **Planes y proyectos (15 min).** Cada participante cuenta algo útil que hizo durante la semana y sus planes para la siguiente.
 5. **Cierre (5 min).** Hay tiempo para una reflexión y buenos deseos. Una despedida posible es «Crecemos juntos. Hasta la próxima».
 
-En línea, por ejemplo en Zoom o Discord, usa la función de levantar la mano para pedir la palabra. Si son de dos a cuatro personas, pueden conversar tomando un té. A partir de diez, conviene que alguien modere y controle el tiempo.
+**Variantes**
+
+- En línea, por ejemplo en Zoom o Discord, usa la función de levantar la mano para pedir la palabra.
+- En grupos de dos a cuatro personas, basta una charla tomando un té.
+- A partir de diez, conviene que alguien modere y controle el tiempo.
 
 ### 2.2. Silencio apofático (15 a 30 minutos)
 
@@ -73,13 +77,24 @@ Aquí «apofático» significa «por medio de la negación». Prueba a dejar de 
 2. Repasa mentalmente algunas respuestas. «No me definen mi trabajo, mi edad, mis pensamientos, mis deseos…».
 3. Quédate en silencio un rato. Si el ejercicio te causa ansiedad, interrúmpelo.
 
-Para empezar, prueba con cinco minutos. Con los niños basta un minuto de silencio y una frase como «Yo no soy mis gritos, mis pisotones ni mis peleas…». También puedes seguir una grabación con una voz que vaya diciendo las frases.
+**Variantes**
+
+- Para empezar, prueba con cinco minutos.
+- Con los niños basta un minuto de silencio y una frase como «Yo no soy mis gritos, mis pisotones ni mis peleas…».
+- También puedes escuchar una grabación de las frases.
 
 ### 2.3. Atención sostenida (una hora sin pantallas)
 
-Para practicar la concentración, elige una sola actividad. Puedes leer, dibujar, hacer una labor manual, limpiar o salir a caminar sin consultar el teléfono. Aparta los dispositivos que te distraigan e intenta dedicar una hora a esa actividad.
+El objetivo es ejercitar la concentración durante un periodo prolongado.
 
-Empieza con treinta minutos si lo prefieres. Para los niños, prueba con quince minutos de juego sin pantallas.
+- Elige una sola actividad. Puedes leer, dibujar, hacer una labor manual, limpiar o salir a caminar sin teléfono.
+- Aparta los dispositivos que te distraigan.
+- Dedica una hora a esa actividad sin pasar a otra.
+
+**Variantes**
+
+- Empieza con treinta minutos si lo prefieres.
+- Para los niños, prueba con quince minutos de juego sin pantallas.
 
 Quizá al principio alargues la mano hacia el teléfono sin pensarlo. Intenta darte cuenta de ese gesto y volver a lo que elegiste hacer.
 
@@ -102,7 +117,9 @@ El ejercicio invita a cultivar la curiosidad y la humildad intelectual.
 3. Los demás escuchan y se reservan los consejos y las soluciones.
 4. Si el grupo lo desea, puede premiar la mejor pregunta con una insignia simbólica.
 
-Si practicas a solas, escribe en tu diario «Diez cosas que no sé» y completa la lista.
+**Variante individual**
+
+- Si practicas a solas, escribe en tu diario «Diez cosas que no sé» y completa la lista.
 
 ### 3.3. Ritual cívico (encuentro mensual abierto)
 
@@ -130,7 +147,7 @@ En la noche del solsticio de invierno, la más larga del año, la comunidad repr
 
 3. **Encendido de las velas (15 min).** Cada participante se acerca a la vela común, enciende la suya y dice «Elijo la espiral ascendente».
 
-4. **Silencio apofático (15 min).** El grupo permanece en silencio a la luz de las velas.
+4. **Silencio apofático (15 min).** El grupo permanece en silencio, dejando pasar las imágenes mentales, a la luz de las velas.
 
 5. **Renovación del compromiso (5 min).** Quienes lo desean recitan juntos las Palabras de elección del módulo 0.
 
@@ -138,7 +155,8 @@ En la noche del solsticio de invierno, la más larga del año, la comunidad repr
 
 7. **Luz y comida compartida (el tiempo restante).** Se enciende una luz suave y se comparte una comida sencilla de origen vegetal, sin alcohol. Quien dirige la celebración se despide con estas palabras. *«La oscuridad queda atrás. La luz está por delante. Nuestro camino es la espiral ascendente».*
 
-Si estás a solas, puedes encender una vela en casa, leer el mito o escuchar una grabación, guardar un minuto de silencio y decir para ti las Palabras de elección. Por videollamada, cada persona enciende su vela y el grupo comparte la lectura.
+- A solas, enciende una vela en casa, lee el mito o escucha una grabación, guarda un minuto de silencio y di para ti las Palabras de elección.
+- Por videollamada, cada persona enciende su vela y el grupo comparte la lectura.
 
 ### 4.2. Otras celebraciones
 
@@ -170,8 +188,8 @@ El distintivo del Seguidor es una espiral de plata o madera.
 Se puede celebrar el paso a la edad adulta sin ingresar en la comunidad. Si la persona joven ha decidido por sí misma convertirse en Seguidor, el ingreso sencillo dura dos horas.
 
 1. Escucha el mito del Primer Nodo.
-2. En silencio, escribe lo que desea dejar atrás, por ejemplo un miedo.
-3. Si quiere, rompe la nota o la disuelve en agua.
+2. En silencio, escribe lo que quieres dejar atrás, por ejemplo la pereza, la dependencia o el miedo.
+3. Si quieres, rompe la nota o disuélvela en agua.
 4. Pronuncia en voz alta las Palabras de elección.
 5. Recibe la espiral.
 
@@ -209,7 +227,7 @@ Al tomar posesión del cargo, antes o después del juramento oficial, busca un l
 1. Enciende una vela.
 2. Di en voz alta o para ti estas palabras.
 
-   > *«Acepto este cargo para servir a las personas. No torturaré ni esclavizaré. La fuerza letal solo se admite ante una amenaza directa, inminente y demostrada contra la vida. Su uso exige una revisión pública posterior. Rechazaré toda orden que infrinja estas prohibiciones. Esta es mi elección».*
+   > *«Acepto este cargo para servir a las personas. No torturaré ni esclavizaré. La fuerza letal solo se admite ante una amenaza directa, inminente y demostrada contra la vida. Su uso exige una revisión pública posterior. Rechazaré toda orden que infrinja cualquiera de estas prohibiciones. Esta es mi elección».*
 
 3. Apaga la vela.
 
@@ -244,24 +262,26 @@ La sección 5 del módulo 5 detalla el procedimiento. Si se infringió alguna pr
 
 Elige un lugar al que puedas regresar en otra estación. Así podrás ver cómo les ha ido a los árboles que plantaste en primavera.
 
-### 8.1. Trabajo de temporada (cuatro veces al año)
+### 8.1. Trabajo de temporada (se recomienda hacerlo cuatro veces al año)
 
 - En primavera, plantar árboles o sembrar un huerto.
 - En verano, cuidar las plantas y quitar las malas hierbas.
 - En otoño, recoger la cosecha y preparar el terreno para el invierno.
 - En invierno, retirar la nieve o alimentar a las aves.
 
-Después del trabajo pueden compartir una comida y conversar sobre lo que han observado. Los niños participan junto con adultos. También se puede invitar a personas ajenas a la comunidad.
+- Después del trabajo, comparte una comida y una ronda de reflexiones con el grupo.
+- Los niños participan junto con adultos.
+- La actividad está abierta a invitados de fuera de la comunidad.
 
 ### 8.2. Tiempo al aire libre (una hora a la semana)
 
-- Sal al bosque, al parque o al campo. Silencia el teléfono si puedes.
+- Sal al bosque, al parque o al campo. Apaga el teléfono.
 - Mira a tu alrededor, escucha y respira. Si te apetece trabajar con las manos, cava, riega o recoge piedras.
 - Por la noche, anota una observación en tu diario.
 
 ### 8.3. ¿Quién volverá en verano?
 
-Antes de despedirse, el grupo acuerda la próxima fecha. Si plantaron árboles, decidan quién los regará cuando haga calor y quién cubrirá las vacaciones de esa persona. Así se aplican en una misma parcela los principios de ayudar y pensar a largo plazo.
+Acuerda con el grupo una fecha antes de despedirte. Si el grupo plantó árboles, conviene decidir quién los regará cuando haga calor y quién lo sustituirá durante sus vacaciones. Así se aplican en la misma parcela los principios de ayudar y pensar a largo plazo.
 
 ## Parte 9. Prácticas de quienes asumen el grado de Practicante
 
@@ -294,7 +314,7 @@ Puedes proponer a tu comunidad las siguientes medidas.
 4. **Carga de trabajo.** Ofrecer cada mes una encuesta anónima a los mentores. Si muchos se sienten sobrecargados, revisar los horarios y ofrecer un relevo a quien lo desee.
 5. **Círculo de apoyo.** Contar con dos o tres personas que puedan sustituir a cada mentor en una crisis.
 
-Presta atención a los cambios en el trabajo.
+Presta atención a posibles señales de agotamiento.
 
 - Cansancio constante, incluso después de dormir.
 - Cinismo e irritabilidad.

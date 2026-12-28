@@ -1,23 +1,23 @@
 ---
 module_number: 9
 title: Psychologie und Gesundheit
-subtitle: Burnout-Prävention, Traumaarbeit und Psychotherapie
+subtitle: Burnout vorbeugen und mit kollektiven Traumata umgehen
 lang: de
 version: '1.1'
 ---
 
 ## Wie man Hilfe anbietet
 
-"Ich kann deine Schicht am Samstag übernehmen, würde das helfen?" Das ist ein Angebot, das jemand ablehnen kann, ohne dass er den Grund dafür erklären muss. Manchmal würde er es vorziehen, dass du eine Weile bei ihm sitzt.
+„Ich kann am Samstag deine Schicht übernehmen. Würde dir das helfen?“ Auf diese Frage lässt sich leicht antworten. Auch ein Nein braucht keine Erklärung. Manchmal hilft es mehr, wenn du dich einfach eine Weile dazusetzt.
 
-Alle Praktiken hier sind freiwillig. Die Gemeinde kann jemandem helfen, einen Arzt oder Therapeuten zu finden und die Kosten über ihren Hilfsfonds zu decken. Wenn jemand in unmittelbarer Lebensgefahr ist, rufen Sie den örtlichen Notruf an.
+Alle Übungen sind freiwillig. Die Gemeinschaft kann bei der Suche nach einem Arzt oder Psychotherapeuten helfen und aus dem Fonds für gegenseitige Hilfe eine Beratung bezahlen. Ist jemand in unmittelbarer Lebensgefahr, wähle den örtlichen Notruf.
 
 ### Verwandte Module
-- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien, der Abschnitt "Spirale und Staat".
-- Modul 2 (Ethik) – Ethik der Macht und Gewalt, Arbeit mit Schuld.
-- Modul 3 (Praktiken) behandelt apophatische Stille und Zeit auf dem Land.
-- Modul 4 (Resilienz) – Rollenwechsel, die Gemeinschaft unter Bedingungen der Repression.
-- Modul 5 (Konflikte) – Versöhnungskreise, Arbeit mit dem Trauma der Opfer.
+- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
+- Modul 2 (Ethik) – Ethik im Umgang mit Macht und Gewalt, Umgang mit Schuldgefühlen.
+- Modul 3 (Praktiken) – apophatische Stille und Arbeit mit der Erde.
+- Modul 4 (Resilienz) – Rollenwechsel und die Gemeinschaft unter staatlicher Repression.
+- Modul 5 (Konflikte) – Versöhnungskreise und Unterstützung für Betroffene nach einem Trauma.
 - Modul 11 (Globale Synthese) – kulturell sensible Ansätze, Ubuntu.
 
 ## Abschnitt 1. Wie Menschen Wohlbefinden beschreiben
@@ -26,140 +26,140 @@ Alle Praktiken hier sind freiwillig. Die Gemeinde kann jemandem helfen, einen Ar
 
 Seligman identifiziert fünf Aspekte des Wohlbefindens. Hier sind einige Möglichkeiten, wie Menschen sie in einer Gemeinschaft erleben.
 
-| Element | Was es bedeutet | Wie man sich in der Gemeinschaft kultiviert |
+| Element | Bedeutung | Wie die Gemeinschaft es fördern kann |
 |---------|---------------|-----------------------------------|
-| **P** – Positive Emotionen | Freude, Dankbarkeit, Hoffnung | Dankbarkeitsrituale, Feiern |
-| **E** – Engagement | Ein Zustand der totalen Absorption, Fließen | Tiefe Aufmerksamkeit Praxis, Retreats |
-| **R** – Beziehungen | Sinnvolle Verbindungen, Unterstützung | Empathiekreise, Versammlungen der Vernunft, Ubuntu-Pflege |
-| **M** – Bedeutung | Zugehörigkeit zu etwas Größerem | Der Mythos des ersten Knotens, gemeinsame Projekte, Service |
-| **A** – Abschluss | Ein Gefühl der Meisterschaft, Fortschritt | Zugehörigkeitsstufen, Mentoring |
+| **P** – Positive Gefühle (Positive Emotions) | Freude, Dankbarkeit, Hoffnung | Rituale der Dankbarkeit, Feste |
+| **E** – Engagement | In einer Tätigkeit völlig aufgehen, Flow erleben | Übungen zur vertieften Aufmerksamkeit, Retreats |
+| **R** – Beziehungen (Relationships) | Tragfähige Bindungen, Unterstützung | Empathiekreise, Versammlungen der Vernunft, Fürsorge im Sinne von Ubuntu |
+| **M** – Sinn (Meaning) | Sich zu etwas Größerem zugehörig fühlen | Der Mythos vom Ersten Knoten, gemeinsame Projekte, Dienst an anderen |
+| **A** – Etwas erreichen (Accomplishment) | Das Gefühl, etwas zu beherrschen und Fortschritte zu machen | Stufen der Zugehörigkeit, Mentoring |
 
 ### 1.2. Posttraumatisches Wachstum (PTG)
 
-Nach einem traumatischen Ereignis fühlen sich manche Menschen ihrer Familie näher, wechseln ihre Karriere oder entdecken Stärken, von denen sie nicht wussten, dass sie sie hatten. Andere beschreiben eine neue Wertschätzung für das Leben oder eine Veränderung in ihrem spirituellen Leben.
+Nach einer Erschütterung schätzen manche Menschen ihre Angehörigen mehr, wechseln den Beruf oder entdecken ungeahnte Kräfte in sich. Andere berichten von Dankbarkeit für das Leben oder von einer spirituellen Erfahrung.
 
-Eine Person kann jahrelang trauern, ohne etwas Gutes in dem zu finden, was passiert ist. Bitten Sie sie nicht, eine Lektion in ihrem Verlust zu finden.
+Ein Mensch kann jahrelang trauern, ohne dem Geschehenen etwas Gutes abzugewinnen. Verlange nicht von ihm, aus seinem Verlust eine Lehre zu ziehen.
 
-## Abschnitt 2. Burnout verhindern
+## Abschnitt 2. Burnout vorbeugen
 
-Die Weltgesundheitsorganisation stellt einen Zusammenhang zwischen Burnout und chronischem Stress am Arbeitsplatz her. In der Community achten wir auch auf übermäßige Arbeitsbelastungen, besonders wenn jemand monatelang die Schichten anderer Leute übernommen hat.
+Die Weltgesundheitsorganisation bringt Burnout mit chronischem Stress am Arbeitsplatz in Verbindung. Auch in der Gemeinschaft achten wir auf die Belastung, besonders bei Menschen, die monatelang andere vertreten.
 
-### 2.1. Was Sie vielleicht bemerken
+### 2.1. Was auffallen kann
 
 - Jemand fühlt sich schon zu Beginn einer Schicht erschöpft.
-- Sie fühlen sich zunehmend von der Arbeit losgelöst oder nehmen den Menschen, denen sie helfen, Groll.
-- Vertraute Aufgaben werden schwieriger und die Qualität ihrer Arbeit leidet darunter.
+- Die Person zieht sich zunehmend von der Arbeit zurück und reagiert gereizt auf die Menschen, denen sie hilft.
+- Vertraute Aufgaben fallen schwerer. Die Qualität der Arbeit leidet.
 
-Diese Anzeichen stellen keine Diagnose dar. Frage, was sie an ihrer Arbeitsbelastung ändern möchten.
+Anhand dieser Anzeichen lässt sich keine Diagnose stellen. Besprich mit der Person, was sie an ihrer Arbeitsbelastung ändern möchte.
 
-### 2.2. Ein Beispiel, wie man die Last teilt
+### 2.2. Beispiel für eine Entlastung
 
-Verwenden Sie diese Daten, um die Deckung zu planen. Sie können nicht vorhersagen, wie lange die Genesung dauert.
+Die Zeitangaben helfen euch, eine Vertretung zu vereinbaren. Wie lange jemand braucht, um sich zu erholen, lässt sich nicht vorhersehen.
 
-| Stage | Was du tun könntest | Vorgeschlagene Zeit |
+| Phase | Was möglich ist | Ungefährer Zeitraum |
 |-------|-------------------|----------------|
-| Machen Sie eine Pause | Übergeben Sie Ihre Schichten, holen Sie Schlaf auf, gehen Sie spazieren. Wenn Sie etwas Ruhe wollen, legen Sie Ihr Telefon für ein paar Stunden beiseite | 3 Tage |
-| Überprüfen Sie Ihre Arbeitsbelastung | Sprich mit einem Mentor oder Therapeuten darüber, was das Beste aus dir herausholt und was du aufgeben könntest | 1 bis 2 Wochen |
-| Return | Wenn du bereit bist, beginne mit einer leichten Aufgabe. Setzen Sie von Anfang an freie Tage in den Zeitplan | 1 Monat |
+| Pause | Schichten abgeben, ausschlafen, spazieren gehen. Wer Ruhe möchte, kann das Handy ein paar Stunden beiseitelegen | 3 Tage |
+| Belastung überprüfen | Mit einem Mentor oder Psychologen besprechen, was am meisten erschöpft und worauf man verzichten kann | 1–2 Wochen |
+| Rückkehr | Sobald die Person bereit ist, mit einer leichten Aufgabe beginnen. Freie Tage von Anfang an einplanen | 1 Monat |
 
 ### 2.3. Präventive Maßnahmen in der Gemeinschaft
 
-- Rotation anspruchsvoller Aufgaben mindestens einmal im Jahr.
-- Beschränken Sie jede Person auf zwei Rollen.
-- Lade bei jedem Treffen der Vernunft die Leute ein, zu sagen, wie sie sich fühlen. Mach es einfach zu passieren.
-- Bieten Sie Mentoren eine anonyme monatliche Arbeitsbelastungsumfrage an. Diskutieren Sie die Ergebnisse, ohne zu versuchen, die Befragten zu identifizieren.
-- Setzen Sie Geld im Gegenseitigkeitsfonds für professionelle Unterstützung.
+- Gebt belastende Aufgaben mindestens einmal im Jahr an jemand anderen weiter.
+- Verteilt die Arbeit so, dass niemand mehr als zwei Rollen übernimmt.
+- Gebt bei der Versammlung der Vernunft allen, die möchten, Gelegenheit, kurz zu erzählen, wie es ihnen geht.
+- Bietet den Mentoren einmal im Monat an, ihre Belastung anonym einzuschätzen. Besprecht die Gesamtergebnisse, ohne zu ermitteln, wer wie geantwortet hat.
+- Plant im Fonds für gegenseitige Hilfe Geld für Beratungen bei Fachleuten ein.
 
-## Abschnitt 3. Arbeiten mit Depressionen, Anhedonia und Angst
+## Abschnitt 3. Umgang mit Depression, Anhedonie und Angst
 
-### 3.1. Verhaltensaktivierung (bei Depression und Anhedonia)
+### 3.1. Verhaltensaktivierung bei Depression und Anhedonie
 
-Anhedonia bedeutet, dass Sie die Freude an Aktivitäten verlieren, die Sie früher genossen haben. Manchmal hilft es, eine kleine Aktion zu versuchen, auch wenn du dich noch nicht motiviert fühlst.
+Bei Anhedonie machen vertraute Tätigkeiten keine Freude mehr. Manchmal fällt es leichter, mit einer kleinen Handlung anzufangen, auch wenn die Lust dazu noch fehlt.
 
-Angenommen, Sie finden es schwierig, das Haus zu verlassen. Heute könnte man einfach die Tür öffnen. Ein anderes Mal könntest du auf der Schwelle stehen oder fünf Schritte nach draußen gehen. Achte darauf, was du geschafft hast und wie du dich gefühlt hast. Wenn schlechte Laune oder Interessensverlust den Alltag stört, suchen Sie professionelle Hilfe.
+Stell dir vor, es fällt dir schwer, das Haus zu verlassen. Heute könntest du einfach nur die Tür öffnen. Ein anderes Mal bleibst du auf der Schwelle stehen oder gehst fünf Schritte. Achte darauf, was dir gelungen ist und wie du dich dabei gefühlt hast. Wenn Niedergeschlagenheit oder Interessenverlust deinen Alltag beeinträchtigen, such fachliche Hilfe.
 
-### 3.2. Erdung, wenn Sie sich ängstlich fühlen
+### 3.2. Bei Angst wieder Halt finden
 
-Um deine Aufmerksamkeit auf deine Umgebung zu lenken, versuche diese Version der 5-4-3-2-1 Übung. Name
+Vergewissere dich zuerst, dass du in Sicherheit bist. Möchtest du deine Aufmerksamkeit auf deine Umgebung lenken, probiere die Übung „5-4-3-2-1“ aus. Benenne dabei
 
-- 5 Dinge, die Sie sehen können
-- 4 Geräusche, die Sie hören können
-- 3 Empfindungen in Ihrem Körper
-- 2 Gerüche
-- 1 Sache, die du jetzt tun wirst.
+- 5 Dinge, die du siehst,
+- 4 Geräusche, die du hörst,
+- 3 Empfindungen in deinem Körper,
+- 2 Gerüche,
+- 1 Handlung, die du jetzt gleich ausführst.
 
-Fühlen Sie sich frei, einen Schritt zu überspringen. Hör auf, wenn die Übung dich ängstlicher macht.
+Du kannst jeden Punkt auslassen. Hör auf, wenn die Angst zunimmt.
 
 ### 3.3. Empathiekreise (Gruppenunterstützung)
 
-Frage, was die Leute von der Besprechung erwarten. Wenn sie um Unterstützung kommen, lassen Sie jede Diskussion für eine andere Zeit.
+Fragt zu Beginn des Treffens, was sich die Anwesenden erhoffen. Sind sie gekommen, um Unterstützung zu bekommen, schlagt ihnen nicht gleich vor, einen Streit aufzuarbeiten.
 
-| | Empathy Circle | Versöhnungskreis |
+| | Empathiekreis | Versöhnungskreis |
 |---|---|---|
-| Goal | Jemandem zuhören | Vereinbaren Sie, wie Schaden behoben werden kann |
-| Teilnehmer | Menschen, die Unterstützung suchen | Die Partys und ihre Gäste, alle nach Wahl |
-| Regeln | Wechseln Sie sich ab, hören Sie zu, behalten Sie Ratschläge für sich | Besprechen Sie die Auswirkungen und Bedingungen einer Vereinbarung |
-| Facilitator | Sorgt für Sicherheit und dafür, dass jeder an der Reihe ist | Ausgebildet und folgt dem Kodex in Modul 5 |
+| Ziel | Einem Menschen zuhören | Sich auf eine Wiedergutmachung einigen |
+| Teilnehmer | Menschen, die Unterstützung suchen | Die Konfliktparteien und ihre Gäste, alle mit eigener Zustimmung |
+| Regeln | Einander reihum zuhören, keine Ratschläge geben | Folgen und Bedingungen einer Vereinbarung besprechen |
+| Moderator | Achtet auf die Reihenfolge und die Sicherheit | Ist geschult und hält den Kodex aus Modul 5 ein |
 
-In einem Empathiekreis hat derjenige das Wort, der das Sprechstück hält. Sie können es weitergeben, ohne zu sprechen. Wenn du an der Reihe bist, reicht es vielleicht aus, wenn du sagst: "Danke, dass du es uns erzählt hast."
+Im Empathiekreis spricht, wer den Redegegenstand hält. Du kannst ihn gleich weitergeben. Wenn du an der Reihe bist, genügt manchmal ein „Danke, dass du uns davon erzählt hast.“
 
-## Abschnitt 4. Zeit auf dem Land verbringen
+## Abschnitt 4. Arbeit mit der Erde
 
-Sie können eine Stunde im Garten verbringen, ohne über die Vergangenheit zu reden, und bieten die Wahl an, die Beete zu gießen, am Fluss zu sitzen oder "Zeit auf dem Land" zu verbringen (Modul 3, Abschnitt 8.2).
+Ihr könnt eine Stunde zusammen im Garten verbringen, ohne einmal über die Vergangenheit zu sprechen. Bietet verschiedene Möglichkeiten an. Ihr könnt die Beete gießen, am Fluss sitzen oder die Übung „Zeit in der Natur“ ausprobieren (Modul 3, Abschnitt 8.2).
 
-## Abschnitt 5. Ubuntu Care: Netzwerke zur gegenseitigen Unterstützung
+## Abschnitt 5. Fürsorge im Sinne von Ubuntu und Netzwerke gegenseitiger Hilfe
 
-„Ich bin, weil wir sind.“ In einem Circle of Care setzen vier bis sechs Menschen diese Idee in die Praxis um. Sie treffen sich jede Woche eine halbe Stunde lang, um zu besprechen, was sie brauchen und wer helfen kann. Die Gruppe wählt alle drei Monate einen neuen Koordinator.
+„Ich bin, weil wir sind.“ In einem Fürsorgekreis setzen 4–6 Menschen diesen Gedanken in die Tat um. Einmal pro Woche treffen sie sich für eine halbe Stunde und besprechen, wer was braucht und wer womit helfen kann. Alle drei Monate wählen sie einen neuen Koordinator.
 
-Wenn jemand schon eine Weile nicht mehr gekommen ist, kontaktiere ihn privat. Biete an, Lebensmittel mitzubringen oder eine Schicht zu übernehmen. Sie schulden niemandem eine Erklärung für verpasste Meetings.
+Wenn jemand schon länger nicht mehr kommt, schreib der Person persönlich. Biete an, Lebensmittel zu bringen oder einen Dienst zu übernehmen. Niemand muss sein Fernbleiben erklären.
 
 ## Abschnitt 6. Respekt vor lokalen Traditionen
 
 Frage, wen die Person neben sich haben möchte und welche Bräuche ihr wichtig sind. Selbst Mitglieder derselben Familie können unterschiedlich antworten.
 
-1. Wenn Menschen koloniale Gewalt oder Unterdrückung erlebt haben, bitten Sie sie, einen Moderator aus ihrer eigenen Gemeinde zu wählen.
+1. Haben Menschen koloniale Gewalt oder Repression erlebt, biete ihnen an, selbst einen Moderator aus ihrer Gemeinschaft auszuwählen.
 2. Wenn jemand es wünscht, kann ein Ältester oder ein traditioneller Heiler neben der medizinischen Versorgung Unterstützung bieten, vorausgesetzt, es ist sicher und beeinträchtigt die Behandlung nicht.
-3. Respektiere die Bräuche der Familie bei Beerdigungen, Trauer und Feiern. Spiralrituale nur auf Einladung einschließen.
+3. Achte die Bräuche der Familie bei Beerdigungen, in der Trauerzeit und bei Festen. Beziehe Rituale der Spirale nur auf Einladung ein.
 
-## Abschnitt 7. Arbeiten mit kollektiven Traumata: Krieg, Katastrophe, Terroranschlag
+## Abschnitt 7. Umgang mit kollektiven Traumata nach Krieg, Katastrophe oder Terroranschlag
 
-### 7.1. Was ist kollektives Trauma?
+### 7.1. Was ist ein kollektives Trauma?
 
-Krieg, Völkermord, Zwangsvertreibung, ein Terroranschlag oder ein Erdbeben können dazu führen, dass Menschen Angst haben, selbst ihren Nachbarn zu vertrauen. Alltägliche Routinen müssen auch neu aufgebaut werden. Wer kann sich um die Kinder kümmern? Wo können wir uns morgen treffen, wenn das Haus weg ist?
+Nach einem Krieg, Völkermord, einer Zwangsumsiedlung, einem Terroranschlag oder einem Erdbeben können Menschen sogar das Vertrauen in ihre Nachbarn verlieren. Auch den Alltag müssen sie neu aufbauen. Wem kann ich mein Kind anvertrauen? Wo treffen wir uns morgen, wenn das Haus zerstört ist?
 
 ### 7.2. Hilfe nach einer Katastrophe oder einem Anschlag
 
-Die unten stehende Zeitangabe ist eine Anleitung. Wenn jemand kaum essen oder schlafen kann, Panikattacken hat oder immer wieder erlebt, was passiert ist, dann hilf ihm, einen Arzt zu kontaktieren. Es ist nicht notwendig, einen Monat zu warten.
+Reihenfolge und Zeitangaben dienen als Orientierung. Wer kaum isst, nicht schläft, Panikattacken hat oder das Geschehen immer wieder vor sich sieht, braucht Hilfe beim Kontakt zu einem Arzt. Wartet damit keinen Monat.
 
 **Die ersten 72 Stunden**
 
-1. Wenden Sie sich an die Rettungsdienste und folgen Sie deren Anweisungen. Sobald es sicher ist, helfen Sie den Menschen, Unterkunft, Wasser, Nahrung und medizinische Versorgung zu finden.
-2. Helfen Sie ihnen, ihre Angehörigen zu erreichen. Nutzen Sie die Kontaktmöglichkeiten in Modul 4.
-3. Biete psychologische Erste Hilfe an.
-   - Frage, ob du bleiben kannst. Drücke nicht auf Details, was passiert ist.
-   - Sprich ruhig. Biete Wasser, eine Decke oder Hilfe beim Telefonieren an.
-   - Mache nur Versprechen, die du halten kannst. "Ich bleibe bei dir, bis deine Schwester kommt."
-   - Vermeide es, anderen zu sagen, sie sollen sich beruhigen oder ihren Verlust mit dem von jemand anderem zu vergleichen.
+1. Nehmt Kontakt mit den Rettungskräften auf und folgt ihren Anweisungen. Helft an einem sicheren Ort, Unterkunft, Wasser, Nahrung und medizinische Hilfe zu finden.
+2. **Kontakt wiederherstellen.** Helft bei der Suche nach Angehörigen. Aktiviert die Benachrichtigungsketten aus Modul 4.
+3. Bietet psychologische Erste Hilfe an.
+   - Fragt, ob ihr bei der Person bleiben dürft. Bittet sie nicht, das Geschehene im Einzelnen zu schildern.
+   - Sprecht ruhig. Bietet Wasser, eine Decke oder Hilfe bei einem Anruf an.
+   - Versprecht nur, was ihr halten könnt. „Ich bleibe bei Ihnen, bis Ihre Schwester kommt.“
+   - Drängt die Person nicht mit Worten wie „Beruhige dich“ und vergleicht ihr Leid nicht mit dem anderer.
 
 **Die ersten zwei Wochen**
 
-1. Wenn Interesse besteht, halte täglich oder jeden zweiten Tag einen Empathiekreis ab. Die Leute können kommen und in Stille sitzen.
-2. Koche gemeinsam Mahlzeiten. Warte auf die Antwort der Rettungskräfte, bevor du mit der Reinigung beginnst.
-3. Geben Sie Kindern die Möglichkeit, mit Erwachsenen, denen sie vertrauen, zu spielen, zu zeichnen oder Geschichten zu hören.
+1. Bietet bei Interesse täglich oder jeden zweiten Tag Empathiekreise an. Man darf auch einfach kommen und schweigen.
+2. Kocht gemeinsam. Räumt das Gelände erst auf, wenn die Rettungskräfte es freigegeben haben.
+3. Bietet Kindern an, mit vertrauten Erwachsenen zu spielen, zu malen oder Märchen zu hören.
 
 **In den folgenden Monaten**
 
-1. Fragen Sie die Familien, ob sie eine Gedenkveranstaltung abhalten, einen Baum pflanzen oder Kerzen anzünden möchten.
-2. Wenn Sie ein Buch der Erinnerung zusammenstellen, fragen Sie separat nach der Erlaubnis, eine Geschichte aufzuzeichnen und sie zu teilen. Vereinbaren Sie, wie Sie den Erzähler nennen.
-3. Biete weiterhin Hilfe bei Gebühren und Reisen zu Terminen an, auch für Menschen, die später Probleme bekommen.
+1. Fragt die Familien, ob sie einen Gedenkabend veranstalten, einen Baum pflanzen oder Kerzen anzünden möchten.
+2. Stellt ihr ein „Buch der Erinnerung“ zusammen, holt für das Aufzeichnen und für das Weitergeben einer Geschichte jeweils gesondert die Erlaubnis ein. Vereinbart, welcher Name unter der Geschichte stehen soll.
+3. Bietet Hilfe bei der Finanzierung von Beratungen und Fahrten zu Fachleuten an. Denkt auch an Menschen, die erst später in Schwierigkeiten geraten.
 
 ### 7.3. Die Rolle der Gemeinschaft bei der Genesung
 
-Fragen Sie Rettungskräfte, wo sie Hilfe benötigen. Wenn Nachbarn umziehen mussten, vereinbaren Sie, wer wann die Familien wieder kontaktiert.
+Fragt die Rettungskräfte, wo Hilfe gebraucht wird. Mussten die Nachbarn an verschiedene Orte ziehen, vereinbart, wer wann wieder Kontakt zu jeder Familie aufnimmt.
 
 ## Abschnitt 8. Rückkehr aus dem Krieg
 
-### 8.1. Was Sie beachten sollten
+### 8.1. Was zu bedenken ist
 
 Krieg wird von Kämpfern und Zivilisten unterschiedlich erlebt. Manche haben Albträume oder Wutausbrüche. Andere ziehen sich zurück. Keine dieser Reaktionen sagt dir, was jemand getan hat.
 
@@ -167,35 +167,35 @@ Die Spirale sieht Krieg als ein Versagen der menschlichen Vernunft und Ethik. Gi
 
 ### 8.2. Praktische Schritte für die Gemeinschaft
 
-1. Bieten Sie einen Empathiekreis mit einem Moderator an, der mit Kampftrauma vertraut ist. Ein Spezialist kann als Co-Moderator fungieren.
-2. Gib Menschen, die es schwer finden zu sprechen, eine Wahl. Sie konnten im Garten arbeiten oder mit anderen in Stille sitzen (Modul 3).
-3. Im freiwilligen Ritual des „Lastenablegens“ schreiben die Menschen auf, was sie beunruhigt. Sie können die Notiz privat halten.
-4. Lade sie ein, dir bei Reparaturen oder beim Abendessen zu helfen. Mach es einfach, früh zu gehen.
-5. Wenn jemand fragt, nimm dir Zeit, um zu besprechen, was passiert ist. Der Kanon erlaubt die Verteidigung gegen eine direkte, unmittelbare, nachgewiesene Bedrohung des Lebens, vorbehaltlich der öffentlichen Überprüfung. Rache und die Befolgung eines kriminellen Befehls fallen nicht unter diese Ausnahme.
+1. Bietet einen Empathiekreis mit einem Moderator an, der die Folgen von Traumata durch Kampfeinsätze kennt. Er kann den Kreis zusammen mit einer Fachkraft leiten.
+2. Lasst denen, die gerade schwer sprechen können, eine Wahl. Sie können im Garten arbeiten oder gemeinsam schweigen (Modul 3).
+3. Beim freiwilligen Ritual „Die Last ablegen“ schreibt die Person auf, was sie quält. Sie braucht den Zettel nicht vorzulesen.
+4. Ladet sie ein, bei einer Reparatur oder beim Kochen des Abendessens zu helfen. Lasst ihr die Möglichkeit, früher zu gehen.
+5. Besprecht auf Wunsch der Person in einem eigenen Gespräch, was geschehen ist. Der Kanon erlaubt die Abwehr einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das Leben. Anschließend ist eine öffentliche Überprüfung Pflicht. Rache und die Ausführung eines verbrecherischen Befehls fallen nicht unter diese Ausnahme.
 
 ### 8.3. Die Gemeinschaft und der Staat
 
-Die Spirale fordert die Staaten auf, psychologische Rehabilitationsprogramme für Veteranen zu schaffen, die Forschung zu Kampftrauma zu finanzieren und den Zugang zu qualitativ hochwertiger Therapie zu gewährleisten. Spiral-Communities können als Partner fungieren und informelle Unterstützungspraktiken anbieten.
+Die Spirale fordert von den Staaten Rehabilitationsprogramme für Veteranen, die Finanzierung der Forschung zu Traumata durch Kampfeinsätze und Zugang zu hochwertiger Therapie. Die Gemeinschaften können sich als Partner beteiligen und informelle Unterstützung anbieten.
 
-## Abschnitt 9. Psychologische Resilienz für Gewalt konfrontierte Fachkräfte
+## Abschnitt 9. Psychische Widerstandskraft für Fachkräfte, die mit Gewalt konfrontiert sind
 
-Ärzte, Rettungskräfte, Polizisten, Feuerwehrleute, Sozialarbeiter und Journalisten können aufdringliche Erinnerungen an die Geschichten anderer Menschen haben, Angst haben oder Schlafstörungen haben. Dies können Anzeichen eines Sekundärtraumas sein.
+Bei Ärzten, Rettungskräften, Polizisten, Feuerwehrleuten, Sozialarbeitern und Journalisten können sich Erinnerungen an die Berichte anderer aufdrängen. Auch Angst oder Schlaflosigkeit können auftreten. So kann sich eine sekundäre Traumatisierung äußern.
 
-### 9.1. Prävention von Vicarious Trauma
+### 9.1. Sekundärer Traumatisierung vorbeugen
 
-1.  **Regelmäßige Betreuung und Überwachung.** Diskussion schwieriger Fälle mit Kollegen oder einem Mentor mit psychologischer Ausbildung. Nicht weniger als einmal im Monat.
-2. **Die Uniform ausziehen.** Bevor Sie gehen, waschen Sie Ihre Hände, wechseln Sie die Kleidung und nehmen Sie drei leichte Atemzüge. Du könntest dir sagen: "Ich lasse den Schmerz anderer Leute hier. Ich gehe nach Hause."
-3. Vereinbaren Sie im Voraus mit Kollegen, wer Sie nach einer schwierigen Schicht abdecken kann.
+1. **Regelmäßige Supervision.** Besprich schwierige Fälle mindestens einmal im Monat mit Kollegen oder einem dafür geschulten Mentor.
+2. **Ritual „Die Uniform ablegen“.** Wasch dir vor dem Gehen die Hände, zieh dich um und atme dreimal ruhig ein. Du kannst dir sagen „Ich lasse den Schmerz der anderen hier. Ich gehe nach Hause.“
+3. Vereinbare mit Kollegen im Voraus, wen du nach einer schweren Schicht um Vertretung bitten kannst.
 
-### 9.2. Ethische Dilemmata und psychologische Verteidigung
+### 9.2. Ethische Dilemmata und seelischer Selbstschutz
 
-Menschen können intensive Distress fühlen, weil sie etwas getan oder erlebt haben, das gegen ihre Werte verstößt. Dies wird als moralischer Schaden bezeichnet.
+Was jemand getan oder gesehen hat, kann ihn schwer belasten, wenn es seinen Überzeugungen widerspricht. Man spricht dann von einer moralischen Verletzung.
 
-Ein Mentor oder Therapeut kann dir helfen, darüber nachzudenken, wofür du verantwortlich bist und wie du es wiedergutmachen kannst. Kontaktieren Sie die geschädigte Person nur mit deren Zustimmung. Wenn jemand ein Verbot gebrochen hat, folgen Sie der Prozedur in Modul 5.
+Mit einem Mentor oder Psychotherapeuten kannst du besprechen, wofür du verantwortlich bist und wie du den Schaden wiedergutmachen kannst. Nimm nur mit Zustimmung der geschädigten Person Kontakt zu ihr auf. Bei einem Verstoß gegen die Verbote gilt das Verfahren aus Modul 5.
 
-## Abschnitt 10. Psychologie unter einem repressiven Staat
+## Abschnitt 10. Psychologie in einem repressiven Staat
 
-Wenn offenes Sprechen zu Strafen führen kann, lernen die Menschen, zu Hause eins und bei der Arbeit etwas anderes zu sagen. Angst vor Anzeige kann es schwierig machen, um Hilfe zu bitten.
+Wenn Offenheit bestraft werden kann, gewöhnen sich Menschen daran, zu Hause das eine und bei der Arbeit etwas anderes zu sagen. Die Angst vor Denunziation kann sie sogar davon abhalten, Hilfe zu suchen.
 
 - Finde ein paar Leute, denen du vertraust. Sie können außerhalb der Gemeinschaft sein.
 - Führe nur dann ein Tagebuch, wenn die Einträge dich oder andere nicht gefährden.
@@ -203,31 +203,31 @@ Wenn offenes Sprechen zu Strafen führen kann, lernen die Menschen, zu Hause ein
 
 ## Abschnitt 11. Checkliste für die psychische Gesundheit der Gemeinschaft
 
-- [ ] Anonyme Befragung der Gemeindemitglieder zum psychischen Zustand (mindestens einmal jährlich).
-- [ ] Mindestens ein Circle of Care trifft sich in einer Gruppe von vier bis sechs Personen.
-- [ ] Regelmäßige Empathie-Kreise werden durchgeführt und die Gemeindemitglieder verstehen ihren Unterschied zu Versöhnungskreisen.
-- [ ] Budget für externe psychologische Unterstützung existiert (im Gegenseitigkeitsfonds).
-- [ ] Kulturelle Sensibilitätstrainings für Mentoren.
-- [ ] Entwicklung eines Hilfsprotokolls für Notfälle und Terroranschläge (verlinkt auf Modul 4).
-- [ ] Für Gemeinschaften mit Kämpfern – spezielle Empathie-Kreise und körperbasierte Praktiken organisiert.
-- [ ] Für Fachkräfte, die mit Gewalt konfrontiert sind – Supervision und psychologische Hygienerituale zugänglich.
+- [ ] Die Mitglieder wurden mindestens einmal im Jahr anonym zu ihrem seelischen Befinden befragt.
+- [ ] Mindestens ein Fürsorgekreis von 4–6 Personen ist aktiv.
+- [ ] Empathiekreise finden regelmäßig statt. Die Mitglieder kennen den Unterschied zu Versöhnungskreisen.
+- [ ] Im Fonds für gegenseitige Hilfe ist Geld für externe psychologische Unterstützung vorgesehen.
+- [ ] Die Mentoren sind im kultursensiblen Umgang mit Menschen geschult.
+- [ ] Für Notfälle und Terroranschläge gibt es einen mit Modul 4 abgestimmten Hilfsplan.
+- [ ] Wo Menschen mit Kampferfahrung teilnehmen, gibt es eigene Empathiekreise und Körperübungen.
+- [ ] Fachkräfte, die mit Gewalt konfrontiert sind, haben Zugang zu Supervision und Ritualen der Psychohygiene.
 
 ## Häufig gestellte Fragen (FAQ)
 
-### 1. "Woher weiß ich, ob es ein Burnout ist und nicht nur Müdigkeit?"
+### 1. „Wie unterscheide ich Burnout von gewöhnlicher Müdigkeit?“
 
-Ein Wochenende wird es dir nicht sagen. Denken Sie darüber nach, wie sich die Arbeit in den letzten Monaten verändert hat. Ständig zusätzliche Schichten abholen? Bitten Sie Kollegen, den Zeitplan zu überprüfen. Wenn die Müdigkeit anhält oder das tägliche Leben stört, besprechen Sie andere mögliche Ursachen mit einem Arzt.
+An einem Wochenende allein lässt sich das nicht erkennen. Denk daran, wie sich deine Arbeit in den letzten Monaten verändert hat. Übernimmst du ständig zusätzliche Schichten? Bitte die Kollegen, den Dienstplan zu überdenken. Hält die Müdigkeit lange an oder beeinträchtigt sie deinen Alltag, sprich mit einem Arzt auch über andere mögliche Ursachen.
 
-### 2. "Kann kollektives Trauma über Generationen hinweg geheilt werden?"
+### 2. „Kann ein kollektives Trauma über Generationen hinweg heilen?“
 
-Familien sprechen manchmal Jahrzehnte lang nicht darüber, was passiert ist. Wenn ältere Angehörige ihre Geschichten erzählen wollen, lassen Sie sie entscheiden, wer sie hören oder lesen darf. Siehe das Beispiel des Buches der Erinnerung in Abschnitt 7.
+In einer Familie kann jahrzehntelang über das Erlebte geschwiegen werden. Wenn Ältere davon erzählen möchten, lass sie entscheiden, wer ihre Geschichte hören oder lesen darf. In Abschnitt 7 findest du das Beispiel des „Buchs der Erinnerung“.
 
-### 3. "Wie helfe ich einem Veteranen, der im Krieg gegen die Verbote verstoßen hat und jetzt leidet?"
+### 3. „Wie helfe ich einem Veteranen, der im Krieg gegen die Verbote verstoßen hat und jetzt leidet?“
 
-Hören Sie zu und helfen Sie ihnen, einen Arzt zu finden, der Erfahrung in der Arbeit mit Veteranen hat. Verspreche nicht, eine Verletzung zu verbergen. Schützen Sie die Betroffenen und folgen Sie dem Verfahren in Modul 5, Abschnitt 8. Auch nach dem Ausschluss aus der Gemeinschaft kann eine Person Hilfe erhalten.
+Hör ihm zu und hilf ihm, eine Fachkraft mit Erfahrung in der Arbeit mit Veteranen zu finden. Versprich nicht, einen Verstoß zu verschweigen. Sorge für die Sicherheit der Betroffenen und halte dich an das Verfahren in Modul 5, Abschnitt 8. Der Person kannst du auch nach ihrem Ausschluss aus der Gemeinschaft helfen.
 
-### 4. "Was, wenn ich keinen Therapeuten finde, der die Prinzipien der Spirale teilt?"
+### 4. „Was mache ich, wenn ich keinen Psychologen finde, der die Prinzipien der Spirale teilt?“
 
-Dein Therapeut kann andere Überzeugungen haben. Wichtig ist, dass sie Ihre Entscheidungen respektieren und Erfahrung mit Ihren Bedenken haben. Fragen Sie beim ersten Termin, welche Methoden empfohlen werden, wie sie Ihre Werte respektieren und welche Grenzen für die Vertraulichkeit gelten. Wenn du keinen geeigneten Therapeuten in deiner Nähe findest, frage nach Online-Sitzungen.
+Dein Psychologe kann andere Überzeugungen haben. Wichtig ist, dass er deine Entscheidungen respektiert und dir bei deinem Anliegen fachlich helfen kann. Frag beim ersten Treffen, welche Methoden er vorschlägt, wie er deine Werte berücksichtigt und wo die Grenzen der Vertraulichkeit liegen. Findest du in der Nähe keine geeignete Fachkraft, erkundige dich nach Onlineberatungen.
 
-*Dieses Dokument ist Teil des Spiral of Consciousness Systems. Bitte fügen Sie bei der Verbreitung immer einen Verweis auf den vollständigen Satz von Modulen hinzu.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

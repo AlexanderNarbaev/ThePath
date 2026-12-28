@@ -30,7 +30,7 @@ También puede ocurrir que los habitantes de cada orilla se convenzan de que los
 
 1. Deja que cada persona elija en qué idioma y de qué manera participar. Nadie tiene que renunciar a sus tradiciones ni a su fe.
 2. Busca una tarea común. En el caso del río, proteger las zonas de desove.
-3. Acuerden entre todos qué información se puede registrar y quién tendrá permiso para compartirla.
+3. Acuerda con los demás qué información se puede registrar y quién tendrá permiso para compartirla.
 4. Averigua quién tiene los recursos para financiar el estudio y a quién se le ha negado la palabra en el pasado. Si una comunidad perdió sus tierras por la fuerza, invitarla a la mesa de negociación puede ser insuficiente.
 
 ## 2. Ubuntu y sobornost
@@ -43,7 +43,7 @@ En una negociación, esto invita a preguntar quién pagará el precio de una dec
 
 ### 2.2. Sobornost
 
-En el pensamiento religioso ruso, en particular en la obra de Alekséi Jomiakov, *sobornost* alude a la unión libre de las personas en el amor. La Espiral recoge de esta tradición el carácter voluntario de la unión. Si alguien guarda silencio por miedo a expresar una objeción, el acta de la reunión no puede registrar su silencio como un voto a favor.
+En el pensamiento religioso ruso, en particular en la obra de Alekséi Jomiakov, *sobornost* alude a la unión libre de las personas en el amor. La Espiral recoge de esta tradición el carácter voluntario de la unión. Si alguien guarda silencio por miedo a expresar una objeción, el acta de la reunión no puede registrar su silencio como consentimiento.
 
 ### 2.3. Qué cambia en una reunión
 
@@ -73,7 +73,7 @@ Entrelazar saberes (*braiding*) significa decidir en común cómo comparar disti
 
 ### 3.3. Prácticas prohibidas
 
-- Extraer conocimientos sin consentimiento y sin una remuneración justa.
+- Aprovechar saberes ajenos sin consentimiento o sin una remuneración justa.
 - Publicar resultados sin reconocer la autoría conjunta.
 - Imponer el método de una de las partes como el único que merece llamarse científico.
 
@@ -113,7 +113,7 @@ Antes de iniciar un proyecto, las partes reconocen públicamente los siguientes 
 ### Protocolo 2. Elaborar un mapa de saberes en pie de igualdad
 
 - Pregunta a cada parte qué considera una prueba fiable y cómo la obtuvo.
-- Examinen qué afirmaciones se pueden comprobar y qué sigue sin saberse. Que todos tengan el mismo derecho a hablar no implica que todos los datos sean igual de precisos.
+- Examina con los demás qué afirmaciones se pueden comprobar y qué sigue sin saberse. Que todos tengan el mismo derecho a hablar no implica que todos los datos sean igual de precisos.
 
 ### Protocolo 3. Entrelazar los resultados
 
@@ -123,7 +123,7 @@ Antes de iniciar un proyecto, las partes reconocen públicamente los siguientes 
 
 ### Protocolo 4. Derecho a retirarse y a revocar el permiso de uso de los datos
 
-Antes de recopilar información, acuerden cómo podrá cada parte salir del proyecto y retirar el permiso para seguir usando sus materiales. Dejen por escrito quién eliminará las copias de trabajo y a quién avisará. Una vez publicado un mapa, cualquiera puede haberlo copiado. Sería engañoso prometer que se podrán retirar todas las copias.
+Antes de recopilar información, acuerda con las demás partes cómo podrá cada una salir del proyecto y retirar el permiso para seguir usando sus materiales. Deja por escrito quién eliminará las copias de trabajo y a quién avisará. Una vez publicado un mapa, cualquiera puede haberlo copiado. Sería engañoso prometer que se podrán retirar todas las copias.
 
 ### Protocolo 5. Revisar periódicamente cómo se ejerce el poder
 
@@ -135,7 +135,7 @@ La manera de hablar del sufrimiento y de pedir ayuda depende de la experiencia p
 
 1. Incluye a representantes de todas las comunidades afectadas en los grupos de trabajo y en el comité directivo.
 2. Acuerda de antemano los turnos de palabra, la posibilidad de reunirse en círculo y el tiempo para la oración y las ceremonias.
-3. Da voz a los intérpretes y a los mediadores culturales. Si una palabra admite varias interpretaciones al traducirla, interrumpe la conversación hasta aclararla.
+3. Da voz y voto a los intérpretes y a los mediadores culturales. Si una palabra admite varias interpretaciones al traducirla, interrumpe la conversación hasta aclararla.
 
 ## 7. Lista de comprobación para un proyecto entre culturas
 

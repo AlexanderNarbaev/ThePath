@@ -24,12 +24,12 @@ The Spiral proposes different procedures for communities and governments. A circ
 
 | Principle | Essence | Why It Matters |
 |-----------|---------|----------------|
-| Subsidiarity | Those closest to a task decide if they can handle it | Local matters need not wait for central approval |
+| Subsidiarity | The people closest to a problem who can solve it make the decision | Local matters need not wait for central approval |
 | Decentralisation | Communities choose what to delegate to a joint council | Other councils can work if one fails |
 | Transparency | Decisions and spending are public. Personal information stays private | People can check where the money went |
 | Rotation | Community councillors serve for one to two years without immediate re-election | Others gain experience |
 | Right to leave | Anyone may leave without penalty | Nobody can threaten punishment for leaving |
-| **Consensual Core** | Fundamental principles (Module 0) cannot be changed locally; everything else is adaptive | Stability of values with local flexibility |
+| Shared core | Local groups may adapt everything except the principles in Module 0 | Common values leave room for local choices |
 
 ## Section 2. Sociocracy in the community
 
@@ -48,7 +48,7 @@ Each sociocratic circle has a defined remit. Members look for a decision that no
 4. Address the risk in a revised proposal.
 5. Ask each person again. If nobody has a reasoned objection, the decision stands.
 
-To fill a role without self-nominations, define it first. Members then suggest someone and explain why. For example, "Irina knows our accounts better than anyone." Discuss the reasons and check that both the circle and Irina consent.
+To fill a role without self-nominations, define it first. Members then suggest someone and explain why. For example, "Irina is the best bookkeeper among us." Discuss the reasons and check that both the circle and Irina consent.
 
 A double link means two people sit in both circles. The coordinators' circle sends a coordinator to the workshop, and the workshop elects its own delegate to the coordinators' circle. If the two disagree, both can speak directly.
 
@@ -66,11 +66,11 @@ Elections give citizens a choice of representatives. Drawing lots gives people w
 |------|-------|--------|-----------|
 | **Municipal Assembly** | City, district | Recommendations on local budget, urban planning, environment | Annually |
 | **National Thematic Assembly** | State | Formulation of recommendations on a specific issue (climate, education, constitutional reform) | As needed |
-| **Permanent Citizens' Chamber** | State | Right of legislative initiative, monitoring of the ethicality of laws | Standing body |
+| **Permanent Citizens' Chamber** | State | Proposes legislation and reviews laws on ethical grounds | Standing body |
 
 ### 3.3. How an assembly works
 
-1. **Sortition:** random selection from all citizens (or residents), stratified by sex, age, region, and education to ensure representativeness. Participation is voluntary, with compensation for time spent and expenses covered.
+1. **Drawing lots.** Select residents at random from the whole population, grouping by sex, age, region and education to reflect its diversity. Participation is voluntary. Compensate people for their time and cover expenses.
 2. **Learning phase:** participants receive balanced information from experts and stakeholders.
 3. **Deliberation:** discussion in small groups with professional facilitators, formulation of a shared position.
 4. **Voting:** recommendations are adopted by a qualified majority (typically 2/3 or higher).
@@ -90,21 +90,21 @@ Closing a railway line that runs at a loss could save money this year. The Counc
 
 ### 4.2. Membership and appointment
 
-- **Number of members:** 21 persons (an odd number for voting).
-- **Term of office:** 12 years, without the right of reappointment. One-third rotation every 4 years.
-- **Selection criteria:** recognised competence in the fields of ethics, ecology, science, and law; an impeccable reputation; absence of ties to current political power.
-- **Appointment procedure:** candidates are nominated by universities, scientific academies, and civic organisations. Election by parliamentary vote with the approval of a citizens' assembly.
+- The Council has 21 members, an odd number for voting.
+- Members serve one 12-year term. A third of the seats change hands every four years.
+- Members need recognised expertise in ethics, ecology, science or law, an impeccable reputation and independence from current political leaders.
+- Universities, academies of science and civic groups nominate candidates. Parliament elects them with the approval of a citizens’ assembly.
 
 ### 4.3. Powers
 
 1. **Veto.** The Council may block a bill that threatens human survival, breaches any of the three prohibitions or irreversibly harms future generations. Parliament can override a veto with a two-thirds vote and a public explanation. The constitutional prohibitions stand regardless of the vote.
 2. **Monitoring and reports.** An annual public report, "The State of the Future," assessing state policy over a 50-, 100-, and 500-year horizon.
-3. **Right of inquiry.** May demand from the government and parliament any information necessary for ethical assessment.
+3. **Access to information.** Government and parliament must provide any information the Council requests for an ethical assessment.
 4. **Initiating public hearings.** On matters of civilisational significance (gene editing, strong AI, space colonisation, nuclear policy).
 
 ### 4.4. Safeguards for independence
 
-- Members of the Council of the Future cannot be dismissed by the government or parliament. Impeachment - only upon a violation of the law confirmed by an independent tribunal.
+- Neither the government nor parliament may dismiss a member. Only an independent tribunal can remove a member for a proven breach of the law.
 - The Council's funding is constitutionally entrenched as a fixed percentage of the state budget and cannot be reduced by the executive branch.
 
 ## Section 5. Subsidiarity in the constitution
@@ -152,7 +152,7 @@ If all measures have been exhausted and the factions can no longer coexist, the 
 
 1. **Initiation:** one faction formally notifies the community council of its intention to withdraw from the community.
 2. **Division negotiations:** the parties agree on the division of common resources (funds, property, archives) in proportion to the number of members and contributions made. An external arbitrator is invited if agreement is not reached.
-3. **Protection of rights:** neither party may be deprived of access to common resources until the division is complete. The exclusion of members from the community in connection with a split is prohibited - each person makes their choice freely.
+3. **Protect rights.** Everyone retains access to shared resources until the division is complete. Nobody may be expelled because of the split. Each person chooses freely.
 4. The parties' representatives sign the agreement. If an arbitrator took part, they sign too.
 5. **New communities:** after the split, two (or more) independent communities are formed. Both retain the right to be called Spiral communities, provided they observe the Canon.
 
@@ -189,12 +189,12 @@ For a new community:
 - [ ] Procedure for convening community citizens' assemblies established.
 - [ ] Split procedure established.
 
-For a state striving toward the Ethical State (orientation point):
+Proposed goals for a country considering the Ethical State model
 - [ ] Principle of subsidiarity constitutionally entrenched.
 - [ ] Fourth ethical power (Council of the Future) created, with veto authority.
 - [ ] Citizens' assemblies operating as a permanent institution.
 - [ ] Participatory budgeting mandatory at all levels.
-- [ ] Rotation of senior officials limited by term limits.
+- [ ] Senior officials have term limits to ensure rotation.
 
 ## Frequently Asked Questions
 

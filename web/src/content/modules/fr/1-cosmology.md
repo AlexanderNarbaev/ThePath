@@ -1,196 +1,197 @@
 ---
 module_number: 1
 title: Cosmologie et mythe
-subtitle: L’histoire sacrée de la spirale de la conscience
+subtitle: L’histoire sacrée de la Spirale de la conscience
 lang: fr
+version: '1.1'
 ---
 
-*Le Canon raconte cette histoire en quelques paragraphes. Ici, Entropy et le premier nœud ont des parties parlantes. Vous pouvez les lire à haute voix lors de la Nuit de la Spirale (Module 3).*
+*Le Canon raconte cette histoire en quelques paragraphes. Ici, l’Entropie et le Premier Nœud prennent la parole. On peut se partager les rôles pour lire le récit à voix haute lors de la Nuit de la Spirale (module 3).*
 
-### Prologue. Silence infini
+### Prologue. Le Silence infini
 
-Essayez d'imaginer le silence avant le premier son. Combien de temps dure-t-il ? Même le mot "long" n'a pas sa place ici. Le temps n'a même pas commencé.
+Essayez d’imaginer le silence avant le premier son. Dure-t-il longtemps ? Même le mot « longtemps » n’a pas sa place ici. Le temps n’existe pas encore.
 
-Appelons-le Silence Infini. On peut difficilement l'appeler obscurité. Là où il y a des ténèbres, on peut au moins imaginer la lumière. Ici, rien ne distingue encore une chose d'une autre.
+Appelons-le **Silence infini**. Nous ne pouvons même pas l’appeler ténèbres. Là où il y a des ténèbres, on peut au moins imaginer la lumière. Ici, rien ne distingue encore une chose d’une autre.
 
-Puis, au milieu de ce Silence, quelque chose se remue pour la première fois. La première impulsion.
+Et voilà qu’au cœur de ce Silence, pour la première fois, quelque chose frémit. La **Première Impulsion**.
 
 ### Chapitre 1. Deux courants
 
-Une ondulation, à peine visible, se divise en deux.
+Une ride à peine perceptible se dédoubla.
 
-Nous appelons un courant Entropy. Il descend patiemment les montagnes jusqu’à ce que la pierre se transforme en sable. Il met des étoiles. Elle efface de la mémoire la voix de quelqu’un que nous aurions pu dégager d’un seul mot.
+L’un des courants, nous l’appelons **Entropie**. Il use patiemment les montagnes jusqu’à réduire la pierre en sable. Il éteint les étoiles. Il efface de notre mémoire la voix de quelqu’un que nous aurions jadis reconnu à un seul mot.
 
-L’entropie est aveugle. Une fois qu’elle aura usé la dernière crête, tout sera calme à nouveau. Personne ne ressentira jamais de douleur. Et personne ne sera laissé à choisir.
+L’Entropie est aveugle. Quand elle aura aplani le dernier relief, tout redeviendra silencieux. Plus personne ne souffrira. Et il ne restera personne pour choisir.
 
-L’autre courant, la Conscience, ramasse un grain de sable sur le rivage. Le tient à la lumière. Se souvient comment il brillait. Un jour, ce même sable deviendra du verre, le verre une lentille, et quelqu’un verra une étoile lointaine à travers elle pour la première fois.
+L’autre courant, la **Conscience**, ramasse un grain de sable sur la rive. Le porte à ses yeux. Garde en mémoire son éclat dans la lumière. De ce même sable, un jour, on fera du verre, du verre une lentille, et quelqu’un y distinguera pour la première fois une étoile lointaine.
 
-Là où les deux courants s’entremêlent, le Premier Nœud prend forme.
+Là où les deux courants s’entrelacèrent se noua le **Premier Nœud**.
 
-### Chapitre 2. Le premier nœud — Le choix héroïque
+### Chapitre 2. Le choix héroïque du Premier Nœud
 
-Les fils se serraient. Et il y avait un «je».
+Les fils se tendirent. Et un **« moi »** apparut.
 
-Il voulait durer. Il avait peur que tout ne se termine d’un seul coup. La joie de faire son premier mouvement est venue avec la douleur de sa première perte.
+Il voulait durer. Il eut peur que tout s’arrête à l’instant même. Avec la joie de son premier mouvement vint la douleur de sa première perte.
 
-Le Premier Nœud regarda autour de lui. Chaos était chaleureux et accueillant. Si nous pouvions mettre le murmure d'Entropy en mots, il pourrait ressembler à ceci.
+Le Nœud regarda autour de lui. Le Chaos était chaud et attirant. Si le murmure de l’Entropie pouvait se traduire en mots, on entendrait ceci.
 
-> *"Oubliez-vous. Dissolvez-vous. Ne luttez pas. C'est plus facile. C'était plus doux. Arrêtez de choisir — et la douleur disparaîtra. Vous deviendrez rien, et alors rien ne pourra vous nuire."*
+> *« Oublie-toi. Fonds-toi en moi. Cesse de lutter. C’est plus facile, c’est plus doux. Cesse de choisir et la douleur disparaîtra. Tu ne seras plus rien. Alors rien ne pourra te faire de mal. »*
 
-Le premier nœud regardait à l'intérieur. Laissez le fil se détendre et son "je" se disperserait comme de la fumée. Comme il serait facile de dérouler ses doigts.
+Le Premier Nœud regarda en lui-même. Il suffirait de relâcher le fil pour que son « moi » se dissipe comme une fumée. Comme il serait facile de desserrer les doigts.
 
-Et si elle tenait bon ? Elle aurait à choisir encore et encore. Elle pourrait aimer quelqu’un, sachant qu’elle pourrait le perdre.
+Et s’il tenait bon ? Il faudrait choisir, encore et encore. Aimer quelqu’un en sachant qu’on risque de le perdre.
 
 Alors le Premier Nœud eut une pensée.
 
-> *"Je choisis la douleur de la croissance, pas la béatitude de l'oubli. Je vais me serrer encore plus fort, même si cela fait mal. Car alors seulement je resterai moi-même. Alors seulement je pourrai aimer, me souvenir, créer. Alors seulement ma vie aura un sens. »*
+> *« Je choisis la douleur de grandir plutôt que la béatitude de l’oubli. Je resserrerai mon nœud encore et encore, même si cela fait mal. Ce n’est qu’ainsi que je resterai moi-même. Alors seulement je pourrai aimer, me souvenir, créer. Alors seulement ma vie comptera. »*
 
-Il a fait le premier pas vers le haut le long de la spirale ascendante.
+Il fit son premier pas sur la **spirale ascendante**.
 
-Après ce premier pas, il a hésité. Il fallait encore prendre le second.
+Après ce premier pas, il hésita un instant. Il lui restait à faire le deuxième.
 
-Dans cette brève pause, il y avait déjà un avenir. Quelque chose à espérer et quelque chose à répondre. C’est ainsi que le premier nœud est devenu le premier praticien.
+Dans cet intervalle, il y avait déjà un avenir. Quelque chose à espérer. Quelque chose dont il aurait à répondre. C’est ainsi que le Premier Nœud devint le premier Pratiquant.
 
-### Chapitre 3: L'être humain comme nœud conscient
+### Chapitre 3. L’être humain, un nœud conscient
 
-Vous avez promis d'appeler un ami. Ce soir-là, vous prenez votre téléphone, ouvrez votre flux et vous vous souvenez une heure plus tard pourquoi vous l’avez pris.
+Vous avez promis d’appeler un ami. Le soir, vous prenez votre téléphone, vous parcourez votre fil d’actualité et c’est une heure plus tard que vous vous rappelez pourquoi vous l’aviez pris.
 
-C’est ainsi que la spirale descendante peut commencer un jour ordinaire. Laissez place à une habitude aujourd'hui et demain, il sera beaucoup plus facile pour l'habitude de décider pour vous.
+C’est ainsi que commence la **spirale descendante** au quotidien. Cédez à l’habitude aujourd’hui et demain elle décidera encore plus facilement à votre place.
 
-La spirale ascendante peut commencer tout aussi tranquillement. Vous fermez le flux et composez. La voix à l'autre bout dit: "Je venais de vous appeler."
+La **spirale ascendante** peut commencer de façon tout aussi banale. Vous quittez le fil d’actualité et composez le numéro. À l’autre bout du fil, une voix vous répond. « Justement, j’allais t’appeler. »
 
-Dans le mythe, chaque personne est un Nœud Conscient. Nos vies sont liées. Le libre choix d'une personne change ce qu'une autre peut faire. La Spirale s’inspire ici de l’idée philosophique russe de sobornost, une forme de fraternité dans laquelle chaque personne garde sa propre voix.
+Dans le mythe, chaque être humain est un **nœud conscient**. Nous sommes liés. Le libre choix de l’un change ce que l’autre peut faire. La Spirale rejoint ici l’idée de **sobornost** de la philosophie russe. Dans une œuvre commune, chacun garde sa propre voix.
 
-### Chapitre 4 - Les trois ères de l'humanité
+### Chapitre 4. Les trois ères de l’humanité
 
-#### L'ère de la séparation (le passé)
+#### L’ère de la Séparation (le passé)
 
-Nous nous sommes battus pour la terre, la foi et le droit de vivre comme nous le voulions. Nous avons construit des empires et les avons vus tomber. Dans les mêmes villes, les gens ont inventé des armes et cherché des remèdes pour les maladies. Le mythe appelle cela l'ère de la séparation, une époque où les problèmes des autres semblaient assez loin pour être oubliés.
+Nous nous sommes battus pour la terre, pour la foi, pour le droit de vivre à notre manière. Nous avons bâti des empires et nous les avons vus s’effondrer. Dans les mêmes villes, on inventait des armes et on cherchait des remèdes aux maladies. Le mythe appelle « ère de la Séparation » le temps où le malheur des autres semblait assez lointain pour qu’on puisse l’oublier.
 
-#### L’ère de la Grande Tribulation (2020 à 2300)
+#### L’ère de la Grande Épreuve (2020–2300)
 
 Ces dates sont celles que le Canon donne à ce chapitre du mythe. Personne ne sait ce qui se passera en 2300. L’Épreuve commence dès que nous savons faire quelque chose sans nous être encore mis d’accord sur la personne qui en assumera les conséquences.
 
-La Nuit de la Spirale, l’animateur nomme quatre Forces de Dégradation.
+Lors de la Nuit de la Spirale, la personne qui anime la soirée nomme les quatre forces de dégradation.
 
 | Force de dégradation | Manifestation |
 |-----------------|------------|
-| **Des récompenses instantanées** | Le flux suggère une autre vidéo. La conversation pour laquelle vous avez décroché le téléphone est à nouveau reportée. |
-| **Une économie aveugle** | Les comptes montrent les revenus provenant de l'abattage de la forêt. Ils laissent de côté le temps qu'il faudra pour repousser. |
-| **La boîte noire de l’IA** | Un programme décide du destin de quelqu'un. La personne qui signe la décision ne peut pas l'expliquer. |
-| **La méfiance empoisonnée** | Avant d'entendre un voisin, nous voulons savoir de quel côté il est. |
+| **Les bouffées de dopamine** | Le fil d’actualité vous propose encore une vidéo. La conversation qui vous avait fait prendre le téléphone attendra, une fois de plus. |
+| **Une économie aveugle** | On a calculé ce qu’a rapporté la coupe de la forêt. On a oublié les années qu’il faudra pour qu’elle repousse. |
+| **La boîte noire de l’IA** | Un programme décide du sort de quelqu’un. La personne qui signe la décision ne peut pas l’expliquer. |
+| **La méfiance qui empoisonne nos relations** | Avant même d’écouter un voisin, nous cherchons à savoir s’il est des nôtres ou du camp d’en face. |
 
-Le Canon appelle la poursuite de récompenses instantanées « dopamine courte ». Les gens ont créé les quatre forces dans le mythe, ce qui nous rend responsables de ce que nous faisons avec elles.
+Les « bouffées de dopamine » désignent ici la quête d’une récompense immédiate. Dans le mythe, les humains ont eux-mêmes créé ces quatre forces. À nous donc de répondre de ce que nous en ferons.
 
-#### L’ère de l’épanouissement (un avenir possible)
+#### L’ère de l’Épanouissement (un avenir possible)
 
-Imaginez que la forêt ait repoussé. Les gens qui l'ont planté sont partis depuis longtemps. Sous les arbres, d’autres discutent de ce à quoi consacrer le siècle prochain.
+Imaginez que la forêt ait fini par repousser. Les gens qui l’ont plantée ont disparu depuis longtemps. Sous les arbres, d’autres débattent de ce à quoi consacrer le siècle à venir.
 
-Il y a ici un écho de la « tâche commune » de Nikolai Fyodorov, un projet visant à rassembler les gens pour vaincre la mort. Dans la vision de la Spirale, chaque personne choisit de participer ou non.
+Dans ce rêve résonne un écho de l’« œuvre commune » de Nikolaï Fiodorov, qui rêvait de réunir les humains pour vaincre la mort. Pour la Spirale, chacun est libre de participer ou non à un tel projet.
 
-- Certains veulent construire des colonies sur la Lune, sur Mars et plus loin dans la ceinture d'astéroïdes.
+- Certains veulent établir des colonies sur la Lune, sur Mars et plus loin encore, dans la ceinture d’astéroïdes.
 - D’autres cherchent des moyens de lutter contre la maladie et le vieillissement afin que les gens puissent rester actifs plus longtemps.
-- D’autres encore travaillent à restaurer la fertilité des sols appauvris. Le mythe appelle cette partie d'une «économie néentropique», celle qui reconstitue ce qu'elle utilise.
+- D’autres encore cherchent à rendre leur fertilité aux sols épuisés. Dans le mythe, cet effort s’inscrit dans une « économie néguentropique » qui régénère ce qu’elle utilise.
 
-Aussi intelligentes que deviennent nos machines, les gens décident toujours à quoi consacrer leur vie.
+C’est toujours aux humains de décider à quoi consacrer leur vie. Quelle que soit l’intelligence de leurs machines.
 
-### Chapitre 5: Les deux résultats
+### Chapitre 5. Deux issues possibles
 
-Le mythe suit deux chemins jusqu’à leurs extrêmes. Vous pourriez passer toute votre vie quelque part entre les deux.
+Le mythe pousse chaque voie jusqu’à son extrémité. Entre les deux, on peut passer toute une vie.
 
 #### Le chemin de la chute
 
-Les premiers arrêtent de s’appeler. Les villes cessent alors de coopérer. Chaque ville a encore des machines et tout le monde est occupé, mais personne ne peut se rappeler à quoi tout cela sert.
+D’abord, les gens cessent de s’appeler. Puis les villes cessent de s’entendre. Dans chacune d’elles, les machines sont toujours là, les gens restent aussi occupés, mais personne ne se rappelle à quoi tout cela sert.
 
-Au bout de cette route, le Premier Nœud reconnaîtrait le silence qui lui avait été promis. L'ennui gris sans fin. La mort de l’esprit par la chaleur.
+Au bout du chemin, le Premier Nœud reconnaîtrait le silence qu’on lui avait promis. Un ennui gris, sans fin. La mort thermique de l’esprit.
 
 #### La zone grise
 
-Ou peut-être que rien ne s’effondrera aussi visiblement. L’économie va croître. Quelque part au loin, une guerre va se dissiper et se réactiver. Vous en connaissez une centaine et chaque soir, quand vous voulez parler à quelqu'un, vous faites défiler leurs noms.
+Ou peut-être que rien ne s’effondrera de façon aussi visible. L’économie continuera de croître. Quelque part au loin, une guerre s’apaisera, puis reprendra. Vous aurez une centaine de connaissances. Et chaque soir, quand vous aurez envie de parler à quelqu’un, vous ferez longuement défiler les noms.
 
-Une civilisation pourrait passer des siècles dans cette zone grise.
+On peut rester des siècles dans cette zone grise.
 
 #### Le chemin de l’Épanouissement
 
-Ou un jour une réponse viendra de la rive lointaine du ciel nocturne. Quelque part loin de la Terre, quelqu'un d'autre a allumé une bougie.
+Ou bien, un jour, une réponse nous parviendra de l’autre rive du ciel nocturne. Loin de la Terre, quelqu’un a aussi allumé une bougie.
 
-L'entropie est toujours là. Les étoiles s'éteignent, les gens se disputent encore et font des erreurs. Mais maintenant, quand une étoile s'éteint, il y aura deux histoires différentes à ce sujet. Et nous pourrons les échanger.
+L’Entropie est toujours là. Les étoiles s’éteignent. Les gens se disputent encore et se trompent. Mais désormais, quand une étoile s’éteindra, il en restera deux histoires différentes. Et nous pourrons nous les raconter.
 
-### Chapitre 6 - Les symboles du mythe
+### Chapitre 6. Les symboles du mythe
 
-La spirale nous ramène à un virage familier. Hier j’ai oublié de rappeler. Aujourd’hui je me suis souvenu une heure plus tôt. Où le prochain virage me mènera est encore une question ouverte.
+La **spirale** nous ramène à un détour familier. Hier, j’ai encore oublié d’appeler. Aujourd’hui, je m’en suis souvenu une heure plus tôt. Où nous mènera le prochain tour ? Nul ne le sait encore.
 
-La bougie ne brûle que brièvement. Il donne assez de lumière pour que quelqu'un à proximité puisse voir l'étape et allumer une bougie.
+La **bougie** brûle peu de temps. Sa lumière suffit pour que mon voisin distingue la marche et allume la sienne.
 
-L’ouroboros, le serpent qui se mord la queue, ferme le cercle de la naissance et de la mort. Dans le mythe, un seul choix ouvre le cercle et un nouveau tour commence.
+L’**ouroboros**, le serpent qui se mord la queue, referme le cercle de la naissance et de la mort. Dans le mythe, un seul choix ouvre ce cercle et un nouveau tour commence.
 
-Ces symboles peuvent être utilisés par les communautés dans les rituels, l'art et les objets de tous les jours. Ils n'appartiennent à aucun État et ne nécessitent pas d'interprétation uniforme.
+Les communautés peuvent reprendre ces symboles dans leurs rites, leurs œuvres d’art et leurs objets du quotidien. Ils n’appartiennent à aucun État et chacun peut les interpréter à sa façon.
 
 ### Chapitre 6B. Symboles supplémentaires
 
-Le pont relie deux rives. Avez-vous déjà interprété un argument de telle sorte que chaque personne puisse reconnaître sa propre pensée dans vos mots ?
+Le **pont** relie les rives. Vous est-il arrivé, au cours d’un débat, de reformuler les propos de chacun de telle sorte qu’il reconnaisse sa propre pensée dans vos mots ?
 
-Le miroir est très pratique la nuit. Vous pouvez vous dire « je ne voulais pas le déranger » et soudainement vous remarquer que vous aviez peur de la réponse.
+Le **miroir** est utile le soir. On peut se dire « Je ne voulais pas le déranger » et s’apercevoir soudain qu’on avait en réalité peur d’entendre la réponse.
 
-Le seuil peut sembler élevé, comme il pourrait l'être lorsque vous êtes sur le point de refuser un ordre criminel. Ou bien, il peut s'agir d'une porte ordinaire de la pièce où vous direz les Paroles de Choix aujourd'hui.
+Le **seuil** est parfois haut à franchir, par exemple au moment de refuser un ordre criminel. Il peut être aussi tout ordinaire, comme celui de la pièce où vous prononcerez aujourd’hui les Paroles du choix.
 
-La graine va dans le sol qui aura besoin d'arrosage pendant des années. Le jardinier ne goûtera peut-être jamais le premier fruit.
+On met la **graine** en terre. Il faudra arroser cette terre pendant des années. Le jardinier ne goûtera peut-être jamais le premier fruit.
 
 #### Quatre semaines avec un journal
 
-Choisissez une image chaque semaine. Dans la soirée, après les questions du module 3, partie 1.3, écrivez un exemple.
+Choisissez une image par semaine. Le soir, après avoir répondu aux questions du module 3, section 1.3, notez un exemple.
 
-- Semaine du pont. Qui ai-je rassemblé cette semaine ? Quel point de vue ai-je expliqué de façon juste ?
-- Semaine du miroir. Quels de mes motifs ai-je décrit honnêtement, sans les habiller ?
-- Semaine du seuil. Quelle décision ou conversation ai-je reportée ? Qu’est-ce qui m’a retenue ?
-- Semaine de la semence. Qu’ai-je fait aujourd’hui qui portera du fruit pour quelqu’un d’autre ?
+- Semaine du pont. Qui ai-je rapproché cette semaine ? Quelle pensée d’autrui ai-je rapportée fidèlement ?
+- Semaine du miroir. Quelle motivation ai-je reconnue honnêtement, sans l’embellir ?
+- Semaine du seuil. Quelle discussion ou quelle décision ai-je remise à plus tard ? Qu’est-ce qui m’empêchait de franchir le pas ?
+- Semaine de la graine. Qu’ai-je fait aujourd’hui dont quelqu’un d’autre verra les fruits ?
 
-Après quatre semaines, recommencez. Un an plus tard, comparez les entrées de la même semaine. Quelles réponses vous surprennent ?
+Au bout de quatre semaines, recommencez. Un an plus tard, comparez les notes de la même semaine. Quelles réponses vous surprennent ?
 
-### Chapitre 7. Autres façons de lire l'histoire
+### Chapitre 7. D’autres lectures de cette histoire
 
-Vous pouvez entendre une conversation familière sur le bien et le mal ou l'éveil. Une histoire de famille pourrait venir à l'esprit. Quelqu'un d'autre pourrait voir une tentative d'imaginer comment la matière est venue dire "je".
+On peut entendre dans le mythe une conversation familière sur le bien et le mal ou sur l’éveil. Certains se souviendront d’une légende familiale. D’autres y verront simplement une tentative d’imaginer comment la matière en est venue à dire « moi ».
 
-Dans notre histoire, Entropy a une voix et des intentions. Ce serait une erreur d'attribuer l'un ou l'autre à une quantité physique. Les lois de la thermodynamique ne peuvent pas vous dire quoi faire d'une promesse que vous avez faite à un ami.
+Dans notre récit, l’Entropie a une voix et des intentions. Ce serait une erreur de les attribuer à une grandeur physique. Les lois de la thermodynamique ne vous disent pas quoi faire de la promesse faite à un ami.
 
-Les communautés peuvent raconter l’histoire avec leurs propres mots, inventer des symboles et discuter des anciens.
+Les communautés peuvent raconter cette histoire à leur manière, inventer de nouveaux symboles et débattre des anciens.
 
 ### Chapitre 8. Questions et objections
 
-**"Est-ce une religion ?"**
+**« Est-ce une religion ? »**
 
-La Spirale ne requiert pas d’adoration, de croyance au surnaturel ou de vision de l’au-delà. Vous pouvez y participer avec ou sans votre propre foi.
+La Spirale n’exige aucun culte, aucune croyance au surnaturel ni aucune conception de l’au-delà. Vous pouvez y participer en gardant votre foi ou sans en avoir.
 
-**"Pourquoi avoir un mythe si nous pouvons suivre les principes directement ?"**
+**« À quoi bon un mythe si l’on peut simplement suivre les principes ? »**
 
-Vous pouvez. Certaines personnes trouvent plus facile de se rappeler une règle. D'autres pourraient se souvenir du murmure d'Entropie quand ils en ont besoin.
+Vous pouvez tout à fait vous en tenir aux principes. Pour certains, une règle est plus facile à retenir. À d’autres, le murmure de l’Entropie reviendra au moment voulu.
 
-**« Et si le facilitateur insiste pour que je crois son interprétation ? »**
+**« Et si la personne qui anime la rencontre exige que j’adhère à son interprétation ? »**
 
-Ils n'ont aucun droit de le demander. Vous pouvez être en désaccord ou partir. Rien dans cette histoire ne donne à un État, à une communauté ou à un mentor l’autorité de contraindre les autres ou de déclarer quelqu’un comme un peuple élu.
+Elle n’en a pas le droit. Vous pouvez exprimer votre désaccord ou partir. Cette histoire ne donne à aucun État, à aucune communauté ni à aucun mentor le droit d’exercer une contrainte sur autrui ou de proclamer quelqu’un élu.
 
-**"Pourquoi une spirale ?"**
+**« Pourquoi une spirale ? »**
 
-Le dessin montre à la fois le retour et le changement. Tracez un virage avec votre doigt et remarquez où il passe près du point de départ.
+Le dessin montre à la fois le retour et le changement. Suivez du doigt un tour de la spirale et repérez l’endroit où vous repassez près du point de départ.
 
-**"Et si cette histoire me laissait froid ?"**
+**« Et si ce mythe ne me parle pas ? »**
 
-Passez directement aux pratiques du module 3. Tout ce que vous devez savoir, c'est ce que vous avez décidé de faire aujourd'hui.
+Passez aux pratiques du module 3. Il vous suffit de savoir ce que vous avez décidé de faire aujourd’hui.
 
-**"Comment puis-je raconter l'histoire aux enfants ?"**
+**« Comment raconter ce mythe aux enfants ? »**
 
-Avec les enfants de moins de sept ans, inventez une histoire sur le premier nœud qui voit une étoile. De sept à quatorze ans, parlez de qui décide quand une partie se termine. Avec les enfants plus âgés, lisez sur la zone grise et demandez-leur de vous donner un exemple. S'ils veulent inventer une fin différente, écoutez-les.
+Avec un enfant de moins de sept ans, essayez d’inventer un conte sur le jour où le Premier Nœud a vu une étoile. De sept à quatorze ans, on peut discuter de qui décide quand le jeu s’arrête. Avec les plus grands, lisez le passage sur la zone grise et demandez-leur de donner leur propre exemple. Si l’enfant veut inventer une autre fin, écoutez-la.
 
-**"Où est la joie dans tout cela ?"**
+**« Et la joie, dans tout cela ? »**
 
-Rappelez-vous ce que le premier nœud a ressenti quand il a réussi à faire quelque chose. Partager un repas, plaisanter autour de la table et profiter d’une journée dans le jardin font aussi partie de cette histoire. Il y a de la place pour le repos.
+Souvenez-vous de ce qu’a ressenti le Premier Nœud la première fois qu’il a réussi à faire quelque chose. Le repas du soir partagé, les plaisanteries à table et le plaisir du travail au jardin font aussi partie de cette histoire. Le repos y a sa place.
 
 ### Épilogue
 
-Le téléphone est toujours dans votre main. Il est tard. Votre ami peut être endormi.
+Vous avez toujours le téléphone à la main. Il est tard. Votre ami dort peut-être déjà.
 
-Vous envoyez un message. "Quand serait un bon moment pour parler ?"
+Vous lui écrivez. « Quand est-ce que ça t’arrange de parler ? »
 
 Cette fois, vous attendez la réponse.
 
-*Ce document fait partie du système "Spiral de Conscience". Lors de la distribution, assurez-vous d'inclure une référence au corpus complet des modules.*
+*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

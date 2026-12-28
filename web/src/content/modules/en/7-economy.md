@@ -1,7 +1,7 @@
 ---
 module_number: 7
 title: "Economy"
-subtitle: "Cooperative Sector, Sovereign Funds"
+subtitle: "Cooperatives and long-term sovereign wealth funds"
 lang: en
 version: "1.1"
 ---
@@ -32,22 +32,22 @@ In the Spiral's model, all three forms of economic activity could coexist on a s
 
 The Spiral welcomes private enterprise and profit provided businesses avoid exploitation and protect shared resources. No ownership structure excuses forced labour, debt bondage or human trafficking.
 
-## Section 2. Worker cooperatives
+## Section 2. Cooperatives as a foundation for an ethical economy
 
 ### 2.1. Why cooperatives?
 
 In the proposed worker cooperative, workers run the business themselves.
 
-- Workers are co-owners (hold a share).
+- Each worker owns a share of the business.
 - Profit is distributed according to labour and participation, not solely according to capital.
-- Governance is democratic (one person - one vote at the general assembly, regardless of share size).
+- Each person gets one vote at the general assembly, regardless of the size of their stake.
 - The enterprise cannot be sold to outside investors without the workers' consent.
 
 When orders fall, members might cut hours temporarily to save jobs. They still have to share the losses. Agree in advance how to divide that burden and put it in the charter.
 
 ### 2.2. Cooperatives and protectionism
 
-Cooperatives can operate globally. In its 2024 annual report, the Spanish cooperative group MONDRAGON lists 70,000 people and sales of more than €11 billion. Those are group figures. To find out how much say workers have in a particular bakery, look at its charter and meeting minutes.
+Cooperatives can operate globally. In its 2024 annual report, the Spanish cooperative group MONDRAGON reports a workforce of 70,000 and sales of more than €11 billion. Those are group figures. To find out how much say workers have in a particular bakery, look at its charter and meeting minutes.
 
 The Spiral favours support for businesses where workers share decisions and can reinvest profits in common projects, regardless of country of origin.
 
@@ -60,7 +60,7 @@ The rates and time limits are illustrative.
 | **Reduced profit tax rate** | For example, 10% for cooperatives instead of the standard 20%, provided that at least 50% of profit is distributed among workers or reinvested. |
 | **Property tax exemption** | For production cooperatives for the first 3-5 years of operation. |
 | **Simplified registration and reporting** | Reducing bureaucratic burden on small cooperatives. |
-| **Grants and interest-free loans** | For start-up and expansion, via state or public funds. |
+| **Grants and interest-free loans** | For start-up and expansion, through government or community funds. |
 | **Advantage in public procurement** | All else being equal, priority for goods and services from cooperatives. |
 
 Before adopting an incentive, estimate its cost to the public budget and check whether small enterprises can meet the conditions.
@@ -74,7 +74,7 @@ Restoring a river can take decades. To keep the project going across elections, 
 | Principle | Description |
 |-----------|-------------|
 | **Independence** | The fund is governed by a board of trustees comprising experts (scientists, economists, ecologists, ethicists) and representatives of civil society. Board members are appointed for a long term (10-15 years) and cannot be dismissed by the government. |
-| **Capital Protection** | The fund's assets cannot be seized by the government for current needs. A legislative prohibition with constitutional entrenchment. |
+| Capital protection | The proposal would bar withdrawals for current expenses by law and enshrine the rule in the constitution. |
 | Long-term investment | Trustees spread investments across assets over 20-50 years and disclose risks. Losses are possible |
 | **Transparency** | Annual public audit and report to parliament and citizens. |
 | **Targeted Spending** | The fund's income (but not the capital itself) is directed strictly toward projects aligned with the fund's purpose. |
@@ -113,9 +113,9 @@ If a machine lets workers finish an order a shift early, they could take some of
 
 ### 5.2. A phased transition
 
-- **Phased approach:** reduction from 40 hours to 36, then to 32, then to 30. Each phase - 3-5 years, with monitoring of economic consequences.
-- **Compensation through automation taxes:** enterprises that eliminate jobs due to automation pay a higher tax, which goes toward retraining and income support.
-- **Voluntariness for small businesses:** small enterprises may transition to a shorter week as they become ready.
+- **Stages.** Move from 40 hours to 36, then to 32 and finally to 30. Allow 3–5 years at each stage and track the economic effects.
+- **Automation tax.** Companies cutting jobs through automation would pay a higher tax to fund retraining and income support.
+- **Small businesses.** They can choose to take part when ready.
 - **Checking results.** Compare weekly output, quality, pay and actual hours, including overtime. If people finish the work at home without pay, the trial has failed.
 
 ### 5.3. How cooperatives can test shorter hours
@@ -124,8 +124,8 @@ Cooperative members can choose a trial schedule and a review date. The state cou
 
 ## Section 6. Contributions and taxes
 
-- **Community contributions are voluntary.** The suggested 1-5% of income will not suit everyone. Members can choose to contribute nothing.
-- **State taxes** - **mandatory by law**. The Spiral recognises the necessity of taxes to finance defence, infrastructure, education, healthcare, and other public goods.
+- **Community contributions are voluntary.** You can give nothing at all. If you want to contribute, choose an amount you can afford. Two examples are 1–5% of income or 5–10% of what remains after essential expenses (Module 2, Section 6). These are alternatives. Don’t add them together.
+- **Taxes are required by law.** The Spiral recognises the need for taxes to fund defence, infrastructure, education, healthcare and other public goods.
 
 **What the Spiral demands of the state regarding taxes:**
 
@@ -146,7 +146,7 @@ Trustees rotate regularly (Module 4). Each quarter they publish accounts without
 
 The fund supplements public welfare. Obligations such as taxes and child support come before contributions.
 
-## Section 8. Annual review of community finances
+## Section 8. Community financial readiness checklist
 
 - [ ] Annual budget approved (at assembly).
 - [ ] Communities with more than 20 people have held at least one participatory budgeting round.
@@ -159,13 +159,13 @@ The fund supplements public welfare. Obligations such as taxes and child support
 
 ## Frequently Asked Questions
 
-### 1. "Won't a 30-hour work week cause the economy to collapse?"
+### 1. Could a 30-hour week hurt the economy?
 
 That depends on the sector. In Iceland's 2015-2019 trials, about 2,500 people worked 35-36 hours a week with no pay cut. Productivity and service provision held steady or improved in most workplaces (Autonomy and Alda, 2021). A 30-hour week needs its own trial, especially where someone must be on duty around the clock.
 
 ### 2. "How do cooperatives compete with corporations?"
 
-Several cooperatives can share a large order. Agree who takes responsibility for delays and defects. Customers still need to know whom to contact for a replacement.
+Several cooperatives can share a large order. Agree who takes responsibility for delays and defects. Even under shared ownership, customers have the right to know whom to contact for a replacement.
 
 ### 3. "Sovereign funds - isn't this too much like state capitalism?"
 

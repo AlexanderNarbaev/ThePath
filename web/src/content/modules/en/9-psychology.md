@@ -1,7 +1,7 @@
 ---
 module_number: 9
 title: "Psychology and Health"
-subtitle: "Burnout Prevention, Trauma Work"
+subtitle: "Preventing burnout and responding to collective trauma"
 lang: en
 version: "1.1"
 ---
@@ -36,7 +36,7 @@ Seligman identifies five aspects of well-being. Here are some ways people experi
 
 ### 1.2. Post-Traumatic Growth (PTG)
 
-After a traumatic event, some people feel closer to their families, change careers or discover strengths they didn't know they had. Others describe a new appreciation for life or a change in their spiritual lives.
+After a traumatic event, some people come to value the people close to them more deeply, change careers or discover strengths they didn't know they had. Others describe a new appreciation for life or a change in their spiritual lives.
 
 A person can grieve for years without finding anything good in what happened. Don't ask them to find a lesson in their loss.
 
@@ -54,12 +54,12 @@ These signs don't establish a diagnosis. Ask what they would like to change abou
 
 ### 2.2. An example of how to share the load
 
-Use these dates to plan cover. You can't predict how long recovery will take.
+These time frames are for arranging cover. Nobody can say in advance how long recovery will take.
 
 | Stage | What you could do | Suggested time |
 |-------|-------------------|----------------|
 | Take a break | Hand over your shifts, catch up on sleep, go for a walk. If you want some quiet, set your phone aside for a few hours | 3 days |
-| Review your workload | Talk to a mentor or therapist about what takes the most out of you and what you could give up | 1 to 2 weeks |
+| Review your workload | Talk to a mentor or psychologist about what takes the most out of you and what you could give up | 1 to 2 weeks |
 | Return | When you're ready, start with a light task. Put days off on the schedule from the start | 1 month |
 
 ### 2.3. Preventive Measures in the Community
@@ -171,7 +171,7 @@ The Spiral sees war as a failure of human reason and ethics. Give people room to
 2. Give people who find talking difficult a choice. They could work in the garden or sit in silence with others (Module 3).
 3. In the voluntary ritual of "Laying Down the Burden," people write down what's troubling them. They can keep the note private.
 4. Invite them to help with repairs or dinner. Make it easy to leave early.
-5. If someone asks, set aside time to discuss what happened. The Canon allows defence against a direct, imminent, proven threat to life, subject to public review. Revenge and following a criminal order fall outside this exception.
+5. If someone asks, set aside time to discuss what happened. The Canon allows defence against a direct, imminent, proven threat to life, with a mandatory public review afterwards. Revenge and following a criminal order fall outside this exception.
 
 ### 8.3. The Community and the State
 
@@ -181,9 +181,9 @@ The Spiral calls on states to create psychological rehabilitation programmes for
 
 Doctors, rescue workers, police officers, firefighters, social workers and journalists may have intrusive memories of other people's accounts, anxiety or trouble sleeping. These can be signs of secondary trauma.
 
-### 9.1. Prevention of Vicarious Trauma
+### 9.1. Preventing secondary trauma
 
-1.  **Regular supervision.** Discussion of difficult cases with colleagues or a mentor with psychological training. No less than once a month.
+1. **Regular supervision.** Review difficult cases at least monthly with colleagues or a trained mentor.
 2. **Taking Off the Uniform.** Before leaving, wash your hands, change clothes and take three easy breaths. You might say to yourself, "I leave other people's pain here. I'm going home."
 3. Agree with colleagues ahead of time on who can cover for you after a difficult shift.
 
@@ -203,14 +203,14 @@ When speaking openly can lead to punishment, people learn to say one thing at ho
 
 ## Section 11. Community Psychological Health Checklist
 
-- [ ] Anonymous survey of community members on psychological condition conducted (at least once a year).
+- [ ] We run an anonymous survey about members’ well-being at least once a year.
 - [ ] At least one Circle of Care meets in a group of four to six.
-- [ ] Regular Empathy Circles conducted, and community members understand their difference from Reconciliation Circles.
-- [ ] Budget for external psychological support exists (in the mutual-aid fund).
-- [ ] Cultural sensitivity training conducted for mentors.
-- [ ] Emergency and terrorist attack aid protocol developed (linked to Module 4).
-- [ ] For communities with combatants — special Empathy Circles and body-based practices organised.
-- [ ] For professionals confronting violence — supervision and psychological hygiene rituals accessible.
+- [ ] We hold regular Empathy Circles. Members know how they differ from Reconciliation Circles.
+- [ ] The mutual aid fund has a budget for outside psychological support.
+- [ ] Mentors have trained in cultural sensitivity.
+- [ ] Our plan for helping after an emergency or terrorist attack ties in with Module 4.
+- [ ] Where members have seen combat, we offer dedicated Empathy Circles and physical activities.
+- [ ] People who encounter violence at work have access to supervision and routines to care for their mental health.
 
 ## Frequently Asked Questions
 
@@ -230,4 +230,4 @@ Listen and help them find a clinician experienced in working with veterans. Don'
 
 Your therapist may have different beliefs. What matters is that they respect your choices and have experience with your concerns. At the first appointment, ask which methods they recommend, how they'll respect your values and what limits apply to confidentiality. If you can't find a suitable therapist nearby, ask about online sessions.
 
-*This document is part of the Spiral of Consciousness system. When distributing, please always include a reference to the full set of modules.*
+*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

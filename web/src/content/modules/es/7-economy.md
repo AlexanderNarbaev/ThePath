@@ -2,7 +2,7 @@
 lang: es
 module_number: 7
 title: "Economía"
-subtitle: "Cooperativas y fondos soberanos"
+subtitle: "Cooperativas y fondos soberanos a largo plazo"
 version: "1.1"
 ---
 
@@ -17,7 +17,7 @@ Es más fácil resolverlo antes de recaudar dinero. Deja por escrito para qué s
 - El módulo 0, el Canon, expone los axiomas, las prohibiciones y los principios.
 - El módulo 4 trata los planes de emergencia y las reservas.
 - El módulo 8 explica la sociocracia, las asambleas ciudadanas y la toma de decisiones.
-- El módulo 11 aborda el ubuntu, la mirada con dos ojos y el bien común.
+- El módulo 11 aborda el ubuntu, la mirada con dos ojos y la economía del bien común.
 - El módulo 13 presenta las propuestas económicas para el Estado ético.
 
 ## 1. Tres sectores de la economía
@@ -32,14 +32,14 @@ En el modelo de la Espiral, las tres formas de actividad económica podrían con
 
 La Espiral acepta la iniciativa privada y los beneficios siempre que las empresas eviten la explotación y respeten los bienes comunes. Ninguna forma de propiedad justifica el trabajo forzoso, la servidumbre por deudas ni la trata de personas.
 
-## 2. Cooperativas de trabajo
+## 2. Las cooperativas de trabajo como base de una economía ética
 
 ### 2.1. ¿Por qué una cooperativa?
 
 En el modelo de cooperativa de trabajo que propone la Espiral, quienes trabajan en la empresa también la dirigen.
 
 - Cada trabajador posee una participación.
-- El reparto de beneficios tiene en cuenta el trabajo y la participación en la actividad común.
+- El reparto de beneficios tiene en cuenta el trabajo y la participación en la actividad común, sin depender solo del capital aportado.
 - En la asamblea general cada persona tiene un voto, independientemente del capital aportado.
 - La venta a inversores externos requiere el consentimiento de los trabajadores.
 
@@ -58,7 +58,7 @@ Los porcentajes y los plazos son ejemplos.
 | Medida | Descripción |
 |--------|-------------|
 | Menor impuesto sobre los beneficios | Aplicar un 10 % en lugar del tipo general hipotético del 20 % si la cooperativa reparte entre los trabajadores o reinvierte al menos la mitad del beneficio |
-| Exención del impuesto sobre bienes inmuebles | Para cooperativas de producción durante los primeros tres a cinco años |
+| Exención del impuesto sobre el patrimonio | Para cooperativas de producción durante los primeros tres a cinco años |
 | Registro y contabilidad simplificados | Reducir los trámites que afrontan las cooperativas pequeñas |
 | Subvenciones y préstamos sin intereses | Financiar la apertura y la ampliación mediante fondos públicos o comunitarios |
 | Preferencia en la contratación pública | En igualdad de condiciones, dar prioridad a bienes y servicios de cooperativas |
@@ -74,7 +74,7 @@ Restaurar un río puede llevar décadas. Para que el proyecto continúe tras las
 | Principio | Aplicación |
 |-----------|------------|
 | Independencia | El consejo de administración reúne especialistas en ciencia, economía, ecología y ética y representantes de la sociedad civil. Los mandatos duran de 10 a 15 años. El gobierno no puede destituir a los miembros del consejo |
-| Protección del capital | La ley y la constitución impiden que el gobierno retire el capital para sufragar gastos corrientes |
+| Protección del capital | Se propone que la ley y la constitución impidan que el gobierno retire el capital para sufragar gastos corrientes |
 | Inversión a largo plazo | El consejo diversifica las inversiones con un horizonte de 20 a 50 años y publica los riesgos. Puede haber pérdidas |
 | Transparencia | Cada año se publican una auditoría y un informe para el parlamento y la ciudadanía |
 | Uso de los rendimientos | El fondo reserva el capital y destina los rendimientos exclusivamente a proyectos que cumplan sus fines |
@@ -83,8 +83,8 @@ Restaurar un río puede llevar décadas. Para que el proyecto continúe tras las
 
 | Fondo | Objetivo | Ejemplos de proyectos |
 |-------|----------|-----------------------|
-| Climático | Restaurar ecosistemas, avanzar hacia la neutralidad en carbono y adaptarse al cambio climático | Reforestación a gran escala, limpieza de ríos y océanos, energías renovables |
-| Espacial | Estudiar cómo podría vivir la humanidad fuera de la Tierra y protegerla de amenazas exteriores | Investigación en la Luna y Marte, defensa planetaria frente a asteroides, tecnología para misiones prolongadas |
+| Climático | Restaurar ecosistemas, avanzar hacia la neutralidad en carbono y adaptarse al cambio climático | Plantación de miles de millones de árboles, limpieza de ríos y océanos, energías renovables |
+| Espacial | Favorecer la supervivencia y expansión de la humanidad más allá de la Tierra | Investigación en la Luna y Marte, defensa planetaria frente a asteroides, tecnología para misiones prolongadas |
 | Genético | Conservar la biodiversidad y el patrimonio genético del planeta | Depósito mundial de semillas como el de Svalbard, criobancos de especies raras e investigación genética de enfermedades |
 
 ### 3.3. Reservas comunitarias (módulo 4)
@@ -124,7 +124,7 @@ Los socios pueden decidir qué horario van a probar y cuándo lo revisarán. El 
 
 ## 6. Aportaciones e impuestos
 
-- **Las aportaciones a la comunidad son voluntarias.** La referencia del 1 % al 5 % de los ingresos no sirve para todo el mundo. Se puede optar por no aportar dinero.
+- **Las aportaciones a la comunidad son voluntarias.** Puedes no pagar nada. Si quieres contribuir, elige una cantidad que puedas permitirte. Dos ejemplos son el 1–5 % de tus ingresos o el 5–10 % de lo que queda tras cubrir los gastos necesarios (módulo 2, sección 6). Son alternativas. No sumes las dos cantidades.
 - **Los impuestos son obligatorios por ley.** Financian la defensa, las infraestructuras, la educación, la salud y otros bienes públicos.
 
 La Espiral propone cuatro criterios para la política fiscal.
@@ -146,7 +146,7 @@ El consejo del fondo se renueva periódicamente (módulo 4). Cada trimestre publ
 
 El fondo complementa la protección social pública. Las obligaciones legales, incluidos los impuestos y las pensiones de alimentos, tienen prioridad sobre las aportaciones.
 
-## 8. Revisión anual de las finanzas comunitarias
+## 8. Lista de comprobación de la preparación económica de la comunidad
 
 - [ ] La asamblea ha aprobado el presupuesto anual.
 - [ ] Si la comunidad supera las 20 personas, ha celebrado al menos una ronda de presupuestos participativos.
@@ -165,7 +165,7 @@ Depende del sector. En las pruebas realizadas en Islandia entre 2015 y 2019, una
 
 ### 2. ¿Cómo compiten las cooperativas con las grandes empresas?
 
-Varias cooperativas pueden repartirse un pedido grande. Conviene acordar de antemano quién responde por los retrasos y los defectos. El cliente necesita saber a quién pedir una sustitución.
+Varias cooperativas pueden repartirse un pedido grande. Conviene acordar de antemano quién responde por los retrasos y los defectos. Aunque la propiedad sea compartida, el cliente tiene derecho a saber a quién pedir una sustitución.
 
 ### 3. ¿En qué se distingue un fondo soberano del capitalismo de Estado?
 

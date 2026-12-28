@@ -2,7 +2,7 @@
 lang: es
 module_number: 14
 title: "Producción y economía regenerativa"
-subtitle: "Talleres comunitarios, cafés de reparación y cooperativas de energía"
+subtitle: "Talleres comunitarios y cafés de reparación"
 version: "1.1"
 ---
 
@@ -10,7 +10,7 @@ version: "1.1"
 
 Para hacer un solo agujero en la pared puedes comprar un taladro, pedírselo a un vecino o tomarlo prestado del taller comunitario. Esta última opción funciona mientras alguien sepa quién tiene el taladro, quién sabe usarlo y de dónde saldrá el dinero para repararlo.
 
-Empieza por un problema que los vecinos ya estén intentando resolver. Para montar un taller, haz una lista de las herramientas que necesitan. Para un huerto, averigua de quién es la tierra. Si quieren crear una cooperativa de energía, pide a los interesados que traigan sus facturas de electricidad con los datos personales ocultos.
+Empieza por un problema que los vecinos ya estén intentando resolver. Para montar un taller, haz una lista de las herramientas que necesitan. Para un huerto, averigua de quién es la tierra. Si el grupo quiere crear una cooperativa de energía, pide a los interesados que traigan sus facturas de electricidad con los datos personales ocultos.
 
 ## 1. Principios de la economía regenerativa
 
@@ -118,7 +118,7 @@ Los socios invierten juntos en paneles solares, aerogeneradores, pequeñas centr
 ### 4.2. Cómo ponerla en marcha
 
 1. Compara las condiciones locales de generación con el consumo de energía según la hora y la estación del año.
-2. Pide presupuestos para el equipo, la instalación, la conexión y el mantenimiento. Calcula cuánto tardarían en recuperar la inversión en distintos escenarios (sección 8.2).
+2. Pide presupuestos para el equipo, la instalación, la conexión y el mantenimiento. Calcula cuánto tardaría el grupo en en recuperar la inversión en distintos escenarios (sección 8.2).
 3. Acuerda con los socios el importe de las aportaciones, por ejemplo entre 100 y 1 000 dólares. Cada socio tiene un voto, cualquiera que sea su aporte.
 4. Elige la forma jurídica y averigua qué registros y permisos exige la normativa local.
 5. Encarga el diseño, la instalación y las pruebas a profesionales cualificados. Coordina la conexión con la empresa que gestiona la red.

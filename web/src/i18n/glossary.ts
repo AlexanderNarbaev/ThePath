@@ -12,7 +12,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Conscious Node',
       definition:
-        'A poetic designation of the human being as a center of perception, choice, and action. Does not assert the presence of a soul and requires no metaphysical assumptions.',
+        'A poetic name for a person as someone who perceives, chooses and acts. The image leaves the question of the soul open and requires no metaphysical assumptions.',
     },
     es: {
       term: 'Nodo consciente',
@@ -22,12 +22,12 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Nœud conscient',
       definition:
-        "Une désignation poétique de l'être humain comme un centre de perception, de choix et d'action.Ne prétend pas la présence d'une âme et ne nécessite pas d'hypothèses métaphysiques.",
+        'Image poétique de la personne comme centre de perception, de décision et d’action. Elle laisse ouverte la question de l’existence de l’âme et ne suppose aucune croyance métaphysique.',
     },
     de: {
       term: 'Bewusster Knoten',
       definition:
-        'Eine poetische Bezeichnung des Menschen als Zentrum der Wahrnehmung, der Wahl und des Handelns. Behauptet nicht die Anwesenheit einer Seele und erfordert keine metaphysischen Annahmen.',
+        'Ein poetisches Bild für den Menschen als Mittelpunkt von Wahrnehmung, Entscheidung und Handeln. Es lässt offen, ob es eine Seele gibt, und setzt keine metaphysischen Annahmen voraus.',
     },
     pt: {
       term: 'Nó consciente',
@@ -35,18 +35,18 @@ export const terms: Record<Lang, Entry>[] = [
         'Uma designação poética do ser humano como centro de percepção, escolha e ação. Não afirma a presença de uma alma e não requer pressupostos metafísicos.',
     },
     zh: {
-      term: '有意识的节点',
-      definition: '诗意地指定人类为感知、选择和行动的中心。并不主张灵魂的存在，并且不需要形而上学的假设。',
+      term: '意识节点',
+      definition: '把人比作感知、选择和行动的中心。这是一个诗意的比喻，无须假定灵魂存在，也不以任何形而上学观点为前提。',
     },
     ar: {
       term: 'عقدة واعية',
       definition:
-        'فهو يصف الإنسان بوصفه مركز الإدراك والاختيار والعمل. لا يؤكد وجود روح ولا يتطلب أي افتراضات ميتافيزيقية.',
+        'تعبير شعري عن الإنسان بوصفه مركزًا للإدراك والاختيار والفعل. يترك مسألة وجود الروح مفتوحة ولا يتطلّب أيّ افتراضات ميتافيزيقية.',
     },
     hi: {
       term: 'चेतन बिंदु',
       definition:
-        'मानव के लिए एक कवि के रूप में धारणा, विकल्प और कार्य के केंद्र के रूप में. आत्मा की उपस्थिति का दावा नहीं करता है और कोई आध्यात्मिक धारणाओं की आवश्यकता नहीं है.',
+        'मनुष्य को अनुभव, चुनाव और कर्म का केंद्र मानने का एक काव्यात्मक ढंग। इससे आत्मा के अस्तित्व का दावा नहीं किया जाता और इसके लिए किसी तत्त्वमीमांसा को मानना ज़रूरी नहीं।',
     },
   },
   {
@@ -58,42 +58,42 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Entropy',
       definition:
-        'In the Spiral’s myth, entropy stands for the tendency of things to simplify, cool and fall apart. It has no moral intent. The story depicts consciousness and entropy as partners in an endless dance.',
+        'In the Spiral’s myth, things tend to grow simpler, cool down and fall apart. Entropy has no ill intent. The story pictures consciousness resisting it in an endless dance.',
     },
     es: {
       term: 'Entropía',
       definition:
-        'En el relato de la Espiral, la entropía representa la tendencia de las cosas a enfriarse, simplificarse y deshacerse. Carece de intención moral. La imagen de una danza con la conciencia pertenece al mito.',
+        'En el mito de la Espiral, es la tendencia de las cosas a simplificarse, enfriarse y desintegrarse. La entropía no tiene malas intenciones. La conciencia se le opone en una danza sin fin.',
     },
     fr: {
-      term: 'Entropy',
+      term: 'Entropie',
       definition:
-        "Dans le mythe de la Spirale, l’entropie représente la tendance des choses à se simplifier, à se refroidir et à s’effondrer. Il n'a pas d'intention morale. L’histoire dépeint la conscience et l’entropie comme partenaires dans une danse sans fin.",
+        'Dans le mythe de la Spirale, l’entropie désigne la tendance des choses à se simplifier, à se refroidir et à se désagréger. Elle n’a aucune intention malveillante. La conscience lui résiste dans une danse sans fin.',
     },
     de: {
       term: 'Entropie',
       definition:
-        'Im Mythos der Spirale steht Entropie für die Tendenz der Dinge, sich zu vereinfachen, abzukühlen und auseinanderzufallen. Es hat keine moralische Absicht. Die Geschichte zeigt Bewusstsein und Entropie als Partner in einem endlosen Tanz.',
+        'Im Mythos der Spirale steht Entropie für die Tendenz der Dinge, einfacher zu werden, abzukühlen und zu zerfallen. Sie verfolgt keine böse Absicht. Im Bild des ewigen Tanzes wirkt ihr das Bewusstsein entgegen.',
     },
     pt: {
       term: 'Entropia',
       definition:
-        'No mito da Espiral, entropia representa a tendência das coisas a se simplificarem, esfriarem e desmoronarem. Não tem intenção moral. A história retrata a consciência e a entropia como parceiros em uma dança sem fim.',
+        'No mito da Espiral, a entropia é a tendência das coisas a se simplificar, esfriar e se desfazer. Não há maldade nisso. A imagem de uma dança sem fim representa a resistência da consciência a essa tendência.',
     },
     zh: {
       term: '熵',
       definition:
-        '在螺旋神话中，熵代表着事物简化、冷却和分解的趋势。它没有道德意图。故事描述了意识和熵在无尽的舞蹈中的合作伙伴。',
+        '在螺旋神话中，熵象征事物趋于简单、冷却和瓦解的倾向。熵没有恶意。神话把意识与熵的抗衡比作一场永不停息的舞蹈。',
     },
     ar: {
       term: 'الإنتروبيا',
       definition:
-        'في أسطورة اللولب، تمثل الإنتروبيا ميل الأشياء إلى التبسيط والتبريد والتفكك. وليس له أي نية أخلاقية. القصة تصف الوعي والإنتروبيا كشريكين في رقصة لا نهاية لها.',
+        'في أسطورة اللولب هي ميل الأشياء إلى أن تصبح أبسط وتبرد وتتفكّك. لا قصد شريرًا وراء ذلك. وتصوّر الأسطورة مقاومة الوعي لهذا الميل في رقصة لا تنتهي.',
     },
     hi: {
-      term: 'एन्ट्रॉपी',
+      term: 'एंट्रॉपी',
       definition:
-        'स्फटिक के कणों में, स्फटिक की सतह पर द्रव, ठोस और गैस के कण मिलते हैं। इसमें कोई नैतिक इरादे नहीं है। यह कहानी चेतना और एन्ट्रॉपी को एक अनंत नृत्य में भागीदारों के रूप में दर्शाती है।',
+        'सर्पिल की कथा में चीज़ों के सरल होने, ठंडा पड़ने और बिखरने की प्रवृत्ति। इसके पीछे कोई बुरी मंशा नहीं। अनंत नृत्य के रूपक में चेतना इस प्रवृत्ति का प्रतिरोध करती है।',
     },
   },
   {
@@ -105,41 +105,41 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Consciousness',
       definition:
-        'In the Spiral’s metaphor, consciousness can build complexity from simplicity, bring order to chaos and find meaning in chance.',
+        'In the Spiral’s metaphor, consciousness can build complex things from simple ones, find order in chaos and see meaning in chance events.',
     },
     es: {
       term: 'Conciencia',
       definition:
-        'En la metáfora de la Espiral, es la capacidad de crear algo complejo a partir de elementos sencillos, poner orden en el caos y encontrar sentido en el azar.',
+        'En la metáfora de la Espiral, la conciencia permite crear algo complejo a partir de elementos sencillos, descubrir el orden en el caos y encontrar sentido en el azar.',
     },
     fr: {
       term: 'Conscience',
       definition:
-        'Dans la métaphore de la Spirale, la conscience peut construire la complexité à partir de la simplicité, apporter de l’ordre au chaos et trouver un sens dans le hasard.',
+        'Dans la métaphore de la Spirale, la conscience permet de créer du complexe à partir d’éléments simples, de discerner un ordre dans le chaos et de trouver un sens au hasard.',
     },
     de: {
       term: 'Bewusstsein',
       definition:
-        'In der Spiral-Metapher kann das Bewusstsein aus Einfachheit Komplexität bauen, Ordnung ins Chaos bringen und im Zufall Bedeutung finden.',
+        'Im Bild der Spirale kann das Bewusstsein aus Einfachem Komplexes schaffen, im Chaos Ordnung erkennen und im Zufall Sinn finden.',
     },
     pt: {
       term: 'Consciência',
       definition:
-        'Na metáfora da Espiral, a consciência pode construir complexidade a partir da simplicidade, trazer ordem ao caos e encontrar significado no acaso.',
+        'Na metáfora da Espiral, a consciência pode criar algo complexo a partir de elementos simples, perceber ordem no caos e encontrar sentido no acaso.',
     },
     zh: {
       term: '意识',
-      definition: '在螺旋的隐喻中，意识可以从简单中构建复杂，从混乱中带来秩序，并在机会中找到意义。',
+      definition: '在螺旋的比喻中，意识能从简单的事物创造出复杂的事物，在混乱中发现秩序，在偶然中找到意义。',
     },
     ar: {
       term: 'الوعي',
       definition:
-        'وفي استعارة اللولب، يمكن للوعي أن يبني التعقيد من البساطة، ويجلب النظام إلى الفوضى، ويجد معنى في الصدفة.',
+        'في استعارة اللولب يستطيع الوعي أن يبني من البسيط ما هو معقّد، وأن يجد في الفوضى نظامًا وفي المصادفة معنى.',
     },
     hi: {
       term: 'चेतना',
       definition:
-        'इस प्रकार के संकल्पों के कारण ही मनुष्य में नैतिकता का भाव उत्पन्न होता है, वह संकल्पों को ग्रहण करता है और नैतिकता के अनुसार जीवन व्यतीत करता है।',
+        'सर्पिल के रूपक में चेतना सरल तत्वों से जटिल चीज़ें बना सकती है, अव्यवस्था में क्रम और संयोग में अर्थ खोज सकती है।',
     },
   },
   {
@@ -151,7 +151,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Ascending Spiral',
       definition:
-        'The path of effort, growth, preserving attention, and multiplying consciousness. A metaphor for development: each turn returns to the familiar at a new level.',
+        'An image of the effort it takes to grow, protect our attention and expand consciousness. With each turn we come back to something familiar at a new level.',
     },
     es: {
       term: 'Espiral ascendente',
@@ -161,31 +161,31 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Spirale ascendante',
       definition:
-        'Le chemin de l’effort, de la croissance, de la préservation de l’attention et de la multiplication de la conscience. Une métaphore du développement : chaque tour revient à la familiarité à un nouveau niveau.',
+        'Image des efforts qu’on fait pour grandir, préserver son attention et élargir sa conscience. À chaque tour, on retrouve à un autre niveau ce qu’on a déjà traversé.',
     },
     de: {
       term: 'Aufsteigende Spirale',
       definition:
-        'Der Weg der Anstrengung, des Wachstums, der Aufmerksamkeit und der Bewusstseinsvermehrung.Eine Metapher für die Entwicklung: Jede Wende kehrt auf einer neuen Ebene zum Vertrauten zurück.',
+        'Ein Bild für die Mühe, die es kostet, zu wachsen, die Aufmerksamkeit zu schützen und das Bewusstsein zu erweitern. Mit jeder Windung kehren wir auf einer neuen Ebene zu Vertrautem zurück.',
     },
     pt: {
-      term: 'Ascending SpiralTradução',
+      term: 'Espiral ascendente',
       definition:
-        'O caminho do esforço, do crescimento, da preservação da atenção e da multiplicação da consciência.Uma metáfora para o desenvolvimento: cada volta retorna ao familiar em um novo nível.',
+        'Imagem do esforço de crescer, cuidar da atenção e ampliar a consciência. A cada volta, reencontramos algo conhecido em outro nível.',
     },
     zh: {
-      term: '上升螺旋',
-      definition: '努力、成长、保持注意力和增加意识的道路。一个隐喻的发展：每次回到熟悉的一个新的水平。',
+      term: '上升的螺旋',
+      definition: '比喻人付出努力、不断成长、守护注意力并拓展意识的过程。每转一圈，我们都在新的高度重新遇见熟悉的事物。',
     },
     ar: {
-      term: 'الحلقة الصاعدة',
+      term: 'اللولب الصاعد',
       definition:
-        'إن الطريق الذي يقودنا إلى النجاح هو طريق الجهد والنمو والحفاظ على الاهتمام ومضاعفة الوعي. وهو استعارة للتطور: فكل تحول يعود إلى ما هو مألوف على مستوى جديد.',
+        'صورة للجهد الذي نبذله لننمو ونحفظ انتباهنا ونوسّع نطاق الوعي. مع كل دورة نعود إلى ما سبق أن مررنا به على مستوى جديد.',
     },
     hi: {
-      term: 'आरोही सर्पिल',
+      term: 'ऊपर उठता सर्पिल',
       definition:
-        'प्रयास, विकास, ध्यान रखने और जागरूकता को बढ़ाने का रास्ता. विकास के लिए एक रूपक: हर मोड़ पर एक नए स्तर पर परिचित लौटता है।',
+        'प्रयास, विकास, अपने ध्यान की रक्षा और चेतना के विस्तार का रूपक। हर चक्कर में हम किसी जानी-पहचानी बात पर नए स्तर से लौटते हैं।',
     },
   },
   {
@@ -197,42 +197,42 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Descending Spiral',
       definition:
-        'An image of the habit of letting others make more and more of your choices. Sleep, rest, asking for help and turning down an impossible task are no sign of decline in themselves.',
+        'A habit of letting others make more and more decisions for you. Sleeping, resting, asking for help or declining a task beyond your strength are no sign of decline in themselves.',
     },
     es: {
       term: 'Espiral descendente',
       definition:
-        'Imagen de la costumbre de dejar cada vez más decisiones en manos ajenas. Dormir, descansar, pedir ayuda o rechazar una tarea imposible no son por sí solos signos de deterioro.',
+        'Imagen de la costumbre de dejar cada vez más decisiones en manos ajenas. Dormir, descansar, pedir ayuda o rechazar una tarea que supera tus fuerzas no indican por sí solos un deterioro.',
     },
     fr: {
-      term: 'Descendant Spiral',
+      term: 'Spirale descendante',
       definition:
-        'Une image de l’habitude de laisser les autres faire de plus en plus de vos choix. Dormir, se reposer, demander de l’aide et refuser une tâche impossible ne sont pas en soi des signes de déclin.',
+        'Image de l’habitude de laisser les autres décider de plus en plus souvent à votre place. Dormir, se reposer, demander de l’aide ou refuser une tâche au-dessus de ses forces ne sont pas en soi des signes de déclin.',
     },
     de: {
-      term: 'Abstiegsspirale',
+      term: 'Absteigende Spirale',
       definition:
-        'Ein Bild der Gewohnheit, andere immer mehr von deinen Entscheidungen treffen zu lassen. Schlafen, sich ausruhen, um Hilfe bitten und eine unmögliche Aufgabe ablehnen sind an sich kein Zeichen des Niedergangs.',
+        'Ein Bild dafür, dass man immer häufiger andere für sich entscheiden lässt. Schlafen, Ausruhen, die Bitte um Hilfe und die Absage an eine Aufgabe, die einen überfordert, sind an sich keine Anzeichen eines Niedergangs.',
     },
     pt: {
-      term: 'Descending SpiralTradução',
+      term: 'Espiral descendente',
       definition:
-        'Uma imagem do hábito de deixar que outros façam cada vez mais de suas escolhas.Dormir, descansar, pedir ajuda e recusar uma tarefa impossível não são sinais de declínio em si mesmos.',
+        'Imagem do hábito de deixar que outros decidam por você cada vez mais vezes. Dormir, descansar, pedir ajuda e recusar uma tarefa acima das suas forças não indicam, por si sós, um declínio.',
     },
     zh: {
-      term: '下降螺旋',
+      term: '下降的螺旋',
       definition:
-        '一个让别人做出越来越多的选择的习惯的图像。睡眠，休息，要求帮助和拒绝不可能的任务本身并不是衰退的迹象。',
+        '比喻一个人越来越习惯让别人替自己作决定。睡觉、休息、求助或拒绝力所不及的任务，本身都不意味着退步。',
     },
     ar: {
-      term: 'الحلقة المتناقصة',
+      term: 'اللولب الهابط',
       definition:
-        'إن النوم يشكل صورة لعادة السماح للآخرين باتخاذ المزيد والمزيد من اختياراتنا. والنوم، والراحة، وطلب المساعدة، ورفض مهمة مستحيلة، ليست في حد ذاتها علامة على الانحدار. بل هي صورة لممارسة شخصية بسيطة، وليس علامة حقيقة على الانحراف.',
+        'صورة لاعتياد المرء أن يترك لغيره اتخاذ القرارات عنه أكثر فأكثر. ولا يدلّ النوم أو الراحة أو طلب المساعدة أو رفض ما يفوق طاقتك، في حدّ ذاته، على التراجع.',
     },
     hi: {
-      term: 'सर्पिल अवरोही',
+      term: 'नीचे उतरता सर्पिल',
       definition:
-        'यह एक ऐसा विषय है जिसके बारे में लोग अधिक और अधिक जानना चाहते हैं। नींद, आराम, मदद मांगना और असंभव कार्य को ठुकराना, अपने आप में गिरावट का कोई संकेत नहीं है।',
+        'अपने फ़ैसले बार-बार दूसरों पर छोड़ देने की आदत का रूपक। सोना, आराम करना, मदद माँगना या अपने बस से बाहर के काम को मना करना अपने आप में पतन के संकेत नहीं हैं।',
     },
   },
   {
@@ -244,7 +244,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'First Node',
       definition:
-        'Archetypal image of the first consciousness that chose the pain of growth over the bliss of oblivion. Not a deity — an inspiring example.',
+        'The first consciousness in the myth chose the pain of growth over the bliss of oblivion. The figure serves as an example and has no divine status.',
     },
     es: {
       term: 'Primer Nodo',
@@ -254,30 +254,30 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Premier Nœud',
       definition:
-        'Image archétypale de la première conscience qui a choisi la douleur de la croissance au détriment de la félicité de l’oubli. Pas une divinité — un exemple inspirant.',
+        'Figure mythique de la première conscience qui a préféré la douleur de grandir au bonheur de l’oubli. Elle sert d’exemple sans avoir de statut divin.',
     },
     de: {
       term: 'Erster Knoten',
       definition:
-        'Archetypisches Bild des ersten Bewusstseins, das den Schmerz des Wachstums der Glückseligkeit des Vergessens vorzog. Nicht eine Gottheit – ein inspirierendes Beispiel.',
+        'Ein Urbild des ersten Bewusstseins, das den Schmerz des Wachsens dem Glück des Vergessens vorzog. Es dient als Vorbild und hat keinen göttlichen Rang.',
     },
     pt: {
       term: 'Primeiro Nó',
       definition:
-        'Imagem arquetípica da primeira consciência que escolheu a dor do crescimento sobre a felicidade do esquecimento. Não uma divindade — um exemplo inspirador.',
+        'Figura mítica da primeira consciência, que preferiu a dor de crescer à felicidade de esquecer. Serve de inspiração e não tem caráter divino.',
     },
     zh: {
-      term: '第一个节点',
-      definition: '原型图像的第一个意识，选择了痛苦的增长超过幸福的忘却。不是神—一个鼓舞人心的例子。',
+      term: '第一节点',
+      definition: '神话中最初的意识放弃了遗忘的幸福，选择承受成长的痛苦。这个形象给人以启发，并无神性。',
     },
     ar: {
       term: 'العقدة الأولى',
-      definition: 'صورة نموذجية للوعي الأول الذي اختار ألم النمو على سعادة النسيان وليس إلها - بل مثالا ملهما.',
+      definition: 'صورة رمزية للوعي الأول الذي آثر ألم النموّ على نعيم النسيان. نستلهم منه هذا الاختيار من دون أن ننسب إليه الألوهية.',
     },
     hi: {
-      term: 'पहला बिंदु',
+      term: 'पहला चेतन बिंदु',
       definition:
-        'पहली चेतना की आकृति जो भूलने की खुशी के ऊपर विकास के दर्द को चुनी. कोई देवता नहीं - एक प्रेरणादायक उदाहरण.',
+        'कथा में उस पहली चेतना का प्रतीक जिसने सब भूल जाने के सुख के बदले बढ़ने की पीड़ा चुनी। यह प्रेरणा देने वाला उदाहरण है, इसे देवता का दर्जा नहीं दिया गया है।',
     },
   },
   {
@@ -299,32 +299,32 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Les trois interdits',
       definition:
-        "Tu ne tueras pas intentionnellement, tu ne tortureras pas et tu n'asserviras pas. Seule la première interdiction permet une exception, pour une menace directe, imminente et prouvée pour votre vie ou celle de quelqu’un d’autre. Un examen public par la communauté doit suivre. La coopération dépend du respect de ces limites.",
+        'Ne tuez pas intentionnellement. Ne torturez personne. Ne réduisez personne en esclavage. Seul le premier interdit admet une exception en cas de menace directe, imminente et avérée pour votre vie ou celle d’autrui. La communauté doit ensuite examiner les faits publiquement. La coopération dépend du respect de ces limites.',
     },
     de: {
       term: 'Drei Verbote',
       definition:
-        'Du sollst nicht absichtlich töten, nicht foltern und nicht versklaven. Nur das erste Verbot erlaubt eine Ausnahme, für eine direkte, unmittelbare, nachgewiesene Bedrohung Ihres Lebens oder des Lebens einer anderen Person. Eine öffentliche Überprüfung durch die Gemeinschaft muss folgen. Die Zusammenarbeit hängt davon ab, dass diese Grenzen eingehalten werden.',
+        'Töte nicht vorsätzlich. Foltere niemanden. Versklave niemanden. Nur die erste Regel lässt eine Ausnahme zu, wenn dein Leben oder das eines anderen Menschen direkt, unmittelbar und nachweislich bedroht ist. Die Gemeinschaft muss den Vorfall anschließend öffentlich prüfen. Zusammenarbeit setzt die Achtung dieser Grenzen voraus.',
     },
     pt: {
       term: 'Três proibições',
       definition:
-        'Não matarás intencionalmente, não torturarás e não escravizarás. Apenas a primeira proibição permite uma exceção, para uma ameaça direta, iminente e comprovada à sua vida ou à de outra pessoa. Uma revisão pública pela comunidade deve seguir. A cooperação depende do respeito por esses limites.',
+        'Não mate intencionalmente, não torture e não escravize. Só a primeira proibição admite exceção, em caso de ameaça direta, iminente e comprovada à sua vida ou à de outra pessoa. A comunidade deve depois examinar o caso em público. A cooperação depende do respeito a esses limites.',
     },
     zh: {
       term: '三条禁令',
       definition:
-        '不可故意杀人，不可加以折磨，不可使人为奴。只有第一项禁令允许例外，即对你或他人的生命构成直接、迫在眉睫、经证实的威胁。随后必须由社区进行公开审查。合作取决于尊重这些限制。',
+        '不得故意杀人，不得施行酷刑，不得奴役他人。只有第一条允许例外，前提是有证据证明自己或他人的生命受到直接且迫在眉睫的威胁。事后社群必须公开审查此事。能否合作取决于人们是否守住这些界限。',
     },
     ar: {
       term: 'المحظورات الثلاثة',
       definition:
-        'لا تقتل عمداً ولا تعذّب ولا تستعبد. والحظر الأول فقط هو الذي يسمح باستثناء، في حالة وجود تهديد مباشر وشيك ومثبت لحياتك أو لحياة شخص آخر. ويجب أن يتبع ذلك استعراض عام من جانب المجتمع المحلي. ويتوقف التعاون على احترام هذه الحدود.',
+        'لا تقتل عمدًا، ولا تعذّب أحدًا، ولا تستعبد أحدًا. وحده الحظر الأول يقبل استثناءً عند وجود خطر مباشر ووشيك ومثبت على حياتك أو حياة غيرك. وعلى الجماعة أن تراجع ما حدث علنًا بعد ذلك. ويتوقّف إمكان التعاون على احترام هذه الحدود.',
     },
     hi: {
       term: 'तीन निषेध',
       definition:
-        'जानबूझकर हत्या न करें, यातना न करें और न करें। केवल पहली निषिद्धता एक अपवाद की अनुमति देता है, आपके जीवन या किसी और के लिए एक प्रत्यक्ष, निकटवर्ती, प्रमाणित खतरा। समुदाय द्वारा सार्वजनिक समीक्षा का पालन करना चाहिए। सहयोग इन सीमाओं का सम्मान करने पर निर्भर करता है।',
+        'जानबूझकर किसी की जान न लें। किसी को यातना न दें। किसी को गुलाम न बनाएँ। केवल पहले निषेध में अपवाद है, जब अपनी या किसी और की जान को सीधा, आसन्न और प्रमाणित ख़तरा हो। बाद में समुदाय को घटना की सार्वजनिक समीक्षा करनी होगी। इन सीमाओं का सम्मान ही सहयोग को संभव बनाता है।',
     },
   },
   {
@@ -336,7 +336,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Four Principles of Flourishing',
       definition:
-        'Develop yourself, create and help, think long-term, preserve and multiply consciousness. Guideposts, not dogmas.',
+        'Develop yourself, create and help, think long term, preserve and multiply consciousness. These principles offer guidance and leave room for judgment.',
     },
     es: {
       term: 'Cuatro principios del florecimiento',
@@ -346,30 +346,30 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Les quatre principes de l’épanouissement',
       definition:
-        'Développez-vous, créez et aidez, pensez à long terme, préservez et multipliez la conscience. Des repères, pas des dogmes.',
+        'Développez vos capacités, créez et aidez, pensez à long terme, préservez et élargissez la conscience. Ces repères laissent place à votre propre jugement.',
     },
     de: {
       term: 'Vier Prinzipien des Gedeihens',
       definition:
-        'Entwickle dich, erschaffe und hilf, denke langfristig, bewahre und vermehre Bewusstsein. Leitsäulen, keine Dogmen.',
+        'Entwickle dich weiter. Schaffe etwas und hilf anderen. Denk weit voraus. Bewahre und erweitere das Bewusstsein. Die Prinzipien geben Orientierung, ohne ein Bekenntnis zu verlangen.',
     },
     pt: {
       term: 'Quatro princípios do florescimento',
       definition:
-        'Desenvolva-se, crie e ajude, pense a longo prazo, preserve e multiplique a consciência. Guias, não dogmas.',
+        'Desenvolva suas capacidades, crie e ajude, pense a longo prazo, preserve e amplie a consciência. São orientações abertas ao seu próprio discernimento.',
     },
     zh: {
       term: '蓬勃发展的四项原则',
-      definition: '发展自己，创造和帮助，长远思考，保存和增加意识。指引，而不是教条。',
+      definition: '发展自己，创造和帮助，长远思考，守护并拓展意识。这些原则指明方向，无须奉为教条。',
     },
     ar: {
       term: 'مبادئ الازدهار الأربعة',
       definition:
-        'كن فاعلا، واختر وساعد، وفكر على المدى الطويل، وصون ومضاعفة الوعي. مبادئ توجيهية، وليس عقائد.',
+        'طوّر نفسك، وأبدع وساعد، وفكّر على المدى البعيد، وصُن الوعي ووسّع نطاقه. هذه مبادئ للاسترشاد بها، لا يُطلَب الإيمان بها كعقائد.',
     },
     hi: {
       term: 'उत्कर्ष के चार सिद्धांत',
-      definition: 'खुद को विकसित करें, बनाओ और मदद करें, दीर्घकालिक सोचो, चेतना को संरक्षित करें और बढ़ाएं।',
+      definition: 'अपना विकास करें, सृजन करें और दूसरों की मदद करें, दूर की सोचें, चेतना को सँभालें और बढ़ाएँ। ये राह दिखाते हैं। इन्हें अटल मत मानना ज़रूरी नहीं।',
     },
   },
   {
@@ -389,34 +389,34 @@ export const terms: Record<Lang, Entry>[] = [
         'En el relato de la Espiral, periodo que va de 2020 a 2300. ¿Podrá la humanidad preservar la conciencia, seguir cooperando y pensar a largo plazo frente a las cuatro fuerzas de degradación?',
     },
     fr: {
-      term: 'La grande épreuve',
+      term: 'La Grande Épreuve',
       definition:
         'Dans le mythe de la Spirale, la période de 2020 à 2300. L’humanité peut-elle préserver la conscience, la coopération et la pensée à long terme face aux quatre Forces de la Dégradation ?',
     },
     de: {
-      term: 'Die große Prüfung',
+      term: 'Die Große Prüfung',
       definition:
-        'Im Mythos der Spirale, der Zeitraum von 2020 bis 2300.Kann die Menschheit Bewusstsein, Kooperation und Langzeitdenken angesichts der vier Kräfte der Degradation bewahren?',
+        'Im Mythos der Spirale die Zeit von 2020 bis 2300. Kann die Menschheit angesichts der vier Kräfte des Verfalls das Bewusstsein bewahren, weiter zusammenarbeiten und weit vorausdenken?',
     },
     pt: {
-      term: 'O grande julgamento',
+      term: 'A Grande Prova',
       definition:
-        'No mito da Espiral, o período de 2020 a 2300. Pode a humanidade preservar a consciência, a cooperação e o pensamento de longo prazo diante das quatro Forças da Degradação?',
+        'No mito da Espiral, é a época de 2020 a 2300. Diante das quatro forças de degradação, a humanidade conseguirá preservar a consciência, continuar cooperando e pensar a longo prazo?',
     },
     zh: {
       term: '大考验',
       definition:
-        '从2020年到2300年的时期，是螺旋神话的时期。面对四种退化力量，人类能否保持意识、合作和长远思维？',
+        '螺旋神话把2020年至2300年称为大考验时代。面对四种退化力量，人类能否守护意识，继续合作，着眼长远？',
     },
     ar: {
-      term: 'المحاكمة العظيمة',
+      term: 'الاختبار الكبير',
       definition:
-        'في أسطورة اللولب، الفترة من عام 2020 إلى عام 2300. هل تستطيع البشرية أن تحافظ على الوعي، والتعاون، والتفكير الطويل الأجل في مواجهة قوى التدهور الأربع؟',
+        'في أسطورة اللولب، هذا هو العصر الممتدّ من عام 2020 إلى عام 2300. فهل تستطيع البشرية في مواجهة قوى التراجع الأربع صون الوعي والاحتفاظ بالقدرة على التعاون والتفكير على المدى البعيد؟',
     },
     hi: {
-      term: 'ग्रेट ट्रायल',
+      term: 'महान परीक्षा',
       definition:
-        '2020 से 2300 तक की अवधि में, क्या मानवता अवनति की चार शक्तियों के सामने चेतना, सहयोग और दीर्घकालिक सोच को बनाए रख सकती है?',
+        'सर्पिल की कथा में यह 2020 से 2300 तक का युग है। पतन की चार शक्तियों के सामने क्या मानवता चेतना को बचा सकेगी और सहयोग करने और दूर की सोचने की क्षमता बनाए रखेगी?',
     },
   },
   {
@@ -428,7 +428,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Forces of Degradation',
       definition:
-        'Short dopamine (algorithms stealing attention), Blind economy (growth on a finite planet), Black box AI, Toxic distrust.',
+        'The myth names four dangers. Algorithms capture attention with instant rewards. Blind economics pursues endless growth on a finite planet. AI becomes a black box, and distrust poisons relationships.',
     },
     es: {
       term: 'Fuerzas de degradación',
@@ -438,31 +438,31 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Forces de la dégradation',
       definition:
-        'Dopamine courte (algorithmes qui volent l’attention), économie aveugle (croissance sur une planète finie), boîte noire IA, méfiance toxique.',
+        'Les algorithmes captent l’attention par des récompenses immédiates. Une économie aveugle poursuit une croissance sans fin sur une planète aux ressources limitées. L’IA devient une boîte noire et la méfiance empoisonne les relations.',
     },
     de: {
-      term: 'Kräfte der Erniedrigung',
+      term: 'Kräfte des Verfalls',
       definition:
-        'Kurzes Dopamin (Algorithmen stehlen die Aufmerksamkeit), Blinde Ökonomie (Wachstum auf einem endlichen Planeten), Black Box AI, Toxisches Misstrauen.',
+        'Der schnelle Dopaminkick, mit dem Algorithmen Aufmerksamkeit binden, die blinde Wirtschaft mit ihrem Streben nach endlosem Wachstum auf einem begrenzten Planeten, die Blackbox der KI und giftiges Misstrauen.',
     },
     pt: {
       term: 'Forças de Degradação',
       definition:
-        'Dopamina curta (algoritmos roubando atenção), economia cega (crescimento em um planeta finito), caixa preta de IA, desconfiança tóxica.',
+        'Algoritmos prendem a atenção com recompensas instantâneas. Uma economia cega busca crescimento sem fim em um planeta finito. A IA vira uma caixa-preta e a desconfiança envenena as relações.',
     },
     zh: {
-      term: '退化的力量',
-      definition: '多巴胺短缺(算法偷取注意力 ) , 盲目经济(有限星球上的增长 ) 、 黑盒子AI、有毒的不信任。',
+      term: '退化力量',
+      definition: '“短时多巴胺”指算法用即时奖励夺走注意力。“盲目的经济增长”指在资源有限的星球上追求无限增长。另外两种力量是人工智能黑箱和有害的猜忌。',
     },
     ar: {
-      term: 'قوى التدهور',
+      term: 'قوى التراجع',
       definition:
-        'الدوبامين القصير (الخوارزميات التي تسرق الانتباه)، الاقتصاد الأعمى (النمو على كوكب محدود)، الصندوق الأسود للذكاء الاصطناعي، عدم الثقة السامة.',
+        'الدوبامين السريع الذي تستغله الخوارزميات للاستحواذ على الانتباه، والاقتصاد الأعمى الذي يسعى إلى نموّ بلا حدود على كوكب محدود الموارد، والصندوق الأسود للذكاء الاصطناعي، والارتياب السامّ.',
     },
     hi: {
-      term: 'गिरावट के बल',
+      term: 'पतन की शक्तियाँ',
       definition:
-        'छोटा डोपामाइन (एल्गोरिदम ध्यान चोरी), अंधा अर्थव्यवस्था (एक परिमित ग्रह पर विकास), ब्लैक बॉक्स एआई, विषाक्त अविश्वास।',
+        'पल भर का डोपामाइन यानी झटपट इनाम से ध्यान खींचने वाले एल्गोरिदम, सीमित संसाधनों वाली धरती पर असीम वृद्धि चाहने वाली अंधी अर्थव्यवस्था, एआई का ब्लैक बॉक्स और ज़हरीला अविश्वास।',
     },
   },
   {
@@ -474,7 +474,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Era of Flourishing',
       definition:
-        'Possible future after passing the Trial: cosmic expansion, overcoming disease, negentropic economy.',
+        'One possible future after the Trial. Humanity ventures into space, overcomes disease and builds an economy inspired by the idea of negentropy.',
     },
     es: {
       term: 'Era de Florecimiento',
@@ -482,30 +482,30 @@ export const terms: Record<Lang, Entry>[] = [
         'Futuro posible tras superar la Gran Prueba. La humanidad se expande por el espacio, vence las enfermedades y desarrolla una economía basada en la idea de neguentropía.',
     },
     fr: {
-      term: "L'ère de l'épanouissement",
+      term: 'L’ère de l’épanouissement',
       definition:
-        "Futur possible après avoir passé l'Épreuve: expansion cosmique, surmonter la maladie, économie negentropique.",
+        'Un avenir possible après la Grande Épreuve. L’humanité s’étend dans l’espace, surmonte les maladies et développe une économie inspirée de l’idée de néguentropie.',
     },
     de: {
-      term: 'Ära des Aufblühens',
+      term: 'Zeitalter des Gedeihens',
       definition:
-        'Mögliche Zukunft nach dem Bestehen der Prüfung: kosmische Expansion, Überwindung von Krankheiten, negentropische Wirtschaft.',
+        'Eine mögliche Zukunft nach der Prüfung. Die Menschheit breitet sich im All aus, überwindet Krankheiten und richtet die Wirtschaft an der Idee der Negentropie aus.',
     },
     pt: {
-      term: 'Era de florescimento',
+      term: 'Era do Florescimento',
       definition:
-        'Possível futuro após passar o Teste: expansão cósmica, superação de doenças, economia negentrópica.',
+        'Um futuro possível depois da Grande Prova. A humanidade se expande pelo espaço, vence doenças e desenvolve uma economia inspirada na ideia de neguentropia.',
     },
-    zh: { term: '繁荣时代', definition: '通过试验后的可能未来：宇宙扩张，克服疾病，negentropic经济。' },
+    zh: { term: '蓬勃发展的时代', definition: '通过大考验后的一种可能未来。人类走向太空，战胜疾病，并以负熵的概念为启发来发展经济。' },
     ar: {
       term: 'عصر الازدهار',
       definition:
-        'المستقبل المحتمل بعد اجتياز التجربة: التوسع الكوني، التغلب على المرض، الاقتصاد النيجينتروبي.',
+        'مستقبل محتمل بعد اجتياز الاختبار. تنتشر البشرية في الفضاء وتتغلّب على الأمراض وتبني اقتصادًا يستلهم مفهوم الإنتروبيا السالبة.',
     },
     hi: {
-      term: 'Era of Flourishing',
+      term: 'उत्कर्ष का युग',
       definition:
-        'इसका मुख्य कारण है, रोगी के जीवन के दौरान, रोगी की शारीरिक स्थिति, रोगी का जीवनशैली, रोगी से संबंधित अन्य कारण।',
+        'परीक्षा पार करने के बाद एक संभावित भविष्य। मानवता अंतरिक्ष में फैलती है, रोगों पर विजय पाती है और ऋणात्मक एंट्रॉपी के विचार पर आधारित अर्थव्यवस्था बनाती है।',
     },
   },
   {
@@ -517,7 +517,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Words of Choice',
       definition:
-        'Text recited at joining. Not a prayer — a public testimony of choosing the ascending spiral.',
+        'A public statement made when joining the community. In their own voice, people express their choice of the ascending spiral. The words have no status as a prayer.',
     },
     es: {
       term: 'Palabras de elección',
@@ -527,26 +527,26 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Paroles du choix',
       definition:
-        'Texte récité lors de l’adhésion. Pas une prière – un témoignage public de choisir la spirale ascendante.',
+        'En prononçant ces paroles lors de l’adhésion, on déclare publiquement avoir choisi la spirale ascendante. Ce texte n’a pas valeur de prière.',
     },
     de: {
       term: 'Worte der Entscheidung',
       definition:
-        'Text, der beim Beitritt rezitiert wird. Kein Gebet – ein öffentliches Zeugnis der Wahl der aufsteigenden Spirale.',
+        'Mit diesen Worten erklärt man beim Beitritt öffentlich, dass man sich für die aufsteigende Spirale entschieden hat. Der Text hat keine Gebetsfunktion.',
     },
     pt: {
       term: 'Palavras de Escolha',
       definition:
-        'Texto recitado ao se juntar. Não uma oração – um testemunho público de escolher a espiral ascendente.',
+        'Ao dizer essas palavras na cerimônia de adesão, a pessoa declara em público que escolheu a espiral ascendente. O texto não tem caráter de oração.',
     },
-    zh: { term: '选择之词', definition: '加入时朗读的文本。不是一个祈祷—一个公开的证词选择上升螺旋。' },
+    zh: { term: '选择之词', definition: '加入社群时当众说出的话，表明自己选择了上升的螺旋。这段话没有祈祷的含义。' },
     ar: {
       term: 'كلمات الاختيار',
-      definition: 'نص قراءة عند الانضمام. وليس صلاة - بل شهادة علنية على اختيار الحلقة الصاعدة.',
+      definition: 'كلمات ينطق بها المرء عند الانضمام ليعلن اختياره اللولب الصاعد أمام الآخرين. ولا تُعَدّ صلاة.',
     },
     hi: {
-      term: 'चयन के शब्द',
-      definition: 'शामिल होने पर पढ़ा गया पाठ. प्रार्थना नहीं - चढ़ते हुए सर्पिल को चुनने की सार्वजनिक गवाही.',
+      term: 'चुनाव के शब्द',
+      definition: 'समुदाय से जुड़ते समय बोले जाने वाले शब्द। इनके ज़रिए व्यक्ति सबके सामने ऊपर उठता सर्पिल चुनने की बात कहता है। इनका स्वरूप प्रार्थना का नहीं है।',
     },
   },
   {
@@ -558,7 +558,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Sympathizer',
       definition:
-        'First level of belonging: accepts axioms and prohibitions, practices optionally. No commitments.',
+        'At this first level, people accept the axioms and prohibitions. They can try the practices if they wish and make no other commitments.',
     },
     es: {
       term: 'Simpatizante',
@@ -568,27 +568,27 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Sympathisant',
       definition:
-        'Premier niveau d’appartenance : accepte les axiomes et les interdictions, pratique de façon facultative. Pas d’engagements.',
+        'Au premier niveau, on accepte les axiomes et les interdits. Les exercices restent facultatifs, sans autre engagement.',
     },
     de: {
       term: 'Sympathisant',
       definition:
-        'Erste Stufe der Zugehörigkeit: Akzeptiert Axiome und Verbote, praktiziert optional. Keine Verpflichtungen.',
+        'Auf dieser ersten Stufe erkennt man die Axiome und Verbote an. Die Übungen sind freiwillig. Weitere Verpflichtungen gibt es nicht.',
     },
     pt: {
       term: 'Simpatizante',
       definition:
-        'Primeiro nível de pertença: aceita axiomas e proibições, pratica opcionalmente. Sem compromissos.',
+        'No primeiro nível, a pessoa aceita os axiomas e as proibições. As práticas são opcionais, sem outros compromissos.',
     },
-    zh: { term: '认同者', definition: '第一级属性：接受公理和禁止，实践可选择。无承诺。' },
+    zh: { term: '认同者', definition: '参与的第一层。认同者接受公理和禁令，自愿选择是否练习，无须承担其他义务。' },
     ar: {
-      term: 'مؤيد',
+      term: 'مؤيّد',
       definition:
-        'المستوى الأول من الانتماء: يقبل البديهيات والمحظورات، ويمارس الممارسات بصورة اختيارية. لا توجد التزامات.',
+        'في المستوى الأول يقبل المؤيّد البديهيتين والمحظورات، وله أن يمارس التمارين إن شاء. ولا تترتّب عليه التزامات أخرى.',
     },
     hi: {
       term: 'समर्थक',
-      definition: 'प्रथम चरण :- इस चरण में संकल्प, इच्छा और इच्छाशक्ति का विकास होता है। कोई प्रतिबद्धता नहीं.',
+      definition: 'सहभागिता का पहला स्तर। समर्थक दोनों मान्यताओं और तीनों निषेधों को स्वीकार करते हैं। अभ्यास अपनी इच्छा पर है। कोई और प्रतिबद्धता ज़रूरी नहीं।',
     },
   },
   {
@@ -610,32 +610,32 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Adepte',
       definition:
-        'Après la cérémonie d’adhésion de deux heures et les mots de choix, une personne devient membre à part entière. Ils peuvent voter et assister aux réunions à huis clos. La réunion d’introduction est séparée.',
+        'Après le rite d’adhésion de deux heures et les Paroles du choix, la personne devient membre à part entière. Elle peut voter et assister aux réunions réservées aux membres. La rencontre de présentation ne remplace pas l’adhésion.',
     },
     de: {
       term: 'Anhänger',
       definition:
-        'Nach der zweistündigen Beitrittszeremonie und den Worten der Wahl wird eine Person Vollmitglied. Sie können abstimmen und an geschlossenen Sitzungen teilnehmen. Das Einführungsgespräch ist separat.',
+        'Wer die zweistündige Aufnahme durchläuft und die Worte der Entscheidung spricht, wird Vollmitglied. Damit darf man abstimmen und an geschlossenen Versammlungen teilnehmen. Das Kennenlernen ersetzt die Aufnahme nicht.',
     },
     pt: {
       term: 'Seguidor',
       definition:
-        'Após a cerimônia de adesão de duas horas e as Palavras de Escolha, uma pessoa se torna um membro de pleno direito. Podem votar e participar em reuniões fechadas. A reunião introdutória é separada.',
+        'Quem participa da cerimônia de adesão de duas horas e diz as Palavras de Escolha torna-se membro de pleno direito. Pode votar e participar das reuniões reservadas aos membros. O encontro de apresentação não substitui a adesão.',
     },
     zh: {
       term: '追随者',
       definition:
-        '经过两个小时的加入仪式和选择词，一个人成为正式成员。他们可以投票和出席非公开会议。介绍会是单独的。',
+        '参加两小时的入会仪式并说出《选择之词》后，追随者成为享有完整权利的社群成员，可以投票和参加内部会议。初次见面会不能代替入会仪式。',
     },
     ar: {
-      term: 'تابع',
+      term: 'متابع',
       definition:
-        'وبعد احتفال الانضمام الذي يستغرق ساعتين وكلمة الاختيار، يصبح الشخص عضوا كامل العضوية. ويمكنهم التصويت وحضور الجلسات المغلقة. وتُعقد الجلسة التمهيدية بصورة منفصلة.',
+        'يصبح المتابع عضوًا كامل العضوية بعد مراسم الانضمام التي تستغرق ساعتين والنطق بكلمات الاختيار. يحقّ له التصويت وحضور اللقاءات المغلقة. ولقاء التعارف لا يغني عن الانضمام.',
     },
     hi: {
       term: 'अनुयायी',
       definition:
-        'दो घंटे के शामिल होने के समारोह और शब्दों के चयन के बाद, एक व्यक्ति पूर्ण सदस्य बन जाता है. वे वोट कर सकते हैं और बंद बैठकों में भाग ले सकते हैं. परिचयात्मक बैठक अलग है।',
+        'दो घंटे की प्रवेश प्रक्रिया पूरी करके और चुनाव के शब्द बोलकर व्यक्ति समुदाय का पूर्ण सदस्य बनता है। उसे वोट देने और केवल सदस्यों की बैठकों में आने का अधिकार मिलता है। परिचय की बैठक से सदस्यता नहीं मिलती।',
     },
   },
   {
@@ -647,7 +647,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Practitioner',
       definition:
-        'A person who freely chooses the 48-hour joining ceremony. They practise for an hour a day, take a 72-hour digital break each month, spend at least three days a year on retreat and mentor a newcomer. They get no extra vote.',
+        'Practitioners freely choose the 48-hour joining ceremony. They practice for an hour a day, take a 72-hour digital break each month, spend at least three days a year on retreat and help a newcomer. They get no extra vote.',
     },
     es: {
       term: 'Practicante',
@@ -657,32 +657,32 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Pratiquant',
       definition:
-        "Une personne qui choisit librement la cérémonie de 48 heures. Ils pratiquent une heure par jour, prennent une pause numérique de 72 heures chaque mois, passent au moins trois jours par an en retraite et encadrent un nouveau venu. Ils n'obtiennent pas de vote supplémentaire.",
+        'Une personne qui choisit librement le rite d’adhésion approfondi de 48 heures. Elle pratique une heure par jour, fait une pause numérique de 72 heures par mois, consacre au moins trois jours par an à une retraite et accompagne une personne qui débute. Elle n’a pas de voix supplémentaire.',
     },
     de: {
       term: 'Praktizierender',
       definition:
-        'Eine Person, die die 48-Stunden-Zusammenführungszeremonie frei wählt. Sie üben eine Stunde am Tag, nehmen jeden Monat eine 72-stündige digitale Pause, verbringen mindestens drei Tage im Jahr auf Retreat und betreuen einen Neuling. Sie bekommen keine zusätzliche Stimme.',
+        'Wer die vertiefte Aufnahme von 48 Stunden freiwillig wählt, übt täglich eine Stunde, legt jeden Monat eine digitale Pause von 72 Stunden ein, nimmt jährlich mindestens drei Tage an einem Retreat teil und hilft einem Neuling. Eine zusätzliche Stimme gibt es dafür nicht.',
     },
     pt: {
       term: 'Praticante',
       definition:
-        'Uma pessoa que escolhe livremente a cerimônia de união de 48 horas. Eles praticam uma hora por dia, fazem uma pausa digital de 72 horas por mês, passam pelo menos três dias por ano em retiro e orientam um recém-chegado. Não recebem nenhum voto extra.',
+        'Quem escolhe livremente o rito aprofundado de adesão de 48 horas pratica uma hora por dia, faz uma pausa digital de 72 horas por mês, dedica ao menos três dias por ano a um retiro e ajuda um iniciante. Isso não dá direito a voto extra.',
     },
     zh: {
       term: '践行者',
       definition:
-        '一个人谁自由选择48小时加入仪式。他们每天练习一个小时，每月有72小时的数字休息，每年至少有三天的静修时间，并指导新来者。他们没有额外的投票权。',
+        '自愿参加48小时的深入入会仪式，每天练习一小时，每月暂停使用数字设备72小时，每年至少静修三天，并帮助一名新人。践行者没有额外的选票。',
     },
     ar: {
       term: 'ممارس',
       definition:
-        'الشخص الذي يختار بحرية حفل الانضمام الذي يستغرق 48 ساعة. وهم يتدربون لمدة ساعة في اليوم، ويأخذون استراحة رقمية لمدة 72 ساعة كل شهر، ويقضيون ثلاثة أيام على الأقل في السنة في معتكف، ويرشدون وافدا جديدا. لا يحصلون على أي صوت إضافي.',
+        'يختار الممارس طوعًا مراسم الانضمام المعمّقة التي تستغرق 48 ساعة. يمارس التمارين ساعة يوميًا، ويأخذ استراحة رقمية من 72 ساعة كل شهر، ويخصّص للخلوة ثلاثة أيام على الأقلّ في السنة ويساعد وافدًا جديدًا. ولا يملك صوتًا إضافيًا.',
     },
     hi: {
       term: 'अभ्यासी',
       definition:
-        'वह व्यक्ति जो स्वतंत्र रूप से 48 घंटे की बैठक समारोह का चयन करता है। वे दिन में एक घंटे तक अभ्यास करते हैं, हर महीने 72 घंटे का डिजिटल ब्रेक लेते हैं, वर्ष में कम से कम तीन दिन रिट्रीट पर बिताते हैं और एक नए आये व्यक्ति को मार्गदर्शन करते हैं। उन्हें कोई अतिरिक्त वोट नहीं मिलता है।',
+        'अभ्यासी अपनी इच्छा से 48 घंटे की गहन प्रवेश प्रक्रिया पूरी करते हैं। वे रोज़ एक घंटा अभ्यास करते हैं, हर महीने 72 घंटे डिजिटल उपकरणों से विराम लेते हैं, साल में कम से कम तीन दिन एकांतवास में बिताते हैं और एक नए व्यक्ति की मदद करते हैं। उन्हें कोई अतिरिक्त वोट नहीं मिलता।',
     },
   },
   {
@@ -694,7 +694,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Reconciliation Circle',
       definition:
-        'Structured procedure for conflict resolution through dialogue, empathy, and finding common ground. Facilitator is neutral.',
+        'A neutral facilitator guides a structured conversation. The people in conflict try to understand each other’s experience and find a solution together.',
     },
     es: {
       term: 'Círculo de reconciliación',
@@ -704,26 +704,26 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Cercle de réconciliation',
       definition:
-        'Procédure structurée de résolution des conflits par le dialogue, l’empathie et la recherche d’un terrain d’entente. Le facilitateur est neutre.',
+        'Une personne neutre anime un dialogue en plusieurs étapes. Les parties cherchent à comprendre ce que l’autre a vécu et à trouver ensemble une solution.',
     },
     de: {
       term: 'Versöhnungskreis',
       definition:
-        'Strukturiertes Verfahren zur Konfliktlösung durch Dialog, Empathie und das Finden gemeinsamer Grundlagen. Der Moderator ist neutral.',
+        'Eine neutrale Person leitet das Gespräch nach einem festen Ablauf. Die Beteiligten versuchen, einander zu verstehen und gemeinsam eine Lösung zu finden.',
     },
     pt: {
       term: 'Círculo de reconciliação',
       definition:
-        'Procedimento estruturado para resolução de conflitos através do diálogo, empatia e encontrar um terreno comum. O facilitador é neutro.',
+        'Uma pessoa neutra conduz a conversa por etapas. As partes procuram entender o que a outra viveu e encontrar uma solução em conjunto.',
     },
-    zh: { term: '和解圈', definition: '通过对话、同情和寻找共同点来解决冲突的结构化程序。调解人是中立的。' },
+    zh: { term: '和解圈', definition: '由中立的主持人按一定步骤引导对话。发生冲突的各方试着体会对方的处境，一起寻找解决办法。' },
     ar: {
-      term: 'حلقة المصالحة',
-      definition: 'إجراء منظم لحل النزاعات من خلال الحوار والتعاطف وإيجاد أرضية مشتركة. الميسِّر محايد.',
+      term: 'دائرة المصالحة',
+      definition: 'حوار منظّم يقوده ميسّر محايد. يحاول فيه أطراف النزاع فهم ما عاشه كل طرف والبحث معًا عن حلّ.',
     },
     hi: {
-      term: 'सुलह मंडल',
-      definition: 'संवाद, सहानुभूति और समानता के माध्यम से संघर्ष समाधान के लिए संरचनात्मक प्रक्रिया. पर्यवेक्षक तटस्थ है.',
+      term: 'सुलह की बैठक',
+      definition: 'एक निष्पक्ष संचालक तय चरणों में बातचीत आगे बढ़ाता है। विवाद में शामिल लोग एक-दूसरे का अनुभव समझने और मिलकर हल खोजने की कोशिश करते हैं।',
     },
   },
   {
@@ -745,32 +745,32 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Assemblée de la raison',
       definition:
-        'Une réunion de lecture, de discussion et de planification. Les invités peuvent prendre la parole lors de réunions ouvertes. L’assemblée générale des membres titulaires approuve la charte. La participation à un rituel civique ouvert ne confère pas de droit de vote.',
+        'Lors de cette rencontre, on lit, on discute et on fait des projets. Les invités peuvent prendre la parole aux réunions ouvertes. L’assemblée générale des membres de plein droit adopte les statuts. La participation au rite civique ouvert ne donne pas le droit de vote.',
     },
     de: {
       term: 'Versammlung der Vernunft',
       definition:
-        'Eine Versammlung zum Lesen, Diskussionen und Planen. Gäste können in offenen Sitzungen sprechen. Die Mitgliederversammlung der Vollmitglieder genehmigt die Satzung. Die Teilnahme an einem offenen Bürgerritual berechtigt nicht zur Stimmabgabe.',
+        'Ein Treffen zum Lesen, Diskutieren und Planen. Bei offenen Treffen dürfen Gäste mitreden. Über die Satzung entscheidet die Versammlung der Vollmitglieder. Wer an einem offenen Bürgerritual teilnimmt, erhält dadurch kein Stimmrecht.',
     },
     pt: {
-      term: 'Assembleia da Razão',
+      term: 'Reunião da Razão',
       definition:
-        'Uma reunião para leitura, discussão e planejamento. Os convidados podem falar em reuniões abertas. A assembleia geral de membros plenos aprova a carta. A participação em um ritual cívico aberto não confere voto.',
+        'Encontro para ler, debater e fazer planos. Convidados podem falar nas reuniões abertas. A assembleia geral dos membros de pleno direito aprova o estatuto. Participar de um rito cívico aberto não dá direito a voto.',
     },
     zh: {
       term: '理性集会',
       definition:
-        '阅读、讨论和规划会议。客人可以在公开会议上发言。章程由正式会员大会批准。参加公开的公民仪式不会赋予投票权。',
+        '大家一起阅读、讨论和制订计划的聚会。来宾可以在公开会议上发言。章程由正式成员大会通过。参加公开的公民仪式并不会获得表决权。',
     },
     ar: {
       term: 'مجلس العقل',
       definition:
-        'اجتماع للقراءة والمناقشة والتخطيط. ويمكن للضيوف أن يتكلموا في الجلسات المفتوحة. وتعتمد الجمعية العامة للأعضاء الكاملي العضوية الميثاق. ولا يمنح حضور طقوس مدنية مفتوحة حق التصويت.',
+        'لقاء للقراءة والنقاش والتخطيط. للضيوف حقّ الكلام في اللقاءات المفتوحة. تُقرّ الجمعية العامة للأعضاء كاملي العضوية النظام الأساسي. ولا يمنح حضور الطقس المدني المفتوح حقّ التصويت.',
     },
     hi: {
-      term: 'विवेक सभा',
+      term: 'विचार सभा',
       definition:
-        'पढ़ने, चर्चा और योजना के लिए एक बैठक. मेहमान खुले बैठकों में बोल सकते हैं. पूर्ण सदस्यों की सामान्य सभा चार्टर को मंजूरी देती है. खुले नागरिक अनुष्ठान में भाग लेने से कोई वोट नहीं मिलता.',
+        'पढ़ने, चर्चा करने और योजना बनाने की बैठक। खुली बैठकों में मेहमान भी बोल सकते हैं। पूर्ण सदस्यों की आम सभा नियमावली मंज़ूर करती है। खुले नागरिक अनुष्ठान में हिस्सा लेने से वोट देने का अधिकार नहीं मिलता।',
     },
   },
   {
@@ -782,7 +782,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Subsidiarity',
       definition:
-        'Principle: decisions are made at the lowest effective level. Higher levels intervene only when lower levels cannot cope.',
+        'Decisions belong at the level closest to the problem that can solve it. Higher levels step in only if the people closer to the problem cannot resolve it.',
     },
     es: {
       term: 'Subsidiariedad',
@@ -792,31 +792,31 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Subsidiarité',
       definition:
-        'Principe : les décisions sont prises au niveau le plus bas possible. Les niveaux supérieurs n’interviennent que lorsque les niveaux inférieurs ne peuvent pas faire face.',
+        'La décision revient à l’échelon le plus proche du problème qui soit capable de le résoudre. Les échelons supérieurs n’interviennent que si les autres n’y parviennent pas.',
     },
     de: {
       term: 'Subsidiarität',
       definition:
-        'Prinzip: Entscheidungen werden auf der niedrigsten effektiven Ebene getroffen. Höhere Ebenen greifen nur ein, wenn niedrigere Ebenen nicht ausreichen.',
+        'Entscheidungen fallen auf der niedrigsten Ebene, die das Problem lösen kann. Höhere Ebenen greifen nur ein, wenn die unteren damit überfordert sind.',
     },
     pt: {
       term: 'Subsidiariedade',
       definition:
-        'Princípio: as decisões são tomadas no nível mais baixo efetivo. Os níveis mais altos intervêm apenas quando os níveis mais baixos não conseguem lidar.',
+        'A decisão cabe ao nível mais próximo do problema que tenha condições de resolvê-lo. Os níveis superiores só intervêm quando os demais não conseguem encontrar uma solução.',
     },
     zh: {
-      term: '辅助性',
-      definition: '原则：决策在最低有效级别作出。只有在较低层面无法应对时，较高层面才会介入。',
+      term: '辅助性原则',
+      definition: '由最接近问题且有能力解决问题的层级作决定。只有下一级无力解决时，上一级才介入。',
     },
     ar: {
-      term: 'التبعية',
+      term: 'مبدأ التفريع',
       definition:
-        'المبدأ: تتخذ القرارات على أدنى مستوى فعال. ولا تتدخل المستويات العليا إلا عندما لا تستطيع المستويات الدنيا التعامل مع الأمر.',
+        'يُتّخذ القرار في أقرب مستوى إلى المشكلة قادر على حلّها. ولا تتدخّل المستويات الأعلى إلا حين تعجز المستويات الأدنى عن ذلك.',
     },
     hi: {
-      term: 'सहायकता',
+      term: 'सबसे नज़दीकी सक्षम स्तर पर निर्णय',
       definition:
-        'सिद्धांत: निर्णय सबसे कम प्रभावी स्तर पर लिए जाते हैं. उच्च स्तर केवल तब हस्तक्षेप करते हैं जब निम्न स्तर से निपट नहीं सकते हैं।',
+        'फ़ैसला उस स्तर पर हो जो समस्या के सबसे क़रीब है और उसे हल करने में सक्षम है। ऊपर के स्तर तभी दख़ल दें जब नीचे के स्तर पर हल न निकल सके।',
     },
   },
   {
@@ -828,7 +828,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Council of the Future',
       definition:
-        'In the proposed Ethical State the Council can veto a bill that threatens human survival, breaks the prohibitions or does irreversible harm to future generations. Parliament can override the veto by a two-thirds vote with public reasons. The prohibitions remain binding.',
+        'In the proposed Ethical State, the Council can veto a bill that threatens human survival, breaches any of the prohibitions or causes irreversible harm to future generations. Parliament can override the veto with a two-thirds vote and a public explanation. The prohibitions remain binding.',
     },
     es: {
       term: 'Consejo del Futuro',
@@ -838,32 +838,32 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Conseil de l’avenir',
       definition:
-        'Dans l’État éthique proposé, le Conseil peut opposer son veto à un projet de loi qui menace la survie humaine, viole les interdictions ou fait un tort irréversible aux générations futures. Le Parlement peut annuler le veto par un vote des deux tiers pour des raisons publiques. Les interdictions restent contraignantes.',
+        'Dans le modèle de l’État éthique, le Conseil peut opposer son veto à un projet de loi qui menace la survie de l’humanité, enfreint un interdit ou cause un tort irréversible aux générations futures. Pour passer outre, le Parlement doit réunir les deux tiers des voix et justifier publiquement sa décision. Les interdits restent en vigueur.',
     },
     de: {
       term: 'Zukunftsrat',
       definition:
-        'Im vorgeschlagenen Ethischen Staat kann der Rat ein Veto gegen ein Gesetz einlegen, das das menschliche Überleben bedroht, die Verbote bricht oder zukünftigen Generationen irreparablen Schaden zufügt. Das Parlament kann das Veto mit einer Zweidrittelmehrheit aus öffentlichen Gründen überwinden. Die Verbote bleiben verbindlich.',
+        'Im Modell des ethischen Staates kann der Rat ein Veto gegen einen Gesetzentwurf einlegen, der das Überleben der Menschheit gefährdet, ein Verbot verletzt oder künftigen Generationen unumkehrbar schadet. Um das Veto zu überstimmen, braucht das Parlament eine Zweidrittelmehrheit und muss seine Entscheidung öffentlich begründen. Die Verbote gelten weiter.',
     },
     pt: {
       term: 'Conselho do Futuro',
       definition:
-        'No Estado Ético proposto, o Conselho pode vetar um projeto de lei que ameace a sobrevivência humana, quebre as proibições ou cause danos irreversíveis às gerações futuras. O Parlamento pode anular o veto por uma maioria de dois terços com razões públicas. As proibições permanecem vinculativas.',
+        'No modelo de Estado Ético, o Conselho pode vetar um projeto de lei que ameace a sobrevivência da humanidade, viole alguma proibição ou cause dano irreversível às gerações futuras. Para derrubar o veto, o Parlamento precisa de dois terços dos votos e deve justificar publicamente a decisão. As proibições continuam em vigor.',
     },
     zh: {
       term: '未来委员会',
       definition:
-        '在拟议的伦理国家中，委员会可以否决威胁人类生存、违反禁令或对后代造成不可逆转伤害的法案。议会可以以三分之二多数票推翻否决权，并公开说明理由。这些禁令仍然具有约束力。',
+        '在伦理国家的构想中，如果一项法案威胁人类生存、违反禁令或给后代造成不可逆的伤害，委员会可以否决它。议会须取得三分之二的赞成票并公开说明理由，才能推翻这次否决。禁令仍然有效。',
     },
     ar: {
       term: 'مجلس المستقبل',
       definition:
-        'وفي الدولة الأخلاقية المقترحة، يمكن للمجلس أن يستخدم حق النقض ضد مشروع قانون يهدد بقاء الإنسان، أو ينتهك المحظورات، أو يلحق ضررا لا رجعة فيه بالأجيال المقبلة. ويمكن للبرلمان أن يلغي حق النقض بأغلبية الثلثين من الأصوات لأسباب عامة. وتظل إجراءات الحظر ملزمة.',
+        'في نموذج الدولة الأخلاقية يحقّ للمجلس نقض مشروع قانون يهدّد بقاء البشرية أو ينتهك أحد المحظورات أو يسبّب ضررًا لا رجعة فيه للأجيال المقبلة. لتجاوز هذا النقض يحتاج البرلمان إلى ثلثي الأصوات وعليه أن يبرّر قراره علنًا. وتبقى المحظورات سارية.',
     },
     hi: {
-      term: 'भविष्य परिषद',
+      term: 'भविष्य की परिषद',
       definition:
-        'प्रस्तावित नैतिक राज्य में परिषद एक ऐसे विधेयक पर वीटो कर सकती है जो मानव अस्तित्व को खतरा पैदा करता है, प्रतिबंधों को तोड़ता है या भविष्य की पीढ़ियों को अपरिवर्तनीय नुकसान पहुंचाता है। संसद सार्वजनिक कारणों से दो तिहाई वोटों द्वारा वीटो को ओवरराइड कर सकती है। निषेध बाध्यकारी रहता है।',
+        'नैतिक राज्य के प्रस्ताव में परिषद ऐसे विधेयक को वीटो कर सकती है जो मानवता के अस्तित्व को ख़तरे में डाले, किसी निषेध को तोड़े या आने वाली पीढ़ियों को अपूरणीय क्षति पहुँचाए। वीटो पलटने के लिए संसद में दो तिहाई मत चाहिए और फ़ैसले का कारण सार्वजनिक करना होगा। निषेध लागू रहेंगे।',
     },
   },
   {
@@ -875,7 +875,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Ethical State',
       definition:
-        'Model of a state that has embedded the three prohibitions in its constitution, recognized the four principles as policy guideposts, and established an independent ethical branch.',
+        'A proposal for a state whose constitution enshrines the three prohibitions. The four principles guide policy, and an independent branch of government provides ethical oversight.',
     },
     es: {
       term: 'Estado ético',
@@ -885,31 +885,31 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'État éthique',
       definition:
-        'Modèle d’un État qui a intégré les trois interdictions dans sa constitution, reconnu les quatre principes comme des guides politiques et établi une branche éthique indépendante.',
+        'Modèle d’État qui inscrit les trois interdits dans la Constitution, oriente sa politique selon les quatre principes et institue un pouvoir éthique indépendant.',
     },
     de: {
       term: 'Ethischer Staat',
       definition:
-        'Modell eines Staates, der die drei Verbote in seine Verfassung eingebettet hat, die vier Prinzipien als politische Leitlinien anerkannt hat und eine unabhängige ethische Abteilung eingerichtet hat.',
+        'Modell eines Staates, der die drei Verbote in der Verfassung verankert, seine Politik an den vier Prinzipien ausrichtet und eine unabhängige Gewalt für die ethische Kontrolle einrichtet.',
     },
     pt: {
-      term: 'Estado ético',
+      term: 'Estado Ético',
       definition:
-        'Modelo de um estado que incorporou as três proibições em sua constituição, reconheceu os quatro princípios como pontos de orientação da política e estabeleceu um ramo ético independente.',
+        'Modelo de Estado que incorpora as três proibições à Constituição, orienta suas políticas pelos quatro princípios e institui um poder ético independente.',
     },
     zh: {
-      term: '道德国家',
-      definition: '一个将三禁纳入宪法、承认四原则为政策指导、并建立独立的伦理部门的国家模式。',
+      term: '伦理国家',
+      definition: '一种国家构想。它把三条禁令写入宪法，以四项原则指导公共政策，并设立独立的伦理监督权。',
     },
     ar: {
       term: 'الدولة الأخلاقية',
       definition:
-        'نموذج دولة أدرجت المحظورات الثلاثة في دستورها، واعترفت بالمبادئ الأربعة بوصفها نقاطا مرجعية للسياسات، وأنشأت فرعا مستقلا للأخلاقيات.',
+        'نموذج لدولة تُثبِت المحظورات الثلاثة في دستورها، وتسترشد بالمبادئ الأربعة في سياساتها، وتنشئ سلطة أخلاقية مستقلة.',
     },
     hi: {
-      term: 'एथिकल स्टेट',
+      term: 'नैतिक राज्य',
       definition:
-        'एक राज्य का मॉडल जिसने अपने संविधान में तीन प्रतिबंधों को शामिल किया है, नीति के मार्गदर्शक के रूप में चार सिद्धांतों को मान्यता दी है और एक स्वतंत्र नैतिक शाखा स्थापित की है।',
+        'राज्य का एक प्रस्तावित स्वरूप। इसमें तीनों निषेध संविधान का हिस्सा हैं, चार सिद्धांत नीति की दिशा तय करते हैं और नैतिक निगरानी के लिए शासन की एक स्वतंत्र शाखा है।',
     },
   },
   {
@@ -921,7 +921,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Digital Shield',
       definition:
-        'Daily practice (1 min): before touching a screen, ask yourself — conscious choice or escape from silence?',
+        'A daily one-minute practice. Before touching a screen, ask yourself, “Am I choosing this deliberately or trying to escape the silence?”',
     },
     es: {
       term: 'Escudo digital',
@@ -931,26 +931,26 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Bouclier numérique',
       definition:
-        'Pratique quotidienne (1 min) : avant de toucher un écran, posez-vous la question suivante : choix conscient ou évasion du silence ?',
+        'Un exercice quotidien d’une minute. Avant de toucher l’écran, demandez-vous « Est-ce un choix conscient ou une façon de fuir le silence ? »',
     },
     de: {
-      term: 'Digital Shield',
+      term: 'Digitaler Schild',
       definition:
-        'Tägliche Praxis (1 min): Bevor Sie einen Bildschirm berühren, fragen Sie sich – bewusste Wahl oder Flucht aus der Stille?',
+        'Eine Minute am Tag. Bevor du den Bildschirm berührst, frag dich: „Entscheide ich mich bewusst dafür oder fliehe ich vor der Stille?“',
     },
     pt: {
-      term: 'Escudo digital',
+      term: 'Escudo Digital',
       definition:
-        'Prática diária (1 min): antes de tocar em uma tela, pergunte a si mesmo — escolha consciente ou fuga do silêncio?',
+        'Prática diária de um minuto. Antes de tocar na tela, pergunte a si mesmo se é uma escolha consciente ou uma fuga do silêncio.',
     },
-    zh: { term: '數位盾', definition: '每日实践(1分钟 ) : 之前触摸屏幕，问问自己—有意识的选择或逃离沉默？' },
+    zh: { term: '数字盾牌', definition: '每天练习一分钟。触碰屏幕前，问问自己：“这是我有意识的选择，还是我在逃避安静？”' },
     ar: {
       term: 'الدرع الرقمي',
-      definition: 'ممارسة يومية (دقيقة واحدة): قبل لمس شاشة، اسأل نفسك - هل هذا خيار واع أم هروب من الصمت؟',
+      definition: 'تمرين يومي يستغرق دقيقة. قبل أن تلمس الشاشة اسأل نفسك «هل أختار هذا عن وعي أم أهرب من الصمت؟»',
     },
     hi: {
       term: 'डिजिटल ढाल',
-      definition: 'दैनिक अभ्यास (1 मिनट): स्क्रीन को छूने से पहले, खुद से पूछें - सचेत विकल्प या मौन से बचने के लिए?',
+      definition: 'हर दिन एक मिनट का अभ्यास। स्क्रीन छूने से पहले ख़ुद से पूछें, “क्या यह मेरा सोचा-समझा चुनाव है या मैं ख़ामोशी से बचना चाहता हूँ?”',
     },
   },
   {
@@ -962,7 +962,7 @@ export const terms: Record<Lang, Entry>[] = [
     en: {
       term: 'Sobornost',
       definition:
-        'Russian philosophical concept: unity in multiplicity, where the individual is free but their freedom flourishes in communion and shared service.',
+        'A Russian philosophical idea of unity in diversity. Each person is free, and that freedom can flourish in relationships and service alongside others.',
     },
     es: {
       term: 'Sobornost',
@@ -972,31 +972,31 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Sobornost',
       definition:
-        "Concept philosophique russe: l'unité dans la multiplicité, où l'individu est libre mais sa liberté s'épanouit dans la communion et le service partagé.",
+        'Idée de la philosophie russe qui associe l’unité à la diversité. Chacun est libre et cette liberté s’épanouit dans les liens avec les autres et le service commun.',
     },
     de: {
       term: 'Sobornost',
       definition:
-        'Russische philosophische Konzept: Einheit in Vielfalt, wo das Individuum frei ist, aber ihre Freiheit blüht in Gemeinschaft und gemeinsamen Dienst.',
+        'Ein Gedanke der russischen Philosophie über Einheit in Vielfalt. Jeder Mensch ist frei, und diese Freiheit entfaltet sich im Austausch mit anderen und im gemeinsamen Dienst.',
     },
     pt: {
       term: 'Sobornost',
       definition:
-        'Conceito filosófico russo: unidade na multiplicidade, onde o indivíduo é livre, mas sua liberdade floresce na comunhão e no serviço compartilhado.',
+        'Conceito russo de unidade na diversidade. Cada pessoa é livre e sua liberdade floresce na convivência e no serviço em comum.',
     },
     zh: {
-      term: '索伯诺斯特',
-      definition: '俄罗斯哲学概念：多元化中的统一，个人是自由的，但他们的自由在共融和共同服务中蓬勃发展。',
+      term: '自由共融（sobornost）',
+      definition: '俄罗斯哲学中关于多样性与共同体的思想。每个人都是自由的，这份自由在彼此交往和共同服务他人的过程中得到充分发展。',
     },
     ar: {
-      term: '1 - التضامن',
+      term: 'السوبورنوست',
       definition:
-        'المفهوم الفلسفي الروسي: الوحدة في التعددية، حيث يكون الفرد حرا ولكن حريته تزدهر في المشاركة والخدمة المشتركة.',
+        'فكرة في الفلسفة الروسية تجمع بين الوحدة والتنوّع. كلّ إنسان حرّ وتزدهر حرّيته في التواصل مع الآخرين والعمل معهم في خدمة الغير.',
     },
     hi: {
-      term: 'सोबोर्न',
+      term: 'सोबोर्नोस्त',
       definition:
-        'रूसी दार्शनिक अवधारणा: बहुलता में एकता, जहां व्यक्ति स्वतंत्र है लेकिन उनकी स्वतंत्रता संचार और साझा सेवा में फलती है।',
+        'रूसी दर्शन में अनेकता में एकता का विचार। हर व्यक्ति स्वतंत्र है और उसकी स्वतंत्रता दूसरों के साथ संवाद और मिलकर सेवा करने से फलती-फूलती है।',
     },
   },
   {
@@ -1018,32 +1018,32 @@ export const terms: Record<Lang, Entry>[] = [
     fr: {
       term: 'Ubuntu',
       definition:
-        'Plusieurs traditions en Afrique australe décrivent la personnalité à travers les relations avec les autres. Comment une communauté peut-elle préserver ces liens quand quelqu’un refuse de suivre la majorité ?',
+        'Plusieurs traditions d’Afrique australe abordent ce qui fait de nous des êtres humains à travers nos liens avec les autres. Comment préserver ces liens quand une personne refuse de se plier à la volonté de la majorité ?',
     },
     de: {
       term: 'Ubuntu',
       definition:
-        'Mehrere Traditionen im südlichen Afrika beschreiben die Persönlichkeit durch Beziehungen zu anderen. Wie kann eine Gemeinschaft diese Bindungen bewahren, wenn jemand sich weigert, der Mehrheit zu folgen?',
+        'In mehreren Traditionen des südlichen Afrikas wird das Menschsein aus den Beziehungen zu anderen verstanden. Wie kann eine Gemeinschaft diese Bindungen wahren, wenn jemand sich weigert, der Mehrheit zu folgen?',
     },
     pt: {
       term: 'Ubuntu',
       definition:
-        'Várias tradições na África Austral descrevem a pessoa através de relacionamentos com os outros.Como uma comunidade pode preservar esses laços quando alguém se recusa a seguir a maioria?',
+        'Em várias tradições do sul da África, entende-se a pessoa a partir das relações com os outros. Como a comunidade pode preservar esses laços quando alguém se recusa a seguir a maioria?',
     },
     zh: {
       term: 'Ubuntu',
       definition:
-        '南部非洲的一些传统通过与他人的关系来描述人格。当有人拒绝跟随多数人时，社区如何保持这些纽带？',
+        '在非洲南部的一些传统中，人们通过人与人之间的关系来理解何以为人。当一个人拒绝服从多数时，社群怎样才能维系这种联系？',
     },
     ar: {
-      term: 'Ubuntu',
+      term: 'أوبونتو',
       definition:
-        'إن العديد من التقاليد في الجنوب الأفريقي تصف الشخصية من خلال العلاقات مع الآخرين. فكيف يمكن لمجتمع ما أن يحافظ على هذه الروابط عندما يرفض شخص ما اتباع الأغلبية؟',
+        'تتناول تقاليد عديدة في جنوب القارة الأفريقية معنى أن يكون المرء إنسانًا من خلال علاقاته بالآخرين. فكيف تصون الجماعة هذه الروابط إذا رفض أحد أفرادها الخضوع للأغلبية؟',
     },
     hi: {
-      term: 'Ubuntu',
+      term: 'उबुन्टू',
       definition:
-        'दक्षिण अफ्रीका में कई परंपराएं अन्य लोगों के साथ संबंधों के माध्यम से व्यक्तित्व को वर्णित करती हैं। एक समुदाय उन बंधनों को कैसे बनाए रख सकता है जब कोई बहुमत का पालन करने से इनकार करता है?',
+        'अफ़्रीका के दक्षिणी हिस्से की कई परंपराओं में मनुष्य को उसके रिश्तों के ज़रिए समझा जाता है। अगर कोई बहुमत की बात मानने से इनकार करे तो समुदाय इन रिश्तों को कैसे बनाए रख सकता है?',
     },
   },
   {
@@ -1053,9 +1053,9 @@ export const terms: Record<Lang, Entry>[] = [
         'Концепция Николая Фёдорова: добровольное объединение человечества для преодоления смерти, хаоса и раздора — не государственный проект, а общее дело.',
     },
     en: {
-      term: 'Common Cause',
+      term: 'Common Task',
       definition:
-        'Concept of Nikolai Fyodorov: voluntary unification of humanity to overcome death, chaos, and discord — not a state project, but a common cause.',
+        'Nikolai Fyodorov imagined humanity voluntarily working together to overcome death, chaos and discord. In the Spiral, everyone decides whether to take part, without a state mandate.',
     },
     es: {
       term: 'Causa común',
@@ -1063,34 +1063,34 @@ export const terms: Record<Lang, Entry>[] = [
         'Propuesta de Nikolái Fiódorov de unir voluntariamente a la humanidad para superar la muerte, el caos y la discordia. La iniciativa corresponde a las personas, sin que el Estado la imponga.',
     },
     fr: {
-      term: 'Une cause commune',
+      term: 'Œuvre commune',
       definition:
-        "Concept de Nikolai Fyodorov: l'unification volontaire de l'humanité pour vaincre la mort, le chaos et la discorde — pas un projet d'état, mais une cause commune.",
+        'Nikolaï Fiodorov imaginait que l’humanité s’unirait librement pour vaincre la mort, le chaos et la discorde. Pour la Spirale, la décision de s’engager appartient à chacun, sans intervention de l’État.',
     },
     de: {
-      term: 'Common Cause',
+      term: 'Gemeinsame Aufgabe',
       definition:
-        'Konzept von Nikolai Fjodorow: freiwillige Vereinigung der Menschheit, um Tod, Chaos und Zwietracht zu überwinden — kein staatliches Projekt, sondern eine gemeinsame Sache.',
+        'Nikolai Fjodorows Idee, dass sich die Menschen freiwillig zusammenschließen, um Tod, Chaos und Zwietracht zu überwinden. Für die Spirale bleibt die Beteiligung am gemeinsamen Vorhaben frei von staatlichem Zwang.',
     },
     pt: {
-      term: 'Causa comum',
+      term: 'Tarefa comum',
       definition:
-        'Conceito de Nikolai Fyodorov: unificação voluntária da humanidade para superar a morte, o caos e a discórdia — não um projeto estatal, mas uma causa comum.',
+        'Nikolai Fiódorov imaginou a união voluntária da humanidade para superar a morte, o caos e a discórdia. Para a Espiral, a participação depende da escolha de cada pessoa, sem imposição do Estado.',
     },
     zh: {
       term: '共同事业',
       definition:
-        '概念的尼古拉·费奥多罗夫：自愿统一的人类克服死亡，混乱和不和—不是国家项目，而是一个共同的事业。',
+        '尼古拉·费奥多罗夫设想，人类自愿联合起来，共同克服死亡、混乱与纷争。在螺旋看来，参与这样的事业由每个人自己决定，国家不得强求。',
     },
     ar: {
-      term: 'منظمة القضية المشتركة',
+      term: 'العمل المشترك',
       definition:
-        'مفهوم نيكولاي فيودوروف: التوحيد الطوعي للبشرية للتغلب على الموت والفوضى والشقاق - ليس مشروعا للدولة، ولكن قضية مشتركة.',
+        'فكرة نيكولاي فيودوروف أن يتّحد البشر طوعًا للتغلّب على الموت والفوضى والشقاق. وفي تصوّر اللولب يقرّر كل إنسان المشاركة بحرّية من دون إلزام من الدولة.',
     },
     hi: {
-      term: 'आम कारण',
+      term: 'साझा काम',
       definition:
-        'निकोलाई फियोडोरोव की अवधारणा: मृत्यु, अराजकता और असंतोष से निपटने के लिए मानवता का स्वैच्छिक एकीकरण - एक राज्य परियोजना नहीं, बल्कि एक आम कारण है।',
+        'निकोलाई फ़्योदोरोव का विचार था कि मृत्यु, अराजकता और कलह पर विजय पाने के लिए मानवता अपनी इच्छा से एकजुट हो। सर्पिल के अनुसार भाग लेने का फ़ैसला हर व्यक्ति का अपना है, राज्य इसे थोप नहीं सकता।',
     },
   },
 ];

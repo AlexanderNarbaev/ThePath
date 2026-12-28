@@ -63,11 +63,11 @@ La comunidad ayuda a encontrar asesoramiento jurídico, reúne un círculo de ap
 
 ### 3.3. La ética de quien juzga
 
-La Espiral pide a quienes ejercen la función judicial que respeten tres criterios.
+Quien juzgue y comparta los principios de la Espiral debe respetar tres criterios.
 
 - **Imparcialidad.** El origen, las convicciones o la posición social de la persona acusada no deben influir en el fallo.
 - **Presunción de inocencia.** Antes de imponer una pena hay que demostrar la culpabilidad mediante un procedimiento transparente.
-- **Proporcionalidad.** La pena ha de guardar relación con la gravedad del daño y favorecer la reparación y la reinserción.
+- **Proporcionalidad.** La pena ha de guardar relación con la gravedad del daño y favorecer la reparación y la reinserción, sin buscar venganza.
 
 ## Sección 4. El dilema de las «manos sucias»
 
@@ -83,7 +83,7 @@ Este apartado aborda la dimensión ética de las decisiones. Para la atención m
 
 La Espiral rechaza la pena de muerte.
 
-- Una condena de prisión no demuestra que exista una amenaza directa e inminente contra la vida. Ejecutar al condenado infringe la primera prohibición.
+- Una condena por sí sola no demuestra que exista una amenaza directa e inminente contra la vida. Ejecutar al condenado infringe la primera prohibición.
 - Los tribunales pueden equivocarse. Una vez ejecutada la sentencia de muerte, resulta imposible reparar el error.
 
 ### 5.2. La eutanasia
@@ -105,16 +105,16 @@ El Canon no establece ese plazo. La comunidad no tiene derecho a imponer una dec
 
 ## Sección 6. Virtudes y vicios
 
-Lo que un testigo considera valentía, otro puede verlo como imprudencia. Piensa en un hecho concreto e intenta explicar dónde trazarías el límite.
+Recuerda una acción que una persona calificó de valiente y otra de imprudente. ¿Qué sabía cada una sobre el riesgo?
 
 | Virtud | En qué consiste | Un extremo | El otro extremo | Cómo practicarla |
 |--------|-----------------|------------|-----------------|------------------|
-| Valentía | Actuar pese al miedo por una causa que lo merece | Cobardía | Imprudencia | Empezar por decir la verdad en una conversación difícil |
+| Valentía | Actuar pese al miedo por una causa que lo merece | Cobardía | Imprudencia | Salir poco a poco de tu zona de comodidad y decir la verdad en una conversación difícil |
 | Moderación | Regular los deseos sin anularlos | Negar las propias necesidades | Desenfreno | Hacer una pausa digital o renunciar a un exceso durante una semana |
-| Generosidad | Compartir tiempo, dinero o atención | Avaricia | Derroche | Si lo deseas, aportar entre el 5 y el 10 % de tus ingresos sobrantes al fondo común |
+| Generosidad | Compartir tiempo, dinero o atención | Avaricia | Derroche | Si lo deseas, aportar entre el 5 y el 10 % de lo que te quede tras cubrir los gastos necesarios al fondo común |
 | Veracidad | Decir la verdad con tacto y respeto | Mentira | Falta de tacto | Preguntarte por la noche «¿En qué mentí o exageré hoy?» |
 | Justicia | Dar a cada cual lo que le corresponde sin perder la compasión | Afán de venganza | Pasar por alto todo daño | Participar en un Círculo de reconciliación (módulo 5) |
-| Amabilidad | Tratar bien a los demás y evitar conflictos innecesarios | Evitar el trato con los demás | Complacer a costa de uno mismo | Escuchar con atención en la Asamblea de la Razón |
+| Amabilidad | Tratar bien a los demás y evitar conflictos innecesarios | Evitar el trato con los demás | Complacer a costa de uno mismo | Asistir con regularidad a la Asamblea de la Razón y practicar la escucha activa |
 | Humildad | Conocer los propios límites y aceptar críticas | Soberbia que impide aprender | Menospreciarse hasta dejar pasar oportunidades | La hora de reconocer lo que ignoramos (módulo 3) |
 
 ## Sección 7. Código de honor para los tres grados de pertenencia
@@ -124,11 +124,11 @@ Lo que un testigo considera valentía, otro puede verlo como imprudencia. Piensa
 - Comparto los dos axiomas de la Espiral y asumo las tres prohibiciones como norma moral personal.
 - Procuro seguir los cuatro principios del florecimiento en la medida de mis posibilidades.
 - Cuando puedo, dedico tres minutos al día a ejercitar la atención.
-- Evito actuar en nombre de la Espiral de un modo que contradiga su espíritu.
+- Evito desacreditar a la Espiral con actos que contradigan abiertamente su espíritu.
 
 ### Seguidor
 
-- Mantengo los compromisos del Simpatizante.
+- Cumplo todos los compromisos del Simpatizante sin excepción.
 - He aceptado en público las Palabras de elección y reconozco mi responsabilidad ante la comunidad.
 - Practico las virtudes y participo en la Asamblea de la Razón.
 - Evito las promesas vacías y procuro cumplir mi palabra.
@@ -137,7 +137,7 @@ Lo que un testigo considera valentía, otro puede verlo como imprudencia. Piensa
 ### Practicante
 
 - Mantengo los compromisos del Seguidor.
-- Practico una hora diaria, hago una pausa digital al mes, participo en un retiro anual y acompaño a una persona que empieza.
+- Practico una hora diaria, hago una pausa digital al mes, participo en un retiro anual y enseño a una persona que empieza.
 - No exijo trato especial ni impongo mi camino a quien aprende conmigo. El distintivo de Practicante no me da poder sobre los demás.
 
 ## Sección 8. Consecuencias y procedimiento de expulsión
@@ -156,7 +156,7 @@ Lo que un testigo considera valentía, otro puede verlo como imprudencia. Piensa
 
 Cualquier miembro puede informar al consejo de una infracción. Si hay personas en peligro, atiende primero a su seguridad. Ante una posible infracción de nivel 4, el consejo se reúne en un plazo de 24 horas. Si hace falta aclarar los hechos, se convoca una asamblea general en un plazo de tres días.
 
-La expulsión requiere dos tercios de los votos. La persona afectada puede defenderse y recurrir la decisión. La sección 8 del módulo 5 detalla los procedimientos para los niveles 3 y 4.
+Para dar por probada la infracción de una prohibición hacen falta dos tercios de los votos. La expulsión se hace efectiva en cuanto se confirma la infracción. La protección de las personas y el aviso a las autoridades no pueden esperar a la votación. La persona acusada tiene derecho a defenderse y a recurrir la decisión. La [sección 8 del módulo 5](/es/modules/5-conflicts/) detalla los procedimientos para los niveles 3 y 4.
 
 ## Sección 9. Responsabilidades según la función
 
@@ -198,7 +198,7 @@ Elige algo que quieras hacer la próxima semana. Si infringiste una prohibición
 
 ## Sección 11. Módulos relacionados
 
-- Módulo 0, Canon. Antes de continuar, conviene conocer las prohibiciones y los principios.
+- Módulo 0, Canon. Lectura previa necesaria sobre las prohibiciones y los principios.
 - Módulo 3, Prácticas y rituales. Cómo ejercitar las virtudes.
 - Módulo 5, Resolución de conflictos. Los Círculos de reconciliación.
 - Módulo 7, Economía. La ética en las relaciones económicas.
@@ -220,7 +220,7 @@ Si la orden infringe una prohibición, recházala. De ser posible, deja constanc
 
 Recoge pruebas, entrevista a testigos y recurre a especialistas. Denuncia la tortura por las vías legales (sección 9). Para revisar dilemas profesionales con colegas, puedes usar el formato del apartado 6.2 del módulo 3.
 
-### 3. ¿Puedo mentir para salvar una vida?
+### 3. ¿Se puede engañar por una buena causa? ¿Puedo mentir para salvar una vida?
 
 Si alguien quiere matar a una persona y te pregunta dónde se esconde, una mentira podría salvarle la vida. La veracidad es una virtud. Proteger a alguien de ese modo no infringe ninguna de las tres prohibiciones. Más tarde, piensa si la amenaza era inminente y si había otra manera de proteger a esa persona.
 
@@ -228,12 +228,12 @@ Si alguien quiere matar a una persona y te pregunta dónde se esconde, una menti
 
 Un gobernante construyó escuelas y carreteras y mató a miles de inocentes. Al estudiar sus reformas, identifica tanto a quienes se beneficiaron como a quienes sufrieron. Ningún mérito justifica los asesinatos.
 
-### 5. ¿Y si infringí una prohibición por ignorancia o en un arrebato de ira?
+### 5. ¿Y si infringí una prohibición por ignorancia o en un momento de intensa conmoción?
 
 Interrumpe el daño e informa de lo ocurrido. Al examinar los hechos hay que tener en cuenta lo que sabías y tu estado de ánimo. Ninguna de esas circunstancias convierte una infracción grave en un error menor. El módulo 9 trata el apoyo psicológico.
 
 ### 6. ¿Debo informar de que otro miembro ha infringido una prohibición?
 
-Sí. Avisa al consejo sin demora y sigue las secciones 8 y 9 del módulo 5. No tienes que enfrentarte a la persona denunciada para dar ese paso.
+Sí. Avisa al consejo sin demora y sigue las secciones 8 y 9 del módulo 5. No tienes que reunirte con la persona denunciada para dar ese paso.
 
-*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye una referencia a la colección completa de módulos.*
+*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye un enlace a la colección completa de módulos.*

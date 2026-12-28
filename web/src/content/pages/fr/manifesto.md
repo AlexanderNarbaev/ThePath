@@ -1,12 +1,12 @@
 ---
 lang: fr
-title: Manifeste de la Spirale de Conscience
-description: "Quelles limites imposons-nous à ceux qui gouvernent et à nous-mêmes quand nous protégeons la vie, aidons les autres ou décidons pour ceux qui ne peuvent pas encore protester ?"
+title: Manifeste de la Spirale de la conscience
+description: "Quelles limites fixons-nous à ceux qui exercent le pouvoir et à nous-mêmes quand nous protégeons la vie, aidons les autres ou décidons à la place de ceux qui ne peuvent pas encore s’y opposer ?"
 ---
 
-Imaginez que la ville ait déplacé un arrêt de bus. Le trajet en bus dure désormais deux minutes de moins. Mais une voisine qui pousse un landau doit faire un détour pour éviter l’escalier sur le nouveau chemin. Le rapport de la ville sur les temps de trajet ne compte pas les dix minutes de marche supplémentaires que ce détour lui impose.
+Imaginez que la ville ait déplacé un arrêt de bus. Le trajet en bus dure désormais deux minutes de moins. Une habitante de l’immeuble voisin doit faire un détour avec sa poussette, car le nouveau chemin passe par un escalier. Le rapport sur la durée des trajets ne tient pas compte des dix minutes de marche supplémentaires que ce détour lui impose.
 
-Répondre de nos décisions, c’est savoir qui en subira les effets, écouter les objections et corriger nos erreurs. Plus nous avons de pouvoir, moins les autres ont de moyens de nous rappeler cette responsabilité.
+Nous sommes prêts à répondre d’une décision si nous pouvons dire qui elle touchera, écouter les objections et corriger ce que nous avons fait. Plus nous avons de pouvoir, moins les autres ont de moyens de nous rappeler cette responsabilité.
 
 ## Ce qui nous unit
 
@@ -24,20 +24,20 @@ Nous acceptons les mêmes limites chez nous, au travail et dans l’exercice d�
 
 **Ne réduis personne en esclavage.** La servitude pour dettes, la traite des êtres humains, le travail forcé et la privation du droit de disposer de soi sont interdits. Dans une communauté, cela commence par le droit de refuser une tâche et de partir.
 
-## Ce que nous entendons par épanouissement
+## Ce que nous entendons par Épanouissement
 
 Lorsque plusieurs solutions sont admissibles, quatre principes nous aident à choisir où porter nos efforts.
 
-1. **Développe tes capacités.** Apprends à faire quelque chose que tu demandes depuis longtemps aux autres de faire pour toi. Prends aussi le temps de te reposer.
+1. **Développe tes capacités.** Apprends à faire toi-même une chose pour laquelle tu as depuis longtemps besoin des autres. Accorde-toi du temps pour te reposer.
 2. **Crée et aide les autres.** Demande quelle aide serait utile. Parfois, un voisin a simplement besoin qu’on garde son enfant le temps de régler lui-même ses affaires.
 3. **Pense à l’avenir lointain.** Le Canon propose de regarder au moins cent ans devant nous. Si nous construisons tout le long de la rive aujourd’hui, nos arrière-petits-enfants pourront-ils encore accéder à la rivière ?
-4. **Préserve et multiplie la conscience.** Garde la liberté de choisir à quoi tu prêtes attention. Laisse aux autres le temps de réfléchir et la possibilité de te contredire.
+4. **Préserve et multiplie la conscience.** Garde la faculté de choisir à quoi tu prêtes attention. Laisse aux autres le temps de réfléchir et la possibilité de te contredire.
 
 ## Quand la décision concerne les autres
 
 Revenons à l’arrêt de bus. Avant le début des travaux, faites le trajet de l’entrée de l’immeuble jusqu’à l’arrêt avec les gens qui l’empruntent. Si l’escalier est déjà là, dites qui recevra les objections et à quelle date une réponse sera donnée. Une fois les corrections faites, mesurez de nouveau la durée du trajet complet. C’est ce retour sur les conséquences de nos choix qui donne son sens à la Spirale.
 
-Nous demandons aussi à la police, à l’armée et aux tribunaux de répondre des conséquences de leurs actes. Selon le Canon, toute personne au service de l’État doit refuser un ordre qui enfreint ne serait-ce qu’un seul interdit. Un gouvernement qui franchit systématiquement ces limites perd le droit moral d’exiger qu’on lui obéisse. Cette position éthique de la Spirale ne dispense pas d’examiner chaque cas en droit.
+Nous demandons à la police, à l’armée et aux tribunaux d’être tout aussi prêts à répondre des conséquences de leurs actes. Selon le Canon, toute personne au service de l’État doit refuser un ordre qui enfreint ne serait-ce qu’un seul interdit. Toute autorité qui franchit systématiquement ces limites perd le droit moral d’exiger qu’on lui obéisse. Cette position éthique de la Spirale ne dispense pas d’examiner chaque cas en droit.
 
 Nous défendons la participation pacifique des citoyens, la transparence des décisions et le renouvellement régulier des dirigeants. La Spirale est indépendante des partis et des États. Nul n’a le droit d’en faire une doctrine obligatoire.
 

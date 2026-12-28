@@ -18,7 +18,7 @@ Antes de poner en marcha una tecnología, la Espiral propone hacer tres pregunta
 
 ## 1. Cómo evaluar una tecnología
 
-### 1.1. Quién fija el objetivo
+### 1.1. ¿A qué voluntad humana responde la tecnología?
 
 Averigua quién definió la tarea y cómo mide el equipo el éxito. Si la administración solo mide la rapidez con que tramita las solicitudes, rechazar una por error en un segundo mejora sus cifras. Comprueba cuántas denegaciones tuvo que revocar.
 
@@ -26,7 +26,7 @@ Averigua quién definió la tarea y cómo mide el equipo el éxito. Si la admini
 
 | Prohibición | Qué excluye |
 |-------------|-------------|
-| No mates de forma intencionada | Crear o emplear sistemas de armas autónomas letales, algoritmos que inciten a la violencia masiva o armas que no dejen tiempo para que una persona evalúe la decisión |
+| No mates de forma intencionada | Crear o emplear sistemas de armas letales totalmente autónomas (LAWS), algoritmos que inciten a la violencia masiva o armas que no dejen tiempo para que una persona evalúe la decisión |
 | No tortures | Usar la tecnología para atormentar, humillar o intimidar deliberadamente a personas sometidas a vigilancia constante |
 | No esclavices | Imponer la identificación biométrica o los implantes y privar a alguien de servicios esenciales por una puntuación social baja |
 
@@ -53,11 +53,11 @@ La variedad de tareas que resuelve un sistema no permite determinar por sí sola
 
 | Requisito | Aplicación |
 |-----------|------------|
-| Explicabilidad | Toda persona afectada por una decisión sobre sus derechos debe poder entender las razones |
-| Rendición de cuentas | Hay que identificar a la persona u organización que responde por cada decisión |
+| Explicabilidad | Las decisiones de la IA que afecten a los derechos de una persona deben poder explicarse en lenguaje natural |
+| Rendición de cuentas | Una persona física o jurídica concreta responde por cada decisión. Esa responsabilidad no se puede delegar en la IA |
 | Intervención humana | Una persona debe poder detener, corregir o revocar la decisión del sistema en cualquier momento |
 | Límites a la autonomía | El sistema no puede fijarse objetivos que contradigan los principios éticos acordados por las personas responsables |
-| No discriminación | Hay que prevenir y corregir sesgos por motivos de raza, sexo, edad, religión o condición social |
+| No discriminación | La IA no debe reproducir ni agravar los prejuicios por motivos de raza, sexo, edad, religión o condición social |
 
 ### 2.3. Límites al uso militar de la IA
 
@@ -68,7 +68,7 @@ La variedad de tareas que resuelve un sistema no permite determinar por sí sola
 
 ### 2.4. Puntuación social y predicción de delitos
 
-- La Espiral rechaza los sistemas que puntúan la lealtad o la fiabilidad de las personas. Quien asigna esas puntuaciones puede acabar decidiendo por los demás.
+- Para la Espiral, puntuar la lealtad o fiabilidad de las personas es una forma de esclavitud. Un algoritmo pasa a controlar sus decisiones.
 - La predicción de que alguien podría cometer un delito no justifica por sí sola restringir su libertad.
 
 ## 3. Soberanía digital y protección de datos
@@ -95,14 +95,14 @@ Son propuestas éticas. Las leyes de cada país determinan qué derechos reconoc
 |---------|---------|
 | Consentimiento informado | Recoger datos solo con el consentimiento expreso de la persona. El silencio no equivale a aceptar |
 | Derecho al olvido | Pedir que se eliminen los datos personales de sistemas públicos y privados |
-| Portabilidad | Obtener una copia de los datos en un formato que otro proveedor pueda procesar |
+| Portabilidad | Obtener los datos en un formato legible por máquina y transferirlos a otro proveedor |
 | Rechazo de la biometría | Negarse a entregar datos biométricos sin perder derechos |
 | Protección frente a la vigilancia masiva | La recogida indiscriminada de datos sin autorización judicial vulnera la tercera prohibición |
-| Cifrado | Disponer por defecto de cifrado de extremo a extremo en las comunicaciones |
+| Cifrado | Disponer por defecto de cifrado seguro de extremo a extremo en las comunicaciones |
 
 ### 3.4. Colonialismo digital
 
-Un Estado o una empresa puede imponer a otra región sus plataformas, normas y formas de recoger datos sin negociar de igual a igual. La Espiral pide especial atención a la soberanía digital de los países en desarrollo y de los pueblos indígenas (módulo 11).
+La Espiral condena que un Estado o una empresa imponga a otra región sus plataformas, normas y formas de recoger datos sin dialogar de igual a igual. La soberanía digital de los países en desarrollo y de los pueblos indígenas requiere protección especial (módulo 11).
 
 ## 4. Biohacking y edición genética
 
@@ -133,7 +133,7 @@ La persona que recibe tratamiento toma las decisiones médicas con profesionales
 
 ### 4.4. Diferencias culturales y derecho a negarse
 
-Las actitudes ante las intervenciones sobre el cuerpo varían entre culturas. Nadie debe sufrir discriminación en su comunidad por rechazar el biohacking, tampoco por motivos religiosos o culturales.
+Las actitudes ante las intervenciones sobre el cuerpo varían entre culturas. La Espiral no impone un criterio único. Nadie debe sufrir discriminación en su comunidad por rechazar el biohacking por motivos religiosos o culturales.
 
 ## 5. Lista de comprobación para la certificación ética de la IA
 
@@ -141,7 +141,7 @@ Para el uso de IA en la administración pública, la salud, la educación, las f
 
 | N.º | Pregunta | Requisito para la puesta en marcha |
 |-----|----------|------------------------------------|
-| 1 | ¿El uso previsto respeta las tres prohibiciones? | Obligatorio |
+| 1 | ¿El uso previsto descarta la vulneración de cualquiera de las tres prohibiciones? | Obligatorio |
 | 2 | ¿Puede el equipo explicar cómo llegó el sistema a una decisión concreta? | Obligatorio |
 | 3 | ¿Puede una persona detener o revocar la decisión? | Obligatorio |
 | 4 | ¿Está claro quién responde por los errores? | Obligatorio |

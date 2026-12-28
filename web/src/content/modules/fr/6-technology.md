@@ -1,40 +1,40 @@
 ---
 module_number: 6
-title: Technologie et éthique
-subtitle: AI, Souveraineté numérique, Biohacking
+title: Technologies et éthique
+subtitle: IA, souveraineté numérique et biohacking
 lang: fr
 version: '1.1'
 ---
 
 ## Qui est responsable d’une erreur ?
 
-Une demande de prestations est rejetée, le système a un relevé de revenus obsolète, et la seule façon de le corriger est de passer par la même application. Le demandeur doit joindre quelqu'un qui peut vérifier les documents et annuler la décision.
+Le système a rejeté une demande d’allocation. La base de données contient encore un ancien montant de revenu, qu’on ne peut corriger que dans la même application. Le demandeur a besoin de parler à quelqu’un qui pourra vérifier ses justificatifs et annuler le refus.
 
-La Spirale pose trois questions avant qu’une technologie ne soit utilisée.
+La Spirale propose de poser trois questions avant même de déployer une technologie.
 
-1. Comment cela aide-t-il à préserver et à multiplier la conscience ?
-2. Pourrait-il enfreindre l'une des trois interdictions ?
-3. Les gens peuvent-ils encore faire un choix, contester une décision et s’opposer ?
+1. Comment aide-t-elle à préserver et à multiplier la conscience ?
+2. Enfreint-elle l’un des trois interdits ?
+3. La personne garde-t-elle la possibilité de choisir, de contester une décision et de refuser ?
 
-## Section 1. Comment évaluer une technologie
+## Section 1. Principes de la Spirale en matière d’éthique des technologies
 
-### 1.1. Qui fixe le but
+### 1.1. La technologie dans le prolongement de la volonté humaine
 
-Découvrez qui a fixé l'objectif et comment les développeurs mesurent le succès. Si une agence ne suit que la vitesse de traitement, un refus injustifié en une seconde améliore ses chiffres. Vérifiez combien de refus l’agence a dû annuler.
+Découvrez qui a fixé l’objectif et comment les développeurs mesurent le succès. Si une agence ne suit que la vitesse de traitement, un refus injustifié en une seconde améliore ses chiffres. Vérifiez combien de refus l’agence a dû annuler.
 
-### 1.2. Comment les trois interdictions s'appliquent
+### 1.2. Comment les trois interdits s’appliquent aux technologies
 
-| Interdiction | Ce qu'il exclut |
+| Interdit | Ce qu’il exclut dans le domaine technologique |
 |-------------|--------------------------|
 | **Ne tue pas intentionnellement** | Concevoir ou employer des systèmes d’armes létales entièrement autonomes (LAWS), des algorithmes qui incitent à la violence de masse ou des armes qui ne laissent pas le temps à un être humain de porter un jugement éthique. |
-| **Ne torture personne** | Technologies conçues pour tourmenter, humilier ou intimider des personnes sous surveillance constante |
-| **Ne réduis personne en esclavage** | Biométrie ou implants obligatoires et refus de services essentiels sur la base de scores de crédit social |
+| **Ne torture personne** | Recourir à des technologies pour faire délibérément souffrir, humilier ou intimider des personnes sous surveillance constante |
+| **Ne réduis personne en esclavage** | Imposer la biométrie ou une implantation, priver une personne de services vitaux en raison d’une mauvaise note sociale |
 
 ### 1.3. Le principe de précaution
 
-Suspendre le déploiement s’il existe des motifs crédibles de s’attendre à des dommages graves ou irréversibles. L’organisation qui introduit la technologie doit expliquer comment elle a réduit le risque et ce qui reste inconnu.
+S’il existe des raisons de craindre un préjudice grave ou irréversible, suspendez le déploiement. L’organisation qui met le système en service doit montrer comment elle a réduit le risque et préciser ce qui reste inconnu.
 
-### 1.4. Examen indépendant
+### 1.4. Le principe de transparence
 
 Les technologies qui affectent les droits et libertés des citoyens doivent être ouvertes à un audit indépendant. Une « boîte noire » ne peut servir de base à une décision qui touche une vie humaine.
 
@@ -42,36 +42,36 @@ Les technologies qui affectent les droits et libertés des citoyens doivent êtr
 
 ### 2.1. Capacités et conscience de l’IA
 
-| Terme | Ce qu'il décrit | Que vérifier |
+| Terme | Ce qu’il décrit | Que vérifier |
 |------|-------------------|---------------|
-| Narrow AI | Un système qui effectue une tâche spécifique | Comment les erreurs affectent les gens |
-| Intelligence artificielle générale (AGI) | La capacité de résoudre des problèmes dans un large éventail de domaines | Où s'arrête l'autorité du système et qui peut l'arrêter |
+| IA spécialisée | Un système accomplit une tâche précise | Quelles conséquences ses erreurs auront sur les personnes |
+| Intelligence artificielle générale (AGI) | Capacité à résoudre des problèmes très divers | Où s’arrêtent les pouvoirs du système et qui a le droit de l’arrêter |
 
-L’étendue des compétences ne peut pas à elle seule déterminer si un système ressent de la douleur ou est conscient de lui-même.
+L’étendue des compétences ne prouve à elle seule ni la capacité de ressentir de la douleur ni celle d’avoir conscience de soi.
 
-### 2.2. Exigences pour tout système d’IA
+### 2.2. Exigences éthiques de base pour tout système d’IA
 
-| Besoin | Ce que cela signifie |
+| Exigence | Ce qu’elle signifie |
 |-------------|---------------|
-| **Explicabilité** | Une décision d’IA affectant les droits de l’homme doit pouvoir être expliquée en langage naturel. |
-| **Responsabilisation** | Indiquez la personne ou l'organisme responsable de chaque décision. |
+| **Explicabilité (Explainability)** | On doit pouvoir expliquer en langage naturel toute décision de l’IA qui affecte les droits humains. |
+| **Obligation de rendre des comptes (Accountability)** | Une personne physique ou morale déterminée répond de chaque décision de l’IA. Cette responsabilité ne peut être attribuée à l’IA elle-même. |
 | **Droit à l’intervention humaine** | À tout moment, un humain doit pouvoir arrêter, corriger ou annuler une décision de l’IA. |
 | **Interdiction de la fixation autonome d’objectifs** | L’IA ne peut pas fixer de manière indépendante des objectifs qui contredisent les principes éthiques établis par les humains. |
 | **Non-discrimination** | L’IA ne doit pas reproduire ou amplifier les préjugés existants fondés sur la race, le sexe, l’âge, la religion ou le statut social. |
 
 ### 2.3. Limites aux utilisations militaires de l’IA
 
-1. **Interdiction des systèmes d’armes autonomes létaux (SALA).** Seul un humain peut décider d'utiliser la force létale. Le Canon exige une menace directe, imminente et prouvée à la vie. Un examen public doit suivre chaque utilisation.
-2. **Contrôle par l'homme.** Les opérateurs ont besoin de temps, d’informations et d’autorité pour vérifier une recommandation et arrêter l’action. Un bouton de confirmation seul ne peut pas fournir ce contrôle.
-3. **Interdiction des frappes préventives basées sur des prédictions d’IA.** Une prévision de menace algorithmique n’est pas une menace directe et imminente. Frapper sur la base d'une prédiction de l'IA est une violation de la Première Interdiction.
+1. **Interdiction des systèmes d’armes létales autonomes (LAWS).** Seul un être humain peut décider de recourir à la force létale. Le Canon exige une menace directe, imminente et avérée pour la vie. Un examen public est obligatoire après chaque recours à cette force.
+2. **Contrôle humain.** L’opérateur doit disposer du temps, des informations et des pouvoirs nécessaires pour vérifier la recommandation et interrompre l’action. Un simple bouton de confirmation ne suffit pas.
+3. **Interdiction des frappes préventives fondées sur les prévisions d’une IA.** La menace prédite par un algorithme ne constitue pas en soi une menace directe et imminente. Une frappe fondée sur cette prédiction enfreint le premier interdit.
 4. **Traité international.** La Spirale appelle tous les États à conclure un traité contraignant interdisant les systèmes létaux autonomes, sur le modèle des conventions interdisant les armes chimiques et biologiques.
 
-### 2.4. Crédit social et police prédictive
+### 2.4. Notation sociale et prédiction des infractions
 
-- La Spirale rejette les systèmes qui notent les citoyens pour leur loyauté ou leur fiabilité. Ils donnent à ceux qui attribuent des scores le pouvoir sur les choix des autres.
-- Une prévision de risque de criminalité ne peut pas à elle seule justifier de restreindre la liberté d’une personne.
+- **Attribuer des points de loyauté est inadmissible.** Pour la Spirale, noter la loyauté ou la fiabilité des citoyens revient à les asservir en soumettant leur conduite à des algorithmes.
+- La prévision d’un risque d’infraction ne justifie pas à elle seule de restreindre la liberté d’une personne.
 
-## Section 3: Souveraineté numérique et protection des données
+## Section 3. Souveraineté numérique et protection des données
 
 ### 3.1. Qu’est-ce que la souveraineté numérique ?
 
@@ -79,26 +79,26 @@ Pour la Spirale, la souveraineté numérique signifie que les individus, les com
 
 ### 3.2. Niveaux de souveraineté numérique
 
-| Niveau | Objet | Ce que cela signifie |
+| Niveau | Qui l’exerce | Ce qu’elle implique |
 |-------|---------|---------------|
-| **Personnel** | L'individu | Le droit de savoir quelles données ont été collectées, le droit à leur suppression, le droit de portabilité. |
-| **Communal** | La communauté Spiral | Le droit de maintenir sa propre infrastructure numérique, de ne pas transférer de données à des tiers sans consentement. |
-| **État** | L ' État | Le droit d'établir des lois protégeant les données des citoyens, d'exiger la localisation des infrastructures critiques. |
+| **Personnel** | L’individu | Le droit de savoir quelles données ont été collectées, le droit à leur suppression, le droit de portabilité. |
+| **Communautaire** | La communauté de la Spirale | Disposer de sa propre infrastructure numérique. Les données ne sont transmises à des tiers qu’avec consentement (voir la « forteresse numérique » du module 4). |
+| **National** | L’État | Lois protégeant les données des citoyens, implantation des infrastructures critiques sur le territoire. |
 
-La souveraineté de l ' État doit respecter les droits des individus et des communautés. La Spirale s’oppose à la surveillance généralisée par les gouvernements et les entreprises.
+La Spirale reconnaît ces trois niveaux de souveraineté. Celle de l’État ne doit pas étouffer celle des individus ou des communautés. Une surveillance totale constitue le même abus, qu’elle soit exercée par un État ou par une entreprise.
 
 ### 3.3. Les droits numériques défendus par la Spirale
 
 Ce sont des propositions éthiques. Les droits légaux et les recours disponibles varient selon les pays.
 
-| Droite | Description |
+| Droit | Description |
 |-------|-------------|
 | **Consentement éclairé** | Les données ne sont collectées qu’avec un consentement explicite et éclairé. Le silence n’est pas un consentement. |
 | **Droit à l’oubli** | La possibilité d’exiger la suppression des données personnelles des systèmes publics et privés. |
 | **Droit à la portabilité** | La possibilité de récupérer ses données dans un format lisible par machine et de les transférer à un autre opérateur. |
 | **Droit de refuser la biométrie** | Nul ne peut être contraint de fournir des données biométriques. Le refus ne doit pas entraîner une perte de droits. |
-| **Interdiction de la surveillance totale** | Collecte de masse et aveugle de données sans mandat judiciaire - une violation de la troisième interdiction. |
-| **Droit au cryptage** | Un chiffrement de bout en bout solide devrait être disponible par défaut. |
+| **Interdiction de la surveillance généralisée** | La collecte massive et indiscriminée de données sans décision de justice enfreint le troisième interdit. |
+| **Droit au chiffrement** | Les citoyens disposent par défaut d’un chiffrement robuste de bout en bout pour leurs communications. |
 
 ### 3.4. Le colonialisme numérique
 
@@ -108,79 +108,79 @@ La Spirale condamne les pratiques par lesquelles les entreprises ou les États d
 
 ### 4.1. Technologies en discussion
 
-- Édition de gènes humains (somatiques et germinaux).
+- Édition du génome humain dans les cellules somatiques ou dans la lignée germinale.
 - **Implants et interfaces neuronales.**
 - **Nootropiques et amélioration cognitive pharmacologique.**
 - **Technologies de prolongation de la vie.**
 
 ### 4.2. Le principe des sept générations
 
-Lorsqu’un changement génétique pourrait être transmis à la descendance, la Spirale nous demande de regarder sept générations en avant. L’exercice attire l’attention sur les personnes qui ne peuvent pas consentir. Il ne peut pas prédire ce qui se passera sur sept générations.
+Quand une modification du génome risque de se transmettre aux descendants, la Spirale propose de regarder sept générations devant nous. C’est une façon de nommer ceux dont nous ne pouvons recueillir le consentement. L’exercice ne permet pas de prévoir avec précision ce qui se passera sur sept générations.
 
-Bien que les risques à long terme restent incertains, la Spirale s’oppose à l’utilisation clinique des changements héréditaires. La prévention des maladies héréditaires graves quand aucune alternative n'existe reste une question ouverte. Même un large accord du public ne peut se substituer aux preuves de sécurité.
+Tant que les risques à long terme ne peuvent être évalués, la Spirale s’oppose à l’utilisation clinique de modifications héréditaires. La prévention d’une maladie héréditaire grave en l’absence d’autre solution reste une question ouverte. Même un large consensus social ne remplace pas les données de sécurité.
 
 ### 4.3. Limites éthiques
 
-Ce sont des limites éthiques. Les patients prennent leurs décisions de traitement avec des cliniciens qualifiés.
+Ce tableau présente des limites éthiques. Le patient prend ses décisions de traitement avec un médecin qualifié.
 
 | Catégorie | Admissible | Interdit |
 |----------|-------------|------------|
-| Traiter la maladie | Thérapie génique somatique médicalement indiquée avec consentement éclairé | Édition de gènes pour l’amélioration sans indication médicale |
+| Traitement des maladies | Thérapie génique somatique sur indication médicale avec consentement éclairé | Édition des gènes à des fins d’« amélioration » sans indication médicale |
 | Soutenir les personnes handicapées | Utilisation volontaire d’interfaces neuronales pour restaurer des fonctions perdues | Implantation forcée |
-| Amélioration cognitive | Discuter des avantages et des risques des nootropiques avec un clinicien | Exiger l’amélioration comme condition d’emploi ou d’accès aux services |
-| Prolongation de vie | Bénévole pour la recherche après examen éthique indépendant | Interventions expérimentales sans évaluation des risques à long terme |
-| **Eugénisme** | - | **Interdiction absolue.** Toute tentative d'amélioration raciale, stérilisation forcée, sélection par traits génétiques. |
+| Amélioration des capacités | Discuter avec un médecin des bénéfices et des risques des nootropiques | Imposer une « amélioration » pour accéder à un poste ou à un service |
+| Prolongation de la vie | Participation volontaire à des recherches après examen éthique indépendant | Interventions expérimentales sans évaluation des risques à long terme |
+| **Eugénisme** | Aucune pratique admise | **Interdiction absolue.** Toute tentative d’« améliorer la race », toute stérilisation forcée et toute sélection selon des caractéristiques génétiques |
 
 ### 4.4. Différences culturelles et droit de refus
 
 Les attitudes envers les interventions corporelles varient selon les cultures. La Spirale respecte cela et n’impose pas une norme uniforme. Un membre de la communauté qui refuse le biohacking pour des raisons religieuses ou culturelles ne doit pas faire l’objet de discrimination.
 
-## Section 5. Liste de contrôle pour l’examen éthique des systèmes d’IA
+## Section 5. Grille de certification éthique des systèmes d’IA
 
-La Spirale propose un examen éthique indépendant des systèmes d’intelligence artificielle utilisés par les administrations, les services de santé, l’éducation, la finance et la défense. La commission entend les développeurs, les citoyens et les spécialistes de l’éthique. Elle publie ses conclusions sans divulguer de données personnelles.
+Pour les systèmes d’IA utilisés dans l’administration, la santé, l’éducation, la finance et la défense, la Spirale propose un examen éthique indépendant. La commission entend le développeur, des représentants des citoyens et des spécialistes de l’éthique. Ses conclusions sont publiées sans données personnelles.
 
-| # | Critère | Prescription d ' approbation |
+| N° | Critère | Condition de mise en service |
 |---|-----------|----------------------|
-| 1 | L’utilisation proposée exclut-elle les violations des trois interdictions ? | Obligatoire |
-| 2 | Le développeur peut-il expliquer comment le système est arrivé à une décision spécifique ? | Obligatoire |
-| 3 | Un humain a-t-il la capacité d'arrêter ou d'inverser la décision du système ? | Obligatoire |
-| 4 | Une personne morale ou physique est-elle identifiée comme responsable des erreurs du système ? | Obligatoire |
-| 5 | Les développeurs ont-ils pris en compte les biais constatés dans les tests de race, de sexe, d’âge et d’autres caractéristiques et ont-ils vérifié les résultats en effectuant de nouveaux tests ? | Obligatoire |
-| 6 | Les données sur lesquelles le système a été formé ont-elles été recueillies avec le consentement éclairé ? | Obligatoire |
+| 1 | L’utilisation proposée exclut-elle toute violation de l’un des trois interdits ? | Obligatoire |
+| 2 | Explicabilité. Le développeur peut-il expliquer comment le système est arrivé à une décision précise ? | Obligatoire |
+| 3 | Contrôle humain. Un être humain peut-il suspendre ou annuler la décision du système ? | Obligatoire |
+| 4 | Responsabilité. La personne qui répond des erreurs du système est-elle identifiée ? | Obligatoire |
+| 5 | Les développeurs ont-ils éliminé les biais constatés liés à la race, au sexe, à l’âge et à d’autres caractéristiques ? Ont-ils confirmé le résultat par une nouvelle vérification ? | Obligatoire |
+| 6 | Données. Le système a-t-il été entraîné sur des données recueillies avec le consentement éclairé des personnes concernées ? | Obligatoire |
 | 7 | Le système ne collecte-t-il que les données personnelles nécessaires ? | Obligatoire |
-| 8 | Les gens peuvent-ils se désinscrire et parler à un membre du personnel ? | Obligatoire pour les services publics |
-| 9 | Quelqu'un a-t-il évalué l'impact social sur au moins dix ans ? | Recommandé |
+| 8 | Peut-on refuser le recours à l’IA et s’adresser à un membre du personnel ? | Obligatoire pour les services publics |
+| 9 | Les conséquences pour la société ont-elles été évaluées sur un horizon d’au moins dix ans ? | Recommandé |
 | 10 | Des experts indépendants peuvent-ils auditer les algorithmes sous des garanties de confidentialité ? | Obligatoire lorsque les droits et libertés sont en jeu |
 
-Le déploiement exige une preuve d'un « oui » à chaque question obligatoire applicable. Si la réponse est négative ou si les preuves sont manquantes, la commission précise ce qu’il faut corriger ou vérifier avant un autre examen.
+La mise en service exige un « oui » étayé pour chaque critère obligatoire applicable. En cas de réponse négative ou de données insuffisantes, la commission précise ce qui doit être corrigé ou vérifié avant le prochain examen.
 
 ## Section 6. Modules connexes
 
-- Module 0 (Canon) - les Trois Interdictions, les Principes, la relation à l'Etat.
-- Module 2 (Éthique) - éthique du pouvoir et de la force, ordres criminels.
-- Module 4 (Résilience) - le protocole « Digital Fortress », la sécurité numérique communautaire.
-- Module 11 (Synthèse mondiale) - colonialisme numérique, souveraineté des données autochtones.
+- Module 0 (Canon) — trois interdits, principes et rapport à l’État.
+- Module 2 (Éthique) — éthique du pouvoir et de la force, ordres criminels.
+- Module 4 (Résilience) — protocole de la « forteresse numérique », sécurité numérique de la communauté.
+- Module 11 (Synthèse globale) — colonialisme numérique, souveraineté des peuples autochtones sur leurs données.
 
 ## Questions fréquemment posées (FAQ)
 
-### 1. "Et si une IA devenait un nœud conscient ? Devrions-nous lui accorder des droits ? »
+### 1. « Et si une IA devenait un nœud conscient ? Devrions-nous lui accorder des droits ? »
 
-Le Canon utilise le terme de « nœud conscient » pour décrire une personne. Il ne donne aucun test pour la conscience de la machine. Des preuves crédibles qu’un système pourrait souffrir appelleraient une discussion distincte sur les protections. La parole fluide seule ne peut pas régler la question.
+Le Canon appelle l’être humain un « nœud conscient ». Il ne propose aucun test permettant d’établir la conscience d’une machine. Si nous avions de bonnes raisons de penser qu’un système peut souffrir, sa protection mériterait une discussion distincte. Un discours convaincant ne suffit pas à trancher la question.
 
 ### 2. « Comment une personne ordinaire peut-elle protéger sa souveraineté numérique aujourd’hui ? »
 
-Commencez avec une application. Vérifiez ses autorisations et désactivez la collecte de données inutiles. Choisissez le chiffrement de bout en bout pour les messages privés. Vérifiez que vous pouvez restaurer des fichiers importants à partir d'une sauvegarde (Module 4, Section 5.3).
+Commencez avec une application. Vérifiez ses autorisations et désactivez la collecte de données inutiles. Choisissez le chiffrement de bout en bout pour les messages privés. Vérifiez que vous pouvez restaurer des fichiers importants à partir d’une sauvegarde (Module 4, Section 5.3).
 
 ### 3. « Le refus des armes autonomes ne conduira-t-il pas à un désavantage militaire ? »
 
-Une interdiction pourrait limiter les options de défense d'un pays. La Spirale accepte ce coût parce qu’un meurtre injustifié ne peut pas être annulé. Le traité proposé à la section 2.3 étendrait la restriction à toutes les parties.
+Ce refus peut restreindre le choix des moyens de défense. La Spirale en accepte le prix, car une erreur qui coûte la vie à quelqu’un est irréparable. Le traité proposé à la section 2.3 vise à étendre cette restriction à toutes les parties.
 
-### 4. « Où est la ligne entre le biohacking et l'expérimentation contraire à l'éthique ? »
+### 4. « Où se situe la limite entre le biohacking et une expérience contraire à l’éthique ? »
 
-Supposons qu'un employeur offre un implant « facultatif » mais interdit de travailler à quiconque le refuse. Ce choix n'existe que sur le papier. Même avec un consentement libre, les risques, la réversibilité et les effets sur les autres sont toujours importants.
+Imaginez qu’un employeur propose un implant « facultatif », mais interdise de travailler à qui le refuse. La possibilité de dire « non » n’existe que sur le papier. Même si le consentement est libre, il reste à examiner les risques, l’irréversibilité de l’intervention et ses conséquences pour autrui.
 
 ### 5. « Comment appliquer le principe des sept générations aux décisions technologiques ? »
 
-Enregistrez ce qui restera à la fin du projet, qui héritera des coûts et si les générations futures peuvent annuler la décision. Pour une archive génétique, demandez aux participants qui devrait contrôler les échantillons des décennies plus tard. Comparez les alternatives, y compris ne rien collecter.
+Notez ce qui subsistera à la clôture du projet, qui héritera des coûts et si la décision pourra être réexaminée. Pour des archives de données génétiques, par exemple, discutez d’avance avec les participants de qui pourra disposer des échantillons dans plusieurs décennies. Comparez les options, y compris celle de renoncer à la collecte.
 
-*Ce document fait partie de la Spirale de la Conscience. Veuillez inclure un lien vers l'ensemble complet des modules lorsque vous le partagez.*
+*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

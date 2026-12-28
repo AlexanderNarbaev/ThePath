@@ -12,7 +12,7 @@ If people are in danger, get to safety and call for help. Never delay calling em
 
 ### Related modules
 
-- Module 0 (Canon) covers the prohibitions and the role of the state.
+- Module 0 (Canon) covers the axioms, prohibitions, principles and the relationship between the Spiral and the state.
 - Module 2 (Ethics) sets out the scale of consequences. Module 3 (Practices) covers planning a meeting.
 - Module 4 (Resilience) — crisis plans, the community under a repressive state.
 - Module 9 (Psychology) — working with trauma, burnout, cultural sensitivity.
@@ -23,7 +23,7 @@ If people are in danger, get to safety and call for help. Never delay calling em
 
 | Question | Who decides |
 |----------|-------------|
-| What happened and what's needed now? | The person harmed describes the impact and what they need |
+| What harm was done and what's needed now? | The person harmed describes the impact and what they need |
 | How can the harm be repaired? | The parties agree on actions, deadlines and how to check progress |
 | Was the charter breached and what happens to membership? | The council or general assembly follows Section 8 |
 | Is someone guilty of a crime? | A court |
@@ -51,7 +51,7 @@ Even in a dispute over property, first check whether both parties are free to de
 ### 2.2. Inappropriate Cases (require other measures)
 
 - **A breach of any prohibition.** Follow Sections 8 and 9. A joint Circle can take place only after a court decision, at the request of the person harmed, with everyone's consent and where the law allows.
-- **Sexual violence.** Don't arrange a meeting with the offender. Offer medical and legal help and a separate support circle if the survivor wants one. See Section 9.1 on reporting.
+- **Sexual violence.** Don't arrange a meeting with the offender. Offer medical and legal help and a separate support circle if the survivor wants one. See Section 9.1 on reporting to the police.
 - **No free consent.** Threats, dependence on the other party or difficulty understanding the terms of a meeting may prevent a person from making a free choice. Do not hold a Circle in these circumstances.
 
 ### 2.3. Consent
@@ -62,19 +62,19 @@ Either party can decline without giving a reason, even during a meeting. The fac
 
 Before planning any joint meeting, the facilitator offers each party a separate conversation with people they trust. They can accept this offer and leave it at that.
 
-### 3.1. Support Circle for the Victim
+### 3.1. Support circle for the person harmed
 
-- **Participants:** the victim, the facilitator (specially trained or an external mediator), trusted persons of the victim (by their choice, 1–3 people). The offender is not present.
-- **Purpose:** to give the victim a safe space to express pain, anger, fears, and to formulate their needs. No pressure, no judgments.
-- **Result:** the victim determines what they need for restoration (apologies, guarantees of safety, compensation, public acknowledgment of harm, education of the offender), and whether they are ready for a joint Reconciliation Circle or prefer other measures.
+- **Who takes part.** The person harmed chooses one to three people they trust. A trained facilitator or outside mediator joins them. The person who caused the harm is absent.
+- **Purpose.** Give the person space to speak about pain, anger, fear and what they need without pressure or judgement.
+- **Outcome.** They decide what would help them recover. They might want an apology, guarantees of safety, compensation, public acknowledgement of the harm or training for the person responsible. They decide whether they are ready to meet or prefer other options.
 
-### 3.2. Support Circle for the Offender
+### 3.2. Support circle for the person who caused harm
 
-- **Participants:** the offender, the facilitator, trusted persons (by the offender's choice).
-- **Purpose:** to help the offender acknowledge the harm without aggression and condemnation. To understand motives, to recognize accountability, to develop readiness for correction.
-- **Result:** the offender formulates whether they are ready to acknowledge the harm, offer apologies, and participate in the joint Circle.
+- **Who takes part.** The person who caused harm, the facilitator and people the first person trusts and chooses.
+- **Purpose.** Help the person consider their motives, recognise the harm, take responsibility and prepare to make amends without hostility or condemnation.
+- **Outcome.** The person says whether they are ready to acknowledge the harm, apologise and join a Circle with the other party.
 
-### 3.3. Decision on Conducting the Joint Circle
+### 3.3. Should the parties meet?
 
 The facilitator checks consent separately with each party and considers whether a meeting would be safe. If anyone has doubts, put the joint Circle on hold. Support remains available.
 
@@ -84,19 +84,25 @@ The facilitator checks consent separately with each party and considers whether 
 
 | Role | Who takes it | What they do |
 |---|---|---|
-| Facilitator | A trained mentor with no stake in the dispute | Explain the rules, keep time, ask questions and stop the meeting if anyone is at risk. |
-| Person harmed | Whoever suffered the harm | Describe what happened, how it affected them and what would help. |
-| Person held responsible | The person the complaint concerns | Give their account, say what responsibility they accept and suggest ways to repair the harm. |
+| Facilitator | A trained mentor outside the dispute | Open and close the Circle, explain the rules, keep time, ask questions and keep everyone safe. |
+| Person harmed | Whoever suffered the harm | Describe their feelings, what happened, how it affected them and what would help. |
+| Person held responsible | The person the complaint concerns | Give their account, say what responsibility, if any, they accept and suggest ways to repair the harm. |
 | Supporters | One or two people each party trusts | Offer support and help each person put their thoughts into words. |
-| Witnesses, if needed | People with first-hand knowledge | Describe what they observed without passing judgement. |
+| Witnesses, if needed | Community members with relevant information | Describe what they observed without passing judgement. |
 
-Each party chooses whom to bring. If one depends on the other, invite an outside mediator and assess the risk of pressure in private.
+The parties decide for themselves whom to invite and whether to proceed. If one depends on the other, invite an outside mediator and assess the risk of pressure in private.
 
 ### 4.2. Before the meeting
 
-Set aside 30–60 minutes to speak to each party in private. Explain how the Circle works, including how to take a break or leave. Ask what they hope for and what worries them. Talk through what to do if emotions run high.
+The facilitator speaks to each party separately for 30–60 minutes.
 
-Ask the person harmed, “What would help you now?” Ask the other party, “Are you willing to acknowledge the harm and put it right?”
+- Explain the principles of restorative justice and how to pause or leave the Circle.
+- Check that the person is taking part freely.
+- Ask what they hope for, what worries them and what they need.
+- Prepare them for the possibility of strong emotions.
+
+- Ask the person harmed, “What would help you now?”
+- Ask the other party, “Are you willing to acknowledge the harm and put it right?”
 
 Hold a meeting only if both parties explicitly agree.
 
@@ -116,22 +122,24 @@ Hold a meeting only if both parties explicitly agree.
 
 ### 5.2. The person harmed speaks (15–20 minutes)
 
-Pass them the talking piece. Ask what happened, how it affected them and what they need now. Everyone else listens without interrupting.
+- Hand the talking piece to the person harmed.
+- Ask what happened, how they feel, what harm was done and what would help them recover.
+- Everyone else listens without interrupting.
 
 ### 5.3. The other party speaks (15–20 minutes)
 
-Ask for their account. How did they feel at the time? What harm do they recognise? What are they willing to do about it?
+- Ask for their account. How did they feel at the time? What harm do they recognise? What are they willing to do about it?
 
 ### 5.4. Questions from the Circle (10–15 minutes)
 
-Witnesses and supporters can ask questions to clarify what happened. Stop any accusations.
+- Witnesses and supporters can ask questions to clarify what happened. Stop any accusations.
 
 ### 5.5. A conversation between the parties (15–20 minutes)
 
-Invite each person to address the other directly. Ask each what they heard and give the other person a chance to correct any misunderstanding.
+- Invite the parties to talk directly. Ask each in turn, “What would you like to say to the other person now?” Give each a chance to correct misunderstandings.
 
 ### 5.6. Seeking an Agreement (20–30 minutes)
-- For each step, name the person responsible, set a deadline and agree on how to check the result.
+- Invite the parties to propose ways to repair the harm. For each step, name the person responsible, set a deadline and agree on how to check the result.
 - In the example with the tool, someone might promise, "I'll bring you a replacement by 6 pm today and pay the repair bill on Friday."
 - Read the commitments aloud and ask each person if they can keep their promises.
 
@@ -150,18 +158,28 @@ If you have a close tie to either party or depend on them, ask someone else to f
 
 | Principle | What to do | What crosses the line |
 |---|---|---|
-| Impartiality | Give both parties an equal chance to speak. | Taking a close friend’s side. |
+| Impartiality | Avoid conflicts of interest. Give both parties a fair hearing without taking sides. | Facilitating a case involving a close friend. |
 | Listening without judgement | Ask about actions and their effects. | “Do you realise how badly you behaved?” |
-| Free choice | Let each person decide whether to apologise or forgive. | “We can’t finish until you apologise.” |
+| No pressure | Let people decide whether to admit fault, apologise or forgive. | “We can’t finish until you apologise.” |
 | Safety | Stop the meeting if anyone threatens, insults or humiliates another person. | Letting someone shout down the person who was harmed. |
-| Confidentiality | Agree on how to handle personal information. Explain the exceptions in Section 9 beforehand. | Posting details of a family dispute in the community chat. |
+| Confidentiality | Follow the agreement on how to handle personal information. Explain the exceptions in Section 9 beforehand. | Posting details of a family dispute in the community chat. |
 | Preparation | Keep time, record agreements and address discrimination. | Dismissing a participant’s cultural practices. |
 
-Either party may ask for a different facilitator before the Circle begins. If someone breaks the code during the meeting, pause the session. The council reviews the complaint and appoints a different facilitator or an external mediator. Anyone who repeatedly breaks the code loses the right to facilitate Circles.
+**If the facilitator breaks the code**
+
+- Either party can require a change of facilitator before the Circle begins.
+- If someone breaks the code during the meeting, pause the session. The council reviews the complaint and appoints a different facilitator or an external mediator.
+- Anyone who repeatedly breaks the code loses the right to facilitate Circles.
 
 ## Section 7. How to appeal a Circle decision
 
-Either party may challenge the process or the outcome if the facilitator took sides, someone felt unsafe, pressure or deception led to the agreement, or important new facts emerged.
+Either party can challenge the process or the outcome on the following grounds.
+
+- A rule was broken, for example through coercion, bias or failure to ensure safety.
+- Someone used pressure or deception to secure agreement.
+- Important new facts have emerged.
+
+**How to appeal**
 
 1. Within 14 days of the Circle, write to the community council explaining what went wrong.
 2. The council has 7 days to examine the complaint. It may ask the facilitator and participants for their accounts.
@@ -180,11 +198,11 @@ Expulsion is a last resort. It ends membership and the rights that come with it.
 ### 8.2. Expedited procedure for a breach of a prohibition
 
 1. Report credible information to the council immediately. Reporting to law enforcement does not depend on the outcome of a vote (Section 9).
-2. The council of three to five members meets within 24 hours. It considers the evidence and hears the person facing the complaint. If the breach is proven or admitted, expulsion requires at least two thirds of the council's votes.
-3. If doubts remain, a general assembly meets within three days to hear testimony and the member's defence. Expulsion requires two thirds of the votes of members present.
+2. The council of three to five members meets within 24 hours. It considers the evidence and hears the person facing the complaint. Even where the evidence is clear or the member admits the breach, at least two thirds of the council must vote to confirm it.
+3. If doubts remain, a general assembly meets within three days to hear testimony and the member's defence. Confirmation requires two thirds of the votes of members present.
 4. At either stage, the member may choose another member to speak in their defence. They may appeal to the community's civic assembly, if it has one, or to external arbitration.
 
-While checking the facts, separate shifts or temporarily restrict access to a place of danger. Set a time for review and name a reviewer. Complainants and parties to the dispute cannot judge the case. A two-thirds vote is needed to establish the breach. Once confirmed, expulsion takes effect immediately without a second vote on the member’s merits. If evidence falls short, record what remains unproven. If a mistaken decision is reversed, restore the person’s rights and correct the record with everyone who received the earlier notice.
+While checking the facts, you may separate shifts or temporarily restrict access to a place of danger. Set a time for review and name a reviewer. Complainants and parties to the dispute cannot judge the case. A two-thirds vote is needed to establish the breach. Once confirmed, expulsion takes effect immediately without a second vote on the member’s merits. If evidence falls short, record what remains unproven. If a mistaken decision is reversed, restore the person’s rights and correct the record with everyone who received the earlier notice.
 
 ### 8.3. Other grounds for expulsion
 
@@ -253,7 +271,7 @@ In a long-standing conflict between communities, hold a joint meeting only if bo
 | Coercion to forgive | Secondary trauma for the victim | Never say "you must forgive." |
 | Ignoring power imbalance | Unfair agreement | Conduct separate circles, invite an external mediator. |
 | Lack of follow-up on compliance | The conflict returns | Appoint someone responsible for monitoring, set deadlines. |
-| The circle turns into a trial | The offender becomes defensive, the process fails | At the beginning, remind of the goals, moderate accusations. |
+| The circle turns into a trial | The offender becomes defensive, the process fails | Review the aims at the start and interrupt accusations. |
 
 ## Section 15. Training mentors to facilitate Circles
 
@@ -265,7 +283,7 @@ The course takes at least eight hours and includes practical exercises.
 - The Facilitator's Code, appeals and case discussions.
 - Separate support circles.
 - Recognising and addressing power imbalances.
-- Knowing when to pause or stop a meeting.
+- Responding to escalation and knowing when to stop a meeting.
 - Keeping records and following up on agreements.
 
 Observe two Circles and co-facilitate a third with an experienced colleague.
@@ -274,34 +292,28 @@ Review cases with an experienced facilitator or outside mediator every quarter a
 
 ## Section 16. Examples and Templates
 
-### 16.1. Template of a Reconciliation Agreement
+### 16.1. What to Include in the Agreement
 
 ```
-RECONCILIATION AGREEMENT
-Date: _______________
-Community: _______________
-Facilitator: _______________
-
-The parties to the conflict:
-  Victim: _______________
-  Offender: _______________
-
-The parties have reached the following agreement:
-
-1. The offender acknowledges the harm caused (brief description: _______________).
-2. Actions to repair the harm:
-   a. ________________________________________
-   b. ________________________________________
-   c. ________________________________________
-3. Deadline for completion: _______________
-4. Person responsible for monitoring compliance: _______________
-5. If a deadline slips, we agree to: _______________
-6. Support from the community and next check-in date: _______________
-
-Signatures:
-  Victim: _______________
-  Offender: _______________
-  Facilitator: _______________
+AGREEMENT TO REPAIR THE HARM
+Community __________________
+1. Person harmed __________________
+   Person responsible __________________
+   Facilitator __________________
+2. Describe what happened and the harm caused in one sentence both parties agree on __________________
+3. Actions the person responsible undertakes, with a deadline and
+   a way to verify each one
+   a. __________________ by __________ verified by __________________
+   b. __________________ by __________ verified by __________________
+   c. __________________ by __________ verified by __________________
+4. Commitments of supporters and the community, if any __________________
+5. Who will check progress and when __________________
+6. What to do if a deadline slips and when to speak again __________________
+7. Date and signatures
+   Date __________________
+   Person harmed __________________
+   Person responsible __________________
+   Facilitator __________________
 ```
 
 ### 16.2. An example without a joint meeting
@@ -312,7 +324,7 @@ After the authorities reached a decision, the neighbour agreed to a separate con
 
 ## Frequently Asked Questions and Practical Cases
 
-### 1. "What to do if the offender refuses to participate in the Reconciliation Circle?"
+### 1. What if the person who caused harm declines the Circle?
 
 Accept the refusal. Ask the person harmed what help they need now. Consider charter issues separately. If there's a threat or a crime, follow Section 9.
 
@@ -328,8 +340,8 @@ Cancel the joint meeting. Offer separate support (Section 3). Even a written apo
 
 Explain who applied pressure, what information was withheld or what new facts have emerged. File your complaint within 14 days of the meeting. The council has seven days to review it (Section 7).
 
-### 5. "How to resolve conflicts in a community where there is a power imbalance (for example, a boss and a subordinate)?"
+### 5. What if one party has power over the other, as a manager does over an employee?
 
 Ask an outside mediator to speak to each person in private. Could the employee decline without risking their job? If they fear reprisals, don't hold a Circle. If both freely agree, let the employee speak first and record commitments by the manager that can be verified.
 
-*This document is part of the "Spiral of Consciousness" system. When distributing, be sure to include a reference to the full set of modules.*
+*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

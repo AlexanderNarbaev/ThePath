@@ -1,77 +1,77 @@
 ---
 module_number: 99
 title: Wissenschaftliche und philosophische Grundlagen
-subtitle: Was wir testen können und wo ethisches Urteilsvermögen beginnt
+subtitle: Was sich überprüfen lässt und wo die ethische Entscheidung beginnt
 lang: de
 ---
 
-## Was wir testen können
+## Was lässt sich überprüfen?
 
-Kannst du ein Kapitel beenden, ohne deinen Platz zu verlieren, wenn du Benachrichtigungen ausschaltest? Sie können es ausprobieren und sehen. Ob Sie den Abend mit Lesen verbringen, wenn ein Freund auf Ihren Anruf wartet, ist eine andere Frage.
+Kannst du ein Kapitel ohne Ablenkung zu Ende lesen, wenn du die Benachrichtigungen ausschaltest? Probier es selbst aus. Ob du den Abend überhaupt mit Lesen verbringen möchtest, wenn ein Freund auf deinen Anruf wartet, musst du selbst entscheiden.
 
-Der Kanon beginnt mit zwei Axiomen. Unsere Handlungen als bewusste Wesen haben reale Konsequenzen, und die Zukunft steht unseren Entscheidungen offen. Das Bewusstsein zu bewahren ist eines der vier Prinzipien der Spirale. Die Erfahrung kann uns sagen, ob eine bestimmte Praxis uns hilft, nach dieser Wahl zu leben. Wenn es im Weg steht, können wir die Praxis ändern.
+Der Kanon beginnt mit zwei Axiomen. Unser Handeln hat reale Folgen. Die Zukunft ist offen und hängt von unseren Entscheidungen ab. Das Bewusstsein zu bewahren gehört zu den vier Prinzipien der Spirale. Die Erfahrung zeigt, ob eine bestimmte Übung uns hilft, im Einklang mit dieser Entscheidung zu leben. Steht sie uns im Weg, sollten wir sie überdenken.
 
 ## 1. Der zweite Hauptsatz der Thermodynamik und Negentropie
 
-Die Entropie eines isolierten Systems kann nicht abnehmen. Ein lebendiger Organismus tauscht Materie und Energie mit seiner Umgebung aus. Es kann die innere Ordnung aufrechterhalten, während die Gesamt-Entropie des Organismus und seiner Umgebung zunimmt.
+Die Entropie eines isolierten Systems nimmt nicht ab. Ein lebender Organismus tauscht Materie und Energie mit seiner Umgebung aus. Ordnung in seinem Inneren ist mit einer Zunahme der Gesamtentropie von Organismus und Umgebung vereinbar.
 
-In What Is Life? (1944) beschrieb Erwin Schrödinger dies als Nahrung von „negativer Entropie.“ Ilya Prigogine untersuchte, wie Muster wie chemische Wellen weit vom Gleichgewicht entfernt bestehen können. Physiker nennen sie dissipative Strukturen.
+In seinem Buch „Was ist Leben?“ (1944) schrieb Erwin Schrödinger, ein Organismus ernähre sich von „negativer Entropie“. Ilya Prigogine untersuchte, wie fern vom Gleichgewicht stabile Strukturen entstehen, etwa Wellen in chemischen Reaktionen. Man nennt sie dissipative Strukturen.
 
-Die Spirale benutzt "Negentropie" als Metapher. Das Durchsortieren verstreuter Notizen könnte aufzeigen, warum ein gemeinsames Projekt auseinandergebrochen ist. Man kann den Wert dieser Entdeckung nicht in Einheiten der Entropie messen. Auch in der Informationstheorie misst die Shannon-Entropie die Unsicherheit einer Nachricht, bevor sie ankommt. Es sagt uns nichts über die Bedeutung der Botschaft aus.
+Die Spirale verwendet „Negentropie“ als Metapher. Du ordnest verstreute Notizen und verstehst endlich, warum ein gemeinsames Projekt gescheitert ist. Den Wert dieser Erkenntnis kannst du nicht in Entropieeinheiten messen. Auch in der Informationstheorie beschreibt die Shannon-Entropie die Ungewissheit über eine Nachricht vor ihrem Empfang. Über den Sinn der Nachricht sagt sie nichts aus.
 
 ## 2. Aufmerksamkeit und digitale Gewohnheiten
 
-Sie nehmen Ihr Telefon, um die Zeit zu überprüfen. Zehn Minuten später scrollst du immer noch. Das vierte Prinzip der Spirale, "Bewusstsein bewahren und vermehren", hat hier eine tägliche Anwendung. Vielleicht möchtest du selbst entscheiden, wie du diese zehn Minuten verbringen willst.
+Du nimmst das Handy, um nach der Uhrzeit zu sehen. Zehn Minuten später liest du immer noch im Feed. Das vierte Prinzip der Spirale, „Bewahre und erweitere das Bewusstsein“, hat auch diese alltägliche Bedeutung. Du möchtest selbst entscheiden, wofür du diese zehn Minuten nutzt.
 
-Versuchen Sie eine der Digital Shield-Praktiken über mehrere Abende hinweg.
+Eine Übung aus dem „digitalen Schild“ kannst du an ein paar Abenden ausprobieren.
 
-1. Wähle etwas, das du regelmäßig machst, wie zum Beispiel lesen. Notieren Sie, wie oft Sie anhalten und warum.
-2. Einen anderen Abend lasst ihr die gleiche Zeit lang, ohne dass ihr unwesentliche Benachrichtigungen erhaltet. Lasse einen Weg für Menschen in deiner Nähe, um dich im Notfall zu erreichen.
-3. Vergleiche deine Notizen. Könnten Sie dem Argument des Autors folgen? Haben Sie öfter Ihr Telefon überprüft, weil Sie Angst hatten, einen Anruf zu verpassen?
+1. Wähle eine vertraute Tätigkeit, etwa Lesen. Notiere, wie oft du sie unterbrechen musstest und warum.
+2. Schalte an einem anderen Abend für dieselbe Zeit unnötige Benachrichtigungen aus. Sorge dafür, dass deine Angehörigen dich im Notfall erreichen können.
+3. Vergleiche die Notizen. Konntest du dem Gedankengang des Autors folgen? Hast du aus Sorge, einen Anruf zu verpassen, öfter aufs Handy geschaut?
 
-Studien zu Aufmerksamkeitspraktiken fordern eine ähnliche Sorgfalt. Britta Hölzel, Sara Lazar und Kollegen berichteten 2011 von einer erhöhten grauen Substanzkonzentration im linken Hippocampus nach einem achtwöchigen Achtsamkeitskurs. Im Jahr 2022 haben Tammi Kral und Kollegen zwei randomisierte Studien mit 218 Teilnehmern zusammengefasst. Nach dem Kurs fanden sie keine statistisch signifikanten Unterschiede in strukturellen Veränderungen des Gehirns zwischen den Teilnehmern, die den Kurs besuchten, und den Kontrollgruppen.
+Ähnliche Sorgfalt lohnt sich bei Studien zu Aufmerksamkeitsübungen. Britta Hölzel, Sara Lazar und ihr Team berichteten 2011 nach einem achtwöchigen Achtsamkeitskurs über eine höhere Konzentration grauer Substanz im linken Hippocampus. 2022 führten Tammi Kral und ihr Team Daten aus zwei randomisierten Studien mit insgesamt 218 Teilnehmern zusammen. Nach einem solchen Kurs fanden sie bei den Veränderungen der Hirnstruktur keine statistisch signifikanten Unterschiede gegenüber den Kontrollgruppen.
 
-Wir haben wenig Grundlage, um nach acht Wochen spezifische Veränderungen in der Hirnstruktur zu versprechen. Um herauszufinden, ob sich das Lesen leichter anfühlt, achte darauf, was beim Lesen passiert.
+Es gibt keine Grundlage dafür, nach acht Wochen ganz bestimmte Veränderungen im Gehirn zu versprechen. Ob dir das Lesen leichter fällt, kannst du daran beurteilen, wie du liest.
 
 ## 3. Evolutionäre Ethik und Kooperation
 
-Peter Kropotkin sammelte Beispiele für die Zusammenarbeit zwischen Tieren und Menschen in Mutual Aid: A Factor of Evolution (1902). William Hamilton beschrieb später Bedingungen, unter denen Selektion helfende Verwandte begünstigt. Robert Trivers untersuchte, wie sich gegenseitige Hilfe zwischen nicht verwandten Individuen entwickeln kann.
+In „Gegenseitige Hilfe in der Tier- und Menschenwelt“ (1902) sammelte Peter Kropotkin Beispiele für Zusammenarbeit bei Tieren und bei Menschen. Später beschrieb William Hamilton, unter welchen Bedingungen die natürliche Selektion Hilfe für Verwandte begünstigt. Robert Trivers untersuchte, wie sich gegenseitige Hilfe auch zwischen nicht verwandten Individuen etablieren kann.
 
-Ein Nachbar leiht dir ein Werkzeug, obwohl du heute nichts zu bieten hast. Einen Monat später helfen Sie bei Reparaturen. Das ist direkte Gegenseitigkeit. Wenn dir ein anderer Nachbar hilft, nachdem er gehört hat, wie du dem ersten geholfen hast, kommt dein Ruf ins Spiel. In seinem 2006 erschienenen Papier über fünf Mechanismen für die Entwicklung der Kooperation nennt Martin Nowak diese indirekte Gegenseitigkeit. Er diskutiert auch Verwandtenselektion, Netzwerk-Reziprozität und Gruppenselektion.
+Ein Nachbar leiht dir ein Werkzeug, obwohl du ihm heute nichts zurückgeben kannst. Einen Monat später hilfst du ihm bei einer Reparatur. Das ist direkte Gegenseitigkeit. Hilft dir ein anderer Nachbar, weil er von deiner Hilfe für den ersten erfahren hat, spielt dein Ruf eine Rolle. Martin Nowak nennt das in seinem Aufsatz über fünf Mechanismen der Evolution von Kooperation (2006) indirekte Gegenseitigkeit. Er behandelt auch Verwandtenselektion, Verbindungen in Netzwerken und Selektion zwischen Gruppen.
 
-### Wenn es sich auszahlt, einen Deal zu brechen
+### Wann lohnt es sich, eine Vereinbarung zu brechen?
 
-In einer einzelnen Runde des Gefangenendilemmas kann jeder Spieler durch Überfall gewinnen, auch wenn der andere kooperiert. Wenn aber beide fehlschlagen, verdient jeder weniger, als wenn beide kooperiert hätten. Wenn die gleichen Spieler immer wieder aufeinander treffen, kann sich ein schneller Gewinn als kostspielig erweisen.
+In einer einzelnen Runde des Gefangenendilemmas ist es für den Spieler vorteilhafter, den Partner zu hintergehen, selbst wenn dieser kooperiert. Hintergehen sich beide, bekommt jeder weniger als bei gegenseitiger Kooperation. Treffen dieselben Partner wiederholt aufeinander, kann ein einmaliger Gewinn teuer werden.
 
-Tit for Tat gewann die Turniere, die Robert Axelrod in The Evolution of Cooperation (1984) beschreibt. Der Spieler kooperiert zuerst, dann kopiert er den vorherigen Zug des anderen Spielers. Der Erfolg hängt von den Regeln und davon ab, wer sonst noch spielt. Ein einziger Fehler kann dazu führen, dass zwei Spieler, die diese Strategie anwenden, Runden lang Vergeltungstausche austauschen.
+Bei den Turnieren, die Robert Axelrod in „Die Evolution der Kooperation“ (1984) beschreibt, siegte die Strategie Tit for Tat. In der ersten Runde kooperiert der Spieler, danach wiederholt er den jeweils letzten Zug seines Partners. Der Erfolg hängt von den Spielregeln und den Mitspielern ab. Macht einer versehentlich einen Fehler, können zwei solche Spieler einander lange Gleiches mit Gleichem vergelten.
 
-Ein Spieler kann darauf zählen, dass ein Partner einen Verrat verzeiht. Eine bedrohte Person könnte sich anpassen. Die Beobachtung dessen, was Menschen tun, kann uns nicht allein sagen, was sie zu tun berechtigt sind. Die Spirale lehnt Tötung, Folter und Versklavung aus ethischen Gründen ab. Abschnitt 2 des Kanon legt den genauen Umfang der Verbote fest.
+Ein Spieler kann darauf setzen, dass der Partner ihm die Täuschung verzeiht. Ein Mensch, dem Gewalt angedroht wird, kann sich fügen. Allein aus der Beobachtung, wie Menschen handeln, lässt sich nicht ableiten, was sie tun dürfen. Die Spirale lehnt Tötung, Folter und Versklavung aus ethischen Gründen ab. Abschnitt 2 des Kanons legt die genauen Grenzen der Verbote fest.
 
 ## 4. Systemdenken und langfristige Planung
 
-Stellen Sie sich eine Wahl zwischen 1.000 Rubel heute und 1.200 im Monat ab jetzt vor. Verschieben Sie nun beide Zahlungen zehn Jahre in die Zukunft. Wenn du heute die Tausend Euro nimmst, aber in zehn Jahren auf den zusätzlichen Monat wartest, hat sich deine Präferenz geändert, obwohl die Belohnung für das Warten dieselbe ist.
+Stell dir vor, du kannst heute 1.000 Rubel oder in einem Monat 1.200 Rubel bekommen. Verschiebe beide Zahlungen um zehn Jahre. Würdest du im ersten Fall die 1.000 Rubel sofort nehmen, im zweiten aber den zusätzlichen Monat warten, hätte sich deine Wahl geändert, obwohl dir das Warten in beiden Fällen gleich viel einbringt.
 
-Dies kann ein Zeichen für eine gegenwärtige Voreingenommenheit sein. Ein Modell, das hyperbolische Diskontieren, beschreibt, wie Menschen bereitwilliger werden, auf eine größere Belohnung zu warten, wenn beide Daten zurückgehen. Wenn deine Miete heute fällig ist, gibt es natürlich noch einen Grund, die Tausend zu nehmen.
+Darin kann sich eine Vorliebe für die Gegenwart zeigen. Ein Modell für dieses Verhalten, die hyperbolische Diskontierung, beschreibt, wie mit wachsender zeitlicher Entfernung beider Termine die Bereitschaft steigt, auf eine größere Belohnung zu warten. Ist heute die Miete fällig, gibt es aber auch einen anderen Grund, die 1.000 Rubel zu nehmen.
 
-Eine Stadt steht vor einem ähnlichen Problem, wenn sie ein platztes Rohr reparieren und eine veraltete Wasserleitung ersetzen muss. Die Spirale schlägt zwei Möglichkeiten vor, um zukünftige Kosten zu berücksichtigen.
+Eine Stadt steht vor einem ähnlichen Problem, wenn sie einen Rohrbruch beheben und zugleich das alte Wasserleitungsnetz ersetzen muss. Die Spirale schlägt zwei Wege vor, künftige Kosten zu berücksichtigen.
 
-- Ein Fonds für zukünftige Generationen stellt einen Teil der heutigen Einnahmen für langfristige Bedürfnisse zur Seite (Modul 7).
-- Der Zukunftsrat veröffentlicht seine Bewertung von Gesetzesvorschlägen. Im Vollmodell kann der Rat ein Veto gegen einen Gesetzesentwurf einlegen. Das Parlament kann das Veto mit einer Zweidrittelmehrheit und einer öffentlichen Erklärung überwinden (Module 8 und 13).
+- Ein Fonds für künftige Generationen erlaubt es, einen Teil der heutigen Einnahmen für langfristige Aufgaben zurückzulegen (Modul 7).
+- Der Zukunftsrat veröffentlicht seine Einschätzung der Folgen eines Gesetzentwurfs. In der vollständigen Fassung des Modells hat er ein Vetorecht. Das Parlament kann das Veto mit einer Zweidrittelmehrheit und einer öffentlichen Begründung überstimmen (Module 8 und 13).
 
-Nick Bostrom und Toby Ord haben über Risiken für die Zukunft der Menschheit geschrieben. Ord erforscht sie in The Precipice (2020). William MacAskill beschäftigt sich in What We Own the Future (2022) mit unseren Verpflichtungen gegenüber entfernten Nachkommen. In der Spirale ist das Vorwärtsdenken eines von vier Prinzipien. Wie viele zukünftige Leben ein Projekt auch retten kann, es kann nicht rechtfertigen, jemanden heute zu quälen.
+Nick Bostrom und Toby Ord schreiben über Risiken für die Zukunft der Menschheit, Ord etwa in *The Precipice* (2020). William MacAskill erörtert in *What We Owe the Future* (2022) unsere Pflichten gegenüber fernen Nachkommen. Weit vorauszudenken ist eines der vier Prinzipien der Spirale. Wie viele künftige Leben ein Projekt auch zu retten verspricht, es gibt niemandem das Recht, heute einen Menschen zu foltern.
 
 ## 5. Philosophische Parallelen
 
-**Stoizismus.** Epiktetos schlägt eine nützliche Unterscheidung für die abendliche Reflexion vor. Trenne das, was dir obliegt, von dem, was außerhalb deiner Kontrolle liegt. Du könntest dich entschuldigen. Die andere Person konnte es annehmen oder ablehnen.
+**Stoizismus.** Eine Unterscheidung von Epiktet eignet sich für den Rückblick am Abend. Trenne, was in deiner Hand lag, von dem, was du nicht beeinflussen konntest. Du konntest dich entschuldigen. Ob der andere die Entschuldigung annahm oder ablehnte, entschied er selbst.
 
-**Buddhismus.** Ein Aspekt der Achtsamkeit (Sati), der Spiralpraktizierenden vertraut ist, ist die Beobachtung, wohin die Aufmerksamkeit abgewandert ist. Diese Übung allein sagt uns wenig über buddhistische Berichte über Leiden und Befreiung aus.
+**Buddhismus.** An der Achtsamkeitspraxis (*sati*) ist der Spirale die Gewohnheit vertraut, zu bemerken, wohin die Aufmerksamkeit gewandert ist. Wer diese Übung kennt, weiß damit noch wenig über das buddhistische Verständnis von Leiden und Befreiung.
 
-**Ubuntu.** Eine Übersetzung des Zulu-Ausdrucks „Umuntu ngumuntu ngabantu“ lautet: „Ein Mensch wird durch andere Menschen zu einem Menschen.“ Desmond Tutu schrieb darüber, wie die Demütigung anderer unsere eigene Menschlichkeit verringert. Modul 11 erforscht diese Idee in einer Debatte über die Grenzen der Gemeinschaftsautorität.
+**Ubuntu.** Der Zulu-Ausdruck „Umuntu ngumuntu ngabantu“ lässt sich mit „Ein Mensch wird durch andere Menschen zum Menschen“ wiedergeben. Desmond Tutu schrieb darüber, wie wir unsere eigene Menschlichkeit mindern, wenn wir andere demütigen. In Modul 11 klingt der Gedanke im Streit um die Grenzen der Macht einer Gemeinschaft an.
 
-**Der russische Kosmismus.** Nikolai Fjodorows "gemeinsames Anliegen" war die Überwindung des Todes. Konstantin Tsiolkovsky stellte sich eine Zukunft für die Menschheit im Weltraum vor. Vladimir Vernadsky schrieb über die Noosphäre und wie wissenschaftliches Denken den Planeten verändert. Die Spirale teilt das Ausmaß dieser Ambitionen unter der Bedingung, dass die Menschen selbst entscheiden, ob sie teilnehmen wollen.
+**Russischer Kosmismus.** Nikolai Fjodorow verband die „gemeinsame Aufgabe“ mit der Überwindung des Todes, Konstantin Ziolkowski die Zukunft des Menschen mit dem Weltraum. Wladimir Wernadski schrieb über die Noosphäre und darüber, wie wissenschaftliches Denken den Planeten verändert. Der Spirale liegt die Größe dieser Vorhaben nahe, solange die Menschen selbst entscheiden, ob sie an der gemeinsamen Aufgabe mitwirken.
 
-**Immanuel Kant.** Eine Formulierung des kategorischen Imperativs verlangt, dass wir die Menschen als Zwecke an sich behandeln und verbietet, sie nur als Mittel zu benutzen. Vergleichen Sie dies mit dem dritten Verbot des Kanons. Wenn du einen Freiwilligen über den Zweck einer Spendenaktion belügst, nutzt du diese Person, auch wenn sie jederzeit frei ist, zu gehen.
+**Immanuel Kant.** Eine Formulierung des kategorischen Imperativs verlangt, den Menschen als Zweck zu achten, und verbietet, ihn ausschließlich als Mittel zu benutzen. Vergleiche das mit dem dritten Verbot des Kanons. Wer einen Helfer über den Zweck einer Spendensammlung täuscht, benutzt ihn bereits, auch wenn der Helfer jederzeit gehen kann.
 
 **Konfuzius.** In den Analekten (13.23) unterscheidet Konfuzius Harmonie von Gleichförmigkeit. In einem Versöhnungskreis können sich zwei Menschen darauf einigen, wie sie den Schaden wiedergutmachen können, und sich dennoch unterschiedlich an den Tag des Streits erinnern.
 
-*Dieses Dokument ist Teil der Spirale des Bewusstseins. Bitte verlinken Sie auf die vollständige Reihe von Modulen, wenn Sie es teilen.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

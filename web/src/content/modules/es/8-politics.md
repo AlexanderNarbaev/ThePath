@@ -35,7 +35,7 @@ La Espiral propone distintos procedimientos para la comunidad y el Estado. En un
 
 En la sociocracia, cada círculo tiene tareas propias. Sus integrantes buscan una decisión a la que nadie tenga objeciones fundadas.
 
-- La asamblea general o círculo de base reúne a todos los miembros de pleno derecho. Aprueba los estatutos y fija los objetivos comunes. Cada Seguidor y cada Practicante tiene un voto. Las visitas y los Simpatizantes pueden intervenir en las reuniones abiertas. Debatir en la Asamblea de la Razón por sí solo no modifica los estatutos.
+- La asamblea general o círculo de base reúne a todos los miembros de pleno derecho. Aprueba los estatutos y fija los objetivos comunes. Cada Seguidor y cada Practicante tiene un voto. Los invitados y los Simpatizantes pueden intervenir en las reuniones abiertas. Debatir en la Asamblea de la Razón por sí solo no modifica los estatutos.
 - Los círculos operativos se encargan de proyectos concretos, como el huerto o el taller.
 - El círculo de mentores apoya a los miembros y cuida la calidad de las prácticas.
 - El círculo de coordinadores organiza el trabajo entre los grupos.
@@ -48,7 +48,7 @@ En la sociocracia, cada círculo tiene tareas propias. Sus integrantes buscan un
 4. Modifica la propuesta para resolver el problema.
 5. Vuelve a preguntar a cada integrante. Si nadie tiene objeciones fundadas, la propuesta queda aprobada.
 
-Para elegir a alguien sin que nadie presente su propia candidatura, define primero las funciones del cargo. Luego cada participante propone a otra persona y explica sus motivos. Por ejemplo, «Irina conoce nuestras cuentas mejor que nadie». Tras discutir los motivos, comprueba que tanto el círculo como Irina estén de acuerdo.
+Para elegir a alguien sin que nadie presente su propia candidatura, define primero las funciones del cargo. Luego cada participante propone a otra persona y explica sus motivos. Por ejemplo, «Irina es quien mejor lleva las cuentas». Tras discutir los motivos, comprueba que tanto el círculo como Irina estén de acuerdo.
 
 El doble enlace consiste en que dos personas participan en ambos círculos. El círculo de coordinadores envía a un coordinador al taller y el taller elige a su representante en el círculo de coordinadores. Si discrepan, ambos pueden explicar su postura de primera mano.
 
@@ -99,7 +99,7 @@ Cerrar una línea de ferrocarril deficitaria puede suponer un ahorro este año. 
 
 1. **Veto.** El Consejo puede bloquear un proyecto de ley que amenace la supervivencia de la humanidad, vulnere alguna de las tres prohibiciones o cause daños irreversibles a las generaciones futuras. Para levantar el veto, el parlamento necesita dos tercios de los votos y debe justificar su decisión públicamente. Las prohibiciones constitucionales siguen vigentes sea cual sea el resultado.
 2. **Seguimiento e informes.** El Consejo publica un informe anual, *El estado del futuro*, en el que evalúa los efectos de las políticas públicas a 50, 100 y 500 años.
-3. **Acceso a la información.** Puede exigir al gobierno y al parlamento toda la información necesaria para la evaluación ética.
+3. **Acceso a la información.** El gobierno y el parlamento deben facilitar al Consejo toda la información que solicite para su evaluación ética.
 4. **Audiencias públicas.** Puede convocarlas para tratar asuntos como la edición genética, la inteligencia artificial fuerte, la colonización del espacio y la política nuclear.
 
 ### 4.4. Garantías de independencia
@@ -173,7 +173,7 @@ Las comunidades eligen con quién colaborar. Las decisiones de un grupo no oblig
 
 ## 9. El consejo de la comunidad y la asamblea general
 
-La asamblea general suele reunirse una vez al mes. Un tercio de los miembros puede solicitar una reunión extraordinaria. Para modificar los estatutos se requiere un cuórum de dos tercios de todos los miembros. La asamblea admite a nuevos integrantes, aprueba el presupuesto y los gastos que superen el límite acordado y decide sobre divisiones y fusiones. Elige al consejo y puede revocar el mandato de cualquiera de sus integrantes.
+La asamblea general suele reunirse una vez al mes. Un tercio de los miembros puede exigir que se convoque una reunión extraordinaria. Para modificar los estatutos se requiere un cuórum de dos tercios de todos los miembros. La asamblea admite a nuevos integrantes, aprueba el presupuesto y los gastos que superen el límite acordado y decide sobre divisiones y fusiones. Elige al consejo y puede revocar el mandato de cualquiera de sus integrantes.
 
 El consejo tiene entre tres y cinco miembros. Cada mandato dura uno o dos años y nadie puede ejercer dos mandatos consecutivos. Entre reuniones, el consejo administra el presupuesto aprobado, representa a la comunidad y convoca las asambleas. En una emergencia, actúa de inmediato y luego rinde cuentas. El consejo no puede modificar las decisiones de la asamblea. La asamblea sí puede revocar las del consejo.
 

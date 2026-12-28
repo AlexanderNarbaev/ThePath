@@ -1,197 +1,197 @@
 ---
 module_number: 2
 title: Ethik und Tugenden
-subtitle: Ehrenkodex, Ethik der Macht und Gewalt
+subtitle: Ehrenkodex und Ethik im Umgang mit Macht und Gewalt
 lang: de
 version: '1.1'
 ---
 
-## 1. Abschnitt: Verbote und Grundsätze
+## Abschnitt 1. Verbote und Grundsätze
 
-Niemand in der Gemeinde hat ein einziges Verbot gebrochen. Doch ein Mitglied hat seit drei Monaten die Schichten aller anderen abgedeckt. Wer wird sich anbieten, die Leitung zu übernehmen?
+In der Gemeinschaft hat niemand gegen eines der drei Verbote verstoßen. Doch schon den dritten Monat in Folge übernimmt ein Mitglied für alle anderen den Dienst. Wer bietet an, es abzulösen?
 
 Der Kanon verbietet vorsätzliches Töten, Folter und Versklavung. Die einzige Ausnahme vom ersten Verbot betrifft den Schutz von Leben (Abschnitt 3.1). Die vier Prinzipien des Gedeihens helfen uns, unter den verbleibenden Möglichkeiten zu wählen.
 
-| Prinzip | Eine Frage, die man sich vor der Entscheidung stellen sollte |
+| Prinzip | Frage vor der Entscheidung |
 |-----------|----------------------------------|
-| Entwickle dich selbst | Was konnte ich lernen? |
-| Erstellen und helfen | Wer könnte meine Hilfe brauchen? |
-| Denken Sie langfristig | Wer wird für die heutigen Gewinne bezahlen? |
-| Bewusstsein bewahren und vermehren | Was erregt meine Aufmerksamkeit? |
+| Entwickle dich weiter | Was kann ich lernen? |
+| Schaffe etwas und hilf anderen | Wer könnte meine Hilfe brauchen? |
+| Denk weit voraus | Wer zahlt für den heutigen Vorteil? |
+| Bewahre und erweitere das Bewusstsein | Worauf verwende ich meine Aufmerksamkeit? |
 
-Diese Prinzipien leiten unsere Entscheidungen. Ein Ausfall ist kein Grund, jemanden auszuschließen.
+Diese Prinzipien geben Orientierung. Wer einmal eine Übung auslässt, wird deswegen nicht aus der Gemeinschaft ausgeschlossen.
 
 ## Abschnitt 2. Die vier Prinzipien des Gedeihens in der Praxis
 
-### 2.1. Entwickle dich selbst
+### 2.1. Entwickle dich weiter
 
-Einen schwierigen Text zu lesen, genug Schlaf zu bekommen und jemanden zu hören, kann genauso schwierig sein. Wähle etwas aus, das du morgen wieder machen könntest. Lies eine Seite pro Tag oder verbringe 20 Minuten mit einem Lehrbuch. Versuche einmal pro Woche eine halbe Stunde damit zu verbringen, eine neue Fähigkeit zu erlernen.
+Einen schwierigen Text zu lesen, genug zu schlafen und jemanden ausreden zu lassen, kann gleichermaßen schwerfallen. Wähle etwas, das du morgen wiederholen kannst. Lies zum Beispiel eine Seite am Tag oder arbeite 20 Minuten mit einem Lehrbuch. Versuch einmal in der Woche, dir eine halbe Stunde für eine neue Fertigkeit zu nehmen.
 
-### 2.2. Erstellen und Hilfe
+### 2.2. Schaffe etwas und hilf anderen
 
-Einen Garten anzubauen, einen kaputten Stuhl zu reparieren und einen Nachbarn zu unterrichten, das alles zählt. Wenn du die Energie hast, gib zwei Stunden pro Woche für das Projekt eines anderen. Sage ihnen im Voraus, wann du aufhören musst.
+Auch ein Garten, den du angelegt hast, ein reparierter Gegenstand oder eine Stunde Unterricht für den Nachbarn zählen. Wenn du die Kraft hast, nimm dir zwei Stunden pro Woche für die Aufgabe eines anderen Menschen. Sag im Voraus, wann du aufhören musst.
 
-### 2.3. Denken Sie langfristig
+### 2.3. Denk weit voraus
 
-Zukünftige Generationen haben bei der heutigen Sitzung keine Stimme. Schreibe vor einer großen Entscheidung einen Satz darüber, was sie deine Enkelkinder kosten wird. Der Kanon bittet uns, mindestens hundert Jahre in die Zukunft zu blicken, idealerweise tausend, zehntausend oder sogar eine Million. Versuche, eine "Saatliste" von Dingen zu führen, die du anfängst und die dich überleben werden.
+Künftige Generationen haben bei der heutigen Versammlung kein Stimmrecht. Schreib vor einer großen Entscheidung in einem Satz auf, was sie deine Enkel kosten wird. Der Kanon schlägt vor, mindestens hundert Jahre vorauszudenken, nach Möglichkeit tausend, zehntausend oder sogar eine Million Jahre. Versuch es mit einer „Saatliste“. Was säst du heute, das einst ohne dich aufgehen wird?
 
-### 2.4. Bewusstsein bewahren und vermehren
+### 2.4. Bewahre und erweitere das Bewusstsein
 
-Versuche, eine Stunde pro Tag weg von Nachrichten und einen Abend pro Woche weg von Bildschirmen zu verbringen. Achte darauf, was du mit der Zeit machst. Wenn Sie wieder zu Ihrem Telefon greifen, denken Sie an das Digital Shield in Modul 3.
+Versuch, täglich eine Stunde ohne Nachrichtenfeeds und einen Abend pro Woche ohne Bildschirme zu verbringen. Achte darauf, wofür du die freie Zeit nutzt. Wenn du wieder zum Handy greifst, denk an den „digitalen Schild“ aus Modul 3.
 
-## Abschnitt 3. Die Ethik der Macht und Gewalt
+## Abschnitt 3. Ethik im Umgang mit Macht und Gewalt
 
-Polizeibeamte, Soldaten, Richter und Gefängnispersonal treffen Entscheidungen, die die Freiheit und das Leben anderer Menschen betreffen. Die Spirale setzt hier ethische Grenzen. Die lokale Gesetzgebung bestimmt, welche Befugnisse jede Rolle hat.
+Polizisten, Soldaten, Richter und Bedienstete im Strafvollzug treffen Entscheidungen, von denen die Freiheit und das Leben anderer Menschen abhängen. Hier geht es um die ethischen Grenzen der Spirale. Welche Befugnisse die Einzelnen haben, bestimmt das Recht ihres Landes.
 
 ### 3.1. Strenge Grenzen für den Einsatz von Gewalt
 
-Die Spirale erlaubt nur notwendige und verhältnismäßige Kraft in drei Umständen.
+Die Spirale lässt Gewalt nur in drei Fällen zu und auch dann nur, soweit sie notwendig und verhältnismäßig ist.
 
-1. Um dein Leben oder das eines anderen zu verteidigen.
-2. Um die Gewalt zu stoppen, die jetzt geschieht.
+1. Um das eigene Leben oder das eines anderen Menschen zu schützen.
+2. Um eine laufende Gewalttat zu beenden.
 3. Um eine rechtmäßige Gerichtsentscheidung nach einer fairen und offenen Verhandlung durchzusetzen.
 
 **Tödliche Gewalt ist nur zulässig, um eine direkte, unmittelbar bevorstehende und nachgewiesene Gefahr für das eigene Leben oder das eines anderen Menschen abzuwehren.** Jeder Einsatz muss anschließend öffentlich überprüft werden. Ein Gerichtsbeschluss allein genügt nicht.
 
-Niemals Gewalt anwenden, um Eigentum zu schützen, Rache zu suchen, einzuschüchtern, ohne Gerichtsverfahren zu bestrafen, friedliche Proteste zu unterdrücken oder Informationen zu erlangen.
+Gewalt zum Schutz von Eigentum, aus Rache oder zur Einschüchterung ist unzulässig. Ebenso unzulässig ist sie, um jemanden ohne Gerichtsverfahren zu bestrafen, friedlichen Protest zu unterdrücken oder Informationen zu erzwingen.
 
-### 3.2. Strafrechtliche Anordnungen
+### 3.2. Verbrecherischer Befehl
 
-Wenn ein Vorgesetzter einem Anhänger befiehlt, ein Verbot zu brechen, verlangt die Spirale, dass er sich weigert. Fragen Sie einen unabhängigen Anwalt nach den rechtlichen Folgen einer Ablehnung und wie Sie die Bestellung sicher melden können.
+Verlangt ein Vorgesetzter von einem Anhänger, auch nur eines der Verbote zu verletzen, muss der Anhänger den Befehl verweigern. Das verlangt die Spirale. Lass dich von einem unabhängigen Anwalt darüber beraten, welche rechtlichen Folgen die Verweigerung haben kann und wie du den Vorfall sicher meldest.
 
-Die Gemeinschaft hilft bei der Suche nach einem Anwalt, stellt einen Unterstützungskreis zusammen und greift auf ihre Reserven zurück, wenn die Person ein Einkommen verliert (Modul 7).
+Die Gemeinschaft hilft bei der Anwaltssuche und organisiert einen Unterstützungskreis. Verliert die Person ihr Einkommen, hilft die Gemeinschaft mit Geld aus der Rücklage (Modul 7).
 
 ### 3.3. Die Ethik des Richters
 
-Ein Richter, der die Prinzipien der Spirale teilt, muss:
-- **Sei unparteiisch.** Gerechtigkeit hängt nicht vom Status, der Herkunft oder den Überzeugungen des Angeklagten ab.
+Wer als Richter die Prinzipien der Spirale teilt, hat drei Pflichten.
+- **Unparteiisch urteilen.** Gerechtigkeit hängt weder von der gesellschaftlichen Stellung noch von der Herkunft oder den Überzeugungen des Angeklagten ab.
 - **Die Unschuldsvermutung aufrechterhalten.** Niemand darf bestraft werden, bevor seine Schuld in einem transparenten Verfahren nachgewiesen ist.
-- **Gewährleistung der Verhältnismäßigkeit der Strafe.** Die Strafe muss der Schwere des Schadens entsprechen und auf Wiederherstellung und Umerziehung gerichtet sein, nicht auf Vergeltung.
+- **Die Strafe angemessen bemessen.** Die Strafe muss der Schwere des Schadens entsprechen. Sie soll der Wiedergutmachung und der Resozialisierung dienen. Vergeltung ist kein Strafzweck.
 
-## Abschnitt 4. Das "schmutzige Hände"-Dilemma
+## Abschnitt 4. Das Dilemma der „schmutzigen Hände“
 
-Stellen Sie sich vor, ein Beamter genehmigt Folter, um herauszufinden, wo eine Bombe versteckt ist. Der Beamte übernimmt die persönliche Verantwortung und glaubt, dass die Entscheidung Leben retten wird.
+Stell dir vor, ein Vorgesetzter erlaubt, einen Festgenommenen zu foltern, um herauszufinden, wo eine Bombe versteckt ist. Er ist bereit, die Schuld auf sich zu nehmen, und glaubt, damit Leben zu retten.
 
-Der Inhaftierte weiß vielleicht nicht, wo sich die Bombe befindet, oder gibt den falschen Ort an. Der nächste Beamte wird noch einen Präzedenzfall haben, den er anführen kann. Selbst wenn das Ergebnis sicher wäre, macht der Kanon keine Ausnahme für Folter.
+Er kann sich in zweierlei Hinsicht irren. Weiß der Festgenommene überhaupt die Antwort? Wird er den richtigen Ort nennen? Die Erlaubnis bleibt als Präzedenzfall für den nächsten Vorgesetzten bestehen. Selbst wenn sich das Ergebnis genau vorhersagen ließe, gilt das Folterverbot des Kanons ausnahmslos.
 
-## Abschnitt 5. Fragen, über die sich die Leute nicht einig sind
+## Abschnitt 5. Streitfragen
 
-In diesem Abschnitt geht es um die Ethik von Entscheidungen. Kontaktieren Sie einen Arzt, wenn es um medizinische Versorgung geht, und einen lokalen Anwalt, wenn es rechtlich geht.
+Hier geht es um die ethische Seite von Entscheidungen. Wende dich für medizinische Hilfe an einen Arzt und kläre Rechtsfragen mit einem Juristen in deinem Land.
 
 ### 5.1. Die Todesstrafe
 
 Die Spirale lehnt die Todesstrafe ab.
 
 - Eine Verurteilung allein ist kein Beweis für eine direkte und unmittelbare Bedrohung des Lebens. Die Hinrichtung verletzt das erste Verbot.
-- Gerichte können Fehler machen. Wenn eine Person erst einmal hingerichtet wurde, kann eine unrechtmäßige Verurteilung niemals wieder rückgängig gemacht werden.
+- Gerichte können sich irren. Nach einer Hinrichtung lässt sich dieser Fehler nicht mehr wiedergutmachen.
 
-### 5.2. Euthanasie
+### 5.2. Aktive Sterbehilfe
 
-Befürworter der Euthanasie zitieren das Recht einer Person auf Erleichterung von unerträglichem Leiden. Sie schlagen mehrere Schutzmaßnahmen vor.
+Befürworter aktiver Sterbehilfe berufen sich auf das Recht auf Linderung unerträglichen Leidens. Sie knüpfen die Zulässigkeit an mehrere Bedingungen.
 
 - Die Krankheit ist unheilbar und die verfügbaren Behandlungen können das körperliche Leiden nicht lindern.
-- Der Patient hat die Fähigkeit zu entscheiden und hat seine Wünsche wiederholt und protokolliert zum Ausdruck gebracht.
-- Ein unabhängiges Gremium aus Klinikern und Ethikern hat die Umstände geprüft.
-- Die Unterstützer fordern eine möglichst humane und schmerzfreie Versorgung.
+- Der Patient ist entscheidungsfähig und hat seinen Willen mehrfach geäußert. Seine Aussagen sind dokumentiert.
+- Ein unabhängiges Gremium, dem auch Ärzte und Ethikfachleute angehören, hat die Umstände geprüft.
+- Die Befürworter fordern einen möglichst menschlichen und schmerzfreien Umgang mit dem Patienten.
 
 **Ein Konflikt bleibt.** Der Kanon sieht keine solche Ausnahme vom Verbot der vorsätzlichen Tötung vor. Keine Gemeinschaft darf eine solche Ausnahme schaffen, selbst wenn alle genannten Bedingungen erfüllt sind.
 
-### 5.3. Abtreibung
+### 5.3. Schwangerschaftsabbruch
 
-Dieses Modul schlägt einen ethischen Kompromiss vor. Bis zu 12 Wochen entscheidet die Frau für sich selbst. Nach 12 Wochen unterstützen die Autoren die Abtreibung, wenn die Schwangerschaft ihr Leben oder ihre Gesundheit bedroht oder wenn ein fetaler Zustand mit dem Leben unvereinbar ist.
+Dieses Modul schlägt einen ethischen Kompromiss vor. Bis zur Frist von 12 Wochen entscheidet die Frau selbst. Nach 12 Wochen befürworten die Autoren einen Schwangerschaftsabbruch, wenn Leben oder Gesundheit der Frau gefährdet sind oder der Fötus eine mit dem Leben unvereinbare Erkrankung oder Fehlbildung aufweist.
 
-Der Kanon legt keine solche Frist fest. Die Gemeinschaft hat kein Recht, eine Entscheidung aufzuerlegen oder die Frau zu beurteilen. Wenn sie die Schwangerschaft fortsetzen möchte, fragen Sie, welche Unterstützung ihre Familie benötigt.
+Der Kanon legt diese Frist nicht fest. Die Gemeinschaft darf der Frau weder eine Entscheidung aufzwingen noch sie verurteilen. Möchte sie die Schwangerschaft fortsetzen, frag sie, welche Hilfe ihre Familie braucht.
 
 ## Abschnitt 6. Tabelle der Tugenden und Laster
 
-Ein Zeuge könnte eine Tat mutig und ein anderer rücksichtslos nennen. Denke an einen bestimmten Vorfall und versuche zu erklären, wo du die Grenze ziehen würdest.
+Denk an eine Handlung, die eine Person mutig und eine andere leichtsinnig fand. Was wusste jede der beiden über das Risiko?
 
-| Tugend | Definition | Laster (und Mangel) | Vice (Überschuss) | Wie man trainiert |
+| Tugend | Bedeutung | Laster (Mangel) | Laster (Übermaß) | Übung |
 |--------|------------|-------------------|---------------|--------------|
-| **Courage** | Die Fähigkeit, trotz Angst für höhere Zwecke zu handeln | Feigheit | Recklessness | Schrittweise aus der Komfortzone herauskommen, in schwierigen Situationen die Wahrheit sagen |
-| **Mäßigung** | Kontrolle der Wünsche ohne deren vollständige Unterdrückung | Askese (Verleugnung der Bedürfnisse) | Auflöstheit | Digital Fast, Exzesse für eine Woche aufgeben |
-| **Großzügigkeit** | Bereitschaft, Ressourcen (Zeit, Geld, Aufmerksamkeit) zu teilen | Geiz | Verschwendung | Wenn Sie möchten, spenden Sie 5-10% des Einkommens, das nach den notwendigen Ausgaben übrig bleibt, an den Gemeinschaftsfonds |
-| **Wahrhaftigkeit** | Die Wahrheit sagen, aber mit Takt und gutem Willen | Täuschung | Taktlosigkeit ("brutale Ehrlichkeit") | Abendliche Reflexion: "Wo habe ich heute gelogen oder übertrieben?" |
-| **Justiz** | Jedem sein Recht geben, aber mit Barmherzigkeit | Rindiktivität | Universelle Vergebung (keine Sanktionen) | Teilnahme an Versöhnungskreisen (Modul 5) |
-| **Freundlichkeit** | Angenehm in der Kommunikation sein, übermäßige Konflikte vermeiden | Zurückgezogenheit (Menschen vermeiden) | Gehorsamkeit (zum eigenen Nachteil) | Regelmäßige Vernunft-Treffen, Übung des aktiven Zuhörens |
-| **Demut** | Die eigenen Grenzen kennen, offen für Kritik sein | Stolz (Unfähigkeit zu lernen) | Selbsterniedrigung (Verweigerung von Chancen) | Die Stunde der anerkannten Unwissenheit (Modul 3) |
+| **Mut** | Trotz aller Angst für ein höheres Ziel handeln | Feigheit | Leichtsinn | Schrittweise die eigene Komfortzone verlassen, in schwierigen Situationen die Wahrheit sagen |
+| **Mäßigung** | Wünsche im Zaum halten, ohne sie ganz zu unterdrücken | Askese (eigene Bedürfnisse verleugnen) | Maßlosigkeit | Digitales Fasten, eine Woche auf Überflüssiges verzichten |
+| **Großzügigkeit** | Zeit, Geld und Aufmerksamkeit teilen wollen | Geiz | Verschwendung | Wer möchte, kann dem Gemeinschaftsfonds 5–10 % des Einkommens spenden, das nach den notwendigen Ausgaben übrig bleibt |
+| **Wahrhaftigkeit** | Die Wahrheit taktvoll und wohlwollend sagen | Verlogenheit | Taktlosigkeit („brutale Ehrlichkeit“) | Sich abends fragen „Wo habe ich heute gelogen oder übertrieben?“ |
+| **Gerechtigkeit** | Jedem gerecht werden und dabei barmherzig bleiben | Rachsucht | Alles verzeihen (keine Sanktionen) | An Versöhnungskreisen teilnehmen (Modul 5) |
+| **Freundlichkeit** | Angenehm im Umgang sein, unnötigen Streit vermeiden | Abgeschiedenheit (Menschen meiden) | Gefallsucht (zum eigenen Nachteil) | Regelmäßig an Versammlungen der Vernunft teilnehmen, aktives Zuhören üben |
+| **Demut** | Die eigenen Grenzen kennen, offen für Kritik sein | Hochmut (nichts dazulernen können) | Selbsterniedrigung (Chancen ausschlagen) | Die Stunde des eingestandenen Nichtwissens (Modul 3) |
 
 ## Abschnitt 7. Ehrenkodex für drei Zugehörigkeitsstufen
 
 ### Sympathisant
 - Ich teile die zwei Axiome der Spirale und akzeptiere die drei Verbote als mein persönliches Moralgesetz.
 - Ich bemühe mich, so gut ich kann nach den vier Prinzipien des Gedeihens zu handeln.
-- Ich übe täglich 3 Minuten Aufmerksamkeit, wenn ich kann.
-- Ich entweihe der Spirale nicht mit Handlungen, die ihrem Geist eindeutig widersprechen.
+- Ich übe mich, wenn möglich, täglich 3 Minuten in Aufmerksamkeit.
+- Ich bringe die Spirale nicht durch Handlungen in Verruf, die ihrem Geist offenkundig widersprechen.
 
 ### Anhänger
-- Ich befolge unerschütterlich alles, was für einen Sympathisierer vorgeschrieben ist.
+- Ich halte mich ausnahmslos an alle Verpflichtungen eines Sympathisanten.
 - Ich habe die Worte der Entscheidung öffentlich angenommen und bin mir meiner Verantwortung gegenüber der Gemeinschaft bewusst.
-- Ich trainiere aktiv Tugenden und nehme an Vernunftversammlungen teil.
+- Ich übe mich bewusst in den Tugenden und nehme an Versammlungen der Vernunft teil.
 - Ich mache keine leeren Versprechungen und bin stets bemüht, die von mir eingegangenen Verpflichtungen einzuhalten.
 - Ich benutze die Zugehörigkeit zur Spirale nicht für persönlichen Gewinn oder Macht.
 
 ### Praktizierender
 - Ich halte die Verpflichtungen ein, die ich als Anhänger übernommen habe.
-- Ich praktiziere eine Stunde am Tag, halte ein monatliches digitales Fasten, nehme an einem jährlichen Retreat teil und betreue einen Neuling.
+- Ich widme der Praxis täglich eine Stunde, faste jeden Monat digital, nehme einmal im Jahr an einem Retreat teil und führe jedes Jahr einen Neuling in die Praxis ein.
 - Ich verlange keine besondere Behandlung und lasse meinen Schülern die Freiheit, ihren eigenen Weg zu wählen. Das Zeichen des Praktizierenden gibt mir keine Macht über irgendjemanden.
 
-## § 8. Folgenmaßstab und Ausschlussverfahren
+## Abschnitt 8. Folgen von Verstößen und Ausschlussverfahren
 
-### 8.1. Maßstab der Konsequenzen
+### 8.1. Stufen der Konsequenzen
 
-| Level | Verstoß | Beispiel | Antwort der Gemeinschaft |
+| Stufe | Verstoß | Beispiel | Reaktion der Gemeinschaft |
 |-------|-----------|---------|-------------------|
-| **0** | Unbewusster Fehler | Vergessen ein kleines Versprechen | Private Entschuldigung |
-| **1** | Minor, bewusst | Ein hartes Wort in einem Streit | Privatgespräch, Entschuldigung, Entschädigung |
-| **2** | Medium, wiederholt | Systematische Lüge, Aneignung von gemeinsamen Ressourcen | Öffentliche Bemerkung, Entschädigung, vorübergehende Aussetzung der Stimmrechte (1–3 Monate) |
-| **3** | Schweres Fehlverhalten ohne Verbotsverletzung | Sabotage gemeinsamer Projekte, Verleumdung | Entfernung aus Arbeitsgruppen und Aussetzung der Stimmrechte für ein Jahr. Ein Versöhnungskreis erfordert die Zustimmung aller Beteiligten |
-| **4** | Verstoß gegen eines der Verbote | Mord, Folter, Versklavung | Sofortiger Ausschluss, sobald der Verstoß bestätigt ist. Die Strafverfolgungsbehörden werden informiert, ohne eine Abstimmung abzuwarten |
+| **0** | Unbeabsichtigter Fehler | Ein kleines Versprechen vergessen | Entschuldigung unter vier Augen |
+| **1** | Leicht, bewusst | Grobes Wort im Streit | Persönliches Gespräch, Entschuldigung, Wiedergutmachung |
+| **2** | Mittelschwer, wiederholt | Systematisches Lügen, Aneignung gemeinsamer Mittel | Öffentliche Rüge, Wiedergutmachung, befristeter Entzug des Stimmrechts (1–3 Monate) |
+| **3** | Schweres Fehlverhalten, das keines der Verbote des Kanons verletzt | Sabotage gemeinsamer Projekte, Verleumdung | Ausschluss aus den Arbeitsgruppen und Aussetzung des Stimmrechts für ein Jahr. Ein Versöhnungskreis ist mit Zustimmung der Beteiligten möglich |
+| **4** | Verstoß gegen mindestens eines der Verbote | Vorsätzliche Tötung, Folter, Versklavung | Sofortiger Ausschluss, sobald der Verstoß bestätigt ist. Die Strafverfolgungsbehörden werden informiert, ohne eine Abstimmung abzuwarten |
 
 ### 8.2. Verfahren zum Ausschluss aus der Gemeinschaft
 
-Jedes Mitglied kann dem Rat einen Verstoß melden. Wenn jemand gefährdet ist, kümmern Sie sich zuerst um seine Sicherheit. Für Level 4 trifft sich der Rat innerhalb von 24 Stunden. Bleibt der Sachverhalt unklar, so tritt innerhalb von drei Tagen eine Mitgliederversammlung zusammen.
+Jedes Mitglied kann dem Rat einen Verstoß melden. Sind Menschen in Gefahr, kümmere dich zuerst um ihre Sicherheit. Bei Stufe 4 tritt der Rat innerhalb von 24 Stunden zusammen. Sind Tatsachen zu klären, wird innerhalb von drei Tagen die Mitgliederversammlung einberufen.
 
-Für den Ausschluss ist eine Zweidrittelmehrheit erforderlich. Die Betroffenen dürfen sich verteidigen und die Entscheidung anfechten. Modul 5, Abschnitt 8 beschreibt das Verfahren für die Stufen 3 und 4.
+Um einen Verstoß gegen eines der Verbote festzustellen, ist eine Zweidrittelmehrheit erforderlich. Sobald der Verstoß feststeht, wird der Ausschluss wirksam. Der Schutz der Betroffenen und die Benachrichtigung der zuständigen Behörden dürfen nicht auf die Abstimmung warten. Das beschuldigte Mitglied darf sich verteidigen und die Entscheidung anfechten. [Abschnitt 8 von Modul 5](/de/modules/5-conflicts/) erläutert das Verfahren für die Stufen 3 und 4.
 
 ## Abschnitt 9. Ethik für verschiedene Rollen
 
 ### Für den Mentor
-**Verboten:** Autorität für persönlichen Gewinn nutzen, intime Beziehungen zu Mentees eingehen oder persönliche Dankbarkeit verlangen. Erklären Sie im Voraus, wann eine Berichterstattung erforderlich ist (Modul 5, Abschnitt 9). Andernfalls solltest du die Informationen privat halten, es sei denn, die Person stimmt zu, sie zu teilen.
-Besprechen Sie schwierige Fälle in der Supervision und behalten Sie Ihre Arbeitsbelastung im Auge (Modul 9).
+**Verboten** ist es, deine Autorität zum eigenen Vorteil einzusetzen, intime Beziehungen zu den dir Anvertrauten einzugehen oder persönliche Dankbarkeit zu verlangen. Erkläre im Voraus, wann du einen Vorfall melden musst (Modul 5, Abschnitt 9). Ansonsten bewahre über alles, was dir anvertraut wird, Stillschweigen, bis die Person dir erlaubt, es weiterzugeben.
+Besprich schwierige Fälle regelmäßig in der Supervision und behalte deine Arbeitsbelastung im Blick (Modul 9).
 
-### Für den Community-Koordinator
-**Verboten:** Nicht transparente Finanzverwaltung, Vetternwirtschaft, Ignorieren von Beschwerden.
-Berichte der Gemeinschaft jedes Quartal. Übergabe der Rolle nach einem Jahr (Modul 4).
+### Für den Koordinator der Gemeinschaft
+**Verboten** sind undurchsichtige Finanzverwaltung, Vetternwirtschaft und das Ignorieren von Beschwerden.
+Lege der Gemeinschaft vierteljährlich Rechenschaft ab. Übergib die Aufgabe nach einem Jahr einem anderen Mitglied (Modul 4).
 
-### Für den Beamten
-Verweigern Sie kriminelle Befehle. Nutzen Sie Ihre Position niemals für persönlichen Gewinn oder um einen Verstoß gegen die Verbote zu vertuschen. Wenn Sie Zeuge systematischer Verstöße in Ihrer Agentur werden, melden Sie diese über die gesetzlichen Kanäle. Wenn interne Beschwerden unbeantwortet bleiben, konsultieren Sie einen Anwalt über die öffentliche Offenlegung und die Risiken für die Betroffenen.
+### Für Beschäftigte im öffentlichen Dienst
+Verweigere verbrecherische Befehle. Nutze dein Amt nicht für persönliche Zwecke und vertusche keine Verstöße gegen die Verbote. Beobachtest du in deiner Behörde systematische Verstöße, melde sie auf den verfügbaren rechtmäßigen Wegen. Bleiben interne Beschwerden unbeantwortet, besprich mit einem Anwalt, ob du die Vorfälle öffentlich machen kannst und welche Risiken das für die Betroffenen birgt.
 
-## Abschnitt 10. Entscheidung treffen und die Woche überprüfen
+## Abschnitt 10. Ethische Entscheidungen und Checkliste zur Selbsteinschätzung
 
 ### 10.1. Fünf Schritte zu einer ethischen Entscheidung
 
-1. **Verbote.** Wenn die Handlung ein Verbot brechen würde, schließe sie aus.
-2. **Prinzipien.** Welches Prinzip unterstützt die Entscheidung? Welches lässt Sie innehalten?
-3. **Zeit.** Stellen Sie sich die Folgen in hundert Jahren vor. Wer trägt die Kosten?
-4. **Macht.** Wenn jemand von Ihnen abhängig ist oder Sie Gewalt anwenden wollen, sehen Sie sich Abschnitt 3 an.
-5. **Zeit zu konsultieren.** Wenn es die Zeit erlaubt, warte einen Tag und sprich mit einem Mentor. Schreiben Sie das Datum, die Entscheidung und den Hauptgrund in einem Satz auf. Verzögern Sie niemals dringende Hilfe.
+1. **Verbote.** Verstößt die Handlung auch nur gegen eines der Verbote, verzichte darauf.
+2. **Prinzipien.** Welches Prinzip spricht für die Entscheidung? Welches weckt Zweifel?
+3. **Zeithorizont.** Stell dir die Folgen in hundert Jahren vor. Wer trägt die Kosten?
+4. **Macht.** Ist jemand von dir abhängig oder willst du Gewalt anwenden, lies Abschnitt 3 noch einmal.
+5. **Pause und Rat.** Wenn es die Zeit erlaubt, verschiebe die Entscheidung um einen Tag und besprich sie mit einem Mentor. Notiere Datum, Entscheidung und Hauptgrund in einer Zeile. Verzögere keine dringende Hilfe.
 
 ### 10.2. Wöchentliche Selbsteinschätzung
 
-Einmal pro Woche, vielleicht am Sonntagabend, kreuzen Sie die Aussagen an, die für Sie zutreffend waren.
+Kreuze einmal in der Woche, etwa am Sonntagabend, alle Punkte an, die du erfüllen konntest.
 
 - [ ] Ich habe alle drei Verbote eingehalten.
 - [ ] Ich habe etwas gelernt.
-- [ ] Ich half jemandem, ohne mich selbst zu verletzen.
+- [ ] Ich habe jemandem geholfen, ohne mir selbst zu schaden.
 - [ ] Ich habe die Auswirkungen auf zukünftige Generationen berücksichtigt.
-- [ ] Ich wählte, worauf ich meine Aufmerksamkeit lenken wollte.
-- [ ] Ich kann etwas nennen, das ich getan habe, das eine Tugend in die Praxis umsetzte.
-- [ ] Ich respektierte die Freiheit derer, die von mir abhängig sind.
+- [ ] Ich habe selbst entschieden, worauf ich meine Aufmerksamkeit richte.
+- [ ] Ich kann eine Handlung nennen, in der sich eine der Tugenden gezeigt hat.
+- [ ] Ich habe die Freiheit derer geachtet, die von mir abhängig sind.
 
-Wähle eine Sache aus, an der du nächste Woche arbeiten willst. Das Verletzen eines Verbots erfordert sofortiges Handeln gemäß Abschnitt 8, unabhängig davon, wie viele Kästchen Sie angehakt haben.
+Nimm dir eine Sache für die nächste Woche vor. Ein Verstoß gegen ein Verbot erfordert sofortiges Handeln nach Abschnitt 8, ganz gleich, wie viele Häkchen auf der Liste stehen.
 
-## § 11. Verweise auf andere Module
+## Abschnitt 11. Verweise auf andere Module
 
 - **Modul 0 (Kanon)** — Grundlegende Verbote und Prinzipien (vor diesem Modul zu lesen).
 - **Modul 3 (Praxis)** — wie man Tugenden durch Rituale trainiert.
@@ -201,34 +201,34 @@ Wähle eine Sache aus, an der du nächste Woche arbeiten willst. Das Verletzen e
 - **Modul 10 (Bildung und Erziehung)** — wie man Kindern und Erwachsenen Ethik beibringt.
 - **Modul 11 (Globale Synthese)** — kulturelle Unterschiede in der Ethik (Ubuntu, Konfuzianismus).
 
-## Abschnitt 12. Wenn die Zeit knapp ist
+## Abschnitt 12. Kurzanleitung für Streitfälle
 
-Schließen Sie Handlungen aus, die die Verbote brechen. Überprüfen Sie die Grenzen Ihrer Autorität, wägen Sie die Konsequenzen ab und handeln Sie. Schreibe deine Gründe auf, wenn du Zeit hast. Eine Versammlung der Vernunft kann die Positionen in Abschnitt 5 diskutieren. Eine lokale Abstimmung kann den Kanon nicht ändern.
+Wenn die Zeit knapp ist, schließe zuerst alle Handlungen aus, die gegen die Verbote verstoßen. Prüfe, wie weit deine Befugnisse reichen, wäge die Folgen ab und handle. Schreib deine Gründe auf, sobald du Zeit hast. Auf einer Versammlung der Vernunft könnt ihr die Streitfragen aus Abschnitt 5 besprechen. Eine lokale Abstimmung kann den Kanon nicht ändern.
 
-## Häufig gestellte Fragen
+## Häufige Fragen und Fälle aus der Praxis
 
-### 1. "Was soll ich tun, wenn mein Chef verlangt, dass ich die Prinzipien der Spirale verletze?"
+### 1. „Was mache ich, wenn mein Chef verlangt, dass ich gegen die Prinzipien der Spirale verstoße?“
 
-Verweigern Sie eine Bestellung, die gegen ein Verbot verstößt. Wenn es sicher ist, zeichne es auf und wende dich an einen Anwalt. Wenn die Meinungsverschiedenheiten sich darauf beziehen, wie die Arbeit erledigt werden soll, schlage eine Alternative vor und erkläre, wer davon profitieren würde.
+Verweigere den Befehl, wenn er eines der Verbote verletzt. Dokumentiere ihn, sofern das sicher möglich ist, und wende dich an einen Anwalt. Geht es um die Arbeitsweise, schlage eine Alternative vor und erkläre, wem sie hilft.
 
-### 2. "Wie kann man den Dienst in der Polizei mit dem Folterverbot verbinden?"
+### 2. „Wie lässt sich der Polizeidienst mit dem Folterverbot vereinbaren?“
 
-Sammle Beweise, befrage Zeugen und konsultiere forensische Experten. Folter über legale Kanäle melden (Abschnitt 9). Eine Möglichkeit, berufliche Dilemmata mit Kollegen zu diskutieren, finden Sie in Modul 3, Teil 6.2.
+Sammle Beweise, befrage Zeugen, ziehe Fachleute hinzu. Melde Folter auf den gesetzlich vorgesehenen Wegen (Abschnitt 9). Um berufliche Dilemmata mit Kollegen zu besprechen, eignet sich das Format aus Modul 3, Teil 6.2.
 
-### 3. "Ist es erlaubt, für das Gute zu täuschen? Lügen, um ein Leben zu retten?"
+### 3. „Darf man in guter Absicht täuschen? Lügen, um ein Leben zu retten?“
 
-Wenn jemand, der auf Mord aus ist, fragt, wo sich sein beabsichtigtes Opfer versteckt, könnte eine Lüge ein Leben retten. Wahrhaftigkeit ist eine der Tugenden. Jemanden auf diese Weise zu schützen, bricht keins der drei Verbote. Überlege dir später, ob die Bedrohung unmittelbar drohte und ob du eine andere Möglichkeit hattest, sie zu schützen.
+Wollen Verfolger einen Menschen töten und fragen, wo er sich versteckt, kann eine Lüge sein Leben retten. Wahrhaftigkeit gehört zu den Tugenden. Wer einen Menschen so schützt, verletzt keines der drei Verbote. Überlege im Nachhinein, ob die Gefahr unmittelbar bevorstand und ob du ihn auch anders hättest schützen können.
 
-### 4. "Wie soll man historische Persönlichkeiten bewerten, die die Verbote verletzten, aber viel Gutes taten?"
+### 4. „Wie sollen wir historische Persönlichkeiten beurteilen, die gegen die Verbote verstießen und zugleich viel Gutes taten?“
 
-Ein Herrscher baute Schulen und Straßen und tötete Tausende unschuldiger Menschen. Wenn Sie diese Reformen studieren, nennen Sie sowohl die Menschen, die davon profitiert haben, als auch diejenigen, die darunter gelitten haben. Keine Leistung rechtfertigt Mord.
+Ein Herrscher baute Schulen und Straßen und tötete Tausende Unschuldige. Wenn du dich mit seinen Reformen beschäftigst, benenne sowohl die Menschen, die davon profitierten, als auch diejenigen, die darunter litten. Keine Verdienste rechtfertigen Tötungen.
 
-### 5. "Was, wenn ich unwissentlich oder in einem Wutanfall ein Verbot gebrochen hätte?"
+### 5. „Was, wenn ich aus Unwissenheit oder im Affekt ein Verbot verletzt habe?“
 
-Stoppen Sie den Schaden und melden Sie, was passiert ist. Die Überprüfung sollte berücksichtigen, was Sie wussten und Ihren Geisteszustand. Auch macht es einen schweren Verstoß nicht zu einem kleinen Fehler. Siehe Modul 9 für psychologische Unterstützung.
+Hör sofort auf, Schaden anzurichten, und melde den Vorfall. Unwissenheit und Handeln im Affekt müssen bei der Prüfung berücksichtigt werden. Sie machen aus einem schweren Verstoß keinen geringfügigen Fehler. Hilfe bei den psychischen Folgen beschreibt Modul 9.
 
-### 6. "Muss ich einen Verstoß gegen die Verbote durch ein anderes Community-Mitglied melden?"
+### 6. „Muss ich es melden, wenn ein anderes Mitglied der Gemeinschaft gegen die Verbote verstößt?“
 
-Ja, benachrichtigen Sie den Rat umgehend und folgen Sie den Abschnitten 8 und 9 von Modul 5. Sie müssen die Person, die in der Beschwerde genannt wird, nicht zuerst konfrontieren.
+Ja. Informiere unverzüglich den Rat und folge den Abschnitten 8 und 9 von Modul 5. Du musst dich dafür nicht persönlich mit der Person treffen, über die du dich beschwerst.
 
-*Dieses Dokument ist Teil des Systems "Spirale des Bewusstseins". Achten Sie bei der Verteilung darauf, einen Verweis auf den vollständigen Satz von Modulen einzuschließen.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

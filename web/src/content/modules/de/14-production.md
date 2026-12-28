@@ -2,15 +2,15 @@
 lang: de
 module_number: 14
 title: Produktion und regenerative Wirtschaft
-subtitle: Gemeinschaftliche Workshops, Reparatur-Cafés, Energiegenossenschaften
+subtitle: Gemeinschaftswerkstätten und Repair Cafés
 version: '1.1'
 ---
 
 ## Wo eine Gemeinschaft anfangen kann
 
-Um ein Loch in eine Wand zu bohren, könntest du einen Bohrer kaufen, dir einen von einem Nachbarn ausleihen oder einen aus einer gemeinsamen Werkstatt ausleihen. Die letzte Option funktioniert, solange jemand den Überblick behält, wer die Bohrmaschine hat, wer sie sicher benutzen kann und wie Reparaturen bezahlt werden.
+Für ein einziges Loch in der Wand kannst du eine Bohrmaschine kaufen, beim Nachbarn ausleihen oder aus einer Gemeinschaftswerkstatt holen. Die dritte Möglichkeit funktioniert, solange jemand weiß, wer die Bohrmaschine gerade hat, wer sie bedienen kann und woher das Geld für Reparaturen kommt.
 
-Beginnen Sie mit einem Problem, mit dem Nachbarn bereits konfrontiert sind. Für einen Workshop liste die Werkzeuge auf, die die Leute brauchen. Für einen Garten, finden Sie heraus, wer das Land besitzt. Bitten Sie die Mitglieder einer Energiegenossenschaft, Stromrechnungen mit zu bringen, aus denen die persönlichen Daten entfernt wurden.
+Beginnt mit einer Aufgabe, die eure Nachbarn ohnehin lösen wollen. Für eine Werkstatt stellt eine Liste der benötigten Werkzeuge zusammen. Für einen Garten klärt, wem das Grundstück gehört. Für eine Energiegenossenschaft bittet die Beteiligten, ihre Stromrechnungen mitzubringen und dabei persönliche Daten unkenntlich zu machen.
 
 ## Abschnitt 1. Grundsätze einer regenerativen Wirtschaft
 
@@ -18,146 +18,146 @@ Beginnen Sie mit einem Problem, mit dem Nachbarn bereits konfrontiert sind. Für
 
 - In einem linearen Modell kaufen Gärtner Dünger und bringen Pflanzenabfälle auf die Deponie.
 - In einem Kreislaufmodell geben sie etwas organisches Material als Kompost an den Boden zurück.
-- In einem regenerativen Modell setzen sie sich ein weiteres Ziel, wie zum Beispiel die Wiederherstellung erschöpfter Böden. Um zu sehen, ob es funktioniert hat, vergleiche die Bodenbedingungen vor dem Start und nach mehreren Vegetationsperioden.
+- Im regenerativen Modell haben sie ein weiteres Ziel, etwa einen ausgelaugten Boden wieder fruchtbar zu machen. Um das Ergebnis zu beurteilen, vergleichen sie den Zustand des Bodens vor Beginn der Arbeit und nach mehreren Anbauperioden.
 
-### 1.2. Grundsätze für Gemeinden und Regierungen
+### 1.2. Grundsätze für Gemeinschaft und Staat
 
 | Prinzip | Beschreibung |
 |-----------|-------------|
 | **Zirkularität** | Der Abfall eines Prozesses ist der Rohstoff für einen anderen (Kompost, Kunststoffrecycling, industrielle Symbiose). |
-| Lokale Produktion | Vergleichen Sie die Ressourcen, die benötigt werden, um etwas lokal herzustellen, mit den Kosten für die Herstellung und den Transport von anderswo |
+| **Lokale Produktion** | Vergleicht den Ressourcenbedarf der Herstellung vor Ort mit dem einer Lieferung von anderswo. |
 | **Reparatur statt Ersatz** | Die Verlängerung der Lebensdauer von Dingen spart Ressourcen, reduziert Abfälle und schafft Arbeitsplätze im Dienstleistungs- und Handwerkssektor. |
-| **Multifunktionalität** | Ein Grundstück kann gleichzeitig ein Garten, ein Regenwassersammelplatz und ein Zuhause für Bestäuber sein. |
-| Regeneration | Entscheiden Sie, was Sie wiederherstellen möchten und wie Sie die Änderung messen werden |
+| **Mehrfachnutzung** | Auf ein und demselben Grundstück kann man einen Garten anlegen, Regenwasser sammeln und bestäubenden Insekten einen Lebensraum bieten. |
+| **Regeneration** | Legt fest, was ihr wiederherstellen wollt und woran ihr Veränderungen erkennen werdet. |
 
 ### 1.3. Die vier Prinzipien der Spirale in der Praxis
 
-- Entwickeln Sie sich - lernen Sie ein Handwerk, Gartenarbeit, Reparatur.
-- Erstellen und helfen - nützliche Dinge machen, Fähigkeiten teilen.
-- Denken Sie langfristig - erschöpfen Sie nicht die Ressourcen, verlassen Sie den Planeten besser, als Sie ihn erhalten haben.
-- Bewusstsein bewahren und vermehren - ein bewusstes Verhältnis zu Konsum und Abfall.
+- **Entwickle dich weiter.** Lerne ein Handwerk, gärtnere oder lerne, Dinge zu reparieren.
+- **Schaffe etwas und hilf anderen.** Stelle Nützliches her und gib dein Können weiter.
+- **Denk weit voraus.** Erschöpfe die Ressourcen nicht. Hinterlasse den Planeten in einem besseren Zustand, als du ihn vorgefunden hast.
+- **Bewahre und erweitere das Bewusstsein.** Achte darauf, was du verbrauchst und wie du mit Abfällen umgehst.
 
-## Abschnitt 2. Lokale Produktion und gemeinsame Workshops
+## Abschnitt 2. Lokale Produktion und Gemeinschaftswerkstätten
 
-### 2.1. Ein Gemeinschaftsworkshop
+### 2.1. Die Gemeinschaftswerkstatt
 
-In einem gemeinsamen Workshop können sich die Menschen Werkzeuge ausleihen und lernen, wie man sie benutzt.
+In einer Gemeinschaftswerkstatt kannst du Werkzeug ausleihen und lernen, damit umzugehen.
 
-1. Finden Sie einen geeigneten Platz und prüfen Sie, welche Arbeiten dort sicher und erlaubt sind.
-2. Frage, welche Werkzeuge die Leute ausleihen können.
-3. Verwenden Sie freiwillige Spenden oder den Gemeindefonds, um fehlende Werkzeuge zu kaufen.
-4. Vereinbaren Sie Einzahlungen. Protokollieren Sie, wer jedes Werkzeug ausgeliehen hat und wann es zurückgegeben wird.
-5. Vor der ersten Benutzung eine Sicherheitseinweisung geben. Maschinen und Elektrowerkzeuge von einer geschulten Person betreiben lassen.
+1. Sucht einen geeigneten Raum und prüft, welche Arbeiten dort sicher und erlaubt sind.
+2. Fragt, wer bereit ist, vorübergehend Werkzeuge zur Verfügung zu stellen.
+3. Kauft fehlendes Werkzeug mit freiwilligen Spenden oder sammelt das Geld über den Gemeinschaftsfonds.
+4. Einigt euch auf Regeln für das Pfand. Tragt in ein Verzeichnis ein, wer welches Werkzeug ausgeliehen hat und wann es zurückkommt.
+5. Gebt vor dem ersten Gebrauch eine Sicherheitseinweisung. Für die Arbeit mit Maschinen und Elektrowerkzeugen ist eine entsprechend geschulte Person verantwortlich.
 
-Wählen Sie die Ausrüstung, die zu den Projekten und Fähigkeiten der Gruppe passt.
+Welche Ausstattung ihr braucht, hängt von euren Aufgaben und Fähigkeiten ab.
 
 - Handwerkzeuge: Hämmer, Schraubendreher, Schraubschlüssel, Zangen, Handsägen.
 - Elektrowerkzeuge: Bohrmaschine, elektrischer Schraubendreher, Stichsäge, Winkelschleifer, Lötkolben.
-- Nähmaschinen (1-2).
+- Eine oder zwei Nähmaschinen.
 - 3D-Drucker (falls möglich).
 
-### 2.2. Repair Café
+### 2.2. Gemeinsam reparieren im Repair Café
 
-Einmal im Monat bringen die Bewohner Dinge mit, die mit Freiwilligen repariert werden. Werben Sie, welche Reparaturen Sie erledigen können.
+Einmal im Monat bringen die Einwohner Gegenstände mit und reparieren sie zusammen mit Freiwilligen. Gebt in der Ankündigung an, wobei ihr helfen könnt.
 
-- Finden Sie freiwillige Reparaturleute (Rentenbezüger mit Erfahrung, Ingenieure, Bastler).
-- Stellen Sie einen Vorrat an häufig benötigten Ersatzteilen zusammen.
-- Wählen Sie einen Ort und eine Zeit (z.B. den letzten Samstag im Monat, 14:00-18:00).
-- Reparaturen sind kostenlos, Spenden freiwillig und der Erfolg ungewiss. Nur eine qualifizierte Person sollte Elektrogeräte reparieren und testen. Wenn niemand qualifiziert ist, verweisen Sie den Besitzer auf eine Reparaturwerkstatt.
+- Sucht Freiwillige, die sich mit Reparaturen auskennen, etwa erfahrene Ruheständler, Ingenieure oder Funkamateure.
+- Legt einen Vorrat häufig benötigter Ersatzteile an.
+- Wählt Ort und Zeit, etwa den letzten Samstag im Monat von 14:00 bis 18:00 Uhr.
+- Die Reparatur ist kostenlos, Spenden sind freiwillig. Einen Erfolg kann niemand garantieren. Nur eine qualifizierte Fachkraft darf Elektrogeräte reparieren und prüfen. Ist niemand mit dieser Qualifikation da, verweist den Besitzer an einen Fachbetrieb.
 
-### 2.3. Kleine Arbeitergenossenschaften
+### 2.3. Kleinstunternehmen als Genossenschaften
 
-Eine Genossenschaft ist ein Unternehmen, in dem die Arbeiter Miteigentümer sind und an der Verwaltung teilnehmen, z.B. Bäckerei, Schreinerei, Näherei, Kunststoffrecycling-Werkstatt.
+Im hier beschriebenen Modell einer Genossenschaft gehört das Unternehmen den Beschäftigten gemeinsam. Sie wirken an der Leitung mit. Das kann eine Bäckerei, eine Tischlerei, eine Näherei oder eine Werkstatt für Kunststoffrecycling sein.
 
-**Wie zu starten:**
-1.  Businessplan (Markt, Wettbewerb, Preise).
-2.  Startkapital - aus dem Gemeinschaftsfonds (zinsfreies Darlehen) oder Crowdfunding.
-3.  Schulung der Teilnehmer (Kurse, Workshops).
-4.  Registrierung der Genossenschaft nach lokalen Gesetzen.
-5.  Verteilung des Gewinns: Teil - für die Entwicklung, Teil - Dividenden (basierend auf Arbeit, nicht Kapital).
+**Die ersten Schritte**
+1. Erstellt einen Geschäftsplan zu Markt, Wettbewerb und Preisen.
+2. Beschafft Startkapital über ein zinsloses Darlehen aus dem Gemeinschaftsfonds oder durch Crowdfunding.
+3. Bietet den Beteiligten Kurse und Workshops an.
+4. Meldet die Genossenschaft nach örtlichem Recht an.
+5. Legt fest, wie ihr den Gewinn aufteilt. Einen Teil verwendet ihr für die Weiterentwicklung. Den Rest schüttet ihr nach geleisteter Arbeit aus, unabhängig vom eingesetzten Kapital.
 
 ## Abschnitt 3. Regenerative Landwirtschaft
 
 ### 3.1. Ein Gemeinschaftsgarten
 
-Fragen Sie die Gemeinde nach den Mietvertragsbedingungen. Bei privatem Land vereinbaren Sie mit dem Eigentümer den Zugang zum Wasser, die Nutzungsdauer und was mit den Pflanzungen passiert, wenn die Vereinbarung endet.
+Erkundigt euch bei der Kommune nach den Pachtbedingungen. Gehört das Land einer Privatperson, vereinbart mit ihr, wie lange ihr es nutzen dürft, wie ihr Zugang zu Wasser bekommt und was nach Vertragsende mit den Pflanzungen geschieht.
 
 **Prinzipien der Permakultur (vereinfacht):**
-- **Polykultur.** Wählen Sie mehrere Kulturen nach ihrem Wasser- und Lichtbedarf.
-- Mulchen - Boden mit Gras, Stroh bedecken, um Feuchtigkeit zu speichern und Unkraut zu unterdrücken.
-- Kompostierung - Verarbeitung organischer Substanzen zu Dünger.
-- Regenwassersammlung - Fässer unter Downspouts.
+- **Mischkultur.** Wählt verschiedene Pflanzenarten nach ihrem Wasser- und Lichtbedarf aus.
+- **Mulchen.** Gras oder Stroh auf dem Boden hält die Feuchtigkeit und unterdrückt Unkraut.
+- **Kompostieren.** Aus organischen Abfällen wird Dünger.
+- **Regenwasser sammeln.** Stellt Regentonnen unter die Fallrohre.
 
-Probenzuordnung für eine Ernte, die Saatgut enthält.
+Ein Beispiel für die Verteilung der Ernte, wenn ihr einen Teil als Saatgut zurücklegt.
 
-- 30% - für gemeinsame Mahlzeiten (Vernunftversammlungen, Feiertage).
-- 30% gehen in den Hilfsfonds für Nachbarn in Not.
-- 20% - für Samen für das folgende Jahr.
-- 20% - für den Verkauf (um die Ausgaben für Werkzeuge, Düngemittel zu decken).
+- 30 % für gemeinsame Mahlzeiten bei Versammlungen der Vernunft und Festen.
+- 30 % für den Hilfsfonds zur Weitergabe an bedürftige Nachbarn.
+- 20 % als Saatgut für das nächste Jahr.
+- 20 % für den Verkauf, um Werkzeuge und Dünger zu bezahlen.
 
-### 3.2. Kompostierung und Bodensanierung
+### 3.2. Kompostieren und den Boden wieder fruchtbar machen
 
-Verwenden Sie drei Fächer für Gemüseschälen, Gras und trockene Blätter. Einer wird gefüllt, während der Kompost im zweiten reift und Gärtner den fertigen Kompost aus dem dritten verwenden. Der Zeitpunkt variiert je nach Material und Bedingungen. Reifes Kompost ist dunkel und bröckelig mit einem erdigen Geruch.
+Für Gemüseschalen, Gras und trockenes Laub eignen sich drei Abteile. Während ihr das erste füllt, reift im zweiten der Kompost. Aus dem dritten nehmt ihr fertigen Kompost für die Beete. Wie lange die Reifung dauert, hängt vom Material und den Bedingungen ab. Reifer Kompost ist dunkel, krümelig und riecht nach Erde.
 
-### 3.3. Eine Samenbibliothek
+### 3.3. Saatgutbibliothek (Seed Library)
 
-Eine Samenbibliothek hält Samen lokaler Sorten und Aufzeichnungen darüber, wo sie gut gewachsen sind.
+Eine Saatgutbibliothek bewahrt Samen örtlicher Sorten und Informationen darüber auf, wo diese gut gewachsen sind.
 
-- Beschrifte jedes Paket mit der Sorte, dem Ort und dem Jahr der Ernte. Notieren Sie, wer Samen genommen hat und wer sie zurückgegeben hat.
-- Nach der Ernte solltest du mindestens so viele Samen zurückgeben, wie du ausgeliehen hast, wenn du kannst.
-- Um eine Sorte zu erhalten, vermeiden Sie es, Saatgut von Hybriden der ersten Generation (F1) zu speichern. Ihre Nachkommen können sich erheblich von den Elternpflanzen unterscheiden.
+- Vermerkt auf jeder Packung Sorte, Ort und Jahr der Ernte. Notiert, wer Saatgut ausgeliehen und wer es zurückgebracht hat.
+- Gebt nach der Ernte möglichst ebenso viele Samen zurück, wie ihr ausgeliehen habt, oder mehr.
+- Zur Erhaltung einer Sorte nehmt kein Saatgut von Hybriden der ersten Generation (F1). Die Nachkommen können sich deutlich von den Elternpflanzen unterscheiden.
 
-## Abschnitt 4. Energiegenossenschaften und Gemeinschaftskraft
+## Abschnitt 4. Energiegenossenschaften und Energieunabhängigkeit der Gemeinschaft
 
-### 4.1. Was Mitglieder teilen
+### 4.1. Was ist eine Energiegenossenschaft?
 
 Die Mitglieder investieren gemeinsam in Solarmodule, Windkraftanlagen, kleine Wasserkraftwerke oder Biogasanlagen. Sie vereinbaren im Voraus, wie sie Kosten, Strom und etwaige Einnahmen teilen.
 
 ### 4.2. Wie man anfängt
 
-1. Vergleichen Sie lokale Ressourcen mit Stromverbrauch nach Stunde und Saison.
-2. Erhalten Sie Angebote für Ausrüstung, Installation, Netzanschluss und Wartung und vergleichen Sie verschiedene Amortisationsszenarien (Abschnitt 8.2).
-3. Vereinbaren Sie Beiträge, z.B. 100 bis 1.000 Euro, wobei jedes Mitglied unabhängig von der Höhe eine Stimme erhält.
-4. Wählen Sie eine Rechtsform und überprüfen Sie die lokalen Registrierungs- und Genehmigungsanforderungen.
-5. Stellen Sie qualifizierte Fachleute ein, die das System entwerfen, installieren und testen. Vereinbaren Sie den Anschluss mit dem Netzbetreiber.
-6. Bevor Sie mit Verkaufserlösen rechnen, prüfen Sie, ob Sie überschüssigen Strom verkaufen können und zu welchem Preis.
+1. Vergleicht die örtlichen Bedingungen mit dem Energieverbrauch zu verschiedenen Tages- und Jahreszeiten.
+2. Holt Angebote für Anlagen, Montage, Anschluss und Wartung ein. Vergleicht verschiedene Szenarien für die Amortisation (Abschnitt 8.2).
+3. Vereinbart die Höhe der Anteile, etwa 100 bis 1.000 US-Dollar. Jedes Mitglied hat unabhängig von der Höhe seines Anteils eine Stimme.
+4. Wählt eine Rechtsform und klärt vor Ort, welche Anmeldungen und Genehmigungen nötig sind.
+5. Beauftragt qualifizierte Fachleute mit Planung, Montage und Prüfung. Stimmt den Anschluss mit dem Netzbetreiber ab.
+6. Prüft vor jeder Berechnung von Einnahmen, ob ihr Überschüsse verkaufen dürft und zu welchem Tarif.
 
-### 4.3. Was passiert bei einem Stromausfall
+### 4.3. Was passiert bei einem Stromausfall?
 
-Dachsolaranlagen allein können keine Backup-Leistung garantieren. Ein Standard-Netzanschlusssystem kann während eines Ausfalls heruntergefahren werden. Wenn die Gemeinde während Stromausfällen Strom benötigt, liste die wichtigsten Geräte und die Stunden auf, die sie laufen müssen. Bitten Sie einen qualifizierten Konstrukteur, herauszufinden, wie das System sicher off-grid betrieben werden könnte und was das kosten würde.
+Solarmodule auf dem Dach allein garantieren keine Notstromversorgung. Eine übliche netzgekoppelte Anlage kann sich bei einer Störung abschalten. Braucht die Gemeinschaft bei einem Ausfall Strom, listet vorab die wichtigsten Geräte und ihre Betriebszeiten auf. Lasst eine Fachkraft berechnen, wie ein sicherer Inselbetrieb möglich ist und was er kosten würde.
 
-## Abschnitt 5. Die Rolle der Regierung
+## Abschnitt 5. Die Rolle des Staates in einer regenerativen Volkswirtschaft
 
-Die Spirale schlägt folgende politische Optionen vor. Die tatsächlichen Anreize und Verpflichtungen hängen von den lokalen Gesetzen ab.
+Die Spirale stellt folgende Fördermaßnahmen zur Diskussion. Welche Vergünstigungen und Pflichten tatsächlich gelten, hängt vom örtlichen Recht ab.
 
-### 5.1. Optionen für Richtlinien
+### 5.1. Instrumente staatlicher Förderung
 
 | Instrument | Beschreibung |
 |------------|-------------|
-| **Steueranreize** | Reduzierte Mehrwertsteuer auf Reparaturleistungen und restaurierte Waren. Steuerliche Abzüge für Unternehmen, die Kreislauftechnologien einführen. |
-| **Staatsauftragsvergabe** | Priorität für Waren mit einem hohen Anteil an recycelten Rohstoffen und mit langer Lebensdauer. |
-| **Recht auf Reparatur** | Gesetzliche Anforderungen an Hersteller, Schaltpläne, Ersatzteile und Servicedokumentation bereitzustellen. Verbot von Software-Blöcken zu reparieren. |
+| **Steueranreize** | Ermäßigte Mehrwertsteuer auf Reparaturen und aufbereitete Waren. Steuerabzüge für Unternehmen, die Kreislauftechnologien einsetzen. |
+| **Öffentliche Beschaffung** | Vorrang für langlebige Produkte mit einem hohen Anteil an recycelten Rohstoffen. |
+| **Recht auf Reparatur** | Hersteller müssen Schaltpläne, Ersatzteile und Wartungsunterlagen bereitstellen. Software darf Reparaturen nicht blockieren. |
 | **Erweiterte Herstellerverantwortung (EPR)** | Die Hersteller übernehmen die Verantwortung für die Entsorgung am Ende der Lebensdauer eines Produkts. Das kann sie dazu ermutigen, Produkte herzustellen, die länger halten und leichter zu reparieren sind. |
-| **Förderung für Kreislauftechnologien** | Zuschüsse für Ausrüstung für die Abfallverarbeitung, Kompostierung, lokale Produktion. |
-| **Unterstützung für Energiegenossenschaften** | Garantierter grüner Tarif, Ausgleich eines Teils der Kosten für den Netzanschluss. |
+| **Förderung von Kreislauftechnologien** | Zuschüsse für Anlagen zum Recycling, zur Kompostierung und zur lokalen Produktion. |
+| **Unterstützung für Energiegenossenschaften** | Garantierte Einspeisevergütung für Ökostrom und teilweise Erstattung der Anschlusskosten. |
 
-### 5.2. Versorgungsstörungen und Resilienz
+### 5.2. Regenerative Wirtschaft, Verteidigung und Resilienz
 
-Wenn eine Überschwemmung ein Dorf abschaltet, kann die Werkstatt eine Pumpe nur reparieren, wenn jemand die Fähigkeiten und Teile hat. Liste ähnliche Abhängigkeiten für Nahrung, Energie und Medikamente auf. Die lokale Produktion kann einige Lücken schließen. Andere fordern Reserven und Vereinbarungen mit mehreren Lieferanten.
+Schneidet ein Hochwasser den Ort von seinen Lieferanten ab, kann die Werkstatt eine Pumpe nur reparieren, wenn Ersatzteile und eine Fachkraft da sind. Listet solche Abhängigkeiten für Lebensmittel, Energie und Medikamente auf. Einiges lässt sich vor Ort herstellen. Für anderes braucht ihr Vorräte und Vereinbarungen mit mehreren Lieferanten.
 
-### 5.3. Freiwillige Zertifizierung für Spiral-kompatible Produkte
+### 5.3. Freiwilliges Gütezeichen „Mit der Spirale vereinbar“
 
-**Die Idee dahinter:** Die Spirale ist eine freiwillige Kennzeichnung von Gütern und Dienstleistungen, die den Prinzipien der regenerativen Wirtschaft und den ethischen Standards der Spirale entsprechen.
+**Die Idee.** Ein freiwilliges Gütezeichen soll Waren und Dienstleistungen kennzeichnen, die den Grundsätzen der regenerativen Wirtschaft und den ethischen Anforderungen der Spirale entsprechen.
 
 **Zertifizierungskriterien (Entwurf):**
 1. **Produktion:** Das Unternehmen ist eine Genossenschaft oder erfüllt die Kriterien einer fairen Arbeitsentlohnung und der Mitwirkung der Arbeitnehmer an der Geschäftsführung.
-2. **Materialien:** Recycling- oder nachwachsende Materialien werden verwendet; giftige Stoffe werden ausgeschlossen oder minimiert.
-3. **Haltbarkeit:** Die Ware ist auf eine lange Lebensdauer ausgelegt und ist reparierbar.
+2. **Materialien.** Die Rohstoffe stammen aus Recycling oder wachsen nach. Giftige Stoffe sind ausgeschlossen oder auf ein Minimum begrenzt.
+3. **Langlebigkeit.** Das Produkt ist für eine lange Lebensdauer ausgelegt und lässt sich reparieren.
 4. **Verpackung:** Minimal, wiederverwendbar oder kompostierbar.
 5. **Transparenz:** Der Hersteller veröffentlicht Informationen über die Lieferkette und die Umweltauswirkungen.
-6. **Verbote:** Das Produkt ist nicht mit Verstößen gegen die drei Verbote verbunden (keine Zwangsarbeit, keine Tierversuche mit Grausamkeit, kein Instrument der Folter oder Versklavung).
+6. **Verbote.** Das Produkt steht mit keinem Verstoß gegen die drei Verbote in Verbindung. Dazu gehören der Ausschluss von Zwangsarbeit und grausamen Tierversuchen sowie der Verzicht auf die Herstellung von Werkzeugen zur Folter oder Versklavung.
 
-Nach diesem Vorschlag werden das Gütezeichen unabhängige Prüfer vergeben. Öffentliche Käufer könnten die Ergebnisse berücksichtigen. Produzenten ohne dieses freiwillige Gütezeichen sollten dennoch Zugang zum Markt haben.
+Im Entwurf vergeben unabhängige Prüfer das Gütezeichen. Der Staat kann die Ergebnisse bei der Beschaffung berücksichtigen. Allein das Fehlen dieser freiwilligen Kennzeichnung darf den Zugang zum Markt nicht versperren.
 
 ## Abschnitt 6. Fähigkeiten vermitteln und teilen
 
@@ -165,86 +165,86 @@ Nach diesem Vorschlag werden das Gütezeichen unabhängige Prüfer vergeben. Öf
 
 | Thema | Geleitet von | Dauer |
 |-------|--------|----------|
-| Wie man einen Bohrer / Elektroschrauber verwendet | Freiwilliger Reparaturarbeiter | 2 Stunden |
-| Einführung in die Löttechnik | Elektronik-Bastler | 2 Stunden |
+| Umgang mit Bohrmaschine und Akkuschrauber | Ehrenamtlicher Reparaturhelfer | 2 Stunden |
+| Einführung ins Löten | Elektroniker | 2 Stunden |
 | Kompostieren für Anfänger | Gärtner | 1 Stunde |
 | Nähen einer Tasche aus alten Jeans | Näherin | 3 Stunden |
 
-### 6.2. Mentoring und Kompetenz-Austausch
+### 6.2. Mentoring und Austausch von Fertigkeiten
 
-Austausch von Fähigkeiten: Du bringst mir Englisch bei, ich bringe dir Schreinerhandwerk bei. Erstellen Sie eine Fähigkeitsdatenbank (eine einfache Tabelle: Name, was sie wissen, was sie lernen wollen).
+„Du bringst mir Englisch bei, ich dir das Tischlern.“ Für diesen Austausch genügt eine Tabelle mit drei Spalten. Wie heißt die Person? Was kann sie? Was möchte sie lernen?
 
 ### 6.3. Kurse für Kinder
 
 - Grundlagen der Werkzeugsicherheit (für Jugendliche).
-- Einfache Holzhandwerk.
-- Garten auf einer Fensterbank.
+- Einfache Bastelarbeiten aus Holz.
+- Gemüsegarten auf der Fensterbank.
 
-## Abschnitt 7. Checkliste für ein neues Community-Projekt
+## Abschnitt 7. Checkliste für den Start eines regenerativen Gemeinschaftsprojekts
 
-Überprüfen Sie den Plan vor dem Start und kehren Sie während der Testphase zur Liste zurück.
+Prüft den Plan vor dem Start und geht die Liste in der Probephase noch einmal durch.
 
-- [ ] Durchführung eines Ressourcen-Audits (Grundstücke, Gebäude, Werkzeuge, Kompetenzen der Mitglieder).
-- [ ] Arbeitsgruppe gebildet (3-5 Personen).
-- [ ] Plan erstellt (Ziele, Etappen, Budget, Finanzierungsquellen, Zeitplan).
-- [ ] Generalversammlung abgehalten (Plangenehmigung, Rollenverteilung).
-- [ ] Rechtsform registriert (falls erforderlich).
-- [ ] Pilotprojekt gestartet (Skala - 3-6 Monate).
-- [ ] Regelmäßige Reflexion (was funktioniert, was nicht) - alle 2 Wochen in der Arbeitsgruppe, alle 3 Monate bei der Mitgliederversammlung.
-- [ ] Bei der Einführung der Produktion für den Verkauf: Marktanalyse durchgeführt, Businessplan erstellt, Möglichkeiten der freiwilligen Zertifizierung erforscht.
+- [ ] Grundstücke, Gebäude, Werkzeuge und Fähigkeiten der Mitglieder sind erfasst.
+- [ ] Eine Arbeitsgruppe von 3–5 Personen steht bereit.
+- [ ] Der Plan enthält Ziele, Etappen, Budget, Finanzierungsquellen und Fristen.
+- [ ] Die Mitgliederversammlung hat den Plan gebilligt und die Rollen verteilt.
+- [ ] Die Rechtsform ist eingetragen, falls erforderlich.
+- [ ] Ein Pilotprojekt für 3–6 Monate läuft.
+- [ ] Die Arbeitsgruppe zieht alle zwei Wochen Bilanz, die Mitgliederversammlung alle drei Monate.
+- [ ] Für den Verkauf sind der Markt untersucht, ein Geschäftsplan erstellt und die Möglichkeiten freiwilliger Zertifizierung geprüft.
 
-## § 8. Beispiele und Vorlagen
+## Abschnitt 8. Beispiele und Vorlagen
 
-### 8.1. Mustercharter für eine gemeinsame Werkstatt
+### 8.1. Mustersatzung einer Gemeinschaftswerkstatt (Kurzfassung)
 
 ```
-Charta der Gemeinschaftswerkstatt "NAME"
+SATZUNG DER GEMEINSCHAFTSWERKSTATT „NAME“
 
-1. Zweck - Bereitstellung von Werkzeugen für die Gemeinschaft Mitglieder für Reparatur und Kreativität.
-2. Governance - ein Koordinator, gewählt für 1 Jahr.
-3. Rechte der Mitglieder: Ausleihe von Werkzeugen (Logbucheintrag) für bis zu 7 Tage.
-4. Aufgaben: sauber zurückgeben, Bruch melden.
-5. Finanzierung: freiwillige Beiträge (empfohlen $1 pro Nutzung), Crowdfunding.
+1. Zweck: Werkzeuge für Reparaturen und kreative Arbeiten der Mitglieder bereitstellen.
+2. Leitung: Ein Koordinator wird für 1 Jahr gewählt.
+3. Rechte: Mitglieder dürfen Werkzeuge gegen Eintrag ins Verzeichnis bis zu 7 Tage ausleihen.
+4. Pflichten: Werkzeuge sauber zurückgeben und Schäden melden.
+5. Finanzierung: freiwillige Beiträge (empfohlen 1 US-Dollar pro Nutzung) und Crowdfunding.
 6. Kaution für teure Werkzeuge (nach Ermessen des Koordinators).
-7. Sicherheit: Anleitung vor dem ersten Gebrauch.
+7. Sicherheit: Einweisung vor dem ersten Gebrauch.
 ```
 
-### 8.2. Einfache Amortisationszeit für eine 10 kW Solaranlage für 30 Personen
+### 8.2. Rechenbeispiel zur Amortisation einer 10-kW-Solaranlage für eine Gemeinschaft mit 30 Personen
 
 | Parameter | Wert |
 |-----------|-------|
-| Kapazität | 10 kW (ca. 25 Panels) |
-| Ausstattung und Installation | $15,000 |
-| Angenommene jährliche Erzeugung | 10.000 kWh |
-| Einsparungen, wenn alle Erzeugungseinkäufe zu 0,15 $ pro kWh ersetzt werden | 1.500 $ pro Jahr |
+| Leistung | 10 kW (rund 25 Module) |
+| Anlage und Montage | 15.000 US-Dollar |
+| Angenommener Jahresertrag | 10.000 kWh |
+| Ersparnis, wenn der gesamte Solarstrom einen Einkauf zu 0,15 US-Dollar pro kWh ersetzt | 1.500 US-Dollar im Jahr |
 | Einfache Amortisationszeit | 10 Jahre |
 
-In diesem Beispiel wird davon ausgegangen, dass die Gemeinschaft die gesamte Leistung nutzt, der Tarif konstant bleibt und keine zusätzlichen Kosten entstehen. Dividieren Sie 15.000 € durch die jährlichen Einsparungen von 1.500 €, erhalten Sie zehn Jahre.
+In diesem Rechenbeispiel nutzt die Gemeinschaft den gesamten erzeugten Strom. Der Tarif bleibt konstant, weitere Kosten fallen nicht an. Teilen wir 15.000 US-Dollar durch die jährliche Ersparnis von 1.500 US-Dollar, ergeben sich 10 Jahre.
 
-Wenn die Gemeinde nur 80% des Stroms verbraucht und nichts für den Überschuss bekommt, sinken die jährlichen Einsparungen auf 1.200 $. Amortisation dauert 12,5 Jahre. Eine reale Schätzung sollte auch Wartung, Ausrüstungsersatz, Zinsen auf Darlehen und Änderungen in der Produktion im Laufe der Zeit berücksichtigen.
+Nutzt die Gemeinschaft nur 80 % des erzeugten Stroms und erhält für den Überschuss nichts, spart sie jährlich 1.200 US-Dollar. Dann dauert es 12,5 Jahre. Berücksichtigt für euer Projekt auch Wartung, Ersatz von Anlagenteilen, Kreditzinsen und Veränderungen des Stromertrags mit der Zeit.
 
-### 8.3. Ein fiktives Repair Café namens May Morning
+### 8.3. Lehrbeispiel für ein Repair Café „Maimorgen“
 
-Stellen Sie sich eine Gemeinschaft von 20 Personen vor. Nachbarn finden eine Werkstatt und laden einen qualifizierten Gerätereparateur ein. Der Fonds stellt $30 für ein Löt-Kit zur Verfügung. Am ersten Samstag bringen acht Personen zwölf Geräte mit. Der Reparateur repariert fünf.
+Nehmen wir eine Gemeinschaft mit 20 Mitgliedern. Die Nachbarn haben eine Garage gefunden und eine Fachkraft für die Reparatur von Elektrogeräten eingeladen. Der Gemeinschaftsfonds stellt 30 US-Dollar für ein Lötset bereit. Am ersten Samstag kommen acht Menschen mit zwölf Geräten. Fünf lassen sich reparieren.
 
-Sechs Monate später zählt das Protokoll 42 erfolgreiche Reparaturen. Der Reparaturbetrieb hat drei Assistenten ausgebildet. Diese Zahlen können uns nicht sagen, wie viel Abfall die Werkstatt verhindert hat. Um das zu schätzen, finden Sie heraus, welche Gegenstände die Leute weggeworfen hätten, was sie wogen und wie lange sie nach der Reparatur halten würden.
+Nach einem halben Jahr stehen 42 erfolgreiche Reparaturen im Verzeichnis. Die Fachkraft hat jetzt drei Helfer. Wie viel Abfall vermieden wurde, lässt sich daraus nicht ableiten. Dafür müsstet ihr wissen, welche Dinge sonst im Müll gelandet wären, wie viel sie wogen und wie lange sie nach der Reparatur noch genutzt wurden.
 
 ## Häufig gestellte Fragen (FAQ)
 
-### 1. "Wird eine regenerative Wirtschaft nicht zu einem Mangel an Gütern führen?"
+### 1. „Kann eine regenerative Wirtschaft zu Warenknappheit führen?“
 
-Engpässe können entstehen, wenn neue Produkte verschwinden, bevor Ersatzteile und Reparaturservices verfügbar sind. Verfolgen Sie Wartezeiten und typische Reparaturkosten. Ein Monat ohne Kühlschrank kann eine Familie mehr kosten als ein neues Gerät.
+Engpässe sind möglich, wenn neue Waren verschwinden, bevor Ersatzteile und Werkstätten verfügbar sind. Achtet auf Wartezeiten und die Kosten üblicher Reparaturen. Ein Monat ohne Kühlschrank kann eine Familie mehr kosten als ein neues Gerät.
 
-### 2. "Wie zwingt man Unternehmen zur Umstellung auf die Kreislaufproduktion?"
+### 2. „Wie lassen sich Konzerne zur Umstellung auf Kreislaufwirtschaft verpflichten?“
 
-In einer Kaufvereinbarung können Lieferzeiten für Ersatzteile und der Zugang zu Reparaturhandbüchern festgelegt werden. Vergleichen Sie Angebote nach den Betriebskosten über mehrere Jahre, einschließlich Reparaturen. Weitere Optionen finden Sie in Abschnitt 5.1.
+Der Beschaffungsvertrag kann Lieferfristen für Ersatzteile und Zugang zur Dokumentation vorsehen. Vergleicht die Gesamtkosten der Angebote über mehrere Jahre einschließlich Reparaturen. Weitere Möglichkeiten nennt Abschnitt 5.1.
 
-### 3. "Wie kann ich ein Spiral-kompatibles Etikett überprüfen?"
+### 3. „Wie prüfe ich das Gütezeichen ‚Mit der Spirale vereinbar‘?“
 
-Fragen Sie nach den Ergebnissen des Auditors zu jedem Kriterium in Abschnitt 5.3. Wenn ein Lieferant Ersatzteile verspricht, die der Kunde nicht bekommen kann, sollte es eine Möglichkeit geben, sich zu beschweren, eine Überprüfung auszulösen und das Label zurückzuziehen.
+Bitte um das Prüfgutachten zu jedem Kriterium aus Abschnitt 5.3. Verspricht ein Anbieter Ersatzteile, die man dann nicht bekommen kann, braucht es ein Verfahren für Beschwerden, erneute Prüfung und Entzug des Zeichens.
 
-### 4. "Energiegenossenschaften - wie funktioniert das in der Praxis?"
+### 4. „Wie funktionieren Energiegenossenschaften in der Praxis?“
 
-Beginnen Sie mit einem Dach. Vergleichen Sie, wann die Module Strom produzieren würden, mit dem Zeitpunkt, an dem das Gebäude ihn verbraucht. Holen Sie sich ein Verbindungsangebot und führen Sie die Zahlen ohne Überschussumsätze durch. Bevor Sie Beiträge einsammeln, erklären Sie, wer für Reparaturen zahlen wird und wie Mitglieder ihre Anteile beim Verlassen einlösen können.
+Beginnt mit einem Dach. Vergleicht, wann die Anlage Strom erzeugt und wann das Gebäude ihn braucht. Erkundigt euch nach den Anschlusskosten und rechnet auch den Fall durch, dass ihr keine Überschüsse verkauft. Zeigt den Beteiligten vor der Einzahlung, wer Reparaturen bezahlt und wie sie ihren Anteil beim Austritt zurückbekommen.
 
-*Dieses Dokument ist Teil der Spirale des Bewusstseins. Bitte verlinken Sie auf die vollständige Reihe von Modulen, wenn Sie es teilen.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

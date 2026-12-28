@@ -18,7 +18,7 @@ Imagine people in two countries mapping spawning grounds along a river that form
 - Module 8 (Politics) - subsidiarity, citizens' assemblies, the Ethical State.
 - Module 13 (Civilizational Platform) - international relations, the Council of the Future.
 
-## Section 1. Dialogue across cultures
+## Section 1. Moving beyond universalism and isolation towards dialogue
 
 ### 1.1. Two ways talks can break down
 
@@ -29,7 +29,7 @@ One party may assume its rules apply to everyone. "We always publish raw data" c
 1. Let people choose their language and how they take part. Nobody needs to give up their traditions or faith.
 2. Identify a shared purpose. On the river, that means protecting spawning grounds.
 3. Agree on what participants may record and who may share it.
-4. Discuss who controls the research budget and who has had little say in the past. If residents once lost their land to outsiders, an invitation to a meeting may do little to restore trust.
+4. Discuss who has the resources to fund the study and who was denied a voice in the past. If residents had their land taken from them, inviting them to a meeting may not be enough.
 
 ## Section 2. Ubuntu and sobornost
 
@@ -45,7 +45,7 @@ In Russian religious thought, particularly in the work of Aleksei Khomyakov, *so
 
 ### 2.3. What this changes in a meeting
 
-The fishers' representative is ready to sign. One family objects because the map identifies their fishing grounds. Hear them separately if they find it hard to speak at the assembly. Find out whose data the representative has authority to discuss.
+The fishers' representative is ready to sign. One family objects because the map identifies their fishing grounds. Hear them separately if they find it hard to speak at the assembly. Find out whose data the representative has authority to negotiate over.
 
 ## Section 3. Two-Eyed Seeing and knowledge braiding
 
@@ -62,8 +62,8 @@ In knowledge braiding, participants decide together how to compare sources and w
 | Stage | Actions |
 |-------|---------|
 | Power and history | Discuss how past events affect the negotiations today |
-| **1. Joint Definition of Goals** | Each side formulates its goals. Intersections are sought. Goals are fixed in a written agreement with a right of exit. |
-| **2. Mapping Knowledge** | Each side presents its methods of analysis and its sources of knowledge (scientific models, traditional practices, statistics, oral testimonies). |
+| Shared goals | Each side sets out its aims. Find common ground and record the goals in writing, including the right to withdraw. |
+| **Mapping knowledge** | Each side presents its methods of analysis and its sources of knowledge (scientific models, traditional practices, statistics, oral testimonies). |
 | Joint analysis | Preserve original formats and investigate discrepancies |
 | Decisions | Resolve reasoned objections or document outstanding differences |
 | Rights to results | Agree on shared ownership of results and specify restrictions on source data separately |
@@ -71,7 +71,7 @@ In knowledge braiding, participants decide together how to compare sources and w
 
 ### 3.3. Prohibited practices
 
-- Extraction of knowledge without consent and without fair compensation.
+- Taking knowledge without consent or failing to pay fairly for it.
 - Publication of results without joint authorship.
 - Imposition of one side's methodology as the only "scientific" one.
 
@@ -81,20 +81,20 @@ People in one country may hold conflicting views on a shared river. A single com
 
 ### 4.1. Status and membership
 
-- **Status:** a consultative body attached to the UN General Assembly. It has no veto power over Security Council resolutions, but it possesses the right of ethical assessment and public report.
+- **Status.** The Council would advise the UN General Assembly. It could publish ethical assessments and reports but could not veto Security Council resolutions.
 - **Membership.** Participants agree on representation for regions, cultural and religious traditions, and Indigenous peoples. One person cannot speak for every people on a continent.
-- **Criteria of representation:** representatives are nominated not by states, but by a network of universities, cultural institutes, and recognized spiritual leaders of each area. They are not state officials.
+- **Selection.** Networks of universities, cultural institutions and recognised spiritual leaders in each region would nominate representatives. Government officials would be ineligible.
 
 ### 4.2. Responsibilities
 
 1. **Ethical expertise.** Evaluation of major international projects (genetic engineering, strong AI, space colonization, geoengineering) from the perspective of long-term consequences for humanity and the ethical norms of different civilizations.
 2. **Civilizational dialogue.** A platform for informal meetings and discussion of conflicts between civilizations before they escalate into military clashes.
 3. **Report "State of Human Diversity."** An annual public report on the preservation of languages, cultural practices, traditional knowledge, and threats of cultural imperialism.
-4. **Mediation in value-based conflicts.** When an international dispute has a deep-seated value nature (e.g., human rights vs. traditional ways of life), the Council may propose deliberation procedures involving all affected parties.
+4. **Mediation.** When a dispute concerns fundamental values, such as tensions between human rights and traditional ways of life, the Council would propose a discussion that includes everyone affected.
 
 ### 4.3. Limits
 
-The Council advises and publishes findings. It cannot authorise force, veto Security Council decisions or compel parties to agree.
+The Council would advise and publish findings. It could not authorise force, veto Security Council decisions or compel the parties to agree.
 
 ## Section 5. Protocols for agreements between countries
 
@@ -120,7 +120,7 @@ Before starting any project, the parties publicly acknowledge:
 Before collecting data, agree on how to leave the project and withdraw consent for further use. Specify who will delete working copies and whom they will notify. Once a map is public, others can copy it. Nobody can promise to recall every copy.
 
 ### Protocol 5. Review who holds power
-Every 6-12 months, participants gather and openly discuss: are old hierarchies being reproduced in the project, are the voices of less influential participants being silenced.
+Every six to twelve months, participants discuss two questions openly. Are old hierarchies reappearing in the project? Are people with less influence being silenced?
 
 ## Section 6. Arranging a meeting
 
@@ -137,7 +137,7 @@ Before starting any project involving different cultures or states:
 - [ ] The history of relations (including colonialism, racism, exploitation) has been studied and publicly acknowledged.
 - [ ] Free, prior, and informed consent (FPIC) obtained from all communities.
 - [ ] The steering committee includes members of all affected cultures.
-- [ ] Project goals jointly formulated in an equal circle.
+- [ ] All participants have had an equal say in setting the goals together.
 - [ ] Participants have agreed on ways to check the evidence.
 - [ ] A protocol for joint ownership of results has been developed.
 - [ ] A mechanism for exit and data withdrawal has been provided.
@@ -146,7 +146,7 @@ Before starting any project involving different cultures or states:
 
 ## Section 8. One possible agreement on the river map
 
-The public version marks stretches of river that need protection without giving precise coordinates. The group holds a second map under conditions agreed by the data owners. Reviewers can request access for a specific purpose. If a participant declines to share their records, neither version includes them.
+The public version marks stretches of river that need protection without giving precise coordinates. The group holds a second map under conditions agreed by the data owners. Reviewers can request access for a specific purpose. If a participant has not agreed to share their records, neither version includes them.
 
 ## Frequently Asked Questions
 
@@ -160,7 +160,7 @@ The Spiral proposes a practical test. Can someone challenge a community represen
 
 ### 3. "What about cultural practices that contradict the Spiral's prohibitions?"
 
-Tradition cannot justify torture, killing or enslavement. Someone in danger needs protection without waiting for agreement. Those affected should have a say in any changes if they wish and can speak safely.
+Tradition cannot justify torture, killing or enslavement. Someone in danger needs protection without waiting for agreement. Those affected must have a say in any changes if they wish and can speak safely.
 
 ### 4. "Isn't the Council of Civilizations at the UN a utopia?"
 

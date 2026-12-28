@@ -7,7 +7,7 @@ subtitle: "Qué podemos comprobar y dónde empieza la decisión ética"
 
 ## Qué podemos comprobar
 
-Si desactivas las notificaciones, ¿puedes terminar un capítulo sin perder el hilo? Puedes probarlo. Decidir si vas a leer esta noche cuando un amigo espera tu llamada es otra cuestión.
+Si desactivas las notificaciones, ¿puedes terminar un capítulo sin perder el hilo? Puedes probarlo. Pero si un amigo espera tu llamada, te toca decidir si quieres dedicar la noche a leer.
 
 El Canon parte de dos axiomas. Nuestros actos como seres conscientes tienen consecuencias reales y nuestras decisiones pueden cambiar el futuro. Preservar la conciencia es uno de los cuatro principios de la Espiral. La experiencia puede indicar si un ejercicio nos ayuda a vivir de acuerdo con ese principio. Si estorba, podemos cambiarlo.
 
@@ -15,7 +15,7 @@ El Canon parte de dos axiomas. Nuestros actos como seres conscientes tienen cons
 
 La entropía de un sistema aislado no puede disminuir. Un organismo vivo intercambia materia y energía con el entorno. Puede mantener su orden interno mientras aumenta la entropía total del organismo y de su entorno.
 
-En *¿Qué es la vida?* (1944), Erwin Schrödinger describió el fenómeno como alimentarse de «entropía negativa». Ilya Prigogine estudió cómo persisten ciertas configuraciones, como las ondas químicas, lejos del equilibrio. En física se llaman estructuras disipativas.
+En *¿Qué es la vida?* (1944), Erwin Schrödinger describió el fenómeno como alimentarse de «entropía negativa». Ilya Prigogine estudió cómo surgen y persisten ciertas configuraciones, como las ondas químicas, lejos del equilibrio. En física se llaman estructuras disipativas.
 
 La Espiral usa «neguentropía» como metáfora. Ordenar notas dispersas puede revelar por qué fracasó un proyecto común. El valor del hallazgo no se mide en unidades de entropía. Incluso en teoría de la información, la entropía de Shannon mide la incertidumbre sobre un mensaje antes de recibirlo. Nada nos dice sobre su significado.
 
@@ -26,12 +26,12 @@ Tomas el teléfono para ver la hora. Diez minutos después sigues deslizando el 
 Prueba una de las prácticas del Escudo digital durante varias tardes.
 
 1. Elige una actividad habitual, por ejemplo leer. Anota cuántas veces la interrumpes y por qué.
-2. Otra tarde, lee durante el mismo tiempo sin las notificaciones prescindibles. Deja una vía para que tus allegados puedan localizarte en caso de urgencia.
+2. Otra tarde, repite la actividad durante el mismo tiempo sin las notificaciones prescindibles. Deja una vía para que tus allegados puedan localizarte en caso de urgencia.
 3. Compara las notas. ¿Seguiste el argumento del autor? ¿Consultaste más el teléfono por temor a perder una llamada?
 
 También hay que leer con cuidado los estudios sobre las prácticas de atención. En 2011, Britta Hölzel, Sara Lazar y sus colegas observaron un aumento de la concentración de materia gris en el hipocampo izquierdo tras un curso de ocho semanas de atención plena. En 2022, Tammi Kral y sus colaboradores reunieron datos de dos ensayos aleatorizados con 218 participantes. No encontraron diferencias estadísticamente significativas en los cambios estructurales del cerebro entre quienes hicieron el curso y los grupos de control.
 
-Hay poco fundamento para prometer cambios concretos en la estructura cerebral al cabo de ocho semanas. Si quieres saber si te resulta más fácil leer, observa qué pasa cuando lees.
+Estos resultados no dan fundamento suficiente para prometer cambios concretos en la estructura cerebral al cabo de ocho semanas. Si quieres saber si te resulta más fácil leer, observa qué pasa cuando lees.
 
 ## 3. Ética evolutiva y cooperación
 
@@ -45,7 +45,7 @@ En una sola ronda del dilema del prisionero, a cada jugador le conviene traicion
 
 La estrategia *Tit for Tat* ganó los torneos que Robert Axelrod describe en *La evolución de la cooperación* (1984). El jugador empieza cooperando y en cada ronda posterior repite la jugada anterior del otro. El resultado depende de las reglas y de quién más participe. Un solo error puede dejar a dos jugadores que usen esta estrategia intercambiando represalias durante muchas rondas.
 
-Alguien puede contar con que le perdonen una traición. Quien recibe una amenaza puede obedecer. Observar la conducta por sí solo no determina qué tenemos derecho a hacer. La Espiral rechaza matar, torturar y esclavizar por razones éticas. El apartado 2 del Canon precisa el alcance de las prohibiciones.
+Alguien puede contar con que le perdonen una traición. Quien recibe una amenaza puede obedecer. Observar cómo actúa la gente no basta para determinar qué tenemos derecho a hacer. La Espiral rechaza matar, torturar y esclavizar por razones éticas. El apartado 2 del Canon precisa el alcance de las prohibiciones.
 
 ## 4. Pensamiento sistémico y decisiones a largo plazo
 
@@ -73,3 +73,5 @@ Nick Bostrom y Toby Ord han escrito sobre los riesgos para el futuro de la human
 **Immanuel Kant.** Una formulación del imperativo categórico exige tratar a las personas como fines en sí mismos y prohíbe usarlas únicamente como medios. Compárala con la tercera prohibición del Canon. Mentir a un voluntario sobre el destino de una colecta supone utilizarlo aunque pueda irse cuando quiera.
 
 **Confucio.** En las *Analectas* (13.23), Confucio distingue la armonía de la uniformidad. En un círculo de reconciliación, dos personas pueden acordar cómo reparar el daño y seguir recordando de modo distinto el día de la discusión.
+
+*Este documento forma parte de la Espiral de la Conciencia. Cuando lo compartas, incluye un enlace al conjunto completo de módulos.*

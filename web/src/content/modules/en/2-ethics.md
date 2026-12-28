@@ -8,7 +8,7 @@ version: "1.1"
 
 ## Section 1. Prohibitions and principles
 
-No one in the community has broken a single prohibition. Yet one member has been covering everyone else's shifts for three months. Who will offer to take over?
+No one in the community has broken a single prohibition. Yet one member has been covering everyone else's shifts for nearly three months. Who will offer to take over?
 
 The Canon forbids intentional killing, torture and enslavement. The sole exception to the first prohibition concerns the defence of life (Section 3.1). The Four Principles of Flourishing help us choose among the actions still open to us.
 
@@ -66,7 +66,7 @@ The community helps find a lawyer, brings together a support circle and draws on
 A judge who shares the principles of the Spiral must:
 - **Be impartial.** Justice does not depend on the status, origin, or beliefs of the defendant.
 - **Uphold the presumption of innocence.** No one may be punished until their guilt is proven within a transparent procedure.
-- **Ensure proportionality of punishment.** The punishment must correspond to the gravity of the harm and be directed at restoration and re-education, not retribution.
+- **Keep punishment proportionate.** Match it to the harm done. Its purpose is to repair the harm and help the person change. Revenge has no place here.
 
 ## Section 4. The "dirty hands" dilemma
 
@@ -104,16 +104,16 @@ The Canon sets no such time limit. The community has no right to impose a decisi
 
 ## Section 6. Table of Virtues and Vices
 
-One witness might call an act courageous and another reckless. Think of a particular incident and try to explain where you would draw the line.
+Think of a time when one person called an act brave and another called it reckless. What did each of them know about the risk?
 
 | Virtue | Definition | Vice (Deficiency) | Vice (Excess) | How to Train |
 |--------|------------|-------------------|---------------|--------------|
 | **Courage** | The ability to act despite fear, for higher purposes | Cowardice | Recklessness | Gradually step out of the comfort zone, speak the truth in difficult situations |
-| **Temperance** | Control of desires without their complete suppression | Asceticism (denial of needs) | Dissoluteness | Digital fast, giving up excesses for a week |
-| **Generosity** | Readiness to share resources (time, money, attention) | Stinginess | Profligacy | If you wish, give 5–10% of the income left after essential expenses to the community fund |
+| **Temperance** | Control of desires without their complete suppression | Asceticism (denial of needs) | Overindulgence | Digital fast, giving up excesses for a week |
+| **Generosity** | Readiness to share resources (time, money, attention) | Stinginess | Wastefulness | If you wish, give 5–10% of the income left after essential expenses to the community fund |
 | **Truthfulness** | Speaking the truth, but with tact and goodwill | Deceitfulness | Tactlessness ("brutal honesty") | Evening reflection: "Where did I lie or exaggerate today?" |
 | **Justice** | Rendering to each their due, but with mercy | Vindictiveness | Universal forgiveness (absence of sanctions) | Participation in Reconciliation Circles (Module 5) |
-| **Friendliness** | Being pleasant in communication, avoiding excessive conflict | Reclusiveness (avoiding people) | Obsequiousness (to one's own detriment) | Regular Gatherings of Reason, practice of active listening |
+| Friendliness | Treating people kindly and avoiding needless conflict | Withdrawing from others | Pleasing others at your own expense | Attend Gatherings of Reason regularly and practise active listening |
 | **Humility** | Knowing one's limits, being open to criticism | Pride (inability to learn) | Self-abasement (refusal of opportunities) | The Hour of Acknowledged Ignorance (Module 3) |
 
 ## Section 7. Code of Honor for Three Levels of Affiliation
@@ -125,9 +125,9 @@ One witness might call an act courageous and another reckless. Think of a partic
 - I do not dishonor the Spiral with actions that clearly contradict its spirit.
 
 ### Follower
-- I observe everything prescribed for a Sympathizer, unswervingly.
+- I keep all the commitments of a Sympathizer without exception.
 - I have publicly adopted the Words of Choice and I am aware of my responsibility to the community.
-- I actively train virtues and participate in Gatherings of Reason.
+- I practise the virtues and take part in Gatherings of Reason.
 - I do not make empty promises and always strive to fulfill the commitments I undertake.
 - I do not use affiliation with the Spiral for personal gain or power.
 
@@ -142,8 +142,8 @@ One witness might call an act courageous and another reckless. Think of a partic
 
 | Level | Violation | Example | Community Response |
 |-------|-----------|---------|-------------------|
-| **0** | Unconscious error | Forgot a small promise | Private apology |
-| **1** | Minor, conscious | A harsh word in an argument | Private conversation, apologies, compensation |
+| **0** | Unintentional mistake | Forgot a small promise | Private apology |
+| **1** | Minor, deliberate | A harsh word in an argument | Private conversation, apologies, compensation |
 | **2** | Medium, repeated | Systematic lying, appropriation of shared resources | Public remark, compensation, temporary suspension of voting rights (1–3 months) |
 | **3** | Serious misconduct without breaking a prohibition | Sabotage of shared projects, slander | Removal from working groups and suspension of voting rights for a year. A Reconciliation Circle requires consent from all parties |
 | **4** | Violation of any one prohibition | Murder, torture, enslavement | Immediate expulsion once confirmed. Report to law enforcement without waiting for a vote |
@@ -152,7 +152,7 @@ One witness might call an act courageous and another reckless. Think of a partic
 
 Any member can report a violation to the council. If someone is at risk, look after their safety first. For Level 4 the council meets within 24 hours. If the facts remain in doubt, a general assembly meets within three days.
 
-Expulsion requires a two-thirds majority. Members can speak in their defence and appeal. Module 5, Section 8 gives the full procedure for Levels 3 and 4.
+A two-thirds majority is required to establish that a prohibition was breached. Expulsion takes effect as soon as the breach is confirmed. Protecting people and notifying the authorities cannot wait for a vote. The person concerned has the right to speak in their defence and to appeal the decision. [Module 5, Section 8](/en/modules/5-conflicts/) explains the procedures for Levels 3 and 4.
 
 ## Section 9. Ethics for Different Roles
 
@@ -161,7 +161,7 @@ Expulsion requires a two-thirds majority. Members can speak in their defence and
 Discuss difficult cases in supervision and keep an eye on your workload (Module 9).
 
 ### For the Community Coordinator
-**Prohibited:** non-transparent financial management, nepotism, ignoring complaints.
+Manage money openly. Never favour relatives or ignore complaints.
 Report to the community each quarter. Hand the role over after a year (Module 4).
 
 ### For the Civil Servant
@@ -211,11 +211,11 @@ Rule out actions that break the prohibitions. Check the limits of your authority
 
 Refuse an order that violates a prohibition. If it's safe, make a record of it and contact a lawyer. If the disagreement concerns how to do the work, suggest an alternative and explain who would benefit.
 
-### 2. "How can one combine service in the police with the prohibition on torture?"
+### 2. How can I work in the police and uphold the ban on torture?
 
 Gather evidence, interview witnesses and consult forensic experts. Report torture through lawful channels (Section 9). For a way to discuss professional dilemmas with colleagues, see Module 3, Part 6.2.
 
-### 3. "Is it permissible to deceive for the good? To lie to save a life?"
+### 3. Can deception serve a good purpose? May I lie to save a life?
 
 If someone bent on murder asks where their intended victim is hiding, a lie might save a life. Truthfulness is one of the virtues. Protecting someone this way breaks none of the Three Prohibitions. Later, consider whether the threat was imminent and whether you had any other way to protect them.
 
@@ -223,12 +223,12 @@ If someone bent on murder asks where their intended victim is hiding, a lie migh
 
 A ruler built schools and roads and killed thousands of innocent people. When you study those reforms, name both the people who benefited and the people who suffered. No achievement justifies murder.
 
-### 5. "What if I broke a prohibition unknowingly or in a fit of rage?"
+### 5. What if I broke a prohibition without knowing it or under intense emotional strain?
 
 Stop the harm and report what happened. The review should consider what you knew and your state of mind. Neither turns a serious violation into a minor mistake. See Module 9 for psychological support.
 
 ### 6. "Must I report a violation of the prohibitions by another community member?"
 
-Yes. Notify the council promptly and follow Sections 8 and 9 of Module 5. You don't have to confront the person named in the complaint first.
+Yes. Notify the council promptly and follow Sections 8 and 9 of Module 5. You do not need to meet the person named in the complaint in order to report it.
 
-*This document is part of the "Spiral of Consciousness" system. When distributing, be sure to include a reference to the full set of modules.*
+*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

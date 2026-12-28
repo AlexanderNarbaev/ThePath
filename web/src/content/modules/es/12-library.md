@@ -18,7 +18,7 @@ En el capítulo III de El Estado y la revolución, Lenin trata el derecho a revo
 
 Compara el discurso de Stalin a los dirigentes de la industria en 1931, el informe de Jrushchov sobre el culto a la personalidad en 1956 y los documentos sobre el trabajo forzoso. Separa las promesas de los resultados. ¿A quién convenía cada explicación? ¿Qué cuentan quienes pagaron con su trabajo?
 
-Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la propia tarea. Supón que un subordinado detecta antes un error. ¿Quién tiene tiempo y autoridad para detener una acción peligrosa?
+Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la propia tarea. Supón que un subordinado detecta un error antes que su comandante. ¿Quién tiene tiempo y autoridad para detener una acción peligrosa?
 
 ## 1. Fundamentos de filosofía y ética
 
@@ -64,7 +64,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 - **Lassa Oppenheim. International Law, edición de H. Lauterpacht.** Manual clásico sobre las fuentes y los sujetos del derecho internacional y las normas que rigen la guerra y la paz. *Módulo 13.*
 
-- **Martti Koskenniemi. From Apology to Utopia: The Structure of International Legal Argument.** Analiza el papel del derecho internacional en la legitimación del poder y examina otros enfoques posibles. *Módulos 11 y 13.*
+- **Martti Koskenniemi. From Apology to Utopia: The Structure of International Legal Argument.** Analiza el papel del derecho internacional en la legitimación del poder. *Módulos 11 y 13.*
 
 - **Asamblea General de las Naciones Unidas. Declaración Universal de Derechos Humanos (1948).** Compara los artículos 3, 4 y 5 con la redacción de las tres prohibiciones del Canon. *Módulos 0 y 11.*
 
@@ -80,7 +80,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 - **Jeff McMahan. Killing in War.** Examina quién puede ser un objetivo legítimo, la igualdad moral de los combatientes y su responsabilidad. *Módulos 2 y 13.*
 
-- **Fiódor Dostoievski. Memorias de la casa muerta.** Una exploración literaria de la violencia, el castigo y la dignidad humana que ayuda a comprender el daño moral. *Módulos 9 y 0.*
+- **Fiódor Dostoievski. Memorias de la casa muerta.** Una exploración literaria de la violencia, el castigo y la dignidad humana que ayuda a comprender la lesión moral. *Módulos 9 y 0.*
 
 ## 5. Resiliencia, antifragilidad y teoría de sistemas
 
@@ -112,7 +112,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 - **Carl Rogers. El proceso de convertirse en persona.** La terapia centrada en la persona, la aceptación incondicional y la empatía. *Módulos 5 y 9.*
 
-- **Richard Tedeschi y Lawrence Calhoun. Posttraumatic Growth: Conceptual Foundations and Empirical Evidence.** Artículo sobre los cambios positivos que algunas personas describen después de un trauma. Nadie tiene la obligación de contar una historia de superación. *Módulo 9.*
+- **Richard Tedeschi y Lawrence Calhoun. Posttraumatic Growth: Conceptual Foundations and Empirical Evidence.** Artículo sobre los cambios positivos que algunas personas describen después de un trauma. Nadie está obligado a salir fortalecido de esa experiencia. *Módulo 9.*
 
 - **Bessel van der Kolk. El cuerpo lleva la cuenta.** Observaciones clínicas del autor sobre cómo se vive el trauma en el cuerpo. *Módulo 9.*
 
@@ -154,7 +154,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 - **Aubrey de Grey y Michael Rae. Ending Aging.** La estrategia SENS que proponen los autores para abordar los daños asociados a la edad. *Módulo 6.*
 
-- **David Sinclair y Matthew D. LaPlante. Lifespan.** Hipótesis de los autores sobre el envejecimiento. Antes de tomar decisiones médicas, consulta a un profesional de la salud. *Módulo 6.*
+- **David Sinclair y Matthew D. LaPlante. Lifespan.** Hipótesis de los autores sobre el envejecimiento. Evita basar decisiones médicas en este libro. *Módulo 6.*
 
 - **Francis Fukuyama. El fin del hombre.** Una crítica al transhumanismo y una defensa del concepto de naturaleza humana ante los avances de la biotecnología. *Módulo 6.*
 
@@ -208,7 +208,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 - **Vladímir Soloviov. La justificación del bien.** Una filosofía moral que parte de la unidad de todo lo que existe y de la unión de lo divino y lo humano. *Módulos 0 y 2.*
 
-## 16. Pensamiento latinoamericano. Liberación, pedagogía y decolonialidad
+## 16. Pensamiento latinoamericano. Teología de la liberación, pedagogía del oprimido y decolonialidad
 
 - **Paulo Freire. Pedagogía del oprimido.** El diálogo como alternativa a la educación «bancaria» y el desarrollo de una conciencia crítica. *Módulo 10.*
 
@@ -266,7 +266,7 @@ El módulo 0 presenta los axiomas, las prohibiciones y los principios. Para form
 
 ### 2. ¿Cómo elijo qué leer si tengo poco tiempo?
 
-Elige una pregunta que te plantees en el trabajo. Si quieres debatir las consecuencias de recopilar datos, prueba con Zuboff en la sección 10. Si te cuesta dar voz a tus alumnos, lee a Freire en la sección 16.
+Elige una pregunta que te plantees en tu vida diaria. Si quieres debatir las consecuencias de recopilar datos, prueba con Zuboff en la sección 10. Si te cuesta dar voz a tus alumnos, lee a Freire en la sección 16.
 
 ### 3. ¿Hay autores de tradiciones no occidentales?
 

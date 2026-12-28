@@ -1,7 +1,7 @@
 ---
 module_number: 4
 title: "Resilience and Antifragility"
-subtitle: "Crisis Plans, Community Under Repressive State"
+subtitle: "Planning for a crisis and supporting a community under a repressive government"
 lang: en
 version: "1.1"
 ---
@@ -61,10 +61,10 @@ Write a plan for any score above 10. Address threats to life regardless of the s
 | Level | Channel | When to Use |
 |-------|---------|-------------|
 | Primary | Telegram / Signal | Daily |
-| Backup 1 | Matrix (Element) / decentralized chat | On failure of primary |
-| Backup 2 | Email newsletter | On failure of messengers |
-| Backup 3 | Radios (PMR / CB) | On internet and mobile network outage |
-| Backup 4 | Chain of trusted persons (physical meetings) | On total communication collapse |
+| Backup 1 | Matrix (Element) or another decentralised chat service | If the usual channels fail |
+| Backup 2 | Email mailing list | If messaging apps fail |
+| Backup 3 | Radios (PMR / CB) | If internet and mobile networks go down |
+| Backup 4 | Trusted people passing messages in person | If all other channels fail |
 
 Every six months, practise switching to a backup channel. Check who received the message and who missed it. Follow local radio regulations. Meet in person only if travel is safe.
 
@@ -125,10 +125,10 @@ Hand over especially demanding duties after six to twelve months, even if the ro
 
 ### 4.3. How to hand over
 
-1. **Selection of a successor** (open vote or rotation by queue).
-2. **Mentorship period** (the successor shadows key tasks for one month).
+1. Choose a successor by open vote or take turns.
+2. Spend a month guiding your successor through the main tasks.
 3. Use secure storage for documents. Set up separate access for the successor and revoke rights that are no longer needed. Never share personal passwords.
-4. **Public announcement** of the role change at the Gathering of Reason.
+4. Announce the change at a Gathering of Reason.
 
 The handover is complete when the successor handles one full cycle independently, from planning through reporting.
 
@@ -138,10 +138,10 @@ Check what information the group needs and who can see it. Ask permission before
 
 ### 5.1. Mandatory Measures for All Members
 
-- **Two-factor authentication (2FA)** on all critical services (email, cloud, messengers).
-- **Password manager** (Bitwarden, KeePass). Prohibition on storing passwords in notes.
-- **Device encryption** (full-disk on phones and laptops).
-- **Regular updates** of OS and applications.
+- Enable two-factor authentication (2FA) for all essential accounts, including email, cloud storage and messaging.
+- Use a password manager such as Bitwarden or KeePass. Never store passwords in notes.
+- Use full-disk encryption on phones and laptops.
+- Update your operating system and apps regularly.
 
 ### 5.2. Examples of community tools
 
@@ -175,7 +175,7 @@ This section is for situations when the state begins to view the community as a 
 
 - Explain who can see the charter, contacts and minutes. Never publish personal details without consent.
 - Work with an independent local lawyer on a short guide to your rights during questioning, a search or detention. Keep the lawyer's details on paper too.
-- Ask each person who should be notified if they lose contact.
+- Ask each person whom you may notify if you lose contact with them.
 
 ### 6.2. Responding to direct pressure
 
@@ -213,7 +213,7 @@ Change the mutual aid group coordinator every six months. With members' permissi
 | Level | Who Decides | Example |
 |-------|-------------|---------|
 | Individual | The person themselves | Personal first aid kit, water supply |
-| Circle of Neighbors (3–5 people) | Group coordinator | Mutual aid during a local power outage |
+| Circle of neighbours (3–5 people) | Group coordinator | Mutual aid during a local power outage |
 | Community (10–50 people) | Community council | Deciding when to use shared supplies and how to distribute them |
 | Network of Communities | Network coordinator | Resource exchange, joint projects |
 | State | Official authorities | Large-scale evacuation, defense |
@@ -226,7 +226,7 @@ Review these items with your community once a year.
 
 - [ ] Risk assessment has been conducted and priorities set.
 - [ ] There are at least 2 independent communication channels (one decentralized).
-- [ ] Personal and community reserve supplies for 2 weeks have been created.
+- [ ] We have two weeks of supplies at home and in shared storage.
 - [ ] At least one workshop has been conducted in the last 12 months.
 - [ ] A role rotation schedule has been approved.
 - [ ] A digital security drill has been conducted.
@@ -240,7 +240,7 @@ Review these items with your community once a year.
 
 Pick one likely disruption and one scenario with severe consequences. Test your plans and set a date to review them. If worry keeps you awake or interferes with everyday life, talk to a professional (Module 9).
 
-### 2. "If the state bans Spiral communities — what to do?"
+### 2. What should I do if the state bans Spiral communities?
 
 Ask an independent lawyer exactly what the ban covers and how to challenge it. Don't expose others to risks without their consent. You can still live by the Three Prohibitions and Four Principles in your private life.
 
@@ -248,7 +248,7 @@ Ask an independent lawyer exactly what the ban covers and how to challenge it. D
 
 It's for everyone. Start with email security and phone updates. If you need help, ask for a demonstration. Enter your passwords and verification codes yourself.
 
-### 4. "How to help a community member who is being persecuted for their beliefs?"
+### 4. How can I help a community member facing persecution for their beliefs?
 
 Help them contact a lawyer. Ask loved ones who can pick up the children, bring groceries or cover a shift today. Discuss publicity with the person concerned and their lawyer.
 
@@ -256,4 +256,4 @@ Help them contact a lawyer. Ask loved ones who can pick up the children, bring g
 
 If the road is blocked, water deliveries may be delayed. While emergency crews handle evacuation, neighbours who are already safe can share their supplies.
 
-*This document is part of the "Spiral of Consciousness" system. When distributing, be sure to include a reference to the full set of modules.*
+*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

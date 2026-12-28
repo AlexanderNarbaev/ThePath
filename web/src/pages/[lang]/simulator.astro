@@ -44,4 +44,14 @@ const lang = Astro.params.lang as Lang;
   .sim-scale-bar { height: 8px; background: var(--color-bg-secondary); border-radius: 4px; overflow: hidden; }
   .sim-scale-fill { height: 100%; background: var(--color-gold); border-radius: 4px; transition: width 0.5s ease; }
   .sim-scale-text { font-size: 0.85rem; color: var(--color-text-secondary); margin-top: 0.25rem; }
+  .sim-privacy { margin-block-start: 1rem; font-size: .9rem; line-height: 1.5; color: var(--color-text-secondary); }
+  .sim-compare summary { cursor: pointer; color: var(--color-gold); padding-block: .65rem; }
+  .sim-revise { border-block-start: 1px solid var(--color-border); }
+  .sim-revise summary { color: var(--color-text-primary); }
+  .sim-revise fieldset { min-width: 0; border: none; padding: .5rem 0; margin-top: .75rem; }
+  .sim-revise legend { color: var(--color-text-secondary); }
+  .sim-revise label { display: flex; gap: .65rem; align-items: baseline; padding-block: .55rem; cursor: pointer; }
+  .sim-revise input { flex: none; accent-color: var(--color-gold); }
+  .sim-revise label:has(:checked) { font-weight: 600; }
+  .sim-comparison { display: flex; gap: .3rem 1rem; flex-wrap: wrap; margin-top: .75rem; }
 </style>

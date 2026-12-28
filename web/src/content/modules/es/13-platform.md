@@ -126,7 +126,7 @@ El control fronterizo nunca debe utilizarse para esclavizar ni para someter a na
 
 ## 7. Un posible programa de reformas para un periodo de 50 a 100 años
 
-La Espiral rechaza la toma violenta del poder. Los plazos son orientativos. La ciudadanía puede apoyar una propuesta, rechazar otra o cambiar el orden de las reformas.
+La Espiral rechaza la toma violenta del poder. Los plazos son orientativos. La población puede apoyar una propuesta, rechazar otra o cambiar el orden de las reformas.
 
 | Etapa | Plazo aproximado | Medidas principales |
 |-------|------------------|---------------------|

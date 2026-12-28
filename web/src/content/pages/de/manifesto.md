@@ -4,9 +4,9 @@ title: "Manifest der Spirale des Bewusstseins"
 description: "Welche Grenzen setzen wir uns selbst und den Mächtigen, wenn wir Leben schützen, anderen helfen und für Menschen entscheiden, die noch nicht widersprechen können?"
 ---
 
-Stellen Sie sich vor, die Stadt hat eine Bushaltestelle verlegt. Der Bus braucht jetzt zwei Minuten weniger. Eine Frau aus dem Nachbarhaus muss mit dem Kinderwagen einen Umweg machen, weil auf dem neuen Weg eine Treppe liegt. Die zehn Minuten, die sie nun länger zu Fuß unterwegs ist, tauchen im Bericht der Stadt über die Fahrzeiten nicht auf.
+Stell dir vor, die Stadt hat eine Bushaltestelle verlegt. Der Bus braucht jetzt zwei Minuten weniger. Eine Frau aus dem Nachbarhaus muss mit dem Kinderwagen einen Umweg machen, weil auf dem neuen Weg eine Treppe liegt. Die zehn Minuten, die sie nun länger zu Fuß unterwegs ist, tauchen im Bericht der Stadt über die Fahrzeiten nicht auf.
 
-Wer Verantwortung für eine Entscheidung übernimmt, muss sagen können, wen sie trifft, Einwände anhören und eigene Fehler korrigieren. Je mehr Macht wir haben, desto weniger Möglichkeiten haben andere, uns daran zu erinnern.
+Wir sind bereit, für eine Entscheidung einzustehen, wenn wir sagen können, wen sie betrifft, uns Einwände anhören und unsere Fehler korrigieren. Je mehr Macht wir haben, desto weniger Möglichkeiten haben andere, uns daran zu erinnern.
 
 ## Was uns verbindet
 
@@ -35,22 +35,22 @@ Wenn mehrere Entscheidungen vertretbar sind, helfen uns vier Prinzipien, unsere 
 
 ## Wenn eine Entscheidung andere betrifft
 
-Kehren wir zur Haltestelle zurück. Gehen Sie vor Beginn der Bauarbeiten mit den Fahrgästen den Weg von der Haustür bis zum Bus ab. Ist die Treppe schon da, legen Sie fest, wer die Einwände entgegennimmt und bis wann eine Antwort kommt. Messen Sie nach der Änderung noch einmal, wie lange der ganze Weg dauert. Darin liegt der Sinn der Spirale. Wir kommen auf unsere Entscheidung zurück und schauen uns an, was sie bewirkt hat.
+Zurück zur Haltestelle. Geht vor Beginn der Bauarbeiten mit den Fahrgästen den Weg von der Haustür bis zum Bus ab. Ist die Treppe schon da, benennt die Person, die Einwände entgegennimmt, und nennt den Termin für die Antwort. Messt nach der Änderung noch einmal, wie lange der ganze Weg dauert. Darin liegt der Sinn der Spirale. Wir kommen auf unsere Entscheidung zurück und sehen uns an, was sie bewirkt hat.
 
-Auch Polizei, Militär und Gerichte müssen für die Folgen ihres Handelns einstehen. Nach dem Kanon muss jeder im öffentlichen Dienst einen Befehl verweigern, der auch nur eines der Verbote verletzt. Eine Regierung, die diese Grenzen systematisch überschreitet, verliert ihren moralischen Anspruch auf Gehorsam. Das ist die ethische Position der Spirale. Sie ersetzt keine rechtliche Beurteilung des Einzelfalls.
+Dieselbe Bereitschaft, für die Folgen einzustehen, verlangen wir von Polizei, Armee und Gerichten. Nach dem Kanon muss jeder im öffentlichen Dienst einen Befehl verweigern, der auch nur eines der Verbote verletzt. Wer Macht ausübt und diese Grenzen systematisch überschreitet, verliert den moralischen Anspruch auf Gehorsam. Das ist die ethische Position der Spirale. Sie ersetzt keine rechtliche Beurteilung des Einzelfalls.
 
 Wir unterstützen friedliches bürgerschaftliches Engagement, transparente Entscheidungen und regelmäßige Wechsel an der Spitze. Die Spirale ist unabhängig von Parteien und Staaten. Niemand darf sie anderen als verbindliche Glaubenslehre vorschreiben.
 
 ## Drei Minuten für heute
 
-**Am Morgen** nehmen Sie sich eine Sache vor. „Heute gehe ich mit meiner Nachbarin zur Haltestelle.“
+**Morgens** nimmst du dir eine Handlung vor. „Heute gehe ich mit meiner Nachbarin zur Haltestelle.“
 
-**Vor dem Bildschirm** fragen Sie sich, was Sie gerade tun möchten. Haben Sie das Handy aus Gewohnheit in die Hand genommen, legen Sie es für fünf Minuten beiseite.
+**Vor dem Bildschirm** sagst du dir, was du vorhast. Hast du das Handy aus Gewohnheit in die Hand genommen, leg es fünf Minuten beiseite.
 
-**Am Abend** denken Sie daran zurück, was gelungen ist, wann Ihre Gedanken abgeschweift sind und was Sie morgen ausprobieren möchten. Wenn Sie einen Tag ausgelassen haben, machen Sie bei der nächsten Gelegenheit weiter.
+**Abends** blickst du zurück. Was ist dir gelungen? Wann ist deine Aufmerksamkeit abgeschweift? Was probierst du morgen aus? Hast du einen Tag ausgelassen, mach mit der nächsten freien Minute weiter.
 
-Sie können [die Übungen](/de/#practices) allein ausprobieren. Wenn Sie darüber sprechen möchten, erzählen Sie in der [Gemeinschaft](/de/community/) von einer Gelegenheit, bei der Sie Ihre Meinung geändert haben, nachdem Sie jemandem zugehört hatten. Manchmal ist es schwerer, eine Entscheidung zu ändern, als sie zu verteidigen.
+Du kannst [die Übungen](/de/#practices) allein ausprobieren. Möchtest du darüber sprechen, erzähl in der [Gemeinschaft](/de/community/) von einem Fall, in dem du deine Meinung geändert hast, nachdem du jemandem zugehört hattest. Manchmal ist es schwerer, eine Entscheidung zu ändern, als sie zu verteidigen.
 
-*Die Teilnahme ist freiwillig. Sie können jederzeit gehen. Der Text steht unter der Lizenz CC BY-SA 4.0.*
+*Die Teilnahme ist freiwillig. Du kannst jederzeit gehen. Der Text steht unter der Lizenz CC BY-SA 4.0.*
 
 [Wozu Fortschritt?](/de/treatise/)

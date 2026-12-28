@@ -1,134 +1,134 @@
 ---
 module_number: 3
 title: Praktiken und Rituale
-subtitle: Von 3 Minuten am Tag bis zu jährlichen Festivals
+subtitle: Von 3 Minuten am Tag bis zu den Festen im Jahreslauf
 lang: de
 version: '1.1'
 ---
 
-Wähle eine Praxis, die du heute in einer Minute ausprobieren kannst. Wenn du das nachts liest, beginne mit der Abend-Reflexion. Komm morgen wieder zur Morgenabsicht.
+Fang mit einer Übung an. Sie dauert eine Minute. Liest du das am Abend, beginne mit dem Rückblick vor dem Schlafengehen. Für den morgendlichen Vorsatz ist morgen Zeit.
 
-Die Teilnahme ist freiwillig. Du kannst die ersten Übungen ausprobieren, ohne einer Community beizutreten. Personen, die die Verpflichtungen eines Praktizierenden übernehmen, haben einen separaten Zeitplan (Teil 9).
+Alle Übungen sind freiwillig. Du kannst die ersten ausprobieren, ohne einer Gemeinschaft beizutreten. Wer die Verpflichtungen eines Praktizierenden übernimmt, hat einen eigenen Zeitplan (Teil 9).
 
 ### Verwandte Module
 - Modul 0 (Kanon) – zum Verständnis der Axiome, Verbote und Prinzipien.
-- Modul 4 (Resilienz) – für Krisenvorsorgepläne und Rollenrotation.
-- Modul 5 (Konfliktlösung) – für das detaillierte Versöhnungskreis-Szenario.
-- Modul 9 (Psychologie) behandelt die Burnout-Prävention und Aktivitäten auf dem Land.
+- Modul 4 (Resilienz) – Krisenvorsorge und regelmäßiger Rollenwechsel.
+- Modul 5 (Konfliktlösung) – genauer Ablauf eines Versöhnungskreises.
+- Modul 9 (Psychologie) – Burnout vorbeugen und durch praktische Arbeit wieder mit der Erde in Berührung kommen.
 
 ## Teil 1. Tägliche Übungen (für alle, 3 Minuten)
 
-Nehmen Sie sich für jede Übung eine Minute Zeit, die Sie zu verschiedenen Zeiten des Tages durchführen.
+Nimm dir für jede Übung eine Minute. Du kannst sie über den Tag verteilen.
 
-### 1.1 Morgen-Absicht (1 Minute)
+### 1.1 Morgendlicher Vorsatz (1 Minute)
 
 Wenn du aufwachst, atme tief durch, bevor du nach deinem Handy greifst. Sag diese Worte zu dir selbst oder laut.
 
-> *"Heute wähle ich die aufsteigende Spirale. Ich werde die drei Verbote nicht verletzen und ich werde eine bewusste Handlung für das Wachstum des Bewusstseins ausführen – meine eigene oder die eines anderen."*
+> *„Heute wähle ich die aufsteigende Spirale. Ich werde keines der drei Verbote verletzen. Ich werde bewusst etwas tun, damit mein Bewusstsein oder das eines anderen Menschen wächst.“*
 
-Wähle eine Sache aus, die du heute tun willst. Du könntest zehn Seiten lesen, einem Nachbarn helfen oder eine Stunde weg vom Handy verbringen.
+Nimm dir für heute eine Sache vor. Du könntest zehn Seiten lesen, einer Nachbarin helfen oder eine Stunde ohne Handy verbringen.
 
-Versuche, diese Minute an etwas zu binden, was du bereits tust. Wenn du dein Gesicht wäschst, erinnere dich daran, was du beschlossen hast zu tun. Du kannst dich hinsetzen und die Augen schließen, wenn du willst. Eine halbe Minute reicht aus, wenn du es eilig hast. Kinder mögen vielleicht eine kürzere Version: "Heute werde ich nett sein und etwas Neues lernen."
+Versuch, diese Minute mit einer Gewohnheit zu verbinden. Du wäschst dir das Gesicht, rufst dir deinen Vorsatz in Erinnerung und gehst in den Tag. Du kannst dich auch hinsetzen und die Augen schließen. Hast du es eilig, reicht eine halbe Minute. Für ein Kind eignet sich die kurze Fassung „Heute bin ich freundlich und lerne etwas Neues.“
 
 ### 1.2 Digitaler Schild (1 Minute)
 
-Bevor du dein Telefon oder deinen Computer zum ersten Mal für den Tag benutzt, mache eine Minute Pause.
+Halte eine Minute inne, bevor du an diesem Tag zum ersten Mal zum Handy greifst oder dich an den Computer setzt.
 
-> *"Warum öffne ich das? Ist das eine bewusste Wahl oder eine Flucht aus dem Schweigen?"*
+> *„Warum öffne ich das? Ist es eine bewusste Entscheidung oder fliehe ich vor der Stille?“*
 
-Wenn Sie nur die Stille füllen möchten, stellen Sie das Gerät für fünf Minuten beiseite. Wasche dein Gesicht, strecke dich aus oder schau aus dem Fenster. Wenn du eine geschäftliche Nachricht erwartest, entscheide, ob sie warten kann. Nehmen Sie dringende Anrufe sofort an.
+Willst du nur die Stille füllen, leg das Gerät für fünf Minuten beiseite. Wasch dir das Gesicht, streck dich oder schau aus dem Fenster. Erwartest du eine Nachricht von der Arbeit, entscheide, ob sie warten kann. Nimm dringende Anrufe gleich an.
 
-### 1.3 Abend-Reflexion (1 Minute)
+### 1.3 Rückblick am Abend (1 Minute)
 
-Vor dem Schlafengehen, nehmen Sie einen tiefen Atemzug und stellen Sie sich drei Fragen.
+Atme vor dem Schlafengehen tief ein und beantworte drei Fragen.
 
-- *"Was habe ich getan, um das Bewusstsein zu bewahren und zu vermehren?"*
-- *"Wo bin ich der Entropie erlegen?"*
-- *"Was werde ich morgen anders machen?"*
+- *„Was habe ich getan, um das Bewusstsein zu bewahren und zu erweitern?“*
+- *„Wo habe ich der Entropie nachgegeben?“*
+- *„Was mache ich morgen anders?“*
 
-Beachte, was gut lief. Wenn es dir schwer fällt, die richtigen Worte zu finden, dann erinnere dich an den besten Moment deines Tages und eine Sache, die du morgen gerne anders machen würdest.
+Achte darauf, was dir gelungen ist. Findest du nur schwer Worte, denk an den schönsten Moment des Tages und an eine Sache, die du morgen anders machen möchtest.
 
-## Teil 2. Wöchentliche Übungen (für diejenigen, die es wünschen)
+## Teil 2. Wöchentliche Übungen (nach Wunsch)
 
-Wählen Sie, wofür Sie Zeit haben. Eine Vernunftversammlung kann auch monatlich stattfinden, wie im wöchentlichen Rhythmus, der im Kanon beschrieben wird.
+Wählt aus, wofür ihr Zeit habt. Die Versammlung der Vernunft kann auch einmal im Monat stattfinden, wie im Wochenplan des Kanons vorgesehen.
 
-### 2.1 Vernunft sammeln (1–2 Stunden)
+### 2.1 Versammlung der Vernunft (1–2 Stunden)
 
-Dies ist ein einstündiger Plan. Wenn Sie zwei Stunden Zeit haben, lassen Sie zusätzliche Zeit für Fragen oder ein gemeinsames Projekt.
-1. **Eröffnung (5 min)** — der Moderator zündet eine Kerze an (oder leitet eine Schweigeminute ein), sagt: "Wir versammeln uns, um gemeinsam an Wissen und guten Taten zu wachsen."
-2. **Wissenschaftsnachrichten (15 min)** — ein Teilnehmer teilt eine wissenschaftliche Entdeckung aus der Woche.
-3. **Ethisches Dilemma (20 min)** — eine kurze Lebenssituation wird diskutiert (zum Beispiel: "ein Freund bittet um Geld für das Spielen — solltest du es geben oder nicht?").
-4. **Pläne und Projekte (15 min)** — Jeder teilt eine nützliche Tat aus der Woche und plant für die nächste.
-5. **Abschluss (5 min)** — Reflexion, Glückwünsche, der Satz: "Wir wachsen zusammen. Bis zum nächsten Treffen."
+Der folgende Ablauf dauert eine Stunde. Wenn ihr zwei Stunden habt, nutzt die übrige Zeit für Fragen oder gemeinsame Arbeit.
+1. **Eröffnung (5 Min.).** Der Moderator zündet eine Kerze an oder lädt zu einer Minute der Stille ein. Er sagt „Wir kommen zusammen, um gemeinsam zu lernen und Gutes zu tun.“
+2. **Neues aus der Wissenschaft (15 Min.).** Ein Teilnehmer berichtet über eine wissenschaftliche Entdeckung der letzten Woche.
+3. **Ethisches Dilemma (20 Min.).** Besprecht einen kurzen Fall aus dem Alltag. Etwa „Ein Freund will sich Geld fürs Glücksspiel leihen. Soll ich es ihm geben?“
+4. **Pläne und Projekte (15 Min.).** Jeder erzählt, was er diese Woche Nützliches getan hat und was er sich für die nächste vornimmt.
+5. **Abschluss (5 Min.).** Zeit für einen Rückblick und gute Wünsche. Zum Schluss sagt ihr „Wir wachsen gemeinsam. Bis zum nächsten Treffen.“
 
-**Adaptations:**
-- Online (Zoom, Discord) – benutze "erhobene Hand" für die Sprechreihenfolge.
+**Varianten**
+- Online (Zoom, Discord) – legt mit der Funktion „Hand heben“ die Reihenfolge der Wortmeldungen fest.
 - Für kleine Gruppen (2–4 Personen) – ein informelles Gespräch bei Tee.
 - Für große Gruppen (10+ Personen) – strenge Zeitvorgaben und ein Moderator.
 
 ### 2.2 Apophatische Stille (15–30 Minuten)
 
-Versuche, einige vertraute Antworten auf die Frage, wer du bist, beiseite zu legen, und versuche, deine eigenen Antworten zu erkennen.
+„Apophatisch“ bedeutet hier „durch Verneinung“. Leg die vertrauten Antworten auf die Frage, wer du bist, für eine Weile beiseite.
 
-1. Setzen Sie sich bequem. Schließe deine Augen, wenn du willst.
-2. Versuche ein paar Sätze in deinem Kopf: "Ich bin mehr als mein Job, mein Alter, meine Gedanken, meine Wünsche..."
-3. Setze dich eine Weile ruhig hin. Hör auf, wenn die Übung dich ängstlich macht.
+1. Setz dich bequem hin. Schließ die Augen, wenn du möchtest.
+2. Geh im Stillen ein paar Antworten durch. „Ich lasse mich nicht auf meine Arbeit reduzieren, auf mein Alter, meine Gedanken, meine Wünsche …“
+3. Bleib eine Weile still sitzen. Hör auf, wenn die Übung Angst in dir auslöst.
 
-**Adaptations:**
+**Varianten**
 - Für Anfänger: 5 Minuten.
-- Für Kinder: 1 Minute Schweigen mit dem Satz "Ich bin — nicht der Schrei, nicht das Stampfen, nicht der Kampf..."
-- Es kann eine Audioaufnahme verwendet werden, in der eine Stimme die Negation durchläuft.
+- Für Kinder eine Minute Stille mit dem Satz „Ich bin nicht das Schreien, nicht das Stampfen, nicht die Prügelei …“
+- Du kannst dir auch eine Aufnahme anhören, auf der eine Stimme die Verneinungen nacheinander spricht.
 
-### 2.3 Deep Attention Praxis (1 Stunde ohne Bildschirme)
+### 2.3 Vertiefte Aufmerksamkeit (1 Stunde ohne Bildschirme)
 
-**Zweck:** Training der Fähigkeit zur dauerhaften Konzentration.
+**Ziel.** Lerne, dich länger auf eine Sache zu konzentrieren.
 
-**Wie man durchführt:**
-- Wählen Sie eine Aktivität (ein Buch lesen, zeichnen, basteln, putzen, einen Spaziergang ohne Telefon).
+**So geht es**
+- Wähle eine Tätigkeit. Du kannst ein Buch lesen, zeichnen, Handarbeiten machen, putzen oder ohne Handy spazieren gehen.
 - Entferne alle ablenkenden Geräte.
-- Tauchen Sie 1 Stunde lang in die Aktivität ein, ohne zu wechseln.
+- Widme dich dieser einen Tätigkeit 1 Stunde lang, ohne zu etwas anderem zu wechseln.
 
-**Adaptations:**
+**Varianten**
 - Beginne mit 30 Minuten.
-- Für Kinder: 15 Minuten Spiel ohne Gadgets.
+- Für Kinder eignen sich 15 Minuten Spiel ohne elektronische Geräte.
 
-In den ersten Minuten greifen Sie vielleicht nach Ihrem Telefon. Versuche, diesen Moment zu bemerken und zu dem zurückzukehren, was du zu tun entschieden hast.
+In den ersten Minuten greifst du vielleicht ganz von selbst zum Handy. Versuch, diesen Moment zu bemerken und zu deiner Tätigkeit zurückzukehren.
 
-## Teil 3. Monatliche Übungen (für diejenigen, die es wünschen)
+## Teil 3. Monatliche Übungen (nach Wunsch)
 
-### 3.1 Digital schnell (24 bis 72 Stunden)
+### 3.1 Digitales Fasten (24–72 Stunden)
 
-Versuchen Sie es zuerst einen Tag. Mache eine Pause von sozialen Medien, Nachrichten, Videospielen und Pornografie. Halten Sie Notrufleitungen offen und behalten Sie den Zugang zu allem, was Sie für Gesundheit, Arbeit oder Pflegeaufgaben benötigen. Praktizierende finden ihren Zeitplan in Teil 9.
+Beginne mit einem Tag. Verzichte auf soziale Netzwerke, Nachrichtenfeeds, Videospiele und Pornografie. Stell sicher, dass du im Notfall erreichbar bist und Hilfe rufen kannst. Behalte Zugang zu allem, was du für deine Gesundheit, die Arbeit oder die Betreuung deiner Angehörigen brauchst. Den Zeitplan für Praktizierende findest du in Teil 9.
 
-Entscheiden Sie im Voraus, was Sie mit diesen Stunden anfangen wollen. Gehen Sie spazieren, arbeiten Sie im Garten oder lesen Sie ein gedrucktes Buch. Familien können einen Tag im Freien verbringen.
+Überlege vorher, was du mit der freien Zeit anfängst. Geh spazieren, arbeite im Garten oder lies ein gedrucktes Buch. Mit Kindern kannst du einen freien Tag mit Spielen im Freien gestalten.
 
 Schreibe an diesem Abend ein paar Zeilen. Wann wolltest du am liebsten deinen Feed überprüfen? Was hast du stattdessen getan?
 
-### 3.2 Die Stunde der anerkannten Unwissenheit (30–60 Minuten)
+### 3.2 Die Stunde des eingestandenen Nichtwissens (30–60 Minuten)
 
 **Zweck:** Entwicklung von intellektueller Demut und Neugier.
 
-**Wie man auftritt (in einer Gruppe):**
+**Ablauf in der Gruppe**
 1. Setzt euch in einen Kreis.
-2. Jeder der Reihe nach sagt: "Eine Sache, die ich nicht weiß, ist..."
-3. Niemand gibt Ratschläge, niemand löst Probleme. Hören Sie einfach zu.
-4. Ein Preis für die beste Frage (z.B. ein symbolisches Abzeichen).
+2. Reihum vervollständigt jeder den Satz *„Was ich nicht weiß, ist …“*
+3. Niemand gibt Ratschläge oder löst Probleme. Hört einfach zu.
+4. Die beste Frage bekommt einen Preis, etwa ein kleines Abzeichen als Anerkennung.
 
-**Adaptations:**
-- Individuell: Ein Journaleintrag von "10 Dinge, die ich nicht weiß."
+**Varianten**
+- Allein kannst du unter der Überschrift „10 Dinge, die ich nicht weiß“ einen Tagebucheintrag schreiben.
 
 ### 3.3 Das Bürgerritual (offenes monatliches Treffen)
 
-Lade jeden ein, der die Axiome und Verbote der Spirale teilt. Mitgliedschaft, Staatsbürgerschaft, Glaube und Beruf machen keinen Unterschied.
+Ladet alle ein, die die Axiome und Verbote der Spirale teilen. Ob jemand der Gemeinschaft angehört, welche Staatsangehörigkeit, welchen Beruf oder welchen Glauben er hat, spielt keine Rolle.
 
-Lasse 75 bis 95 Minuten für die Zusammenstellung.
-1. **Eröffnung (5 min):** Der Moderator zündet eine Kerze an und sagt: "Wir haben uns als freie Menschen versammelt, um gemeinsam darüber nachzudenken, wie wir unsere Gesellschaft gerechter und bewusster machen können. Die Teilnahme ist freiwillig. Du kannst sprechen oder nur zuhören."
-2. **Zeugnis (20 min):** Ein oder zwei Teilnehmer (nach vorheriger Vereinbarung) teilen ihre Erfahrungen: wie sie die Prinzipien der Spirale in ihrer Arbeit, in ziviler Aktivität, im persönlichen Leben angewendet haben. Das können Beamte, Lehrer, Ärzte, Freiwillige, Eltern – jeder.
-3. **Offener Dialog (40–60 min):** Diskussion eines im Voraus gewählten oder von den Teilnehmern vorgeschlagenen Themas. Beispiele für Themen: "Wie bewahrt man die Menschlichkeit in den Sicherheitskräften?", "Ökologie und persönliche Verantwortung", "Digitale Hygiene für Kinder", "Wie man die Wahrheit sagt, ohne Beziehungen zu zerstören".
-4. **Pause (5 min).** Gib den Leuten Zeit, um still zu sitzen oder persönliche Notizen zu machen.
-5. **Schließung (5 min).** Der Moderator dankt allen und löscht die Kerze.
+Plant für das Treffen 75–95 Minuten ein.
+1. **Eröffnung (5 Min.).** Der Moderator zündet eine Kerze an und sagt „Wir sind als freie Menschen zusammengekommen, um gemeinsam darüber nachzudenken, wie wir unsere Gesellschaft gerechter und bewusster machen können. Die Teilnahme ist freiwillig. Ihr könnt etwas sagen oder einfach zuhören.“
+2. **Erfahrungsberichte (20 Min.).** Nach Absprache erzählen ein oder zwei Personen, wie sie die Prinzipien der Spirale im Beruf, im gesellschaftlichen Engagement oder im Privatleben angewandt haben. Zu Wort kommen können alle, etwa Beamte, Lehrer, Ärzte, Freiwillige oder Eltern.
+3. **Offenes Gespräch (40–60 Min.).** Besprecht ein Thema, das ihr vorher gewählt habt oder das vor Ort vorgeschlagen wird. Denkbar sind „Wie bewahrt man die Menschlichkeit in den Sicherheitsbehörden?“, „Ökologie und persönliche Verantwortung“, „Digitale Hygiene für Kinder“ oder „Die Wahrheit sagen, ohne Beziehungen zu zerstören“.
+4. **Pause (5 Min.).** Lasst Zeit für Stille und persönliche Notizen.
+5. **Abschluss (5 Min.).** Der Moderator dankt allen und löscht die Kerze.
 
-Mitglieder können interne Angelegenheiten bei einer Versammlung der Vernunft besprechen. Das Civic Ritual heißt seine Gäste willkommen. Es gibt keine Mitgliedsbeiträge, Anwesenheitslisten oder Versprechen.
+Auf der Versammlung der Vernunft geht es auch um interne Angelegenheiten der Gemeinschaft. Das Bürgerritual steht Gästen offen. Hier werden keine Beiträge erhoben, keine Listen geführt und keine Eide verlangt.
 
 ## Teil 4. Jahresrituale
 
@@ -136,227 +136,227 @@ Mitglieder können interne Angelegenheiten bei einer Versammlung der Vernunft be
 
 **Wann:** Der Abend der Wintersonnenwende (die längste Nacht).
 
-**Bedeutung:** kollektive Erlebnis des Mythos — Abstieg in die Dunkelheit (Symbol der Degradation) und Aufstieg zum Licht (Symbol für die Wahl des Bewusstseins).
+**Sinn.** Wir erleben gemeinsam den Mythos. Der Abstieg ins Dunkel steht für den Verfall, der Aufstieg zum Licht für die Entscheidung zugunsten des Bewusstseins.
 
-**Das vollständige Szenario:**
+**Vollständiger Ablauf**
 
 1. **Eintritt in die Dunkelheit (15 min)**
-   Der Moderator hält die einzige Kerze im abgedunkelten Raum. "Die Kräfte der Erniedrigung umgeben uns. Sofortige Belohnungen, eine blinde Wirtschaft, die Black Box, giftige Misstrauen. Wer erinnert sich, wie man wählt?"
+   Der Moderator hält die einzige Kerze im dunklen Raum. „Die Kräfte des Verfalls umgeben uns. Der schnelle Dopaminkick, die blinde Wirtschaft, die Blackbox, giftiges Misstrauen. Wer weiß noch, wie man eine Wahl trifft?“
 
 2. **Dramatisierte Lesung des Mythos (30–40 min)**
-   Zwei Leser spielen die Stimme der Entropie, langsam und einladend, und die Stimme des Knotens, leise und fest. Die Ablesung baut auf der Wahl des ersten Knotens auf.
+   Lest mit verteilten Rollen. Die Stimme der Entropie klingt gedehnt und verlockend, die des Knotens leise und fest. Höhepunkt ist der Augenblick, in dem sich der Erste Knoten entscheidet.
 
 3. **Kerzenanzünden (15 min)**
-   Jede Person nähert sich der gemeinsamen Kerze, zündet ihre eigene an und sagt: "Ich wähle die aufsteigende Spirale."
+   Alle treten nacheinander an die gemeinsame Kerze, zünden daran ihre eigene an und sagen „Ich wähle die aufsteigende Spirale.“
 
 4. **Apophatische Stille (15 min)**
    Alle zusammen tauchen in Stille ohne Bilder ein. Nur brennende Kerzen.
 
 5. **Der Eid der Erneuerung (5 min)**
-   Lesen Sie alle zusammen die Worte der Entscheidung (aus Modul 0).
+   Alle lesen gemeinsam die Worte der Entscheidung aus Modul 0.
 
 6. **Hymne (5–10 min)**
    Instrumentalmusik (Arvo Pärt, Ludovico Einaudi) oder Chorgesang ohne Worte.
 
-7. **Light and the Common Meal (Restzeit)**
-   Sanftes Licht wird eingeschaltet, eine gemeinsame Fastenmahlzeit (ohne Alkohol). Der Schlusssatz des Moderators: "Dunkelheit dahinter. Licht nach vorne. Die aufsteigende Spirale — unser Weg."
+7. **Licht und gemeinsames Essen (restliche Zeit)**
+   Sanftes Licht geht an. Alle teilen eine schlichte Fastenmahlzeit ohne Alkohol. Der Moderator schließt mit den Worten *„Das Dunkel liegt hinter uns. Das Licht liegt vor uns. Die aufsteigende Spirale ist unser Weg.“*
 
-**Adaptations:**
-- Für Einzelgänger: Zuhause eine Kerze anzünden, den Mythos lesen (eine Aufnahme kann verwendet werden), eine Schweigeminute, die Worte der Entscheidung für sich selbst.
+**Varianten**
+- Allein kannst du zu Hause eine Kerze anzünden, den Mythos lesen oder eine Aufnahme hören, eine Minute schweigen und die Worte der Entscheidung im Stillen sprechen.
 - Für eine Online-Gruppe: ein Videoanruf, jede Person zündet ihre eigene Kerze an, gemeinsames Lesen.
 
-### 4.2 Andere Festivals (kurz)
+### 4.2 Weitere Feste im Überblick
 
-| Date | Festival | Aktivitäten |
+| Zeitpunkt | Fest | Aktivitäten |
 |------|----------|------------|
-| Frühlingstagundnachtgleiche | Tag der Einheit und Wissenschaft | Vortrag, gemeinsame Projekte, gemeinsames Essen |
-| Sommersonnenwende | Tag der Aktion | Freiwilligenarbeit, Baumpflanzung, Territorialräumung |
-| Herbsttagundnachtgleiche | Tag des Wissens | Ehrung der Lehrer, Vergabe von Büchern, Meisterkurse |
+| Tagundnachtgleiche im Frühling | Tag der Einheit und der Wissenschaft | Vortrag, gemeinsame Projekte, gemeinsames Essen |
+| Sommersonnenwende | Tag des Handelns | Freiwillig mithelfen, Wälder pflanzen, die Umgebung aufräumen |
+| Tagundnachtgleiche im Herbst | Tag der Erkenntnis | Lehrkräfte ehren, Bücher verschenken, Workshops anbieten |
 
-**Alle Festivals sind optional.** Sie passen sich den lokalen Traditionen und dem Klima an.
+**Die Teilnahme an allen Festen ist freiwillig.** Passt sie an eure örtlichen Traditionen und das Klima an.
 
 ## Teil 5. Übergangsriten
 
-Diese Rituale markieren wichtige Lebensphasen. Sie ersetzen nicht die weltliche Registrierung (Ehe, Geburt), können sie aber ergänzen.
+Diese Rituale markieren wichtige Lebensabschnitte. Sie können die standesamtliche Registrierung einer Ehe oder einer Geburt ergänzen, ersetzen sie aber nicht.
 
 ### 5.1 Geburt
 
 **Symbol:** weißes Band.
 
-**Kurzes Szenario:**
-- Die Gemeinde versammelt sich, zündet eine Kerze an.
-- Moderator: "Wir heißen ein neues Bewusstsein willkommen." Die Eltern geben dem Kind einen Namen.
-- Jeder wiederum äußert einen Wunsch (ein Wort: "Gesundheit", "Liebe", "Neugier").
-- Geben Sie der Familie ein weißes Band als Erinnerung.
+**Kurzer Ablauf**
+- Die Gemeinschaft kommt zusammen und zündet eine Kerze an.
+- Der Moderator sagt „Wir heißen ein neues Bewusstsein willkommen.“ Die Eltern nennen den Namen des Kindes.
+- Alle äußern reihum einen Wunsch in einem Wort, etwa „Gesundheit“, „Liebe“ oder „Neugier“.
+- Die Familie erhält ein weißes Band zur Erinnerung.
 
 ### 5.2 Volljährigkeit (16–18 Jahre)
 
-**Symbol:** Silber / Holzspirale (Zeichen eines Anhänger).
+**Symbol:** eine Spirale aus Silber oder Holz (Zeichen eines Anhängers).
 
-Das Erreichen der Volljährigkeit kann ohne Beitritt zur Gemeinschaft gefeiert werden. Wenn der junge Mensch sich entscheidet, ein Anhänger zu werden, nehmen Sie zwei Stunden für die einfache Beitrittszeremonie ein.
+Ihr könnt das Erwachsenwerden auch ohne Beitritt zur Gemeinschaft feiern. Entscheidet sich der junge Mensch aus eigenem Willen, Anhänger zu werden, plant für die einfache Aufnahme zwei Stunden ein.
 
-1. Hören Sie sich den Mythos des Ersten Knotens an.
-2. Schreibe in aller Stille etwas auf, das du gerne zurücklassen möchtest.
-3. Wenn du möchtest, kannst du die Notiz zerreißen oder in Wasser auflösen.
-4. Sagen Sie die Worte der Entscheidung laut.
-5. Empfange die Spirale.
+1. Alle hören den Mythos vom Ersten Knoten.
+2. In der Stille schreibt der junge Mensch auf, was er hinter sich lassen möchte, etwa Trägheit, Abhängigkeit oder Angst.
+3. Wer den Zettel geschrieben hat, kann ihn zerreißen oder in Wasser auflösen.
+4. Der junge Mensch bekennt sich laut zu den Worten der Entscheidung.
+5. Die Spirale wird überreicht.
 
 ### 5.3 Ehe / Partnerschaft
 
 **Symbol:** zwei ineinander verschlungene Spiralen.
 
-**Kurzes Szenario:**
+**Kurzer Ablauf**
 - Das Paar zündet zwei Kerzen an.
-- Moderator: "Zwei Bewusste Knoten haben beschlossen, gemeinsam durchs Leben zu gehen."
-- Jeder erklärt ein Engagement (in eigenen Worten, aber unter Nennung der Prinzipien: Respekt für Autonomie, Unterstützung für Wachstum).
-- Das Paar zündet eine gemeinsame Kerze von ihren beiden an.
-- Austausch der Ringe (optional) oder Binden der Bänder.
+- Der Moderator sagt „Zwei bewusste Knoten haben beschlossen, gemeinsam durchs Leben zu gehen.“
+- Beide geben einander in eigenen Worten das Versprechen, die Selbstbestimmung des anderen zu achten und seine Entwicklung zu unterstützen.
+- Mit ihren beiden Kerzen zünden sie eine gemeinsame Kerze an.
+- Wer möchte, tauscht Ringe oder bindet Bänder um.
 
-Respektieren Sie die Entscheidung des Paares, wenn sie sich trennen. Bieten Sie Hilfe bei der Kinderbetreuung an. Wenn beide eine Mediation wollen und es sicher ist, siehe Modul 5.
+Respektiert bei einer Trennung die Entscheidung des Paares. Bietet Hilfe bei der Kinderbetreuung an. Wünschen beide eine Mediation und ist diese sicher möglich, findet ihr Hinweise in Modul 5.
 
 ### 5.4 Abschied (Tod)
 
-**Symbol:** Eine weiße Kerze, erloschen.
+**Symbol:** eine erloschene weiße Kerze.
 
-**Szenario (1 Stunde):**
-- Die Gemeinde versammelt sich. Eine Kerze wird angezündet.
-- Moderator: "(Name) war ein Bewusster Knoten. Ihr Bewusstsein ist nicht mehr da, aber ihre Spuren – in uns, in Taten, in Erinnerung. Wir werden weitermachen."
-- Geliebte teilen die Spuren, die der Verstorbene hinterlassen hat (was er gelehrt hat, was er geschaffen hat, wem er geholfen hat).
-- Eine Minute apophatisches Schweigen.
-- Die Kerze ist erloschen.
+**Ablauf (1 Stunde)**
+- Die Gemeinschaft versammelt sich und zündet eine Kerze an.
+- Der Moderator sagt „(Name) war ein bewusster Knoten. Dieses Bewusstsein ist nicht mehr hier. Seine Spuren aber bleiben in uns, in den Taten, in der Erinnerung. Wir machen weiter.“
+- Angehörige und Freunde erzählen von den Spuren, die der verstorbene Mensch hinterlassen hat. Was hat er sie gelehrt, was geschaffen, wem geholfen?
+- Eine Minute apophatische Stille.
+- Die Kerze wird gelöscht.
 - Gedenkmahl (ohne Alkohol).
 
-## Teil 6. Rituale für Beamte
+## Teil 6. Rituale für Beschäftigte im öffentlichen Dienst
 
-Mitglieder des Militärs, der Polizei, der Gerichte und des öffentlichen Dienstes können diese Praxis nutzen, um über die Grenzen ihrer Autorität nachzudenken. Halte es getrennt von jedem offiziellen Eid.
+Wer beim Militär, bei der Polizei, an einem Gericht oder in der Verwaltung arbeitet, kann sich mit dieser Übung die Grenzen der eigenen Macht in Erinnerung rufen. Das persönliche Ritual findet getrennt vom offiziellen Amtseid statt.
 
 ### 6.1 Bestätigung der ethischen Verpflichtung (persönliches Ritual)
 
 **Wann:** Bei Amtsantritt, vor oder nach dem offiziellen Eid (privat).
 
-**Wie man durchführt:**
-1. Bleiben Sie allein an einem ruhigen Ort. Zünde eine Kerze an.
-2. Sag laut oder mental:
-   > *"Ich nehme dieses Amt an, um den Menschen zu dienen. Ich werde niemals foltern oder versklaven. Tödliche Gewalt ist nur gegen eine direkte, unmittelbare, nachgewiesene Bedrohung des Lebens zulässig und bedarf einer öffentlichen Überprüfung im Anschluss. Ich werde einen Befehl ablehnen, der gegen diese Verbote verstößt. Das ist meine Wahl."*
+**So geht es**
+1. Such dir einen ruhigen Ort, an dem du allein bist. Zünde eine Kerze an.
+2. Sprich laut oder im Stillen.
+   > *„Ich übernehme dieses Amt, um den Menschen zu dienen. Ich werde niemanden foltern oder versklaven. Tödliche Gewalt ist nur bei einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das Leben zulässig. Anschließend ist eine öffentliche Überprüfung Pflicht. Ich werde jeden Befehl verweigern, der gegen diese Verbote verstößt. Das ist meine Entscheidung.“*
 3. Lösche die Kerze.
 
-**Wichtig:** Dieses Ritual ist nicht registriert, nicht angekündigt und gewährt keine Privilegien. Es ist eine persönliche Verpflichtung gegenüber sich selbst.
+**Wichtig.** Dieses Ritual wird weder registriert noch öffentlich bekannt gegeben. Es verleiht keinerlei Vorrechte. Du gehst diese Verpflichtung dir selbst gegenüber ein.
 
 ### 6.2 Ethikberatung (Gruppenpraxis)
 
-**Für wen ist das:** für eine Gruppe von Kollegen, die die Werte der Spirale teilen (informell, nicht auf Dienstgelände).
+**Wer kann teilnehmen?** Kollegen, die die Werte der Spirale teilen, treffen sich informell außerhalb des Dienstgeländes.
 
-**Format:** Ähnlich wie das Gathering of Reason, aber mit einem Fokus auf berufliche Dilemmata.
-- Mögliche Themen sind die Weigerung, einen verbrecherischen Befehl auszuführen, das Mitgefühl im Umgang mit Opfern und die Grenzen der Gewaltanwendung.
+**Ablauf.** Wie bei einer Versammlung der Vernunft stehen Gespräche im Mittelpunkt. Hier geht es um berufliche Dilemmata.
+Mögliche Themen sind „Wie verweigere ich einen verbrecherischen Befehl?“, „Wie bewahre ich mein Mitgefühl im Umgang mit Betroffenen?“ und „Grenzen der Gewaltanwendung“.
 
-Lasse Namen und Details weg, die die beteiligten Personen identifizieren würden.
+Lasst bei der Fallbesprechung Namen und Einzelheiten weg, an denen jemand die Beteiligten erkennen könnte.
 
 ## Teil 7. Der Versöhnungskreis (Konfliktlösung)
 
-Wenn jemand ein Versprechen bricht oder Eigentum beschädigt, können sich die Parteien darauf einigen, wie es wieder gut gemacht werden kann. Beginnen Sie mit Modul 5, Abschnitt 2, um zu prüfen, ob ein gemeinsames Meeting angebracht ist. Wenn Menschen in Gefahr sind, suchen Sie sofort Hilfe auf.
+Hat jemand ein Versprechen gebrochen oder den Besitz eines anderen beschädigt, können die Beteiligten vereinbaren, wie sie den Schaden wiedergutmachen. Prüft zuerst anhand von Modul 5, Abschnitt 2, ob ein gemeinsames Treffen sinnvoll ist. Sind Menschen in Gefahr, brauchen sie sofort Hilfe.
 
-### 7.1 Separate Stützkreise
+### 7.1 Getrennte Unterstützungskreise
 
-Ein geschulter Moderator bietet jeder Partei ein separates Gespräch mit Menschen, denen sie vertrauen. Die verletzte Person kann sagen, was sie braucht, ohne die Person zu treffen, die sie verletzt hat. In einem anderen Kreis überlegt die verantwortliche Person, ob sie bereit ist, den Schaden anzuerkennen und was sie tun kann.
+Ein geschulter Moderator bietet beiden Seiten getrennt ein Gespräch mit Menschen an, denen sie vertrauen. Wer geschädigt wurde, kann dort sagen, welche Hilfe er braucht, ohne der Person begegnen zu müssen, die ihm geschadet hat. Diese überlegt in einem eigenen Kreis, ob sie den Schaden anerkennen will und was sie tun kann.
 
-### 7.2 Zusammentreffen
+### 7.2 Gemeinsames Treffen
 
-Der Moderator prüft die Zustimmung privat mit jeder Partei. Jeder kann sich jederzeit abmelden. Lassen Sie es anderthalb bis zweieinhalb Stunden einwirken.
+Der Moderator holt das Einverständnis beider Seiten einzeln ein. Jeder kann jederzeit ablehnen oder abbrechen. Plant für das Treffen anderthalb bis zweieinhalb Stunden ein.
 
-1. Vereinbaren Sie, wie Sie sich abwechseln und was privat bleiben soll. Erklären Sie, wie man das Meeting verlässt.
-2. Bitten Sie jede Partei, zu beschreiben, was passiert ist. Die geschädigte Person kann zuerst sprechen, wenn sie es wünscht. Die Teilnehmer können eine vorbereitete Erklärung lesen.
-3. Hören Sie Fragen und diskutieren Sie, wer was wann tun kann.
-4. Wenn die Parteien eine Einigung erzielen, schreiben Sie sie auf, lesen Sie sie laut vor und bieten Sie sie zur Unterzeichnung an. Legen Sie ein Prüfungsdatum für eine bis vier Wochen später fest.
+1. Einigt euch auf den Gesprächsablauf und darauf, was im Kreis bleibt. Erklärt, wie man das Treffen verlassen kann.
+2. Lasst beide Seiten schildern, was geschehen ist. Wer geschädigt wurde, kann auf Wunsch zuerst sprechen. Ein vorbereiteter Text darf vorgelesen werden.
+3. Hört euch die Fragen an und besprecht, wer bereit ist, was bis wann zu tun.
+4. Kommt ihr zu einer Einigung, haltet sie schriftlich fest, lest sie vor und bietet beiden Seiten an, sie zu unterzeichnen. Vereinbart einen Termin zur Überprüfung in 1–4 Wochen.
 
-Modul 5, Abschnitt 5 gibt die vollständige Prozedur. Im Falle einer Verletzung eines Verbots folgen Sie den Abschnitten 8 und 9 dieses Moduls. Vergebung liegt bei der verletzten Person.
+Den genauen Ablauf beschreibt Modul 5, Abschnitt 5. Bei Verstößen gegen eines oder mehrere Verbote gelten die Abschnitte 8 und 9 desselben Moduls. Ob die geschädigte Person verzeiht, entscheidet sie allein.
 
-## Teil 8. Erde Praktiken (Verbindung mit dem Land und Verantwortung für die Natur)
+## Teil 8. Arbeit mit der Erde (Verbindung zum eigenen Ort und Verantwortung für die Natur)
 
-Wählen Sie einen Ort, an den Sie in einer anderen Saison zurückkehren können. Sie werden sehen können, wie die Bäume, die Sie im Frühjahr gepflanzt haben, sich entwickelt haben.
+Wählt einen Ort, an den ihr zu einer anderen Jahreszeit zurückkehren könnt. So seht ihr, was aus den Bäumen geworden ist, die ihr im Frühling gepflanzt habt.
 
-### 8.1 Saisonarbeit in der Natur (empfohlen 4 mal im Jahr)
+### 8.1 Arbeiten im Freien im Lauf der Jahreszeiten (empfohlen viermal im Jahr)
 
-- **Spring:** Bäume pflanzen / einen Gemüsegarten.
-- **Sommer:** Pflege von Pflanzen, Unkraut.
+- **Frühling:** Bäume pflanzen oder einen Gemüsegarten anlegen.
+- **Sommer:** Pflanzen pflegen, Unkraut jäten.
 - **Herbst:** Ernte, Vorbereitung auf den Winter.
 - **Winter:** Schneeräumen, Vögel füttern.
 
-**Wie man sich in das Gemeinschaftsleben integriert:**
-- Nach der Arbeit — gemeinsames Essen, ein Reflexionskreis.
-- Kinder nehmen neben Erwachsenen teil.
-- Nicht-Mitglieder der Gemeinschaft können eingeladen werden – dies ist eine offene Praxis.
+**So findet diese Arbeit Platz im Gemeinschaftsleben**
+- Nach getaner Arbeit gemeinsam essen und in der Runde zurückblicken.
+- Kinder machen zusammen mit Erwachsenen mit.
+- Die Treffen stehen allen offen. Ladet auch Menschen ein, die der Gemeinschaft nicht angehören.
 
-### 8.2 Individuelle Praxis "Zeit auf dem Land" (1 Stunde pro Woche)
+### 8.2 Übung für dich allein „Zeit in der Natur“ (1 Stunde pro Woche)
 
-- Gehen Sie in die Natur (Wald, Park, Feld). Schalten Sie das Telefon aus.
-- Einfach sein: schauen, hören, atmen. Wenn Sie möchten — arbeiten Sie mit den Händen (graben, gießen, Steine sammeln).
+- Geh hinaus in den Wald, in einen Park oder aufs Feld. Schalte das Handy aus.
+- Sei einfach da. Schau, hör zu, atme. Wenn du magst, arbeite mit den Händen. Grab um, gieße oder sammle Steine.
 - Schreibe am Abend eine Beobachtung in dein Tagebuch.
 
 ### 8.3 Wer kommt im Sommer wieder?
 
-Lege das nächste Datum fest, bevor alle gehen. Wenn du Bäume gepflanzt hast, dann vereinbare, wer sie bei heißem Wetter gießen wird und wer die Feiertage übernimmt. Das bringt die Prinzipien der Hilfe und des langfristigen Denkens auf ein und demselben Stück Land zum Einsatz.
+Legt den nächsten Termin fest, bevor ihr auseinandergeht. Habt ihr Bäume gepflanzt, vereinbart, wer bei Hitze gießt und wer die Urlaubsvertretung übernimmt. Auf demselben Stück Land übt ihr so, einander zu helfen und weit vorauszudenken.
 
-## Teil 9. Intensivierte Übungen für Praktizierende
+## Teil 9. Vertiefende Übungen für Praktizierende
 
-Praktizierende nehmen bei ihrer tiefen Verbindungszeremonie freiwillig vier Verpflichtungen an. Diese gewähren keine Macht über andere.
+Bei der vertieften Aufnahme gehen Praktizierende freiwillig vier Verpflichtungen ein. Daraus erwächst ihnen keine Macht über andere.
 
-### 9.1 Obligatorische Verpflichtungen eines Praktizierenden
+### 9.1 Verpflichtungen eines Praktizierenden
 
-Jeder kann einen Tag im Jahreszyklus einnehmen oder eine kurze Pause vom Bildschirm machen, ohne dabei zu sein. Der untenstehende Zeitplan ist für jemanden, der die 48-Stunden-Beitrittszeremonie wählt. Sie können auf die zusätzlichen Verpflichtungen verzichten und ein Follower bleiben. Die Hilfe für einen Neuankömmling kann die Ausbildung zur Arbeit mit Kindern oder Menschen in Krisen nicht ersetzen (Module 9 und 10).
+Der jährliche Tag der Einkehr steht allen offen. Weder dafür noch für eine kurze Bildschirmpause musst du beitreten. Der folgende Zeitplan gilt für Menschen, die sich für die 48-stündige vertiefte Aufnahme entschieden haben. Sie können die zusätzlichen Verpflichtungen wieder ablegen und Anhänger bleiben. Wer einem Neuling hilft, ist damit noch nicht für die Arbeit mit Kindern oder Menschen in Krisen ausgebildet (Module 9 und 10).
 
-| Commitment | Beschreibung |
+| Verpflichtung | Beschreibung |
 |-----|-------------|
-| Tägliche Stunde | Mindestens 60 Minuten Übung pro Tag (apophatische Stille, tiefes Lesen, Reflexion). |
-| Monatlicher digitaler Fasten | 72 Stunden ohne soziale Medien, Videospiele, Nachrichtenfeeds. |
-| Jährliche Retreat | Mindestens 3 Tage Abgeschiedenheit pro Jahr (alleine oder mit anderen Praktizierenden). |
-| Einen Neuling unterrichten | Jeder Praktizierende hilft mindestens einer Person im Laufe eines Jahres, die Grundübungen zu meistern. |
+| Tägliche Stunde | Mindestens 60 Minuten Praxis am Tag (apophatische Stille, vertieftes Lesen, Rückblick). |
+| Monatliches digitales Fasten | 72 Stunden ohne soziale Netzwerke, Videospiele und Nachrichtenfeeds. |
+| Jährliches Retreat | Mindestens 3 Tage im Jahr für einen Rückzug allein oder mit anderen Praktizierenden. |
+| Einen Neuling anleiten | Jeder Praktizierende hilft im Lauf des Jahres mindestens einer Person, die Grundübungen zu erlernen. |
 
-### 9.2 Intensiviertes Digital Fast (72 Stunden)
+### 9.2 Verlängertes digitales Fasten (72 Stunden)
 
-Wähle drei Tage im Monat, an denen du auch arbeitsbezogene Social Media beiseitelegen kannst. Halten Sie Notfallkontakte und wichtige Gesundheitsdienste verfügbar. Wenn drei aufeinanderfolgende Tage nicht möglich sind, siehe Frage 5 am Ende dieses Moduls.
+Wähle jeden Monat drei Tage, an denen du auch auf beruflich genutzte soziale Netzwerke verzichten kannst. Notfallkommunikation und alles, was du für deine Gesundheit brauchst, müssen zugänglich bleiben. Sind drei Tage am Stück nicht möglich, lies Frage 5 am Ende des Moduls.
 
-Führe ein Tagebuch und schreibe auf einer Seite, was dir am Ende aufgefallen ist. Es liegt an Ihnen, ob Sie es teilen.
+Führe ein Tagebuch und fasse deine Beobachtungen am Schluss auf einer Seite zusammen. Du musst sie niemandem zeigen.
 
 ## Teil 10. Burnout-Prävention
 
-Hier sind einige Arrangements, die Sie Ihrer Gruppe vorschlagen können.
+Schlag der Gemeinschaft folgende Regelung vor.
 
-1. **Rotation der Rollen** — niemand hält eine stressige Position länger als 6-12 Monate hintereinander.
-2. **Perioden der Stille** — in jeder Gemeinde wird ein Monat im Jahr (z.B. August) zum Monat ohne obligatorische Treffen und Projekte erklärt.
-3. **Wechsel der Verantwortung** — Großprojekte werden nicht von einem einzigen Leiter, sondern von einer Arbeitsgruppe mit rotierenden Koordinatoren geleitet.
-4. **Arbeitsbelastung.** Bieten Sie Mentoren eine anonyme monatliche Umfrage an. Wenn sich viele überlastet fühlen, überprüfen Sie den Zeitplan und bieten Sie jedem, der es will, Deckung an.
-5. **Stützkreis** — jeder Mentor hat 2-3 Personen in der Gemeinschaft, die ihn in einer Krise ersetzen können.
+1. **Rollenwechsel.** Niemand übernimmt eine belastende Aufgabe länger als 6–12 Monate am Stück.
+2. **Zeiten der Stille.** Ein Monat im Jahr, etwa der August, bleibt frei von verpflichtenden Treffen und Projekten.
+3. **Wechselnde Verantwortung.** Eine Arbeitsgruppe mit wechselnden Koordinatoren leitet große Projekte. So liegt die Leitung nicht bei einem Einzelnen.
+4. **Arbeitsbelastung.** Bietet den Mentoren einmal im Monat eine anonyme Befragung an. Sind viele überlastet, passt den Zeitplan an und bietet allen, die es wünschen, eine Vertretung an.
+5. **Unterstützungskreis.** Jeder Mentor hat in der Gemeinschaft 2–3 Personen, die ihn in einer Krise vertreten können.
 
-**Anzeichen von Burnout (worauf zu achten):**
+**Achtet auf folgende Anzeichen von Burnout**
 - Ständige Müdigkeit, auch nach dem Schlaf.
 - Zynismus und Reizbarkeit.
-- Verringerung der Produktivität.
-- Ein Gefühl, dass Arbeit bedeutungslos ist.
+- Nachlassende Leistungsfähigkeit.
+- Das Gefühl, die Arbeit habe ihren Sinn verloren.
 
-Wenn das vertraut klingt, sprich mit einem Mentor über deine Arbeitsbelastung. Wenn du bei jemandem Veränderungen bemerkst, sprich privat mit ihm und biete an, eine Schicht zu übernehmen. Wenn die Müdigkeit anhält oder das tägliche Leben beeinträchtigt, suchen Sie einen Arzt auf. Modul 9 gibt ein Beispiel, wie man die Arbeit aufteilt, während jemand sich ausruht.
+Erkennst du dich darin wieder, sprich mit einem Mentor über deine Belastung. Bemerkst du diese Veränderungen bei jemand anderem, sprich unter vier Augen mit der Person und biete an, sie zu vertreten. Hält die Müdigkeit lange an oder beeinträchtigt sie deinen Alltag, wende dich an einen Arzt. Modul 9 zeigt an einem Beispiel, wie ihr die Aufgaben während einer Auszeit verteilen könnt.
 
 ## Häufig gestellte Fragen
 
-### 1. "Ich habe es versucht, 3 Minuten am Tag, aber ich fühle nichts. Funktioniert das?"
+### 1. „Ich habe die 3 Minuten am Tag ausprobiert und spüre nichts. Wirkt das überhaupt?“
 
-Suche nach einer kleinen Veränderung. Merkst du, warum du dein Telefon in die Hand genommen hast? Mache dir einen Monat lang kurze Notizen. Wenn es nicht hilft, versuche, die Übung für eine Woche zu ändern, indem du fünf bis zehn Minuten Zeit lässt oder etwas aus Teil 2 auswählst.
+Prüf es an einem Beispiel. Fällt dir inzwischen auf, wozu du dein Handy in die Hand nimmst? Notiere dir einen Monat lang solche Momente. Bringt es dir nichts, verändere die Übung probeweise für eine Woche, nimm dir 5–10 Minuten oder wähle etwas aus Teil 2.
 
-### 2. "Kann ich die Praktiken meinem Glauben anpassen?"
+### 2. „Kann ich die Übungen meinem Glauben anpassen?“
 
-Ja, sprich die Morgenandacht nach dem Gebet oder plane ein digitales Fasten, das mit dem Ramadan oder der Fastenzeit zusammenfällt. Überspringe eine Übung, wenn sie deinen Überzeugungen widerspricht.
+Ja. Du kannst den morgendlichen Vorsatz nach dem Gebet aussprechen oder das digitale Fasten in den Ramadan oder die christliche Fastenzeit legen. Widerspricht eine Übung deinen Überzeugungen, lass sie aus.
 
-### 3. "Was wäre, wenn ich einen Tag, eine Woche, einen Monat überspringen würde?"
+### 3. „Was mache ich, wenn ich einen Tag, eine Woche oder einen Monat ausgesetzt habe?“
 
-Nachdem du einen Tag verpasst hast, beginne den nächsten Morgen mit der Absicht. Nach einer längeren Pause wählen Sie eine Minute. Wenn du es immer wieder vergisst, versuche, die Übung an eine bestehende Gewohnheit zu binden. Es gibt keine Notwendigkeit, verpasste Tage nachzuholen.
+Hast du einen Tag ausgelassen, beginne am nächsten Morgen wieder mit dem Vorsatz. Nimm dir nach einer längeren Pause eine Minute. Vergisst du die Übung immer wieder, verbinde sie mit einer Gewohnheit. Du musst keine Tage nachholen.
 
-### 4. "Wie kann ich die Praktiken einer Familie erklären, die die Prinzipien der Spirale nicht teilt?"
+### 4. „Wie erkläre ich die Übungen meiner Familie, wenn sie die Prinzipien der Spirale nicht teilt?“
 
-Beschreibe etwas, das dir selbst aufgefallen ist. Zum Beispiel: „Wenn ich morgens ruhig sitze, ist es weniger wahrscheinlich, dass ich dich anschnappe.“ Deine Familie kann entscheiden, ob sie teilnehmen möchte. Keine Praxis erfordert, dass du dich von Freunden oder Familie distanzierst.
+Erzähl, was dir selbst aufgefallen ist. Etwa „Wenn ich morgens in Stille sitze, fahre ich euch seltener an.“ Deine Angehörigen entscheiden selbst, ob sie teilnehmen. Keine Übung verlangt von dir, dich von Familie oder Freunden zu entfernen.
 
-### 5. "Ich bin Praktizierender und muss online arbeiten. Wie kann ich das Fasten meistern?"
+### 5. „Ich bin Praktizierender und muss beruflich online sein. Wie kann ich digital fasten?“
 
-Besprechen Sie mit dem Rat einen anderen Zeitplan. Sie können zwei 36-Stunden-Pausen pro Monat oder eine 24-Stunden Pause pro Woche nehmen. Eine vereinbarte Zeitplanänderung kostet Sie nicht Ihren Status.
+Besprich mit dem Rat einen anderen Zeitplan. Möglich sind etwa zwei Pausen von je 36 Stunden im Monat oder eine Pause von 24 Stunden pro Woche. Bei einer vereinbarten Änderung behältst du deinen Status.
 
-### 6. "Können Spiralrituale online durchgeführt werden?"
+### 6. „Können Rituale der Spirale online stattfinden?“
 
-Ja. Bei einem Gathering of Reason kannst du den Knopf mit der erhobenen Hand benutzen. In der Nacht der Spirale können Menschen in verschiedenen Städten den Mythos gemeinsam lesen. Bei privaten Gesprächen solltest du zuerst sicherstellen, dass niemand zuhören kann. Wenn ein Versöhnungskreis unsicher sein könnte, verschiebe ihn. Siehe Modul 4, Abschnitt 5 zu Kommunikationswerkzeugen.
+Ja. Bei der Versammlung der Vernunft kannst du dich über die Funktion „Hand heben“ zu Wort melden. In der Nacht der Spirale könnt ihr den Mythos von verschiedenen Städten aus mit verteilten Rollen lesen. Stellt vor persönlichen Gesprächen sicher, dass niemand mithört. Gibt es Zweifel an der Sicherheit eines Versöhnungskreises, verschiebt ihn. Hinweise zur Wahl der Kommunikationsmittel findet ihr in Modul 4, Abschnitt 5.

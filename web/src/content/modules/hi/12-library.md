@@ -20,233 +20,233 @@ version: '1.1'
 
 सुवोरोव की ‘विजय का विज्ञान’ पढ़ते समय अपना काम समझने के महत्व पर ध्यान दें। अधीनस्थ को अपने अधिकारी से पहले ग़लती दिख जाए तो ख़तरनाक काम रोकने का समय और अधिकार किसके पास है?
 
-## खंड 1. दर्शन और नैतिकता
+## खंड 1. दर्शन और नैतिकता की बुनियाद
 
-- **Plato. "The Republic"**. न्याय में एक क्लासिक जांच, आदर्श समाज की प्रकृति और शासन में ज्ञान की भूमिका। *मॉड्यूल 0, 8.*
+- **Plato. "The Republic"**. न्याय, आदर्श समाज और शासन में ज्ञान की भूमिका की पड़ताल करने वाला प्राचीन ग्रंथ। *मॉड्यूल 0, 8.*
 
-- **Aristotle. Nicomachean Ethics**. कैसे आदतों और कार्यों को गुण और eudaimonia, एक समृद्ध जीवन से संबंधित हैं। *मॉड्यूल 0, 2.*
+- **Aristotle. Nicomachean Ethics**. आदतों और कर्मों का सद्गुण और यूडैमोनिया, यानी अच्छे और ख़ुशहाल जीवन से क्या संबंध है? *मॉड्यूल 0, 2.*
 
-- **Immanuel Kant. Groundwork of the Metaphysics of Morals**. क्यों किसी को केवल एक साधन के रूप में इलाज गलत है। *मॉड्यूल 0, 2.*
+- **Immanuel Kant. Groundwork of the Metaphysics of Morals**. किसी इंसान को सिर्फ़ साधन की तरह इस्तेमाल करना ग़लत क्यों है? *मॉड्यूल 0, 2.*
 
-- **John Stuart Mill. "Utilitarianism"**. "लोगों की सबसे बड़ी संख्या के लिए सबसे अच्छा" का सिद्धांत नैतिक दुविधाओं में परिणामों का मूल्यांकन करने के लिए प्रयुक्त होता है। *मॉड्यूल 2.*
+- **John Stuart Mill. "Utilitarianism"**. “अधिकतम लोगों का अधिकतम हित” का सिद्धांत। नैतिक दुविधा में किसी फ़ैसले के परिणाम परखने का एक तरीक़ा। *मॉड्यूल 2.*
 
-- **Friedrich Nietzsche. "Beyond Good and Evil"**. पारंपरिक नैतिकता की आलोचना, "शक्ति की इच्छा" की अवधारणा। यह महसूस करने के लिए महत्वपूर्ण है कि सभी नैतिक सिस्टम समान नहीं हैं। *मॉड्यूल 11.*
+- **Friedrich Nietzsche. "Beyond Good and Evil"**. पारंपरिक नैतिकता की आलोचना और “शक्ति की इच्छा” की धारणा। अलग-अलग नैतिक व्यवस्थाओं को समझने में मदद मिलती है। *मॉड्यूल 11.*
 
-- **Karl Popper. "The Open Society and Its Enemies"**. कुल मिलाकरवाद और यूटोपियन सोच की आलोचना। क्रमिक, सत्यापन योग्य परिवर्तनों के पक्ष में तर्क। *मॉड्यूल 4, 8.*
+- **Karl Popper. "The Open Society and Its Enemies"**. सर्वसत्तावाद और आदर्शलोक की कल्पना की आलोचना। ऐसे क्रमिक बदलावों के पक्ष में तर्क जिनका असर जाँचा जा सके। *मॉड्यूल 4, 8.*
 
-- **Hannah Arendt. The Origins of Totalitarianism and Eichmann in Jerusalem**. पहला एकाधिकारवादी शासन की जांच करता है। दूसरा "बुरे की सामान्यता" और आदेशों के पालन के लिए व्यक्तिगत जिम्मेदारी का पता लगाता है। *मॉड्यूल 0, 8.*
+- **Hannah Arendt. The Origins of Totalitarianism and Eichmann in Jerusalem**. पहली किताब में सर्वसत्तावादी शासन की बनावट की जाँच है। दूसरी में आरेंट “बुराई की साधारणता” और आदेश पर अमल करने वाले की निजी ज़िम्मेदारी पर बात करती हैं। *मॉड्यूल 0, 8.*
 
-- **Albert Camus. The Myth of Sisyphus**. जब दुनिया अर्थ के सवाल का जवाब नहीं देता है तो कैसे जीवित रहने के लिए। *मॉड्यूल 1.*
+- **Albert Camus. The Myth of Sisyphus**. जब दुनिया जीवन के अर्थ से जुड़े सवाल का जवाब न दे तो कैसे जिएँ? *मॉड्यूल 1.*
 
-- **Søren Kierkegaard. Either/Or**. जीवन के सौंदर्य और नैतिक तरीके और उनके बीच चुनने की लागत। *मॉड्यूल 3, 9.*
+- **Søren Kierkegaard. Either/Or**. सौंदर्य के आधार पर या नैतिकता के आधार पर जीने के तरीक़े और निजी चुनाव की कीमत। *मॉड्यूल 3, 9.*
 
 ## खंड 2. शासन, कानून और राजनीतिक सिद्धांत
 
-- **Charles Montesquieu. "The Spirit of the Laws"**. शक्तियों के विभाजन का शास्त्रीय सिद्धांत और कानून पर जलवायु और रीति-रिवाजों का प्रभाव। सहायकता और शक्ति की नैतिक सीमा पर विचारों के लिए एक आधार। *मॉड्यूल 8.*
+- **Charles Montesquieu. "The Spirit of the Laws"**. सत्ता के विभाजन का सिद्धांत और क़ानून पर जलवायु और रीति-रिवाज़ों का असर। सबसे क़रीबी सक्षम स्तर पर फ़ैसला लेने और सत्ता की नैतिक सीमाओं पर विचार करने का आधार। *मॉड्यूल 8.*
 
-- **John Rawls. "A Theory of Justice"**. "समानता के रूप में अन्याय" की अवधारणा समानता और अंतर के सिद्धांतों। नैतिक कर प्रणाली का निर्माण करते समय और संसाधनों को वितरित करते समय लागू किया गया। *मॉड्यूल 7, 8.*
+- **John Rawls. "A Theory of Justice"**. “निष्पक्षता के रूप में न्याय”, समानता और अंतर के सिद्धांत। कर प्रणाली की नैतिकता और संसाधनों के बँटवारे में इनका इस्तेमाल कर सकते हैं। *मॉड्यूल 7, 8.*
 
-- **Alexis de Tocqueville. "Democracy in America"**. लोकतंत्र के सिद्धांतों का अध्ययन, लोकतंत्र के सिद्धान्तों का अध्ययन और लोकतंत्र के नियमों का अध्ययन करना लोकतंत्र के अध्ययन का एक महत्वपूर्ण भाग है। *मॉड्यूल 8.*
+- **Alexis de Tocqueville. "Democracy in America"**. लोकतांत्रिक समाज, स्वैच्छिक संगठनों की भूमिका और “बहुमत की तानाशाही” का ख़तरा। नागरिक सभाओं और सामुदायिक स्वशासन को समझने में उपयोगी। *मॉड्यूल 8.*
 
 - **Jürgen Habermas. Between Facts and Norms**. संवाद पर आधारित विधि और लोकतंत्र का सिद्धांत। नागरिक सभाएँ और विचार-विमर्श से फ़ैसले लेना। *मॉड्यूल 8, 11.*
 
-- **Elinor Ostrom. "Governing the Commons: The Evolution of Institutions for Collective Action"**. कैसे समुदायों को स्वतंत्र रूप से निजीकरण और राज्य नियंत्रण के बिना आम संसाधनों का प्रबंधन कर सकते हैं। *मॉड्यूल 7, 8.*
+- **Elinor Ostrom. "Governing the Commons: The Evolution of Institutions for Collective Action"**. निजीकरण और सरकारी नियंत्रण के बिना समुदाय साझा संसाधनों को कैसे सँभालते हैं? *मॉड्यूल 7, 8.*
 
 - **Gabriel Almond, Sidney Verba. "The Civic Culture"**. राजनीतिक दृष्टिकोण और मूल्यों का एक अध्ययन जो स्थिर लोकतंत्र में योगदान देता है। *मॉड्यूल 8, 10.*
 
-- **Robert Dahl. "Polyarchy: Participation and Opposition"**. लोकतांत्रिक शासन की स्थिति, प्रतियोगिता और भागीदारी का महत्व। *मॉड्यूल 8.*
+- **Robert Dahl. "Polyarchy: Participation and Opposition"**. लोकतांत्रिक शासन के लिए ज़रूरी परिस्थितियाँ, प्रतिस्पर्धा और भागीदारी। *मॉड्यूल 8.*
 
 ## खंड 3. अंतर्राष्ट्रीय कानून और वैश्विक शासन
 
-- **Hugo Grotius. "On the Law of War and Peace"**. यह अंतर्राष्ट्रीय कानून, प्राकृतिक कानून के विचारों और युद्ध के संचालन पर सीमाओं पर एक आधारभूत काम है। *मॉड्यूल 6, 11, 13.*
+- **Hugo Grotius. "On the Law of War and Peace"**. अंतरराष्ट्रीय क़ानून का बुनियादी ग्रंथ। प्राकृतिक विधि और युद्ध की सीमाएँ। *मॉड्यूल 6, 11, 13.*
 
-- **Hans Kelsen. "Pure Theory of Law"**. कानून का दर्शन, एक "मूलभूत मानक" का विचार और कानूनी मानकों की पदानुक्रम। नैतिक राज्य की संवैधानिक नींव के निर्माण के लिए उपयोगी। *मॉड्यूल 8, 13.*
+- **Hans Kelsen. "Pure Theory of Law"**. क़ानून का दर्शन, “बुनियादी मानदंड” और विधिक मानदंडों का पदानुक्रम। नैतिक राज्य के संवैधानिक आधार पर विचार के लिए उपयोगी। *मॉड्यूल 8, 13.*
 
-- **Lassa Oppenheim. "International Law" (ed. H. Lauterpacht)**. एक क्लासिक पाठ्यपुस्तक जिसमें स्रोत, विषय और युद्ध और शांति के नियम शामिल हैं। *मॉड्यूल 13.*
+- **Lassa Oppenheim. "International Law" (ed. H. Lauterpacht)**. अंतरराष्ट्रीय क़ानून के स्रोतों, उसके अधीन आने वाले पक्षों और युद्ध व शांति के नियमों की प्रसिद्ध पाठ्यपुस्तक। *मॉड्यूल 13.*
 
-- **Martti Koskenniemi. "From Apology to Utopia: The Structure of International Legal Argument"**. अंतर्राष्ट्रीय कानून का एक महत्वपूर्ण विश्लेषण, शक्ति को वैध बनाने में उसकी भूमिका और वैकल्पिक दृष्टिकोण। *मॉड्यूल 11, 13.*
+- **Martti Koskenniemi. "From Apology to Utopia: The Structure of International Legal Argument"**. अंतरराष्ट्रीय क़ानून और सत्ता को वैधता देने में उसकी भूमिका का आलोचनात्मक अध्ययन। *मॉड्यूल 11, 13.*
 
-- **UN General Assembly. Universal Declaration of Human Rights (1948)**. 3, 4, और 5 के अनुच्छेदों की तुलना मूल संहिता में तीन प्रतिबंधों के शब्दों के साथ करें। *मॉड्यूल 0, 11.*
+- **UN General Assembly. Universal Declaration of Human Rights (1948)**. अनुच्छेद 3, 4 और 5 की तुलना मूल संहिता के तीनों निषेधों की शब्दावली से करें। *मॉड्यूल 0, 11.*
 
-## खंड 4. सैन्य नैतिकता और बल का उपयोग
+## खंड 4. सैन्य नैतिकता और बल प्रयोग की नैतिकता
 
-- **Michael Walzer. Just and Unjust Wars**. युद्ध के दौरान व्यवहार की सीमाओं से युद्ध में जाने के कारण कैसे अलग होते हैं। *मॉड्यूल 2, 6, 13.*
+- **Michael Walzer. Just and Unjust Wars**. युद्ध शुरू करने के आधार और युद्ध के दौरान कार्रवाई की सीमाओं में क्या अंतर है? *मॉड्यूल 2, 6, 13.*
 
-- **Gregory Reichberg, Henrik Syse and Endre Begby (eds.). The Ethics of War: Classic and Contemporary Readings**. युद्ध के नैतिक सीमाओं पर तर्कों का एक संग्रह। *मॉड्यूल 2, 13.*
+- **Gregory Reichberg, Henrik Syse and Endre Begby (eds.). The Ethics of War: Classic and Contemporary Readings**. युद्ध में क्या स्वीकार्य है और क्या नहीं, इस पर लेखों का संग्रह। *मॉड्यूल 2, 13.*
 
-- **David Rodin. War and Self-Defense**. क्या व्यक्तिगत आत्मरक्षा का अधिकार किसी राज्य की रक्षा के लिए युद्ध में जाने के लिए उचित है? *मॉड्यूल 2, 13.*
+- **David Rodin. War and Self-Defense**. क्या निजी आत्मरक्षा की मिसाल देकर राज्य की रक्षा के लिए युद्ध को सही ठहरा सकते हैं? *मॉड्यूल 2, 13.*
 
-- **Paul Robinson. Military Honour and the Conduct of War**. कैसे सैन्य सम्मान के विचार हिंसा को रोक या प्रोत्साहित कर सकते हैं। *मॉड्यूल 2, 13.*
+- **Paul Robinson. Military Honour and the Conduct of War**. सैनिक सम्मान की धारणाएँ हिंसा को कैसे रोक या बढ़ा सकती हैं? *मॉड्यूल 2, 13.*
 
-- **Jeff McMahan. "Killing in War"**. एक नैतिक विश्लेषण: कौन एक वैध लक्ष्य हो सकता है, लड़ाकों की नैतिक समानता, जिम्मेदारी। *मॉड्यूल 2, 13.*
+- **Jeff McMahan. "Killing in War"**. कौन वैध निशाना है? लड़ाकों की नैतिक समानता और ज़िम्मेदारी का सवाल। *मॉड्यूल 2, 13.*
 
 - **Fyodor Dostoevsky. Notes from a Dead House**. हिंसा, दंड और मानवीय गरिमा पर उपन्यास। नैतिक आघात को समझने के लिए पढ़ें। *मॉड्यूल 9, 0.*
 
-## खंड 5. संकट झेलना, उससे सीखना और तंत्र सिद्धांत
+## खंड 5. संकट झेलना, उससे मज़बूत होना और तंत्र सिद्धांत
 
-- **Nassim Nicholas Taleb. Antifragile: Things That Gain from Disorder**. कैसे जीवित एक सदमे से इसके लाभ से भिन्न होता है। *मॉड्यूल 4.*
+- **Nassim Nicholas Taleb. Antifragile: Things That Gain from Disorder**. झटका सह लेने और उससे फ़ायदा उठाने की क्षमता में क्या अंतर है? *मॉड्यूल 4.*
 
-- **Nassim Taleb. "The Black Swan: The Impact of the Highly Improbable"**. दुर्लभ घटनाओं पर जो इतिहास के पाठ्यक्रम को बदल देते हैं। *मॉड्यूल 4.*
+- **Nassim Taleb. "The Black Swan: The Impact of the Highly Improbable"**. इतिहास की दिशा बदल देने वाली दुर्लभ घटनाएँ। *मॉड्यूल 4.*
 
-- **Donella Meadows. "Thinking in Systems: A Primer"**. सिस्टम सोच का व्यावहारिक परिचय। *मॉड्यूल 4, 6.*
+- **Donella Meadows. "Thinking in Systems: A Primer"**. चीज़ों को पूरे तंत्र का हिस्सा मानकर सोचने का व्यावहारिक परिचय। *मॉड्यूल 4, 6.*
 
-- **Donella Meadows, Dennis Meadows, Jørgen Randers and William Behrens III. The Limits to Growth**. रोम के क्लब को 1972 की रिपोर्ट। अपनी जनसंख्या और संसाधन उपयोग के परिदृश्यों के पीछे धारणाओं की तुलना करें। *मॉड्यूल 0, 13.*
+- **Donella Meadows, Dennis Meadows, Jørgen Randers and William Behrens III. The Limits to Growth**. क्लब ऑफ़ रोम के लिए 1972 की रिपोर्ट। जनसंख्या बढ़ने और संसाधनों की खपत के अलग-अलग अनुमानों के पीछे की मान्यताओं की तुलना करें। *मॉड्यूल 0, 13.*
 
 ## खंड 6. विवादों का समाधान और क्षतिपूर्ति पर आधारित न्याय
 
-- **Marshall Rosenberg. "Nonviolent Communication: A Language of Life"**. एक व्यावहारिक संचार प्रणाली जहां संघर्ष अवलोकन, भावनाओं, जरूरतों और अनुरोधों के माध्यम से हल हो जाता है। *मॉड्यूल 5, 9.*
+- **Marshall Rosenberg. "Nonviolent Communication: A Language of Life"**. जो देखा, जो महसूस हुआ, जिसकी ज़रूरत है और जो अनुरोध करना है, उनके ज़रिए संवाद। *मॉड्यूल 5, 9.*
 
-- **Howard Zehr. Changing Lenses**. जब हम उन लोगों की जरूरतों के साथ शुरू करते हैं तो न्याय कैसे बदलता है और उन लोगों की जिम्मेदारियां जो उन्हें नुकसान पहुँचाती हैं। *मॉड्यूल 5.*
+- **Howard Zehr. Changing Lenses**. अगर शुरुआत पीड़ितों की ज़रूरतों और नुकसान पहुँचाने वालों की ज़िम्मेदारी से हो तो न्याय कैसे बदलता है? *मॉड्यूल 5.*
 
-- **John Braithwaite. "Restorative Justice and Responsive Regulation"**. सिद्धांत और आलोचकों में बहाल न्याय का अभ्यास। *मॉड्यूल 5.*
+- **John Braithwaite. "Restorative Justice and Responsive Regulation"**. अपराधशास्त्र में नुकसान की भरपाई पर आधारित न्याय और उत्तरदायी नियमन के सिद्धांत और प्रयोग। *मॉड्यूल 5.*
 
-- **Truth and Reconciliation Commission of South Africa Report**. मानव अधिकारों के दुरुपयोग और आयोग के निष्कर्षों के बारे में गवाही। *मॉड्यूल 5, 9.*
+- **Truth and Reconciliation Commission of South Africa Report**. मानवाधिकारों के उल्लंघन पर गवाहियाँ और आयोग के निष्कर्ष। *मॉड्यूल 5, 9.*
 
-- **Phil Clark. The Gacaca Courts, Post-Genocide Justice and Reconciliation in Rwanda**. कैसे समुदाय आधारित गैका कोर्ट ने जीनोसाइड के बाद रवांडा में काम किया। *मॉड्यूल 5, 11.*
+- **Phil Clark. The Gacaca Courts, Post-Genocide Justice and Reconciliation in Rwanda**. नरसंहार के बाद रवांडा में गचाचा नाम की सामुदायिक अदालतें कैसे काम करती थीं? *मॉड्यूल 5, 11.*
 
-## 7. मनोविज्ञान और मानसिक स्वास्थ्य
+## खंड 7. मनोविज्ञान और मानसिक स्वास्थ्य
 
-- **Viktor Frankl. "Man's Search for Meaning"**. लोगोथेरेपी, उत्तरजीविता, और चरम स्थितियों में अर्थ खोजने। *मॉड्यूल 9.*
+- **Viktor Frankl. "Man's Search for Meaning"**. लोगोथेरेपी और अत्यंत कठिन परिस्थितियों में जीवन का अर्थ तलाशना। *मॉड्यूल 9.*
 
-- **Martin Seligman. Flourish**. सकारात्मक मनोविज्ञान में भलाई का PERMA मॉडल। *मॉड्यूल 9.*
+- **Martin Seligman. Flourish**. सकारात्मक मनोविज्ञान में ख़ुशहाली का PERMA मॉडल। *मॉड्यूल 9.*
 
-- **Carl Rogers. "On Becoming a Person: A Therapist's View of Psychotherapy"**. ग्राहक केंद्रित दृष्टिकोण, बिना शर्त स्वीकृति, सहानुभूति। *मॉड्यूल 5, 9.*
+- **Carl Rogers. "On Becoming a Person: A Therapist's View of Psychotherapy"**. मदद लेने वाले व्यक्ति को केंद्र में रखना, बिना शर्त स्वीकार करना और उसकी भावनाएँ समझना। *मॉड्यूल 5, 9.*
 
-- **Richard Tedeschi and Lawrence Calhoun. Posttraumatic Growth: Conceptual Foundations and Empirical Evidence**. सकारात्मक बदलाव पर एक पेपर कुछ लोग आघात के बाद रिपोर्ट करते हैं। कोई भी दूसरों को विकास की कहानी नहीं मानता है। *मॉड्यूल 9.*
+- **Richard Tedeschi and Lawrence Calhoun. Posttraumatic Growth: Conceptual Foundations and Empirical Evidence**. उन सकारात्मक बदलावों पर लेख जिनका ज़िक्र आघात झेल चुके कुछ लोग करते हैं। जो हुआ उसके बाद और मज़बूत होना किसी के लिए अनिवार्य नहीं है। *मॉड्यूल 9.*
 
-- **Bessel van der Kolk. The Body Keeps the Score**. लेखक के नैदानिक अवलोकन के बारे में कि लोग अपने शरीर में आघात का अनुभव कैसे करते हैं। *मॉड्यूल 9.*
+- **Bessel van der Kolk. The Body Keeps the Score**. आघात के बाद के शारीरिक अनुभवों के बारे में लेखक ने इलाज के दौरान जो देखा। *मॉड्यूल 9.*
 
-## खंड 8. सहयोग, सहमति से निर्णय और स्वशासन
+## खंड 8. सहयोग, सोशियोक्रेसी और स्वशासन
 
-- **Robert Axelrod. "The Evolution of Cooperation"**. खेल सिद्धांत का एक क्लासिक: कैसे सहयोग iterated कैदी की दुविधा में उभरता है। *मॉड्यूल 8.*
+- **Robert Axelrod. "The Evolution of Cooperation"**. खेल सिद्धांत का प्रसिद्ध अध्ययन। “क़ैदी की दुविधा” वाला खेल बार-बार खेले जाने पर सहयोग कैसे पनपता है? *मॉड्यूल 8.*
 
-- **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. एक समूह कैसे सहमति तक पहुंचता है जब उसने तर्कसंगत विरोधों को हल कर लिया है। *मॉड्यूल 8.*
+- **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. तर्कसंगत आपत्ति न होने पर समूह कैसे फ़ैसला लेता है? *मॉड्यूल 8.*
 
-- **James Surowiecki. "The Wisdom of Crowds"**. क्यों सामूहिक निर्णय अक्सर विशेषज्ञों के निर्णयों को पार करते हैं। *मॉड्यूल 8.*
+- **James Surowiecki. "The Wisdom of Crowds"**. समूह के फ़ैसले अक्सर विशेषज्ञों के फ़ैसलों से बेहतर क्यों होते हैं? *मॉड्यूल 8.*
 
 - **Clay Shirky. Here Comes Everybody**. लोग ऑनलाइन सामूहिक कार्रवाई का आयोजन कैसे करते हैं। *मॉड्यूल 4, 8.*
 
 ## खंड 9. सहकारी संस्थाएँ और पूँजीवाद के बाद की अर्थव्यवस्था
 
-- **Jacque Fresco. The Best That Money Can’t Buy**. संसाधन आधारित अर्थव्यवस्था के लिए एक प्रस्ताव। इसकी धारणाओं की तुलना सहयोगी अभ्यास से करें। *मॉड्यूल 7.*
+- **Jacque Fresco. The Best That Money Can’t Buy**. संसाधनों पर आधारित अर्थव्यवस्था का प्रस्ताव। इसकी मान्यताओं की तुलना सहकारी संस्थाओं के अनुभव से करें। *मॉड्यूल 7.*
 
-- **Thomas Piketty. "Capital in the Twenty-First Century"**. असमानता का विश्लेषण, पूंजी और आय की ऐतिहासिक गतिशीलता। *मॉड्यूल 7.*
+- **Thomas Piketty. "Capital in the Twenty-First Century"**. असमानता और समय के साथ पूँजी और आय में आए बदलावों का अध्ययन। *मॉड्यूल 7.*
 
-- **William Foote Whyte and Kathleen King Whyte. Making Mondragón**. एक स्पेनिश सहकारी समूह का इतिहास और इसके द्वारा सामना की जाने वाली कठिनाइयों का सामना करना पड़ा। *मॉड्यूल 7.*
+- **William Foote Whyte and Kathleen King Whyte. Making Mondragón**. स्पेन की सहकारी संस्थाओं के एक समूह का इतिहास और उसके बढ़ने के साथ आई मुश्किलें। *मॉड्यूल 7.*
 
 - **Elizabeth Anderson. "Private Government: How Employers Rule Our Lives"**. नियोक्ता की शक्ति की आलोचना, सहकारी समितियों के पक्ष में एक तर्क। *मॉड्यूल 7.*
 
-- **Kate Raworth. "Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist"**. अर्थशास्त्र का एक मॉडल जो सामाजिक और ग्रहों की सीमाओं के लिए जिम्मेदार है। *मॉड्यूल 7, 13.*
+- **Kate Raworth. "Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist"**. अर्थव्यवस्था का एक मॉडल जो समाज और पृथ्वी की सीमाओं को ध्यान में रखता है। *मॉड्यूल 7, 13.*
 
-## खंड 10. कृत्रिम बुद्धिमत्ता, प्रौद्योगिकी और नैतिकता
+## खंड 10. कृत्रिम बुद्धिमत्ता, तकनीक और भविष्य की नैतिकता
 
-- **Nick Bostrom. "Superintelligence: Paths, Dangers, Strategies"**. मजबूत एआई के अस्तित्व जोखिम का एक खाता। *मॉड्यूल 6.*
+- **Nick Bostrom. "Superintelligence: Paths, Dangers, Strategies"**. प्रबल एआई से मानवता के अस्तित्व को हो सकने वाले ख़तरे। *मॉड्यूल 6.*
 
-- **Max Tegmark. "Life 3.0: Being Human in the Age of Artificial Intelligence"**. तकनीकी परिदृश्य, नैतिक दुविधाएं। *मॉड्यूल 6.*
+- **Max Tegmark. "Life 3.0: Being Human in the Age of Artificial Intelligence"**. भविष्य की संभावित स्थितियाँ और नैतिक दुविधाएँ। *मॉड्यूल 6.*
 
-- **Shoshana Zuboff. "The Age of Surveillance Capitalism"**. डेटा संग्रह और व्यवहारिक हेरफेर की आलोचना। *मॉड्यूल 4, 6.*
+- **Shoshana Zuboff. "The Age of Surveillance Capitalism"**. डेटा जुटाने और लोगों की जानकारी के बिना उनके व्यवहार को प्रभावित करने की आलोचना। *मॉड्यूल 4, 6.*
 
 - **Kate Crawford. "Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence"**. एआई के पारिस्थितिक, सामाजिक और राजनीतिक परिणामों का विश्लेषण। *मॉड्यूल 6.*
 
-- **Shakir Mohamed, Marie-Therese Png and William Isaac. Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence**. कैसे एआई विकासकर्ता स्वयं और उनके सिस्टम से प्रभावित लोगों के बीच शक्ति अंतरों के लिए जिम्मेदार हो सकते हैं। *मॉड्यूल 6, 11.*
+- **Shakir Mohamed, Marie-Therese Png and William Isaac. Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence**. एआई बनाने वालों और उसके इस्तेमाल से प्रभावित लोगों के बीच सत्ता की असमानता का ध्यान कैसे रखें? *मॉड्यूल 6, 11.*
 
-## खंड 11. बायोहैकिंग, जीवन की अवधि बढ़ाना और मानव क्षमताओं का विस्तार
+## खंड 11. बायोहैकिंग, जीवन लंबा करना और ट्रांसह्यूमनिज़्म
 
 - **Aubrey de Grey, Michael Rae. "Ending Aging"**. उम्र से संबंधित क्षति का मुकाबला करने के लिए SENS रणनीति। *मॉड्यूल 6.*
 
-- **David Sinclair and Matthew D. LaPlante. Lifespan**. लेखकों के उम्र बढ़ने के बारे में परिकल्पनाएं। पाठकों को चिकित्सा निर्णय लेने से पहले नैदानिक सलाह लेनी चाहिए। *मॉड्यूल 6.*
+- **David Sinclair and Matthew D. LaPlante. Lifespan**. उम्र बढ़ने की प्रक्रिया पर लेखकों की परिकल्पनाएँ। इस किताब के आधार पर इलाज के फ़ैसले न लें। *मॉड्यूल 6.*
 
 - **Francis Fukuyama. "Our Posthuman Future: Consequences of the Biotechnology Revolution"**. ट्रांसह्यूमैनिज्म की आलोचना, "मानव प्रकृति" की रक्षा। *मॉड्यूल 6.*
 
 - **Michael Sandel. The Case Against Perfection: Ethics in the Age of Genetic Engineering**. सुप्रजननवाद और मनचाहे गुणों वाले बच्चों की माँग के खतरे। *मॉड्यूल 6.*
 
-## खंड 12. मूलनिवासियों का ज्ञान और दो दृष्टियों से देखना
+## खंड 12. मूलनिवासी समुदायों का ज्ञान और दो आँखों से देखना (Two-Eyed Seeing)
 
-- **Cheryl Bartlett, Murdena Marshall and Albert Marshall. Two-Eyed Seeing and Other Lessons Learned within a Co-learning Journey of Bringing Together Indigenous and Mainstream Knowledges and Ways of Knowing (2012)**. पश्चिमी विज्ञान में प्रशिक्षित कैसे स्वदेशी ज्ञान धारकों और शोधकर्ताओं को एक साथ सीखना चाहिए। *मॉड्यूल 11.*
+- **Cheryl Bartlett, Murdena Marshall and Albert Marshall. Two-Eyed Seeing and Other Lessons Learned within a Co-learning Journey of Bringing Together Indigenous and Mainstream Knowledges and Ways of Knowing (2012)**. मूलनिवासी समुदायों के ज्ञानियों और पश्चिमी विज्ञान में प्रशिक्षित शोधकर्ताओं के साथ मिलकर सीखने पर लेख। *मॉड्यूल 11.*
 
-- **Robin Wall Kimmerer. "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants"**. कैसे बॉटनी और स्वदेशी परंपराओं एक दूसरे के पूरक हैं। *मॉड्यूल 3, 11.*
+- **Robin Wall Kimmerer. "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants"**. वनस्पति विज्ञान और अमेरिका के मूलनिवासियों की परंपराएँ एक-दूसरे की पूरक कैसे हैं? *मॉड्यूल 3, 11.*
 
-- **Linda T. Smith. "Decolonizing Methodologies: Research and Indigenous Peoples"**. पारंपरिक शोध विधियों की आलोचना जो स्वदेशी लोगों की आवाज को दबाती है। *मॉड्यूल 11.*
+- **Linda T. Smith. "Decolonizing Methodologies: Research and Indigenous Peoples"**. मूलनिवासी समुदायों की आवाज़ दबाने वाली शोध विधियों की आलोचना। *मॉड्यूल 11.*
 
-- **Tahu Kukutai and John Taylor (eds.). Indigenous Data Sovereignty: Toward an Agenda**. कौन यह तय करता है कि स्वदेशी लोगों के बारे में डेटा कैसे एकत्र और उपयोग किया जाए। *मॉड्यूल 4, 6, 11.*
+- **Tahu Kukutai and John Taylor (eds.). Indigenous Data Sovereignty: Toward an Agenda**. कौन तय करता है कि मूलनिवासी समुदायों से जुड़ा डेटा कैसे जुटाएँ और इस्तेमाल करें? *मॉड्यूल 4, 6, 11.*
 
-## खंड 13. अफ्रीकी दर्शन और उबंटू
+## खंड 13. अफ़्रीकी दर्शन और उबुन्टू
 
 - **Chinua Achebe. The Education of a British-Protected Child**. भाषा, शिक्षा और औपनिवेशिक अनुभव पर निबंध। *मॉड्यूल 2, 11.*
 
-- **Thaddeus Metz. Ubuntu as a Moral Theory and Human Rights in South Africa**. मानव अधिकारों की सुरक्षा के साथ उबंटू नैतिकता को जोड़ने का एक तर्क। *मॉड्यूल 8, 11.*
+- **Thaddeus Metz. Ubuntu as a Moral Theory and Human Rights in South Africa**. उबुन्टू की नैतिकता और मानवाधिकारों की रक्षा के बीच संबंध पर लेख। *मॉड्यूल 8, 11.*
 
-- **Kwasi Wiredu. "Philosophy and an African Culture"**. पारंपरिक अफ्रीकी समाजों में जनगणना लोकतंत्र का विश्लेषण। *मॉड्यूल 8.*
+- **Kwasi Wiredu. "Philosophy and an African Culture"**. पारंपरिक अफ़्रीकी समाजों में आम सहमति पर आधारित लोकतंत्र। *मॉड्यूल 8.*
 
-- **Desmond Tutu. "No Future Without Forgiveness"**. दक्षिण अफ्रीका में सत्य और सामंजस्य आयोग की अध्यक्षता का व्यक्तिगत अनुभव। *मॉड्यूल 5.*
+- **Desmond Tutu. "No Future Without Forgiveness"**. दक्षिण अफ़्रीका के सत्य और सुलह आयोग के अध्यक्ष का अपना अनुभव। *मॉड्यूल 5.*
 
 - **Léopold Sédar Senghor. Liberté I: Négritude et humanisme**. Négritude और सांस्कृतिक आत्मनिर्णय पर निबंध। *मॉड्यूल 11.*
 
-## खंड 14. एशियाई विचार
+## खंड 14. एशियाई चिंतन। कन्फ़्यूशियस की परंपरा, ताओवाद और बौद्ध धर्म
 
-- **Laozi. Tao Te Ching**. शब्दों से क्या व्यक्त किया जा सकता है और क्या नहीं? इसकी तुलना निषेध के माध्यम से मौन के अभ्यास से करें। *मॉड्यूल 3.*
+- **Laozi. Tao Te Ching**. शब्दों में क्या कह सकते हैं और क्या नहीं? इसकी तुलना “मैं क्या नहीं हूँ” से मौन तक पहुँचने के अभ्यास से करें। *मॉड्यूल 3.*
 
-- **Confucius. "Lunyu" (The Analects)**. सद्भाव, पदानुक्रम और उचित आचरण के कन्फ्यूशियन नैतिकता। *मॉड्यूल 2.*
+- **Confucius. "Lunyu" (The Analects)**. कन्फ़्यूशियस की नैतिक दृष्टि में सामंजस्य, पदानुक्रम और उचित आचरण। *मॉड्यूल 2.*
 
-- **Daisetsu Suzuki. "Zen Buddhism"**. जेन ध्यान और मनभावन का परिचय। *मॉड्यूल 3.*
+- **Daisetsu Suzuki. "Zen Buddhism"**. ज़ेन ध्यान और सजगता का परिचय। *मॉड्यूल 3.*
 
-- **महात्मा गांधी। सत्य के प्रयोग और दक्षिण अफ्रीका में सत्याग्रह**। अहिंसक प्रतिरोध, सत्य की खोज और आत्मसंयम। *मॉड्यूल 5, 8.*
+- **महात्मा गांधी। सत्य के प्रयोग (आत्मकथा) और दक्षिण अफ़्रीका में सत्याग्रह**। अहिंसक प्रतिरोध, सत्य की खोज और आत्मसंयम। *मॉड्यूल 5, 8.*
 
-- **Amartya Sen. "The Idea of Justice"**. एक समकालीन भारतीय दार्शनिक और अर्थशास्त्री तुलनात्मक विश्लेषण और सार्वजनिक चर्चा के आधार पर न्याय के लिए एक दृष्टिकोण का प्रस्ताव करता है। *मॉड्यूल 7, 8, 11.*
+- **Amartya Sen. "The Idea of Justice"**. तुलनात्मक विश्लेषण और सार्वजनिक चर्चा के ज़रिए न्याय का विचार। *मॉड्यूल 7, 8, 11.*
 
-## खंड 15. रूसी दर्शन
+## खंड 15. रूसी दर्शन। सोबोर्नोस्त, रूसी ब्रह्मांडवाद और अस्तित्ववाद
 
 - **Alexei Khomyakov. On the Old and the New, and selected letters**. प्रेम में स्वेच्छा से एक होने का विचार, जिसे रूसी में सोबोर्नोस्त कहते हैं। *मॉड्यूल 8, 11.*
 
-- **Nikolai Fyodorov. "The Philosophy of the Common Task"**. प्रकृति के नियमन और पूर्वजों के पुनर्जन्म का विचार मानवता की सामूहिक परियोजना के रूप में। *मॉड्यूल 0.*
+- **Nikolai Fyodorov. "The Philosophy of the Common Task"**. प्रकृति का नियमन और पूर्वजों को फिर जीवित करना मानवता की एक साझा परियोजना के रूप में। *मॉड्यूल 0.*
 
 - **कोन्स्तान्तिन त्सिओल्कोव्स्की। धरती और आकाश के सपने और सार्वत्रिक गुरुत्वाकर्षण के प्रभाव**। अगर गुरुत्वाकर्षण का बल अलग हो तो जीवन कैसे बदलेगा? *मॉड्यूल 0, 13.*
 
-- **Vladimir Vernadsky. "The Biosphere and the Noosphere"**. कारण के क्षेत्र में जीवमंडल के संक्रमण पर शिक्षण। *मॉड्यूल 0.*
+- **Vladimir Vernadsky. "The Biosphere and the Noosphere"**. जीवमंडल के विवेक के क्षेत्र, यानी नोओस्फ़ीयर, में बदलने का विचार। *मॉड्यूल 0.*
 
-- **Nikolai Berdyaev. "The Meaning of the Creative Act: A Justification of Man"**. ईसाई अस्तित्ववाद, स्वतंत्रता के रूप में होने की नींव, रचनात्मकता के रूप में न्यायोचितता। *मॉड्यूल 1, 9.*
+- **Nikolai Berdyaev. "The Meaning of the Creative Act: A Justification of Man"**. स्वतंत्रता अस्तित्व का आधार है और सृजन में मानव अस्तित्व का औचित्य है। *मॉड्यूल 1, 9.*
 
-- **Vladimir Solovyov. "The Justification of the Good: A Moral Philosophy"**. एक व्यवस्थित नैतिकता जो सभी एकजुटता और ईश्वर-मैनहुड के विचार पर आधारित है। *मॉड्यूल 0, 2.*
+- **Vladimir Solovyov. "The Justification of the Good: A Moral Philosophy"**. समस्त अस्तित्व की एकता और ईश्वर व मनुष्य के एकत्व के विचारों पर आधारित व्यवस्थित नीतिशास्त्र। *मॉड्यूल 0, 2.*
 
-## खंड 16. लैटिन अमेरिकी विचार
+## खंड 16. लैटिन अमेरिकी चिंतन। मुक्ति का धर्मशास्त्र, उत्पीड़ितों का शिक्षाशास्त्र और औपनिवेशिक प्रभुत्व से मुक्ति
 
 - **Paulo Freire. Pedagogy of the Oppressed**. आलोचनात्मक शिक्षाशास्त्र और चेतना। शिक्षा के “बैंकिंग मॉडल” के विकल्प के रूप में संवाद। *मॉड्यूल 10.*
 
-- **Enrique Dussel. "Ethics of Liberation: In the Age of Globalization and Exclusion"**. एक दर्शन जो केंद्र में "दूसरे" को रखता है, प्रणाली का शिकार; दबे हुए की स्थिति से नैतिकता का पुनर्विचार। *मॉड्यूल 11, 7.*
+- **Enrique Dussel. "Ethics of Liberation: In the Age of Globalization and Exclusion"**. व्यवस्था के शिकार व्यक्ति यानी “दूसरे” को केंद्र में रखने वाला दर्शन। उत्पीड़ितों की दृष्टि से नैतिकता। *मॉड्यूल 11, 7.*
 
 - **Gustavo Gutiérrez. A Theology of Liberation: History, Politics, and Salvation**. ईसाई आस्था, सामाजिक न्याय और ग़रीबों के हित को प्राथमिकता देना। *मॉड्यूल 7, 9.*
 
-- **Eduardo Galeano. "Open Veins of Latin America"**. महाद्वीप के औपनिवेशिक प्लंडर और इसके दीर्घकालिक परिणामों पर एक ऐतिहासिक निबंध। *मॉड्यूल 11, 13.*
+- **Eduardo Galeano. "Open Veins of Latin America"**. औपनिवेशिक दौर में महाद्वीप की लूट और उसके दूरगामी परिणाम। *मॉड्यूल 11, 13.*
 
-## खंड 17. शिक्षा और संवाद
+## खंड 17. शिक्षा और संवाद से पढ़ाने की पद्धति
 
-- **Lev Vygotsky. "Thought and Language"**. व्यावहारिक विकास का क्षेत्र, सीखने में सामाजिक बातचीत की भूमिका। *मॉड्यूल 10.*
+- **Lev Vygotsky. "Thought and Language"**. निकटस्थ विकास का क्षेत्र और सीखने में सामाजिक मेलजोल की भूमिका। *मॉड्यूल 10.*
 
-- **bell hooks. Teaching to Transgress: Education as the Practice of Freedom**. कैसे शिक्षकों और छात्रों को कक्षा में सत्ता साझा करते हैं। *मॉड्यूल 10.*
+- **bell hooks. Teaching to Transgress: Education as the Practice of Freedom**. कक्षा में शिक्षक और विद्यार्थियों के बीच अधिकार कैसे बँटे हैं? *मॉड्यूल 10.*
 
-- **Ivan Illich. "Deschooling Society"**. संस्थागत शिक्षा की आलोचना, वेब सीखने के लिए एक प्रस्ताव। *मॉड्यूल 10.*
+- **Ivan Illich. "Deschooling Society"**. संस्थागत शिक्षा की आलोचना और सीखने के लिए लोगों के नेटवर्क का प्रस्ताव। *मॉड्यूल 10.*
 
-## खंड 18. चेतना और भविष्य का विकास
+## खंड 18. चेतना का विकास और भविष्य का दर्शन
 
-- **Pierre Teilhard de Chardin. "The Phenomenon of Man"**. विषय से जीवन तक, चेतना तक, नौसैनिक तक विकास। *मॉड्यूल 0, 1.*
+- **Pierre Teilhard de Chardin. "The Phenomenon of Man"**. पदार्थ से जीवन तक, फिर चेतना और अंत में विवेक के क्षेत्र यानी नोओस्फ़ीयर तक। *मॉड्यूल 0, 1.*
 
-- **Ken Wilber. "A Brief History of Everything"**. इंटीग्रल सिद्धांत, जिसमें पदार्थ, शरीर, मन, आत्मा, भावना शामिल है। *मॉड्यूल 0.*
+- **Ken Wilber. "A Brief History of Everything"**. समग्र सिद्धांत में पदार्थ, शरीर, मन, आत्मा और आध्यात्मिक तत्त्व। *मॉड्यूल 0.*
 
-- **Steven Pinker. "The Better Angels of Our Nature: Why Violence Has Declined"**. हिंसा की गिरावट और प्रबुद्धता की भूमिका पर ऐतिहासिक डेटा। *मॉड्यूल 2, 4.*
+- **Steven Pinker. "The Better Angels of Our Nature: Why Violence Has Declined"**. हिंसा में कमी के आँकड़े और ज्ञानोदय की भूमिका। *मॉड्यूल 2, 4.*
 
-- **Yuval Noah Harari. "Sapiens: A Brief History of Humankind"**. कैसे संज्ञानात्मक, कृषि और वैज्ञानिक क्रांति ने हमें आकार दिया। *मॉड्यूल 0, 1.*
+- **Yuval Noah Harari. "Sapiens: A Brief History of Humankind"**. संज्ञानात्मक, कृषि और वैज्ञानिक क्रांतियाँ। *मॉड्यूल 0, 1.*
 
 ## खंड 19. साहित्य में आदर्श और भयावह समाज
 
-- **George Orwell. "1984"**. कुल निगरानी, भाषा और इतिहास में हेरफेर के बारे में चेतावनी। *मॉड्यूल 0, 8.*
+- **George Orwell. "1984"**. हर किसी पर लगातार निगरानी और भाषा व इतिहास में हेरफेर के बारे में चेतावनी। *मॉड्यूल 0, 8.*
 
-- **Aldous Huxley. "Brave New World"**. सुख और अनुवांशिक इंजीनियरिंग के माध्यम से नियंत्रण का एक डिस्टोपिया। *मॉड्यूल 6.*
+- **Aldous Huxley. "Brave New World"**. सुख और जीन इंजीनियरिंग के ज़रिए नियंत्रण। *मॉड्यूल 6.*
 
-- **Yevgeny Zamyatin. "We"**. व्यक्ति के एकीकरण के बारे में डिस्टोपिया का एक पूर्ववर्ती उपन्यास। *मॉड्यूल 0.*
+- **Yevgeny Zamyatin. "We"**. सबको एक साँचे में ढाल देने वाले भयावह समाजों पर लिखे गए उपन्यासों का अग्रदूत। *मॉड्यूल 0.*
 
-- **Ursula K. Le Guin. The Dispossessed**. एक वैज्ञानिक निजी संपत्ति के बिना किसी समाज में अनौपचारिक शक्ति का सामना करता है। *मॉड्यूल 7, 8.*
+- **Ursula K. Le Guin. The Dispossessed**. निजी संपत्ति के बिना चलने वाले समाज में एक वैज्ञानिक का सामना अनौपचारिक सत्ता से होता है। *मॉड्यूल 7, 8.*
 
-- **Kim Stanley Robinson. "The Mars Trilogy" ("Red Mars," "Green Mars," "Blue Mars")**. मंगल ग्रह पर उपनिवेशीकरण, राजनीतिक प्रयोग, दीर्घकालिक योजना। *मॉड्यूल 0, 8, 13.*
+- **Kim Stanley Robinson. "The Mars Trilogy" ("Red Mars," "Green Mars," "Blue Mars")**. मंगल पर बस्ती बसाना, राजनीतिक प्रयोग और दूर की योजना। *मॉड्यूल 0, 8, 13.*
 
 ## खंड 20. पढ़ने की तीन योजनाएँ
 
@@ -254,13 +254,13 @@ version: '1.1'
 
 **मार्गदर्शकों के लिए।** संवाद पर रोज़ेनबर्ग, नुकसान की भरपाई पर ज़ेर और आघात पर वान डर कोल्क को पढ़ें। अंत में फ़्रेरे की *Pedagogy of the Oppressed* पढ़ें। हर किताब के बाद विचार सभा में किसी कक्षा के लिए गढ़ी हुई स्थिति पर चर्चा करें।
 
-**सार्वजनिक अधिकारियों के लिए।** वॉल्जर के साथ शुरू करें जो बल की सीमाओं पर है और रॉल्स के साथ न्याय पर। फिर शक्ति के दुरुपयोग के बारे में एरेंडट के हिसाब की तुलना स्व-सरकार के बारे में ओस्ट्रोम के अध्ययन से करें।
+**राजनेताओं के लिए।** बल प्रयोग की सीमाओं पर वॉल्ज़र और न्याय पर रॉल्स से शुरुआत करें। फिर सत्ता के दुरुपयोग पर आरेंट की दृष्टि की तुलना स्वशासन पर ओस्ट्रॉम के अध्ययन से करें।
 
 बैठक में एक ऐसा विचार लाएँ जिससे आप असहमत हैं। जिस पन्ने पर वह लिखा है, उसका नंबर भी नोट करें।
 
 ## अक्सर पूछे जाने वाले सवाल
 
-### 1. "इतनी किताबें क्यों? क्या सिर्फ मूल संहिता पढ़ना ही काफी है?"
+### 1. इतनी किताबें क्यों? क्या सिर्फ़ मूल संहिता पढ़ना काफ़ी है?
 
 दोनों मान्यताओं, तीन निषेधों और चार सिद्धांतों को जानने के लिए मॉड्यूल 0 काफ़ी है। समुदाय इस पुस्तक सूची पर कोई परीक्षा नहीं लेता।
 
@@ -268,8 +268,8 @@ version: '1.1'
 
 अपने काम से कोई एक सवाल चुनें। डेटा इकट्ठा करने के परिणामों पर चर्चा करनी हो तो खंड 10 में ज़ुबॉफ़ को पढ़ें। विद्यार्थियों को बोलने का अवसर देना कठिन लगता हो तो खंड 16 में फ़्रेरे से शुरू करें।
 
-### 3. "क्या गैर-पश्चिमी विचारकों का प्रतिनिधित्व किया जाता है?"
+### 3. क्या पश्चिम से बाहर के विचारक भी शामिल हैं?
 
-खंड 12–16 में मूलनिवासियों का ज्ञान और अफ़्रीका, एशिया, रूस और लैटिन अमेरिका के लेखक शामिल हैं। सेन और टूटू को साथ पढ़ें। किसी को नुकसान पहुँचने के बाद न्याय का क्या अर्थ है, इस पर दोनों के विचार कैसे अलग हैं?
+खंड 12–16 मूलनिवासी समुदायों के ज्ञान और अफ़्रीका, एशिया, रूस और लैटिन अमेरिका के लेखकों को समर्पित हैं। साथ पढ़ने के लिए सेन और टूटू को चुन सकते हैं। किसी को नुकसान पहुँचने के बाद न्याय का क्या अर्थ है, इसे दोनों कैसे समझते हैं?
 
 *यह पाठ “चेतना का सर्पिल” का हिस्सा है। इसे साझा करते समय सभी मॉड्यूल का लिंक भी दें।*

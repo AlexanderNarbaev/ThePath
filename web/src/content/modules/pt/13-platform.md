@@ -1,83 +1,83 @@
 ---
 lang: pt
 module_number: 13
-title: Proposta de civilização
+title: Plataforma civilizacional
 subtitle: Modelo do Estado Ético
 version: '1.1'
 ---
 
-## Limites ao poder do governo
+## Como limitar o poder
 
-Suponha que o parlamento anule um veto do Conselho do Futuro com dois terços dos votos. Poderia trazer de volta a pena de morte dessa forma? Sob o modelo da Espiral, a lei ainda seria inconstitucional. Uma votação pode contestar as conclusões do Conselho. Não pode pôr de lado a primeira proibição.
+Imagine que o parlamento derrube um veto do Conselho do Futuro com dois terços dos votos. Poderia restabelecer a pena de morte dessa forma? No modelo da Espiral, essa lei continuaria inconstitucional. Uma votação pode contestar as conclusões do Conselho. Não pode revogar a primeira proibição.
 
-O Estado Ético é uma proposta de organização do governo. Os artigos, prazos e salvaguardas abaixo descrevem essa proposta. As leis de qualquer país em particular podem diferir consideravelmente.
+Neste módulo, o Estado Ético é uma proposta de organização do poder. Os artigos, prazos e garantias apresentados descrevem essa proposta. A legislação em vigor em cada país pode ser muito diferente.
 
 ### Módulos relacionados
 
 - Módulo 0 (O Cânone) - axiomas, proibições, princípios, seção "A Espiral e o Estado".
-- Módulo 2 (Ética) - a ética do poder e da força, o dilema das mãos sujas, questões disputadas.
-- Módulo 4 (Resiliência) - antifragilidade, a comunidade sob um estado repressivo.
-- Módulo 5 (Conflitos) - Círculos de Reconciliação, interação com o sistema judicial estadual.
+- Módulo 2 (Ética) — ética do poder e do uso da força, dilema das mãos sujas e questões controversas.
+- Módulo 4 (Resiliência) — antifragilidade e vida comunitária sob um Estado repressivo.
+- Módulo 5 (Conflitos) — Círculos de Reconciliação e relação com o sistema de justiça.
 - Módulo 6 (Tecnologia) - IA na esfera militar, soberania digital.
 - Módulo 7 (Economia) - fundos soberanos de longo prazo, setor cooperativo, a semana de trabalho de 30 horas.
-- Módulo 8 (Política) - sociocracia, assembleias de cidadãos, o quarto ramo ético do poder, procedimento em caso de cisma.
-- Módulo 11 (Síntese Global) - Conselho de Civilizações na ONU, protocolos para o diálogo interestadual.
+- Módulo 8 (Política) — sociocracia, assembleias cidadãs, quarto poder e cisão da comunidade.
+- Módulo 11 (Síntese global) — Conselho de Civilizações junto à ONU e protocolos de diálogo.
 
-## Seção 1. O Estado ético
+## Seção 1. Definição do Estado Ético
 
-O modelo dá ao Estado cinco compromissos.
+Neste modelo, o Estado assume cinco compromissos.
 
-1. Consagrar as três proibições na constituição. Nenhuma lei, decreto ou ordem pode desculpar uma violação.
-2. Siga os quatro princípios do florescimento e avalie os efeitos das decisões pelo menos um século à frente.
-3. Deixe as decisões para o nível mais próximo do problema que pode lidar com isso. Publicar orçamentos e limitar os prazos no cargo.
-4. Estabelecer um Conselho do Futuro independente para avaliar as decisões de todos os ramos do governo.
-5. Garantir aos cidadãos a liberdade de deixar o país e dar às regiões um caminho legal para a secessão pacífica, uma vez que as obrigações sejam resolvidas.
+1. Consagrar as três proibições na Constituição. Nenhuma lei, decreto ou ordem justifica sua violação.
+2. Seguir os quatro princípios do Florescimento e avaliar os efeitos das decisões para um horizonte de pelo menos cem anos.
+3. Manter as decisões no nível mais próximo da tarefa que tenha condições de realizá-la. Abrir os orçamentos ao público e limitar o tempo de permanência no poder.
+4. Criar um Conselho do Futuro independente para avaliar as decisões de todos os poderes do Estado.
+5. Garantir aos cidadãos a liberdade de sair do país e às regiões uma via legal para a separação pacífica depois de resolvidas as obrigações pendentes.
 
-## Secção 2. Proibições constitucionais e objectivos políticos
+## Seção 2. Proibições constitucionais e diretrizes políticas
 
 ### 2.1. Três proibições na constituição
 
-A constituição do Estado Ético contém as seguintes disposições, que não podem ser alteradas nem mesmo por referendo (uma vez que a revogação dessas normas significaria a cessação do Estado Ética como tal):
+Nem mesmo um referendo pode mudar as disposições a seguir. Revogá-las significaria pôr fim ao próprio Estado Ético.
 
-1. **Artigo sobre a proibição de matar:** "Ninguém pode ser intencionalmente privado da vida, exceto em casos de ameaça direta, iminente e comprovada à vida, confirmada por uma revisão pública independente subsequente. A pena de morte é proibida. O Estado não realiza nem encomenda assassinatos extrajudiciais."
-2. **Tortura.** "A tortura e os tratamentos desumanos ou degradantes são proibidos em todas as circunstâncias, incluindo guerra e emergências. Uma declaração obtida por tortura é inadmissível como prova, exceto contra uma pessoa acusada de tortura para estabelecer que a declaração foi feita."
-3. **Escravidão.** "Escravidão, servidão, trabalho forçado, tráfico de seres humanos e escravidão por dívidas são proibidos. Uma sentença criminal não pode anular essa proibição."
+1. **Proibição de matar.** “Ninguém pode ser privado da vida intencionalmente, salvo diante de ameaça direta, iminente e comprovada à vida, confirmada em análise pública independente posterior. A pena de morte é proibida. O Estado não realiza nem encomenda execuções extrajudiciais.”
+2. **Proibição da tortura.** “São proibidos a tortura e os tratamentos desumanos ou degradantes em qualquer circunstância, inclusive em caso de guerra ou estado de emergência. Depoimentos obtidos sob tortura não podem ser usados como prova, salvo contra a pessoa acusada de tortura e apenas para demonstrar que o depoimento foi prestado.”
+3. **Proibição da escravização.** “São proibidos a escravidão, a servidão, o trabalho forçado, o tráfico de pessoas e a servidão por dívida. Uma pena imposta por sentença judicial não anula essa proibição.”
 
-A proposta trata a violação de qualquer uma dessas proibições por um funcionário como um crime grave sem prescrição.
+O projeto classifica a violação de qualquer uma das três proibições por agente público como crime de extrema gravidade e imprescritível.
 
 ### 2.2. Quatro princípios para políticas públicas
 
 O governo deve explicar como leva em conta cada princípio. Os indivíduos não enfrentam nenhuma penalidade por se recusarem a seguir essas diretrizes.
 
-- **Desenvolva-se:** o Estado garante o acesso à educação, à saúde e ao desenvolvimento cultural.
-- **Criar e ajudar:** legislação incentiva o voluntariado, cooperativas, empreendedorismo social.
-- **Pense a longo prazo:** a consideração dos interesses das gerações futuras é obrigatória na adopção de leis e orçamentos.
-- **Preservar e multiplicar a consciência:** o Estado protege os cidadãos das tecnologias digitais manipuladoras, incentiva a higiene digital e limita o impacto destrutivo dos algoritmos.
+- **Desenvolva suas capacidades.** O Estado garante acesso à educação, à saúde e ao desenvolvimento cultural.
+- **Crie e ajude.** A legislação incentiva o voluntariado, as cooperativas e o empreendedorismo social.
+- **Pense no futuro distante.** Cada lei e cada orçamento levam em conta os interesses das gerações futuras.
+- **Preserve e amplie a consciência.** O Estado protege os cidadãos de tecnologias digitais manipuladoras, apoia a higiene digital e limita o uso de algoritmos destrutivos.
 
-## Seção 3: O Conselho do Futuro como um quarto ramo do governo
+## Seção 3. O Conselho do Futuro como quarto poder, o poder ético
 
-A constituição estabelece um Conselho permanente e limita seus poderes. O Módulo 8, Seção 4 descreve como isso funciona.
+A Constituição estabelece o caráter permanente do Conselho e os limites de sua autoridade. A seção 4 do módulo 8 descreve seu funcionamento.
 
 - O Conselho tem 21 especialistas. Cada um serve um único mandato de 12 anos. Um terço dos membros é substituído de quatro em quatro anos.
-- Universidades, academias e organizações cívicas nomeiam candidatos. O Parlamento elege-os com a aprovação de uma assembleia de cidadãos.
+- Universidades, academias e organizações da sociedade civil indicam candidatos. O parlamento os elege com a aprovação da assembleia cidadã.
 - A Constituição reserva uma parte do orçamento para o Conselho. Só um tribunal independente pode remover um membro antes do fim do seu mandato, e apenas por uma violação comprovada da lei.
 - O Conselho pode vetar um projeto de lei que viole qualquer uma das três proibições, ameace a sobrevivência humana ou prejudique irreversivelmente as gerações futuras. O Parlamento precisa de uma votação de dois terços e de uma explicação pública para anular um veto.
-- O relatório anual Estado do Futuro avalia os efeitos das decisões ao longo de 50, 100 e 500 anos. Os tópicos incluem clima, IA, exploração espacial e engenharia genética.
+- No relatório anual “O estado do futuro”, o Conselho avalia as consequências das decisões para os próximos 50, 100 e 500 anos. Os temas incluem clima, IA, exploração espacial e engenharia genética.
 
 ## Seção 4: O planejamento a longo prazo como dever constitucional
 
-O Estado assume a responsabilidade pelos fundos de longo prazo propostos no Módulo 7. Um plano de cinquenta anos estabelece marcos. A avaliação das consequências olha mais longe.
+O Estado responde pelos fundos de longo prazo do módulo 7. O plano de cinquenta anos define os prazos dos trabalhos. A avaliação das consequências vai mais longe.
 
 - O Estado é obrigado a adotar uma "Estratégia de Desenvolvimento de 50 anos", atualizada a cada 5 anos.
-- O orçamento deve conter uma seção "Investimentos no Futuro" - não menos de 10% das despesas é direcionado para projetos de longo prazo (clima, espaço, ciência, banco genético).
+- O orçamento inclui uma seção chamada “Investimentos no futuro”. Pelo menos 10% das despesas se destinam a projetos de longo prazo nas áreas de clima, espaço, ciência e banco genético.
 - São criados fundos independentes de longo prazo (clima, espaço, genética), cujos recursos não podem ser retirados pelo governo para necessidades atuais.
-- Toda decisão estatal significativa é acompanhada por uma "Avaliação de Impacto nas Gerações Futuras" (análogo à avaliação de impacto ambiental, mas expandido).
+- Toda decisão importante do Estado vem acompanhada de uma “Avaliação do impacto sobre as gerações futuras”. É uma avaliação ambiental ampliada para incluir todas as dimensões dos danos de longo prazo.
 
-## Secção 5. Limites éticos da defesa e da segurança
+## Seção 5. Limites éticos da defesa e da segurança
 
 ### 5.1. Deveres das forças armadas e da polícia
 
-As três proibições se aplicam a ações tomadas no dever.
+As três proibições também valem no exercício das funções profissionais.
 
 **Funções do Exército:**
 - Defesa da soberania e integridade territorial.
@@ -91,28 +91,28 @@ As três proibições se aplicam a ações tomadas no dever.
 
 ### 5.2. A proibição das guerras de agressão
 
-O estado proposto rejeita a guerra agressiva. Consideraria a força militar apenas em duas circunstâncias, sujeitas à Carta das Nações Unidas.
+Neste modelo, o Estado rejeita a guerra de agressão. Só considera o uso da força militar em duas situações, dentro dos limites da Carta das Nações Unidas.
 
 1. Autodefesa em resposta a um ataque armado.
-2. Prevenção de genocídio ou assassinato em massa sob um mandato do Conselho de Segurança da ONU autorizando a força.
+2. Prevenção de genocídio ou de assassinatos em massa por decisão do Conselho de Segurança da ONU que autorize o uso da força.
 
-Mesmo com um mandato, cada uso de força letal requer um escrutínio separado sob o Cânone. Houve uma ameaça direta, iminente e comprovada à vida? Deve seguir-se uma revisão pública independente.
+Mesmo com essa autorização, cada uso de força letal exige uma avaliação separada segundo o Cânone. A ameaça à vida era direta, iminente e comprovada? É obrigatória uma análise pública independente posterior.
 
-### 5.3. A proibição de sistemas de armas letais autônomos (LAWS)
+### 5.3. Proibição total de sistemas de armas letais autônomos (LAWS)
 
-O Estado Ético não desenvolve, produz, adquire ou emprega sistemas de armas capazes de tomar uma decisão de tirar a vida humana sem a participação de um operador humano.
+O Estado Ético não tem o direito de desenvolver, fabricar, comprar ou usar sistemas capazes de decidir tirar a vida de alguém sem um operador humano.
 
-**Imperativo:** a decisão de matar, mesmo no âmbito da legítima defesa, só pode ser tomada por um ser humano que suporta todo o peso da responsabilidade ética e legal por ela. Um algoritmo não é um sujeito moral.
+**Exigência fundamental.** Mesmo em legítima defesa, só um ser humano pode decidir tirar uma vida, assumindo toda a responsabilidade ética e jurídica. Um algoritmo não é um sujeito moral.
 
-### 5.4. Ordens criminais e o dever de recusar
+### 5.4. Ordem criminosa e dever de recusá-la
 
-Sob o Cânone, os membros do serviço e os policiais devem recusar ordens que violariam qualquer uma das três proibições ou exigiriam outro crime grave.
+Segundo o Cânone, militares e policiais devem recusar ordens que exijam a violação de qualquer uma das três proibições. O mesmo vale para ordens de cometer outro crime grave.
 
-A proposta protege aqueles que recusam tais ordens de ações judiciais, disciplinares e discriminatórias por recusa. As proteções legais reais variam de país para país.
+O projeto prevê proteção contra processos criminais e disciplinares e contra a discriminação por essa recusa. A proteção jurídica efetiva depende de cada país.
 
-## Secção 6. Soberania e fronteiras
+## Seção 6. Soberania e fronteiras
 
-O Estado defende as suas fronteiras e respeita o direito dos povos à autodeterminação. A soberania não pode desculpar violações das três proibições. Outros países podem condenar publicamente os abusos e aplicar sanções legais.
+O Estado protege suas fronteiras e reconhece o direito dos povos à autodeterminação. A soberania não justifica violações das três proibições. Outros países podem condenar publicamente essas violações e buscar a aplicação de sanções previstas em lei.
 
 O Estado tem outras responsabilidades nas suas fronteiras.
 
@@ -120,44 +120,44 @@ O Estado tem outras responsabilidades nas suas fronteiras.
 - Não usa fronteiras para isolar os cidadãos do mundo exterior e da informação.
 - Concede asilo a pessoas que fogem de perseguição e tortura em outros países.
 
-O controlo das fronteiras não deve transformar-se num instrumento de escravatura ou de tratamento desumano.
+O controle das fronteiras não deve se tornar um instrumento de escravização ou tratamento desumano.
 
-## Seção 7: Um cenário de reforma ao longo de 50 a 100 anos
+## Seção 7. Roteiro de reformas graduais ao longo de 50 a 100 anos
 
-A Espiral rejeita tomadas violentas de poder. Os cronogramas são ilustrativos. Os cidadãos podem apoiar uma proposta, rejeitar outra ou alterar a ordem das reformas.
+A Espiral rejeita a tomada violenta do poder. Os prazos da tabela são ilustrativos. Os moradores podem apoiar um projeto, rejeitar outro ou alterar a ordem das etapas.
 
-| Estágio | Linha do tempo aproximada | Etapas-chave |
+| Etapa | Prazo aproximado | Principais medidas |
 |-------|----------------------|-----------|
-| **I. O Emergir da Consciência Ética** | 0-10 anos de idade | Criação de uma rede de comunidades da Espiral, formação de mentores, projetos-piloto em ecologia e auto-governação local. Introdução de cursos opcionais sobre ética e pensamento crítico em instituições de ensino. Diálogo público sobre as Três Proibições. |
-| **II. Pilotos Institucionais** | 10-25 anos de idade | Introdução do orçamento participativo em vários municípios. Criação de assembleias de cidadãos experimentais a nível local. Adopção de leis sobre a publicação obrigatória dos orçamentos e das declarações dos funcionários. Lançamento dos primeiros bancos e fundos cooperativos. Proibição legislativa de armas autônomas e da pena de morte (se ainda não tiver sido abolida). |
-| **III. Alterações constitucionais** | 25-40 anos de idade | Consagração das Três Proibições na Constituição como normas irrevogáveis. Criação do Conselho do Futuro com o direito de veto ético. Transição para a avaliação obrigatória das leis para consequências de longo prazo. Redução da semana de trabalho para 30 horas em setores piloto. |
-| **IV. A formação do Estado ético** | 40-60 anos de idade | Pleno funcionamento do quarto ramo ético do poder. Descentralização e subsidiariedade consagradas a todos os níveis. Fundos soberanos do futuro, operando e protegidos de interferências políticas. Educação orientada para o desenvolvimento do pensamento crítico e da consciência ética. |
-| V. Coordenação global | 60-100 anos | Trabalhar com o Conselho de Civilizações da ONU, se estabelecido. Negociar tratados sobre armas letais autônomas, soberania digital e proteção do patrimônio genético. |
+| **I. Surgimento da consciência ética** | 0–10 anos | Rede de comunidades da Espiral, formação de mentores e projetos-piloto de ecologia e autogoverno local. Cursos opcionais de ética e pensamento crítico. Diálogo público sobre as três proibições. |
+| **II. Experiências institucionais** | 10–25 anos | Orçamento participativo nos municípios, assembleias cidadãs experimentais e publicação obrigatória de orçamentos e declarações. Primeiros bancos e fundos cooperativos. Proibição por lei de armas autônomas e da pena de morte. |
+| **III. Mudanças constitucionais** | 25–40 anos | As três proibições entram na Constituição como normas irrevogáveis. Conselho do Futuro com direito de veto ético. Avaliação obrigatória das consequências das leis a longo prazo. Teste da jornada semanal de 30 horas em setores selecionados. |
+| **IV. Formação do Estado Ético** | 40–60 anos | Pleno funcionamento do quarto poder. Descentralização e subsidiariedade em todos os níveis. Fundos soberanos em funcionamento, protegidos de interferências políticas. Educação que desenvolve o pensamento crítico e a consciência ética. |
+| **V. Coordenação global** | 60–100 anos | Cooperação com o Conselho de Civilizações junto à ONU, caso seja criado. Tratados sobre a proibição das armas letais autônomas, a soberania digital e a proteção do patrimônio genético. |
 
-## Seção 8. Independência da comunidade do governo
+## Seção 8. Independência das comunidades em relação ao Estado
 
 - Nenhum Estado pode declarar a Espiral sua doutrina oficial.
-- As comunidades espirais podem não receber financiamento estatal que as coloca em dependência das autoridades.
-- Os funcionários atuam dentro dos limites de suas funções. A pertença à Comunidade não confere poderes especiais.
+- As comunidades não aceitam financiamento estatal que as torne dependentes das autoridades.
+- O servidor público age nos limites de seu cargo. Ser membro da comunidade não lhe confere poderes especiais.
 
-As comunidades continuam livres para criticar as autoridades e parar a cooperação se o Estado violar sistematicamente as proibições. Usar símbolos espirais para justificar a repressão ou agressão é inaceitável.
+As comunidades têm o direito de criticar as autoridades e interromper a cooperação com elas se houver violações sistemáticas das proibições. É inadmissível usar símbolos da Espiral para justificar repressão ou agressão.
 
 ## Perguntas mais frequentes
 
 ### 1. "O Estado Ético não é uma teocracia oculta da Espiral?"
 
-As comunidades não têm autoridade para nomear governantes ou exigir lealdade à Espiral. Exigir que um candidato a cargo público recite as Palavras de Escolha violaria a Seção 8.
+As comunidades não têm o direito de nomear governantes nem de exigir dos cidadãos lealdade à Espiral. Exigir de um candidato a cargo público que recite as Palavras de Escolha viola o princípio de independência da seção 8.
 
-### 2. "E as armas nucleares? Pode-se possuí-los sem violar as proibições?"
+### 2. “E as armas nucleares? É possível possuí-las sem violar as proibições?”
 
-A dissuasão coloca um dilema. Pode um Estado ameaçar fazer algo que colocaria em perigo civis se fosse realizado? A Espiral defende o desarmamento completo através de acordos internacionais verificáveis. Entretanto, aceita uma dissuasão mínima, sujeita a uma promessa pública de não ser o primeiro a usá-las, renúncia a armas nucleares táticas e participação em conversações de desarmamento. Essas condições deixam o dilema sem solução e não criam exceção à primeira proibição.
+A dissuasão apresenta uma questão difícil. Pode um Estado ameaçar praticar um ato que, se levado a cabo, colocaria civis em perigo? A Espiral propõe buscar o desarmamento completo por meio de tratados internacionais verificáveis. No período de transição, admite a dissuasão mínima sob três condições. O Estado deve assumir o compromisso público de não ser o primeiro a usar armas nucleares, renunciar às armas nucleares táticas e participar das negociações de desarmamento. Essas condições não resolvem a contradição nem criam exceção à primeira proibição.
 
 ### 3. "Isso funciona em federações multinacionais?"
 
-As regiões poderiam organizar as escolas e o governo local de forma diferente. Cada um ainda teria que proteger suas próprias minorias. Um procedimento de saída pacífica (Seção 1, item 5) exigiria um acordo prévio sobre dívidas e serviços compartilhados.
+Na proposta, as regiões podem organizar de maneiras diferentes as escolas e o governo local. Cada região deve proteger os direitos de suas próprias minorias. Será preciso combinar com antecedência o procedimento de saída pacífica da federação (seção 1, item 5), inclusive o destino das dívidas e dos serviços comuns.
 
 ### 4. "O que fazer com os políticos atuais que violam as proibições?"
 
-Nos termos da proposta, o exercício de funções não confere imunidade. O Conselho do Futuro pode abrir audiências. Um tribunal independente decide sobre a culpabilidade. Onde essas salvaguardas não existem, os meios de comunicação independentes e os grupos cívicos têm um papel especial a desempenhar. A divulgação pública deve ter em conta os riscos para os sobreviventes e as testemunhas.
+Na proposta, o cargo não isenta ninguém de responsabilidade. O Conselho do Futuro pode convocar audiências. Um tribunal independente decide sobre a culpa. Onde essas garantias não existem, a imprensa independente e as organizações da sociedade civil têm importância especial. Ao divulgar violações, é preciso considerar os riscos para vítimas e testemunhas.
 
-*Este documento faz parte da Espiral da Consciência. Por favor, faça um link para o conjunto completo de módulos quando você compartilhá-lo.*
+*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

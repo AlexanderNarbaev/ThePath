@@ -10,7 +10,7 @@ version: '1.1'
 
 想讨论谁来管理共用作坊，可以读埃莉诺·奥斯特罗姆（Elinor Ostrom）的《公共事物的治理之道》（*Governing the Commons*）。想讨论多数人可以在多大程度上替所有人作决定，可以读托克维尔。两本书都列在第2节。
 
-这些作者彼此之间以及与《螺旋》之间存在分歧。 每个条目末尾的模块号码都提示了讨论的主题。 第20节提供了三种阅读途径。
+书目里的作者彼此争论，有些观点也与螺旋不同。每条导读末尾的模块编号能帮你找到讨论的话题。如果喜欢按计划读，第20节有三条路线。
 
 **怎样检验一个有说服力的论点**
 
@@ -20,256 +20,256 @@ version: '1.1'
 
 读苏沃洛夫的《制胜的科学》时，留意理解自己任务的重要性。假如下属比指挥官先发现错误，谁有时间和权限制止危险行动？
 
-## 第1节 哲学与伦理
+## 第1节 哲学与伦理基础
 
-- **Plato. "The Republic"**. 对正义、理想社会的性质和知识在治理中的作用的经典探究。 *模块0, 8.*
+- **Plato. The Republic** 柏拉图在《理想国》中探讨正义、理想社会以及知识在治理中的作用。 *模块0、8。*
 
-- **Aristotle. Nicomachean Ethics**. 习惯和行动如何与美德和幸福感、繁荣的生活相关。 *模块0, 2.*
+- **Aristotle. Nicomachean Ethics** 亚里士多德的《尼各马可伦理学》讨论习惯、行动与美德的关系，也探问何谓幸福充实的生活（eudaimonia）。 *模块0、2。*
 
-- **Immanuel Kant. Groundwork of the Metaphysics of Morals**. 为什么把某人仅仅当作一种手段是错误的。 *模块0, 2.*
+- **Immanuel Kant. Groundwork of the Metaphysics of Morals** 康德在《道德形而上学奠基》中追问，为什么不能只把人当作手段？ *模块0、2。*
 
-- **John Stuart Mill. "Utilitarianism"**. 原则"最大的好处为最大数量的人 " , 用于评估后果的伦理困境。 *模块2.*
+- **John Stuart Mill. Utilitarianism** 《功利主义》提出“最大多数人的最大幸福”原则，可以用它来权衡伦理困境中各种选择的后果。 *模块2。*
 
-- **Friedrich Nietzsche. "Beyond Good and Evil"**. 对传统道德的批评，对"意志力"的概念的批评。 重要的是要认识到，并非所有的道德体系都是一样的。 *模块11.*
+- **Friedrich Nietzsche. Beyond Good and Evil** 尼采在《善恶的彼岸》中批判传统道德，讨论“权力意志”。读这本书，有助于理解道德体系之间的差异。 *模块11。*
 
-- **Karl Popper. "The Open Society and Its Enemies"**. 对极权主义和乌托邦思想的批评。支持渐进、可核实变化的论点。 *模块4, 8.*
+- **Karl Popper. The Open Society and Its Enemies** 《开放社会及其敌人》批判极权主义和乌托邦思维，论证为什么应当逐步推进可检验的改革。 *模块4、8。*
 
-- **Hannah Arendt. The Origins of Totalitarianism and Eichmann in Jerusalem**. 第一部分审查极权主义统治。第二个探索"邪恶的平庸"和个人责任，按照命令。 *模块0, 8.*
+- **Hannah Arendt. The Origins of Totalitarianism and Eichmann in Jerusalem** 阿伦特在《极权主义的起源》中研究极权政体的运作方式，在《艾希曼在耶路撒冷》中讨论“平庸之恶”和执行命令者的个人责任。 *模块0、8。*
 
-- **Albert Camus. The Myth of Sisyphus**. 如何生活，当世界给出的答案的意义的问题。 *模块1.*
+- **Albert Camus. The Myth of Sisyphus** 加缪在《西西弗神话》中追问，当世界不回答关于意义的问题，人该怎样生活？ *模块1。*
 
-- **Søren Kierkegaard. Either/Or**. 审美和伦理的生活方式和他们之间的选择成本。 *模块3, 9.*
+- **Søren Kierkegaard. Either/Or** 《非此即彼》探讨审美与伦理两种生活方式，以及个人选择的代价。 *模块3、9。*
 
-## 第2节 政府、法律和政治理论
+## 第2节 国家治理、法律与政治理论
 
-- **Charles Montesquieu. "The Spirit of the Laws"**. 古典理论的分权和气候和习俗对立法的影响。反思辅助性和权力的道德限制的基础。 *模块8.*
+- **Charles Montesquieu. The Spirit of the Laws** 孟德斯鸠在《论法的精神》中探讨分权理论，以及气候、风俗怎样影响立法。由此可以思考辅助性原则与权力的伦理边界。 *模块8。*
 
-- **John Rawls. "A Theory of Justice"**. 概念"正义作为公平 " , 平等和差异的原则。适用于建立道德税收制度和资源分配。 *模块7, 8.*
+- **John Rawls. A Theory of Justice** 罗尔斯在《正义论》中提出“作为公平的正义”，讨论平等原则和差别原则。可以用来思考税制与资源分配是否公正。 *模块7、8。*
 
-- **Alexis de Tocqueville. "Democracy in America"**. 对民主社会、社团的作用、以及"多数人的暴政"的危险的分析，对于理解公民大会和社区自治有帮助。 *模块8.*
+- **Alexis de Tocqueville. Democracy in America** 托克维尔在《论美国的民主》中分析民主社会、社团的作用和“多数人的暴政”这一危险，有助于理解公民大会与社群自治。 *模块8。*
 
-- **Jürgen Habermas. "Between Facts and Norms"**. 法律和民主的叙述理论。公民大会和审议民主的理由。 *模块8, 11.*
+- **Jürgen Habermas. Between Facts and Norms** 《在事实与规范之间》以话语理论讨论法律和民主，为公民大会与协商民主提供理论依据。 *模块8、11。*
 
-- **Elinor Ostrom. "Governing the Commons: The Evolution of Institutions for Collective Action"**. 社区如何在没有私有化和国家控制的情况下独立管理公共资源。 *模块7, 8.*
+- **Elinor Ostrom. Governing the Commons: The Evolution of Institutions for Collective Action** 《公共事物的治理之道》讨论社群如何在不实行私有化、也不依靠政府控制的情况下管理共同资源。 *模块7、8。*
 
-- **Gabriel Almond, Sidney Verba. "The Civic Culture"**. 对有助于稳定民主的政治态度和价值观的研究。 *模块8, 10.*
+- **Gabriel Almond, Sidney Verba. The Civic Culture** 《公民文化》探讨有助于民主保持稳定的政治态度和价值观。 *模块8、10。*
 
-- **Robert Dahl. "Polyarchy: Participation and Opposition"**. 民主治理的条件、竞争和参与的重要性。 *模块8.*
+- **Robert Dahl. Polyarchy: Participation and Opposition** 讨论民主治理的条件，以及竞争与参与的作用。 *模块8。*
 
 ## 第3节 国际法和全球治理
 
-- **Hugo Grotius. "On the Law of War and Peace"**. 国际法、自然法理论和战争行为限制的基础性著作。 *模块6, 11, 13.*
+- **Hugo Grotius. On the Law of War and Peace** 《战争与和平法》是国际法奠基之作，讨论自然法和对战争行为的限制。 *模块6、11、13。*
 
-- **Hans Kelsen. "Pure Theory of Law"**. 法律哲学，"基本规范"的概念和法律规范的等级。对于建立伦理国家的宪法基础有用。 *模块8, 13.*
+- **Hans Kelsen. Pure Theory of Law** 《纯粹法学》探讨法哲学中的“基础规范”和规范的层级关系，可为思考伦理国家的宪法基础提供参考。 *模块8、13。*
 
-- **Lassa Oppenheim. "International Law" (ed. H. Lauterpacht)**. 经典教科书，涵盖了来源、主题和战争与和平法律。 *模块13.*
+- **Lassa Oppenheim. International Law (ed. H. Lauterpacht)** 这部经典教材介绍国际法的渊源、主体，以及战争与和平时期的法律。 *模块13。*
 
-- **Martti Koskenniemi. "From Apology to Utopia: The Structure of International Legal Argument"**. 对国际法、其在权力合法化中的作用和替代办法的批判性分析。 *模块11, 13.*
+- **Martti Koskenniemi. From Apology to Utopia: The Structure of International Legal Argument** 批判性地审视国际法，以及它在赋予权力正当性时所起的作用。 *模块11、13。*
 
-- **UN General Assembly. Universal Declaration of Human Rights (1948)**. 比较第3、4和5条与《螺旋准则》中三条禁令的措辞。 *模块0, 11.*
+- **UN General Assembly. Universal Declaration of Human Rights (1948)** 把联合国大会通过的《世界人权宣言》第3、4和5条，与《螺旋准则》中三条禁令的措辞作比较。 *模块0、11。*
 
-## 第4节 军事道德和使用武力
+## 第4节 军事伦理与使用武力的伦理
 
-- **Michael Walzer. Just and Unjust Wars**. 发动战争的理由与战争期间行为的限制有何不同。 *模块2, 6, 13.*
+- **Michael Walzer. Just and Unjust Wars** 《正义与非正义战争》讨论开战的理由与战时行动所受的限制有何不同。 *模块2、6、13。*
 
-- **Gregory Reichberg, Henrik Syse and Endre Begby (eds.). The Ethics of War: Classic and Contemporary Readings**. 关于战争的道德限制的论点集。 *模块2, 13.*
+- **Gregory Reichberg, Henrik Syse and Endre Begby (eds.). The Ethics of War: Classic and Contemporary Readings** 这本文集收录了讨论战时行为界限的古今著作。 *模块2、13。*
 
-- **David Rodin. War and Self-Defense**. 个人自卫权能否成为为保卫国家而发动战争的理由？ *模块2, 13.*
+- **David Rodin. War and Self-Defense** 能否用个人自卫作类比，论证保卫国家的战争有正当理由？ *模块2、13。*
 
-- **Paul Robinson. Military Honour and the Conduct of War**. 军事荣誉的观念如何能够遏制或鼓励暴力。 *模块2, 13.*
+- **Paul Robinson. Military Honour and the Conduct of War** 军人的荣誉观怎样抑制暴力，又怎样鼓励暴力？ *模块2、13。*
 
-- **Jeff McMahan. "Killing in War"**. 伦理分析：谁可能是合法的目标，战斗人员的道德平等，责任。 *模块2, 13.*
+- **Jeff McMahan. Killing in War** 谁是合法的攻击目标？交战双方的战斗人员在道德上是否平等？各自承担什么责任？ *模块2、13。*
 
-- **Fyodor Dostoevsky. "Notes from a Dead House"**. 这不是一本理论论文，而是对暴力、惩罚和人类尊严的深刻艺术探索。对于理解精神伤害有用。 *模块9, 0.*
+- **Fyodor Dostoevsky. Notes from a Dead House** 陀思妥耶夫斯基在《死屋手记》中借文学探讨暴力、惩罚与人的尊严，有助于理解道德创伤。 *模块9、0。*
 
-## 第5节 复原力、抗脆弱性和系统理论
+## 第5节 韧性、反脆弱性与系统理论
 
-- **Nassim Nicholas Taleb. Antifragile: Things That Gain from Disorder**. 从冲击中生存与从中受益有何不同。 *模块4.*
+- **Nassim Nicholas Taleb. Antifragile: Things That Gain from Disorder** 塔勒布的《反脆弱》讨论承受冲击和从冲击中获益这两种能力的差别。 *模块4。*
 
-- **Nassim Taleb. "The Black Swan: The Impact of the Highly Improbable"**. 关于罕见的、不可预测的事件，改变历史的进程。 *模块4.*
+- **Nassim Taleb. The Black Swan: The Impact of the Highly Improbable** 《黑天鹅》讨论那些改变历史进程的罕见事件。 *模块4。*
 
-- **Donella Meadows. "Thinking in Systems: A Primer"**. 系统思维的实践介绍。 *模块4, 6.*
+- **Donella Meadows. Thinking in Systems: A Primer** 《系统之美》是一本注重实践的系统思维入门书。 *模块4、6。*
 
-- **Donella Meadows, Dennis Meadows, Jørgen Randers and William Behrens III. The Limits to Growth**. 1972年提交罗马俱乐部的报告。比较其人口和资源使用情景背后的假设。 *模块0, 13.*
+- **Donella Meadows, Dennis Meadows, Jørgen Randers and William Behrens III. The Limits to Growth** 《增长的极限》是1972年提交给罗马俱乐部的报告。比较其中人口增长和资源消耗的不同情景分别基于哪些假设。 *模块0、13。*
 
 ## 第6节 解决冲突和恢复性司法
 
-- **Marshall Rosenberg. "Nonviolent Communication: A Language of Life"**. 一个实用的沟通系统，通过观察、感受、需求和要求来解决冲突。 *模块5, 9.*
+- **Marshall Rosenberg. Nonviolent Communication: A Language of Life** 《非暴力沟通》讲怎样借观察、感受、需要与请求来沟通。 *模块5、9。*
 
-- **Howard Zehr. Changing Lenses**. 当我们从受害者的需要和伤害他们的人的责任开始时，正义是如何改变的。 *模块5.*
+- **Howard Zehr. Changing Lenses** 从受害者的需要和造成伤害一方的责任出发，司法实践会发生什么变化？ *模块5。*
 
-- **John Braithwaite. "Restorative Justice and Responsive Regulation"**. 犯罪学中恢复性司法的理论和实践。 *模块5.*
+- **John Braithwaite. Restorative Justice and Responsive Regulation** 从犯罪学角度探讨恢复性司法和回应型规制的理论与实践。 *模块5。*
 
-- **Truth and Reconciliation Commission of South Africa Report**. 关于侵犯人权行为和委员会调查结果的证词。 *模块5, 9.*
+- **Truth and Reconciliation Commission of South Africa Report** 南非真相与和解委员会的报告，收录有关侵犯人权行为的证词和委员会的结论。 *模块5、9。*
 
-- **Phil Clark. The Gacaca Courts, Post-Genocide Justice and Reconciliation in Rwanda**. 种族灭绝后卢旺达的社区加卡卡法院如何运作。 *模块5, 11.*
+- **Phil Clark. The Gacaca Courts, Post-Genocide Justice and Reconciliation in Rwanda** 介绍种族灭绝后卢旺达的社区法庭（Gacaca）如何运作。 *模块5、11。*
 
 ## 第7节 心理学和精神健康
 
-- **Viktor Frankl. "Man's Search for Meaning"**. 词汇治疗，生存，并在极端条件下找到意义。 *模块9.*
+- **Viktor Frankl. Man's Search for Meaning** 《活出生命的意义》介绍意义疗法，探讨人在极端处境中如何寻找意义。 *模块9。*
 
-- **Martin Seligman. Flourish**. 积极心理学的福祉PERMA模型。 *模块9.*
+- **Martin Seligman. Flourish** 介绍积极心理学中的 PERMA 幸福感模型。 *模块9。*
 
-- **Carl Rogers. "On Becoming a Person: A Therapist's View of Psychotherapy"**. 以客户为中心的方法，无条件的接受，同情心。 *模块5, 9.*
+- **Carl Rogers. On Becoming a Person: A Therapist's View of Psychotherapy** 以当事人为中心的心理治疗方法，强调无条件接纳和共情。 *模块5、9。*
 
-- **Richard Tedeschi and Lawrence Calhoun. Posttraumatic Growth: Conceptual Foundations and Empirical Evidence**. 关于一些人在创伤后所报告的积极变化的论文。 没有人欠别人一个成长的故事。 *模块9.*
+- **Richard Tedeschi and Lawrence Calhoun. Posttraumatic Growth: Conceptual Foundations and Empirical Evidence** 文章介绍一些经历过创伤的人自述的积极变化。没有人必须在变故后变得更坚强。 *模块9。*
 
-- **Bessel van der Kolk. The Body Keeps the Score**. 作者的临床观察人们如何体验创伤在他们的身体. *模块9.*
+- **Bessel van der Kolk. The Body Keeps the Score** 作者根据临床观察，描述人经历创伤后的身体感受。 *模块9。*
 
 ## 第8节 合作、协同治理和自治
 
-- **Robert Axelrod. "The Evolution of Cooperation"**. 博弈论的经典：如何在迭代囚犯困境中出现合作。 *模块8.*
+- **Robert Axelrod. The Evolution of Cooperation** 博弈论经典著作《合作的进化》讨论反复进行的囚徒困境博弈中怎样产生合作。 *模块8。*
 
-- **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. 当一个团体解决了合理的反对意见时，如何达成一致意见。 *模块8.*
+- **Gerard Endenburg. Sociocracy: The Organization of Decision-Making** 当没有人提出合理异议时，小组如何作出决定？ *模块8。*
 
-- **James Surowiecki. "The Wisdom of Crowds"**. 为什么集体决策往往超越专家的决策。 *模块8.*
+- **James Surowiecki. The Wisdom of Crowds** 为什么群体的决定往往比专家的决定更好？ *模块8。*
 
-- **Clay Shirky. Here Comes Everybody**. 人们如何在网上组织集体行动。 *模块4, 8.*
+- **Clay Shirky. Here Comes Everybody** 人们如何通过互联网组织集体行动？ *模块4、8。*
 
 ## 第9节 合作社和后资本主义经济
 
-- **Jacque Fresco. The Best That Money Can’t Buy**. 关于资源型经济的提案。将其假设与合作实践进行比较。 *模块7.*
+- **Jacque Fresco. The Best That Money Can’t Buy** 介绍以资源为基础的经济构想。试把它的假设与合作社的实践作比较。 *模块7。*
 
-- **Thomas Piketty. "Capital in the Twenty-First Century"**. 对不平等、资本和收入的历史动态的分析。 *模块7.*
+- **Thomas Piketty. Capital in the Twenty-First Century** 《21世纪资本论》分析不平等现象，以及资本与收入在历史上的变化。 *模块7。*
 
-- **William Foote Whyte and Kathleen King Whyte. Making Mondragón**. 西班牙合作社集团的历史及其发展过程中遇到的困难。 *模块7.*
+- **William Foote Whyte and Kathleen King Whyte. Making Mondragón** 讲述西班牙蒙德拉贡合作社集团的历史和发展过程中遇到的困难。 *模块7。*
 
-- **Elizabeth Anderson. "Private Government: How Employers Rule Our Lives"**. 对雇主权力的批评，支持合作社的论点。 *模块7.*
+- **Elizabeth Anderson. Private Government: How Employers Rule Our Lives** 批判雇主对劳动者的支配权，提出支持合作社的理由。 *模块7。*
 
-- **Kate Raworth. "Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist"**. 一个考虑到社会和地球边界的经济模式。 *模块7, 13.*
+- **Kate Raworth. Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist** 提出同时考虑社会底线和地球生态限度的经济模型。 *模块7、13。*
 
-## 第10节 人工智能、技术和伦理
+## 第10节 人工智能、技术与未来伦理
 
-- **Nick Bostrom. "Superintelligence: Paths, Dangers, Strategies"**. 强大AI的存在性风险的说明。 *模块6.*
+- **Nick Bostrom. Superintelligence: Paths, Dangers, Strategies** 讨论强人工智能可能给人类生存带来的风险。 *模块6。*
 
-- **Max Tegmark. "Life 3.0: Being Human in the Age of Artificial Intelligence"**. 技术情景，伦理困境。 *模块6.*
+- **Max Tegmark. Life 3.0: Being Human in the Age of Artificial Intelligence** 探讨人工智能时代的不同情景和伦理难题。 *模块6。*
 
-- **Shoshana Zuboff. "The Age of Surveillance Capitalism"**. 对数据收集和行为操纵的批评。 *模块4, 6.*
+- **Shoshana Zuboff. The Age of Surveillance Capitalism** 批判收集数据、操纵行为的做法。 *模块4、6。*
 
-- **Kate Crawford. "Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence"**. 分析人工智能的生态、社会和政治后果。 *模块6.*
+- **Kate Crawford. Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence** 分析人工智能的生态、社会和政治后果。 *模块6。*
 
-- **Shakir Mohamed, Marie-Therese Png and William Isaac. Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence**. 人工智能开发人员如何解决他们自己和受其系统影响的人之间的权力差异。 *模块6, 11.*
+- **Shakir Mohamed, Marie-Therese Png and William Isaac. Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence** 怎样把人工智能开发者与受影响人群之间的权力差距考虑在内？ *模块6、11。*
 
-## 第11节 生物黑客，延长生命和超人主义
+## 第11节 生物黑客、延长寿命与超人类主义
 
-- **Aubrey de Grey, Michael Rae. "Ending Aging"**. 防止老龄化损害的SENS战略。 *模块6.*
+- **Aubrey de Grey, Michael Rae. Ending Aging** 介绍应对衰老相关损伤的 SENS 策略。 *模块6。*
 
-- **David Sinclair and Matthew D. LaPlante. Lifespan**. 作者关于老化的假设。读者在做出医疗决定之前应寻求临床意见。 *模块6.*
+- **David Sinclair and Matthew D. LaPlante. Lifespan** 两位作者提出关于衰老机制的假说。不宜依据这本书作医疗决定。 *模块6。*
 
-- **Francis Fukuyama. "Our Posthuman Future: Consequences of the Biotechnology Revolution"**. 对超人主义的批评，对"人性"的捍卫。 *模块6.*
+- **Francis Fukuyama. Our Posthuman Future: Consequences of the Biotechnology Revolution** 批判超人类主义，为“人性”辩护。 *模块6。*
 
-- **Michael Sandel. "The Case Against Perfection: Ethics in the Age of Genetic Engineering"**. 优生学和"设计婴儿"的危险。 *模块6.*
+- **Michael Sandel. The Case Against Perfection: Ethics in the Age of Genetic Engineering** 探讨优生学和“定制婴儿”的危险。 *模块6。*
 
-## 第12节 土著知识和双眼观察
+## 第12节 原住民知识与双眼视角（Two-Eyed Seeing）
 
-- **Cheryl Bartlett, Murdena Marshall and Albert Marshall. Two-Eyed Seeing and Other Lessons Learned within a Co-learning Journey of Bringing Together Indigenous and Mainstream Knowledges and Ways of Knowing (2012)**. 土著知识拥有者和接受西方科学培训的研究人员如何共同学习。 *模块11.*
+- **Cheryl Bartlett, Murdena Marshall and Albert Marshall. Two-Eyed Seeing and Other Lessons Learned within a Co-learning Journey of Bringing Together Indigenous and Mainstream Knowledges and Ways of Knowing (2012)** 介绍传承原住民知识的人和受西方科学训练的研究人员如何共同学习。 *模块11。*
 
-- **Robin Wall Kimmerer. "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants"**. 植物学和土著传统如何相互补充。 *模块3, 11.*
+- **Robin Wall Kimmerer. Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants** 植物学和美洲原住民的传统如何相互补充？ *模块3、11。*
 
-- **Linda T. Smith. "Decolonizing Methodologies: Research and Indigenous Peoples"**. 对压制土著人民声音的传统研究方法的批评。 *模块11.*
+- **Linda T. Smith. Decolonizing Methodologies: Research and Indigenous Peoples** 批判那些压制原住民声音的研究方法。 *模块11。*
 
-- **Tahu Kukutai and John Taylor (eds.). Indigenous Data Sovereignty: Toward an Agenda**. 谁决定如何收集和使用有关土著人民的数据。 *模块4, 6, 11.*
+- **Tahu Kukutai and John Taylor (eds.). Indigenous Data Sovereignty: Toward an Agenda** 谁决定如何收集和使用与原住民有关的数据？ *模块4、6、11。*
 
 ## 第13节 非洲哲学和乌班图
 
-- **Chinua Achebe. The Education of a British-Protected Child**. 关于语言、学校教育和殖民经验的文章。 *模块2, 11.*
+- **Chinua Achebe. The Education of a British-Protected Child** 一组关于语言、教育和殖民经历的随笔。 *模块2、11。*
 
-- **Thaddeus Metz. Ubuntu as a Moral Theory and Human Rights in South Africa**. 将Ubuntu道德与保护人权联系起来的论点。 *模块8, 11.*
+- **Thaddeus Metz. Ubuntu as a Moral Theory and Human Rights in South Africa** 文章讨论怎样把乌班图伦理和人权保护联系起来。 *模块8、11。*
 
-- **Kwasi Wiredu. "Philosophy and an African Culture"**. 对非洲传统社会中协商一致民主的分析。 *模块8.*
+- **Kwasi Wiredu. Philosophy and an African Culture** 分析非洲传统社会中的共识民主。 *模块8。*
 
-- **Desmond Tutu. "No Future Without Forgiveness"**. 南非真相与和解委员会主席的个人经历。 *模块5.*
+- **Desmond Tutu. No Future Without Forgiveness** 南非真相与和解委员会主席讲述自己的亲身经历。 *模块5。*
 
-- **Léopold Sédar Senghor. Liberté I: Négritude et humanisme**. 关于黑人和文化自决的论文。 *模块11.*
+- **Léopold Sédar Senghor. Liberté I: Négritude et humanisme** 关于黑人性（Négritude）思潮和文化自决的随笔。 *模块11。*
 
-## 第14节 亚洲思想
+## 第14节 亚洲思想（儒家、道家与佛教）
 
-- **Laozi. Tao Te Ching**. 什么话语可以表达的限制。比较 apophatic 沉默的实践。 *模块3.*
+- **Laozi. Tao Te Ching** 老子的《道德经》探问语言表达的限度。可以和否定式静默的练习作比较。 *模块3。*
 
-- **Confucius. "Lunyu" (The Analects)**. 儒家伦理的和谐，等级，和适当的行为。 *模块2.*
+- **Confucius. Lunyu (The Analects)** 从孔子和弟子的言谈中看《论语》所讲的和谐、等级与合乎礼的行为。 *模块2。*
 
-- **Daisetsu Suzuki. "Zen Buddhism"**. 禅宗禅修与心理健康的关系 *模块3.*
+- **Daisetsu Suzuki. Zen Buddhism** 铃木大拙介绍禅宗的禅修与觉察。 *模块3。*
 
-- **Mahatma Gandhi. "The Story of My Experiments with Truth" (autobiography) and "Satyagraha in South Africa"**. 非暴力抵抗的哲学，寻求真理，自我克制。 *模块5, 8.*
+- **Mahatma Gandhi. The Story of My Experiments with Truth (autobiography) and 《Satyagraha in South Africa》** 甘地的自传和写南非经历的著作，讨论非暴力抵抗、追求真理和自我节制。 *模块5、8。*
 
-- **Amartya Sen. "The Idea of Justice"**. 一位当代印度哲学家和经济学家提出了一种基于比较分析和公开讨论的司法方法。 *模块7, 8, 11.*
+- **Amartya Sen. The Idea of Justice** 《正义的理念》通过比较分析和公共讨论来探究正义。 *模块7、8、11。*
 
-## 第15节 俄罗斯哲学
+## 第15节 俄罗斯哲学（自由共融、宇宙主义、存在主义）
 
-- **Alexei Khomyakov. On the Old and the New, and selected letters**. 哲学的sobornost作为自由的团结在爱。 *模块8, 11.*
+- **Alexei Khomyakov. On the Old and the New, and selected letters** 霍米亚科夫在《论旧与新》和书信中把自由共融（sobornost）理解为人们在爱中的自由结合。 *模块8、11。*
 
-- **Nikolai Fyodorov. "The Philosophy of the Common Task"**. 这个想法的调节的性质和祖先的复活作为一个集体项目的人类。 *模块0.*
+- **Nikolai Fyodorov. The Philosophy of the Common Task** 费奥多罗夫把调节自然、使先人复活设想为全人类共同的事业。 *模块0。*
 
 - **康斯坦丁·齐奥尔科夫斯基《地球与天空之梦及万有引力的效应》**。如果重力变强或变弱，日常生活会发生哪些变化？ *模块0、13。*
 
-- **Vladimir Vernadsky. "The Biosphere and the Noosphere"**. 教学的生物圈转变成理性的领域。 *模块0.*
+- **Vladimir Vernadsky. The Biosphere and the Noosphere** 维尔纳茨基讨论生物圈向智慧圈的转变。 *模块0。*
 
-- **Nikolai Berdyaev. "The Meaning of the Creative Act: A Justification of Man"**. 基督教存在主义，自由作为存在的基础，创造力作为理由。 *模块1, 9.*
+- **Nikolai Berdyaev. The Meaning of the Creative Act: A Justification of Man** 别尔嘉耶夫把自由视为存在的根基，认为人通过创造为自身的存在辩护。 *模块1、9。*
 
-- **Vladimir Solovyov. "The Justification of the Good: A Moral Philosophy"**. 一个系统的伦理基于所有统一和神-人性的想法。 *模块0, 2.*
+- **Vladimir Solovyov. The Justification of the Good: A Moral Philosophy** 索洛维约夫以万物一体和神人合一的理念构建伦理学体系。 *模块0、2。*
 
-## 第16节 拉丁美洲思想
+## 第16节 拉丁美洲思想（解放神学、被压迫者教育学与去殖民性）
 
-- **Paulo Freire. "Pedagogy of the Oppressed"**. 批判性教学法，对话而不是"银行模式 " , 形成批判意识。 *模块10.*
+- **Paulo Freire. Pedagogy of the Oppressed** 弗雷雷在《被压迫者教育学》中倡导批判教育学，以对话取代“银行式教育”，培养批判意识。 *模块10。*
 
-- **Enrique Dussel. "Ethics of Liberation: In the Age of Globalization and Exclusion"**. 一个将"他人"作为中心的哲学，即系统的受害者；从被压迫者的角度重新思考伦理。 *模块11, 7.*
+- **Enrique Dussel. Ethics of Liberation: In the Age of Globalization and Exclusion** 从被压迫者的立场思考伦理，关注“他者”，也就是制度的受害者。 *模块11、7。*
 
-- **Gustavo Gutiérrez. "A Theology of Liberation: History, Politics, and Salvation"**. 基督教信仰与社会正义斗争的联合，是"穷人的优先选择 "。 *模块7, 9.*
+- **Gustavo Gutiérrez. A Theology of Liberation: History, Politics, and Salvation** 探讨信仰与社会正义，主张优先关怀穷人。 *模块7、9。*
 
-- **Eduardo Galeano. "Open Veins of Latin America"**. 关于非洲大陆殖民掠夺及其长期后果的历史论文。 *模块11, 13.*
+- **Eduardo Galeano. Open Veins of Latin America** 《拉丁美洲被切开的血管》讲述殖民者对拉丁美洲的掠夺及其深远影响。 *模块11、13。*
 
-## 第17节 教育和对话
+## 第17节 教育与对话教学法
 
-- **Lev Vygotsky. "Thought and Language"**. 区的近距离发展，社会互动的作用，在学习。 *模块10.*
+- **Lev Vygotsky. Thought and Language** 维果茨基在《思维与语言》中讨论最近发展区和社会互动在学习中的作用。 *模块10。*
 
-- **bell hooks. Teaching to Transgress: Education as the Practice of Freedom**. 教师和学生如何在课堂上分享权力。 *模块10.*
+- **bell hooks. Teaching to Transgress: Education as the Practice of Freedom** 教师和学生之间的权力是怎样分配的？ *模块10。*
 
-- **Ivan Illich. "Deschooling Society"**. 批评制度化教育， 学习网络的提案. *模块10.*
+- **Ivan Illich. Deschooling Society** 批判制度化教育，提出建立学习网络的设想。 *模块10。*
 
-## 第18节 意识的演变与未来
+## 第18节 意识的演化与未来哲学
 
-- **Pierre Teilhard de Chardin. "The Phenomenon of Man"**. 从物质到生命，到意识，到知觉圈的演变。 *模块0, 1.*
+- **Pierre Teilhard de Chardin. The Phenomenon of Man** 探讨从物质到生命、从生命到意识，再到智慧圈的演化过程。 *模块0、1。*
 
-- **Ken Wilber. "A Brief History of Everything"**. 整体理论，包含物质，身体，心灵，灵魂，精神。 *模块0.*
+- **Ken Wilber. A Brief History of Everything** 介绍涵盖物质、身体、心智、灵魂与精神的整合理论。 *模块0。*
 
-- **Steven Pinker. "The Better Angels of Our Nature: Why Violence Has Declined"**. 关于暴力行为减少和启蒙运动作用的历史数据。 *模块2, 4.*
+- **Steven Pinker. The Better Angels of Our Nature: Why Violence Has Declined** 讨论暴力减少的数据和启蒙运动的作用。 *模块2、4。*
 
-- **Yuval Noah Harari. "Sapiens: A Brief History of Humankind"**. 科學革命、農業革命、工業革命等。 *模块0, 1.*
+- **Yuval Noah Harari. Sapiens: A Brief History of Humankind** 《人类简史》讨论认知革命、农业革命和科学革命。 *模块0、1。*
 
-## 第19节 小说，乌托邦和反乌托邦
+## 第19节 文学作品（反乌托邦与乌托邦小说）
 
-- **George Orwell. "1984"**. 一个关于全面监视、操纵语言和历史的警告。 *模块0, 8.*
+- **George Orwell. 《1984》** 警示全面监控以及操纵语言和历史的危险。 *模块0、8。*
 
-- **Aldous Huxley. "Brave New World"**. 通过快乐和基因工程的控制的反乌托邦。 *模块6.*
+- **Aldous Huxley. Brave New World** 《美丽新世界》描写如何通过享乐和基因工程控制人。 *模块6。*
 
-- **Yevgeny Zamyatin. "We"**. 一个关于个人统一的反乌托邦的前驱小说。 *模块0.*
+- **Yevgeny Zamyatin. We** 《我们》是反乌托邦小说的先驱之作，描写人怎样被塑造成同一个样子。 *模块0。*
 
-- **Ursula K. Le Guin. The Dispossessed**. 科学家在没有私有财产的社会中遇到非正式的权力。 *模块7, 8.*
+- **Ursula K. Le Guin. The Dispossessed** 一位科学家在没有私有财产的社会里，仍然遇到了非正式的权力。 *模块7、8。*
 
-- **Kim Stanley Robinson. "The Mars Trilogy" ("Red Mars," "Green Mars," "Blue Mars")**. 火星殖民，政治实验，长期规划。 *模块0, 8, 13.*
+- **Kim Stanley Robinson. The Mars Trilogy（Red Mars、Green Mars、Blue Mars）** 《红火星》《绿火星》《蓝火星》三部曲探讨移居火星、政治实验与长期规划。 *模块0、8、13。*
 
 ## 第20节 三条阅读途径
 
 **用一个月读完四本书。** 每本书留一周。先读亚里士多德的《尼各马可伦理学》，再读弗兰克尔的《活出生命的意义》。最后两周读奥斯特罗姆的《公共事物的治理之道》和阿克塞尔罗德的《合作的进化》。
 
-**为导师。** 阅读罗森伯格的通信，泽尔的恢复性司法和范德尔科尔克的创伤。结束弗雷雷的被压迫者教育学。每本书结束后，把一个虚构的案例带到理性集会上讨论。
+**导师阅读路线。** 读罗森伯格谈沟通、泽尔谈恢复性司法、范德科尔克谈创伤的书，最后读弗雷雷的《被压迫者教育学》。每读完一本，就为课堂编一个例子，带到理性集会上讨论。
 
-**对公职人员。** 首先是瓦尔策关于武力限制和罗尔斯关于正义的论述。然后比较阿伦特对滥用权力的描述和奥斯特罗姆对自治的研究。
+**治国者阅读路线。** 从沃尔泽对武力界限的讨论和罗尔斯的正义理论开始，再对照阿伦特关于滥用权力的论述与奥斯特罗姆对自治的研究。
 
-把你不同意的一个想法带到会议上，并附上其他人可以找到的页面。
+会前，写下一条自己不同意的观点，记好它在哪一页。
 
 ## 常见问题解答
 
 ### 1. 为什么要读这么多书？只读《螺旋准则》不够吗？
 
-模块0介绍公理、禁止和原则。社区成员资格不需要在此阅读列表上进行考试。
+要认识公理、禁令和原则，读模块0就够了。社群不要求大家参加书目考试。
 
 ### 2. 如果时间不够，我该如何选择阅读的内容？
 
-从你的工作中挑选一个问题。 要讨论数据收集的后果，请尝试第10节中的Zuboff。 如果你难以让学生发表意见，请尝尝第16节中的Freire。
+选一个你在实践中遇到的问题。想讨论收集数据的后果，可以从第10节的祖博夫（Zuboff）读起。如果觉得让学生开口很难，试试第16节的弗雷雷（Freire）。
 
 ### 3. 非西方思想家是否有代表？
 
-第12-16节涵盖了来自非洲、亚洲、俄罗斯和拉丁美洲的土著知识和作者。 试看Sen和Tutu并肩阅读。 每个人如何理解伤害后的正义？
+第12至16节介绍原住民知识和来自非洲、亚洲、俄罗斯与拉丁美洲的作者。不妨把阿马蒂亚·森和图图的著作放在一起读。伤害发生后，他们各自怎样理解正义？
 
-*这个文件是意识螺旋的一部分。当你分享时，请链接到完整的模块集。*
+*本文是“意识螺旋”的一部分。转载时请附上全套模块的链接。*

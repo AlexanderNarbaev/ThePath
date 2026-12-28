@@ -9,16 +9,16 @@ Cuatro personas deciden por unanimidad abrir el taller los sábados. Una quinta 
 ## ¿Qué se puede cambiar?
 
 - **El núcleo.** El [Canon](/es/modules/0-canon/) recoge dos supuestos de partida, tres prohibiciones y cuatro principios. Puedes cuestionar cualquier formulación. Participar es voluntario y puedes irte sin pedir permiso.
-- **Las reglas locales.** Los módulos proponen plazos para los cargos, formas de reunirse y criterios para distribuir el dinero. Si alguien teme expresar su desacuerdo, cambien de facilitador o interrumpan la reunión. Nadie tiene que unirse a la comunidad para recibir ayuda.
+- **Las reglas locales.** Cada grupo decide cuánto duran los cargos, cómo se reúne y cómo reparte el dinero. Los módulos ofrecen ejemplos. Si alguien teme expresar su desacuerdo, el grupo puede cambiar de facilitador o interrumpir la reunión. Nadie tiene que unirse a la comunidad para recibir ayuda.
 - **Las ideas que podemos comprobar.** Un relato puede infundir valor. Para saber si una práctica ayuda, hay que observar sus consecuencias. [Dónde termina la analogía y empieza la comprobación](/es/modules/scientific-foundations/).
 
 ## Una reunión y una prueba
 
 Imagina que un grupo de vecinos organiza los turnos de un [taller compartido](/es/modules/14-production/). Los miércoles siempre se reúnen las mismas cuatro personas. Una vecina que trabaja por las tardes es la última en enterarse del turno que le han asignado.
 
-1. Antes de la próxima reunión, ofrezcan a todos la posibilidad de proponer horarios por escrito. Cualquiera puede negarse sin dar explicaciones. El turno queda libre hasta que alguien lo acepte expresamente.
-2. Elijan a una persona para recoger las respuestas y fijen una fecha de revisión dentro de dos semanas. Comparen dos datos con el calendario anterior. ¿Cuántos turnos se asignaron sin consentimiento? ¿Cuántas horas dedicó la persona que los organizó?
-3. Si se siguen imponiendo turnos, suspendan el reparto. Si una sola persona sigue haciendo todo el trabajo, reduzcan el horario de apertura o busquen a alguien que le ayude a coordinar. El tiempo de trabajo sin remunerar también tiene un coste.
+1. Antes de la próxima reunión, ofrece a todos la posibilidad de proponer horarios por escrito. Cualquiera puede negarse sin dar explicaciones. El turno queda libre hasta que alguien lo acepte expresamente.
+2. Elige a una persona para recoger las respuestas y fija una fecha de revisión dentro de dos semanas. Compara dos datos con el calendario anterior. ¿Cuántos turnos se asignaron sin consentimiento? ¿Cuántas horas dedicó la persona que los organizó?
+3. Si se siguen imponiendo turnos, suspende el reparto. Si una sola persona sigue haciendo todo el trabajo, reduce el horario de apertura o busca a alguien que le ayude a coordinar. El tiempo de trabajo sin remunerar también tiene un coste.
 
 Es una propuesta de prueba. Aunque el resultado sea bueno durante dos semanas, eso dice poco sobre cómo funcionaría el acuerdo en otro lugar.
 

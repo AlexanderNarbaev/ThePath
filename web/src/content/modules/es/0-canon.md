@@ -10,7 +10,7 @@ version: "2.1"
 
 ### Prefacio
 
-Este documento recoge los fundamentos de la Espiral de la Conciencia. Los ritos, estatutos, modelos económicos y programas educativos se derivan de ellos y pueden evolucionar. El núcleo ha de permanecer tal como está escrito mientras exista la humanidad.
+Este documento recoge los fundamentos absolutos e inmutables de la Espiral de la Conciencia. Los ritos, estatutos, modelos económicos y programas educativos se derivan de ellos y pueden evolucionar. El núcleo ha de permanecer tal como está escrito mientras exista la humanidad.
 
 Los axiomas, las prohibiciones éticas y los principios del Canon parten de la experiencia y la razón. No exigen fe, dogmas ni supuestos metafísicos. Puede aceptarlos cualquier persona, sea cual sea su cultura, religión o convicción.
 
@@ -18,13 +18,13 @@ Llamamos **Nodo consciente**, o simplemente Nodo, a la persona en cuanto percibe
 
 ## 1. Dos axiomas prácticos
 
-Todo plan, acto o colaboración parte de estos dos supuestos.
+Estos axiomas no exigen fe. Todo plan, acción o cooperación parte de ellos.
 
 ### Primer axioma. Existimos como nodos conscientes y nuestros actos tienen consecuencias reales
 
 Cada cual experimenta en primera persona el hecho de percibir, elegir y actuar. Para reconocer ese «yo» no hace falta una demostración. Cada día observamos también la relación entre lo que hacemos y lo que sucede. Si empujas un vaso al borde de la mesa, cae. Una mentira puede destruir la confianza. Una ayuda puede despertar gratitud.
 
-De ahí que importe lo que hacemos y que tengamos que responder por las consecuencias.
+Nuestros actos importan. Sus consecuencias son inevitables y no podemos eludir la responsabilidad por ellas.
 
 ### Segundo axioma. El futuro está abierto y lo creamos con nuestras decisiones, mediante la cooperación, la ciencia y la conciencia
 
@@ -34,7 +34,9 @@ De este axioma nacen la esperanza y la responsabilidad.
 
 ## 2. Tres prohibiciones absolutas
 
-Para la Espiral, la cooperación duradera requiere límites que todos respeten. Ni la utilidad de un acto ni el talento o los méritos de quien lo realiza justifican traspasarlos. Hasta un médico que haya salvado cientos de vidas pierde su lugar en la comunidad si tortura o mata en contra del Canon. Solo cabe la excepción que se indica expresamente a continuación.
+Estas prohibiciones marcan límites sin los cuales la cooperación duradera resulta imposible. Son condiciones racionales para la supervivencia de cualquier comunidad y carecen de carácter religioso.
+
+Ni la utilidad de un acto ni el talento o los méritos de quien lo realiza justifican traspasarlos. Hasta un médico brillante que haya salvado cientos de vidas pierde su lugar en la comunidad si tortura o mata en contra del Canon. Sin estas prohibiciones se derrumban la confianza y la cooperación. Solo cabe la excepción que se indica expresamente a continuación.
 
 ### Primera prohibición. No mates de forma intencionada
 
@@ -44,7 +46,7 @@ Quedan fuera de ella:
 
 - La venganza. La amenaza ya pasó.
 - La pena de muerte. No hay una amenaza directa e inminente.
-- Matar por defender bienes o ideas.
+- Matar por motivos ideológicos o por bienes materiales.
 - Matar de forma preventiva ante una amenaza supuesta que no se ha demostrado.
 
 ### Segunda prohibición. No tortures
@@ -61,19 +63,19 @@ El Canon distingue de esas prácticas los contratos laborales voluntarios que pu
 
 ### Consecuencias inmediatas de una infracción
 
-La comunidad expulsa de inmediato a quien infrinja cualquiera de estas prohibiciones, salvo en el caso de defensa de la vida confirmado mediante revisión pública. Remite el caso a las autoridades competentes. No encubre al responsable, no se toma la justicia por su mano ni obstaculiza las actuaciones judiciales.
+La comunidad expulsa de inmediato a quien infrinja cualquiera de estas prohibiciones, salvo en el caso de defensa de la vida confirmado mediante revisión pública. Remite el caso a las autoridades del Estado encargadas de hacer cumplir la ley. No encubre al responsable, no se toma la justicia por su mano ni obstaculiza las actuaciones judiciales.
 
 ## 3. Cuatro principios del florecimiento
 
-Estos principios orientan la espiral ascendente. Se recomienda seguirlos, aunque su cumplimiento no es requisito de ingreso.
+Estos principios orientan la espiral ascendente sin pretender ser dogmas. Se recomienda seguirlos, aunque su cumplimiento no es requisito de ingreso.
 
 ### Primer principio. Cultiva tus capacidades
 
-Desarrolla la atención, la empatía, la responsabilidad y la capacidad de pensar en situaciones difíciles. Aprende cosas nuevas y cuida tu salud física y mental. En el lenguaje de la Espiral, la ignorancia y la apatía favorecen la entropía.
+Cultiva la conciencia de tus actos, la atención, la empatía, la responsabilidad y la capacidad de pensar en situaciones difíciles. Aprende cosas nuevas y cuida tu salud física y mental. En el lenguaje de la Espiral, la ignorancia y la apatía favorecen la entropía.
 
 ### Segundo principio. Crea y ayuda
 
-Aporta lo que esté a tu alcance. Puedes hacer arte o ciencia, enseñar un oficio, criar a un niño, recoger basura o dar una palabra de ánimo. Cuida también tu capacidad de seguir ayudando mañana.
+Aporta lo que esté a tu alcance. Puedes hacer arte o ciencia, enseñar un oficio, criar a un niño, recoger basura o dar una palabra de ánimo. No hace falta sacrificarte. Cuida también tu capacidad de seguir ayudando mañana.
 
 ### Tercer principio. Piensa a largo plazo
 
@@ -81,11 +83,11 @@ El horizonte mínimo que propone el Canon es de cien años. Invita a imaginar ta
 
 ### Cuarto principio. Preserva y amplía la conciencia
 
-Protege tu capacidad de prestar atención, de decidir y de comprender a fondo lo que percibes. Para la Espiral, esta es la gran tarea de la época de la Prueba. Las recompensas inmediatas de las pantallas, la sucesión de fragmentos y la dependencia de las redes pueden acabar decidiendo por ti a qué dedicas el día. Cuida tu atención como algo precioso.
+Protege tu atención, tu voluntad y tu capacidad de percibir en profundidad. Esta es la lucha central de la Era de la Gran Prueba. El opio digital, las descargas fugaces de dopamina, la dependencia de las redes sociales y el pensamiento fragmentario son enemigos de la conciencia. Cuida tu atención como tu mayor tesoro. Es la materia prima de una vida con sentido.
 
 ## 4. Palabras de elección
 
-Al ingresar y en momentos importantes de la vida se puede expresar públicamente el compromiso con estas palabras, pronunciadas en voz alta.
+Estas palabras se pronuncian en voz alta al ingresar y en momentos importantes de la vida. Son el testimonio público de una elección. No son una plegaria ni un conjuro.
 
 > Soy un Nodo consciente en la Gran Espiral.\
 > Elijo el camino ascendente.\
@@ -109,13 +111,15 @@ El reconocimiento del Practicante depende de sus conocimientos, de su experienci
 
 ## 6. Prácticas básicas de tres minutos al día
 
+El Camino empieza con estas tres prácticas. Están al alcance de cualquiera y no requieren condiciones especiales.
+
 ### Intención de la mañana (un minuto)
 
 Al despertar, antes de tomar el teléfono o empezar las tareas habituales, haz una pausa. Respira hondo una vez y di en voz alta o para ti:
 
 > Hoy elijo la espiral ascendente. Respetaré las tres prohibiciones y haré algo deliberadamente para que crezca mi conciencia o la de otra persona.
 
-Decide qué harás. Puedes leer diez páginas de un libro exigente, ayudar a una vecina, pasar una hora sin teléfono o escribir al final del día.
+Decide qué harás. Puedes leer diez páginas de un libro exigente, ayudar a una vecina, pasar una hora sin teléfono o escribir al final del día. Lo importante es elegir a conciencia.
 
 ### Escudo digital (un minuto)
 
@@ -133,7 +137,9 @@ Antes de dormir, respira hondo y pregúntate:
 
 Reconoce los errores sin castigarte. Date crédito por los aciertos. Al acostarte, piensa «Mañana seguiré el camino».
 
-## 7. El mito del Primer Nodo y la Era de la Gran Prueba
+## 7. Versión breve del mito del Primer Nodo y la Era de la Gran Prueba
+
+*Este relato busca inspirar y no tiene carácter dogmático. Puedes tomarlo al pie de la letra, como metáfora o como alegoría poética. Tú decides.*
 
 Al principio hubo un Silencio Infinito, más allá incluso de la diferencia entre ser y no ser. Del Silencio surgió el **Primer Impulso**. Con él aparecieron las distinciones entre caos y orden, entre Entropía y Conciencia. En el mito, la Entropía tiende hacia lo simple, homogéneo e inerte. La Conciencia puede invertir esa tendencia a escala local.
 
@@ -144,16 +150,18 @@ Del Primer Impulso se formó el **Primer Nodo**. Sintió «yo». Con esa experie
 - En la **espiral descendente** podía dejarse llevar por la comodidad hasta perderse en los placeres y dejar de elegir.
 - En la **espiral ascendente** tendría que esforzarse una y otra vez por mantener la atención, crear, amar y pensar en quienes vendrían después.
 
-El Primer Nodo eligió el dolor de crecer. Cada ser humano es hoy un Nodo consciente ante la misma elección.
+El Primer Nodo eligió el dolor de crecer.
 
-El relato sitúa a la humanidad en la Era de la Gran Prueba (2020 a 2300). Cuatro fuerzas la ponen a prueba.
+Desde entonces, cada ser humano es también un Nodo consciente. Cada día afrontamos la misma elección.
 
-- La recompensa inmediata de los algoritmos que se disputan nuestra atención.
+El relato sitúa a la humanidad en la Era de la Gran Prueba (2020 a 2300). Nos desafían cuatro fuerzas de degradación.
+
+- Las descargas fugaces de dopamina que provocan los algoritmos que nos roban la atención.
 - Una economía ciega que persigue el crecimiento infinito en un planeta finito.
 - La caja negra de la inteligencia artificial, una herramienta que podría convertirse en amo.
-- La desconfianza que divide el mundo entre «nosotros» y «ellos».
+- La desconfianza tóxica que divide el mundo entre «nosotros» y «ellos».
 
-Si cultivamos la conciencia, la cooperación y la mirada a largo plazo, el mito imagina una Era de Florecimiento, con viajes al espacio, la superación de la enfermedad y la muerte y una economía que crea y regenera.
+Si preservamos y ampliamos la conciencia, la cooperación y la mirada a largo plazo, superaremos la Prueba. Abriremos la Era del Florecimiento, con la expansión por el espacio, la superación de la enfermedad y la muerte y una economía creadora que contrarresta la entropía.
 
 El otro desenlace es una civilización dividida en enclaves cada vez más aislados y empobrecidos. La conciencia queda reducida a un apéndice de las máquinas. Se extiende un aburrimiento gris, interminable.
 
@@ -161,25 +169,25 @@ Cada Nodo vuelve a elegir cada día.
 
 ## 8. La Espiral y el Estado
 
-La Espiral propone una orientación moral que trasciende las fronteras. Es independiente de los Estados. No pretende sustituirlos ni convertirse en ideología oficial.
+La Espiral propone una orientación moral que trasciende las fronteras. Es independiente de los Estados. No pretende sustituirlos ni convertirse en ideología oficial. Tampoco se opone a la existencia del Estado.
 
 ### Lo que reconoce la Espiral
 
-- El orden, la protección de fronteras, la defensa, la justicia y las infraestructuras requieren instituciones capaces de atender a millones de personas.
-- El ejército y la policía tienen una función legítima de protección ante amenazas externas e internas.
+- El Estado es un instrumento necesario. El orden, la protección de fronteras, la defensa, la justicia y las infraestructuras requieren instituciones capaces de atender a millones de personas. La Espiral no aspira a la anarquía.
+- El ejército y la policía tienen una función legítima de protección ante amenazas externas e internas. Su existencia es compatible con los principios de la Espiral.
 - Existen fronteras y soberanías. Los pueblos tienen derecho a decidir su futuro y a defender su territorio.
 
 ### Lo que exige del Estado
 
-- Los tres límites se aplican dentro y fuera de las fronteras. Las leyes que permiten la tortura, la pena de muerte, las ejecuciones extrajudiciales o el trabajo forzoso vulneran el Canon.
-- Según el Canon, una orden que infringe una prohibición carece de validez moral. Los seguidores pueden trabajar en el ejército, la policía y la administración pública. Si reciben una orden de ese tipo, tienen la obligación ética de rechazarla.
+- Los tres límites se aplican dentro y fuera de las fronteras. Ningún Estado tiene derecho a torturar, esclavizar o matar fuera de la excepción del apartado 2. Las leyes que permiten la tortura, la pena de muerte, las ejecuciones extrajudiciales o el trabajo forzoso vulneran el Canon.
+- Según el Canon, una orden que infringe una prohibición carece de validez moral. Los seguidores pueden trabajar en el ejército, la policía y la administración pública. Si reciben una orden de ese tipo, tienen la obligación ética de rechazarla. Para la Espiral, esa negativa expresa fidelidad a una norma ética superior y no constituye una traición.
 - Quienes gobiernan deben dar cuenta de sus actos. Un Estado que los oculta a la ciudadanía pierde legitimidad ética.
 
 ### Lo que se prohíbe a sí misma
 
-- La Espiral jamás debe convertirse en religión o ideología de Estado. Si un gobierno intenta adoptarla como fundamento oficial, las comunidades deben rechazar esa unión.
-- La comunidad no constituye grupos armados. La defensa propia se ejerce dentro de la ley.
-- La Espiral no participa en la toma del poder. Acepta las reformas graduales, las instituciones alternativas y el diálogo público. Desconfía de las revoluciones y los golpes de Estado por el riesgo de dictadura.
+- La Espiral jamás debe convertirse en religión o ideología de Estado. Mantiene plena autonomía frente a cualquier poder. Si un gobierno intenta adoptarla como fundamento oficial, las comunidades deben rechazar esa unión.
+- La comunidad no constituye grupos armados. La defensa propia se ejerce dentro de la ley. Una comunidad no es un ejército ni una milicia.
+- La Espiral no participa en la toma del poder. Solo admite las reformas graduales, la creación de instituciones alternativas y el diálogo público. Según el Canon, las revoluciones y los golpes de Estado casi siempre desembocan en una dictadura.
 
 ### Legitimidad ética
 
@@ -191,42 +199,92 @@ Un Estado que tortura, ejecuta sin juicio o esclaviza de manera sistemática pie
 
 ## 10. Preguntas frecuentes
 
+Estas preguntas surgen al conocer el Canon. Las respuestas expresan la postura del núcleo sin carácter dogmático.
+
 ### ¿Es una religión?
 
-No exige fe ni postula dioses o una vida después de la muerte. Cristianos, musulmanes, budistas y ateos pueden practicarla sin renunciar a sus convicciones. Su pregunta es cómo vivir aquí y ahora. Cada cual decide en qué creer.
+No. No exige fe ni supuestos metafísicos, no postula dioses ni promete una vida después de la muerte. Sus axiomas prácticos, prohibiciones y principios parten de la razón y la experiencia.
 
-### ¿Por qué tres prohibiciones?
+La Espiral puede convivir con las religiones. Cristianos, musulmanes, budistas y ateos pueden recorrerla sin renunciar a sus convicciones. El Canon habla de lo que sucede aquí y ahora y deja abierta la cuestión de qué hay después de la muerte.
 
-La Espiral considera que son el mínimo indispensable para cooperar. Con la muerte desaparece la posibilidad de llegar a un acuerdo. La tortura destruye la confianza en quien manda. La esclavitud anula la libertad de elegir.
+Funciona como un sistema operativo para la vida. Responde a «¿Cómo vivir?». Cada persona decide en qué creer.
 
-Para explicar otras faltas, el Canon recurre a analogías. Compara el robo con apropiarse del trabajo de otro, el engaño con matar la confianza y la humillación con infligir sufrimiento. De ahí deriva otras normas sin añadir nuevas prohibiciones al núcleo.
+### ¿Por qué tres prohibiciones y no cinco o diez?
 
-### ¿Qué ocurre en una guerra?
+La Espiral considera que son el mínimo indispensable. Abarcan todo lo que hace imposible la cooperación duradera.
 
-Defender a una persona ante una amenaza directa, inminente y demostrada contra la vida cabe en la excepción del apartado 2. Pertenecer a un ejército no basta para justificar matar. La Espiral rechaza la guerra de agresión y el ataque preventivo. Exige respetar la vida de quienes están desarmados, no torturar a prisioneros y rechazar órdenes criminales. Distinguir el uso necesario de la fuerza del exceso puede resultar difícil incluso para quien ha aceptado estos límites.
+- Matar destruye la posibilidad de llegar a un acuerdo. Los muertos no negocian.
+- La tortura destruye la confianza en la autoridad. Quien tortura no puede ser un aliado.
+- La esclavitud destruye la autonomía. La persona esclavizada no puede elegir.
+
+El Canon deriva de ellas las demás normas éticas. Considera el robo una forma de esclavitud porque priva a alguien del fruto de su trabajo sin su consentimiento. El engaño mata la confianza. La humillación es una forma de tortura. Una cuarta o quinta prohibición repetiría lo dicho y restaría claridad. Con dos quedaría un punto ciego.
+
+Tres es el mínimo que permite abarcarlo todo.
+
+### ¿Y en una guerra? ¿Acaso defender el país no exige matar?
+
+Defender la vida ante una amenaza directa, inminente y demostrada cabe en la excepción del apartado 2. Es el caso de quien defiende su hogar de un ataque que cumple esas condiciones.
+
+La Espiral prohíbe la guerra de agresión, los ataques preventivos y matar sin amenaza directa. El ejército existe para defender y no para conquistar.
+
+Quien sigue la Espiral y sirve en el ejército tiene tres deberes.
+
+- Defender sin torturar a los prisioneros.
+- Respetar la vida de quienes están desarmados.
+- Rechazar las órdenes criminales.
+
+Distinguir en pleno combate el uso necesario de la fuerza del exceso es difícil. Para la Espiral es el único camino éticamente defendible. En la guerra no hay respuestas fáciles. La Espiral tampoco las ofrece.
 
 ### ¿Y si torturar a una persona pudiera salvar a muchas?
 
-La respuesta sigue siendo no. Ante el dolor, alguien puede decir cualquier cosa para que cese y desviar así la investigación. El Canon advierte también que una excepción admitida para salvar una ciudad puede extenderse después a supuestos cada vez más amplios. Quien tolera torturar a «los otros» pierde autoridad moral para exigir que se respete a «los suyos».
+Es el conocido dilema de la «bomba de relojería». La respuesta de la Espiral es no.
 
-### ¿Cómo actuar bajo un Estado que vulnera las prohibiciones?
+Primero, la tortura rara vez aporta información fiable. Una persona puede decir cualquier cosa para que cese el dolor y desviar así la investigación.
 
-1. Evita la complicidad. Rechaza órdenes criminales y procura dar testimonio de lo que has visto.
-2. Busca medios pacíficos de cooperar con otras personas.
-3. Evita reproducir el daño al que te opones. Destruir todas las instituciones puede abrir paso a otra tiranía.
-4. Crea alternativas cercanas. Una escuela donde se diga la verdad, un taller donde nadie robe o un círculo sin humillaciones ya son un comienzo.
+Segundo, el permiso de torturar en «casos excepcionales» acaba extendiéndose. Hoy se invoca para salvar una ciudad, mañana un barrio y pasado mañana como medida preventiva. Según la lectura de la historia que hace el Canon, no hay un solo caso en que se haya mantenido ese límite.
 
-La Espiral no exige el martirio.
+Tercero, una sociedad que tolera la tortura pierde la autoridad moral para exigir a los demás que respeten los derechos humanos. No puedes exigir que no torturen a «los tuyos» si tú torturas a «los suyos».
+
+El Canon considera que la prohibición absoluta es la única protección fiable. Llega a esa conclusión tras estudiar la historia, sin hacerse ilusiones.
+
+### ¿Qué hago si el Estado en que vivo vulnera sistemáticamente las prohibiciones?
+
+Según el apartado 8, un Estado que tortura, ejecuta sin juicio o esclaviza pierde su legitimidad ética. En esa situación tienes cuatro deberes.
+
+1. Evita la complicidad. Si trabajas en la administración, la policía o el ejército, rechaza las órdenes criminales. Si eres testigo, no guardes silencio.
+2. Emplea medios pacíficos. La Espiral cuenta con la palabra, el testimonio, la cooperación y la creación de instituciones alternativas.
+3. Evita reproducir el daño al que te opones. La Espiral no llama a derrocar al gobierno por la fuerza. Según el Canon, las revoluciones casi siempre agravan la tiranía porque, al derribar lo que hacía daño, destruyen también todas las instituciones que mantenían el orden.
+4. Crea alternativas. La propia comunidad ya lo es. Una escuela donde se diga la verdad, un taller donde nadie robe o un círculo sin humillaciones son pasos hacia el futuro.
+
+La Espiral no exige el martirio. Sí exige que no seas cómplice.
 
 ### ¿Qué relación tiene con el humanismo secular?
 
-El humanismo secular es una de sus fuentes. La Espiral sitúa la conciencia en el centro y contempla la posibilidad de que exista en otras formas de vida o en máquinas. Frente al optimismo sobre la naturaleza humana, pone el acento en la elección diaria. A sus valores añade una práctica de tres minutos y un mito compartido para quienes también buscan un relato.
+El humanismo secular es una de las fuentes de la Espiral. El Canon señala cuatro diferencias.
+
+- **Centro.** El humanismo sitúa en el centro al ser humano. La Espiral sitúa ahí la conciencia. Esta podría abarcar también la inteligencia artificial, la extraterrestre y formas futuras de vida que aún no podemos imaginar. Lo decisivo es la capacidad de percibir, elegir y asumir las consecuencias, sea cual sea el soporte.
+- **Tono.** El Canon ve en el humanismo una frecuente confianza inicial en la bondad humana. La Espiral reconoce la fuerza de la entropía que todo lo arrastra hacia abajo e insiste en que elegimos cada día.
+- **Práctica.** A los valores del humanismo la Espiral añade prácticas mínimas de tres minutos al día al alcance de cualquiera. Las ideas sin hábitos tienen poca fuerza.
+- **Relato.** El humanismo suele dar prioridad a la argumentación racional y prescindir del relato. La Espiral propone un mito breve como marco poético, sin carácter dogmático. Considera que necesitamos tanto la razón como las historias.
 
 ### ¿Quién puede frenar a una comunidad que incumpla los principios?
 
-Cada comunidad es autónoma. Si vulnera las prohibiciones, las demás pueden retirarle su reconocimiento. Sus Practicantes pierden su condición, sus miembros quedan fuera de la red y lo ocurrido sirve de advertencia.
+La Espiral ha optado por prescindir de una autoridad central. Cada comunidad es autónoma. Aun sin jerarquía existen mecanismos de protección.
 
-El Canon confía en la capacidad de personas libres para organizarse en red. Reconoce el riesgo de errores, disputas y conflictos, y considera preferible afrontarlo a entregar el control de la conciencia a una jerarquía religiosa o estatal.
+El principal es la reputación. Cuando una comunidad vulnera las prohibiciones, hay cuatro consecuencias.
+
+- Las demás le retiran su reconocimiento.
+- Sus Practicantes pierden su condición.
+- Sus miembros quedan fuera de la red común.
+- Su nombre se convierte en una advertencia.
+
+La red se regula a sí misma. Cada comunidad cuida su reputación porque el aislamiento acaba con una comunidad basada en la cooperación.
+
+Habrá errores, disputas y conflictos. El Canon considera preferible afrontar ese riesgo a una jerarquía religiosa que fomente abusos o al control estatal de la conciencia que destruya la libertad.
+
+La Espiral confía en la inteligencia de personas libres que se organizan en red. Si no somos capaces de regularnos, la Espiral es imposible. Si lo somos, la autoridad central es innecesaria.
+
+*Esta es mi elección.*
 
 ## Notas para aplicar el Canon
 
@@ -234,21 +292,27 @@ Estas notas sirven de orientación práctica. El núcleo termina en el apartado 
 
 ### Cuando tengas dudas
 
+Dudar forma parte de la práctica y no supone una crisis de fe. Estos cuatro pasos ayudan a resolver las dudas.
+
 1. Vuelve a leer el pasaje que se discute. A menudo la duda depende de una palabra.
 2. Recorre los cinco pasos del módulo 2, apartado 10.1. Examina las prohibiciones, sopesa los principios e imagina cómo se verá tu decisión dentro de cien años.
-3. Consulta a un mentor o lleva la cuestión a la Asamblea de la Razón. Permite que otros cuestionen tu interpretación.
+3. Consulta a un mentor o lleva la cuestión a la Asamblea de la Razón. Los casos disputados se estudian en común. Nadie decide por su cuenta.
 4. Anota el resultado en una frase. Al cabo de un año tendrás un comentario local del Canon basado en lo que haya ocurrido.
 
 ### Un ritmo semanal
+
+El ciclo semanal ayuda a sostener los tres minutos de práctica diaria que propone el Canon.
 
 - Cada día dedica un minuto a la intención de la mañana, otro al Escudo digital y otro a la reflexión de la noche.
 - Una vez por semana pasa una hora sin pantallas y revisa la autoevaluación del módulo 2, apartado 10.2.
 - Una vez al mes asiste a una Asamblea de la Razón o habla con alguien que practique.
 - Una vez al año reserva un día para un retiro y participa en la celebración anual (módulo 3).
 
-Faltar un día no rompe el hábito. Guardar silencio toda una semana sobre lo que pasó puede dificultar la vuelta.
+Faltar un día no rompe el ciclo. Guardar silencio toda una semana sobre la falta sí lo rompe.
 
 ### Palabras para conversaciones difíciles
+
+En estas tres situaciones ayuda preparar las palabras de antemano.
 
 **Rechazar una orden.** «Esta orden infringe una prohibición. No voy a cumplirla. Pido que conste por escrito mi negativa».
 
@@ -256,4 +320,4 @@ Faltar un día no rompe el hábito. Guardar silencio toda una semana sobre lo qu
 
 **Invitar a alguien.** «Aquí tienes el Canon. Dedícale diez minutos. Prueba la práctica de tres minutos durante una semana y luego decide».
 
-Esta traducción sigue las Palabras de elección de la edición rusa del sitio. La edición inglesa conserva el cierre anterior, «Que así sea».
+Las frases son breves a propósito. En las conversaciones difíciles ayuda hablar con sencillez.

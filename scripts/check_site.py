@@ -28,6 +28,13 @@ class Page(HTMLParser):
         self.h1 = 0
         self.direction = self.original = None
         self.in_note = self.in_reading = False
+        self.brief = False
+        self.brief_paragraphs = 0
+        self.references = []
+        self.chapter_sizes = []
+        self.old_conclusion = None
+        self.form = []
+        self.in_pre = False
         self.chapters = []
         self.contents = []
         self.article = []
@@ -51,10 +58,12 @@ class Page(HTMLParser):
         if self.prose_depth:
             if tag == "h2":
                 self.article.append(Counter())
-            if tag in {"h3", "table", "tr", "td", "th", "blockquote"}:
+            if tag in {"h3", "h4", "li", "table", "tr", "td", "th", "blockquote", "pre"}:
                 self.article[-1][tag] += 1
             if tag == "input" and attrs.get("type") == "checkbox":
                 self.article[-1]["checkbox"] += 1
+        if tag == "pre" and self.prose_depth:
+            self.in_pre = True
         if tag == "html":
             self.lang = attrs.get("lang")
             self.direction = attrs.get("dir")
@@ -67,6 +76,17 @@ class Page(HTMLParser):
         if self.in_reading:
             if tag == "h2":
                 self.chapters.append(attrs.get("id"))
+                self.chapter_sizes.append(Counter())
+            if tag == "details" and "brief" in (attrs.get("class") or "").split():
+                self.brief = True
+            if self.brief and tag == "p":
+                self.brief_paragraphs += 1
+            if tag == "span" and (attrs.get("id") or "").startswith("13-"):
+                self.old_conclusion = len(self.chapters)
+            if self.chapter_sizes and tag in {"p", "strong", "li", "a"}:
+                self.chapter_sizes[-1][tag] += 1
+            if tag == "a" and attrs.get("href", "").startswith("https://"):
+                self.references.append(attrs["href"])
             if tag == "a" and (attrs.get("href") or "").startswith("#"):
                 self.contents.append(unquote(attrs["href"][1:]))
         if tag == "h1":
@@ -85,7 +105,15 @@ class Page(HTMLParser):
             if ref and not urlsplit(ref).netloc and not urlsplit(ref).scheme:
                 self.links.append(ref)
 
+    def handle_data(self, data):
+        if self.in_pre:
+            self.form.append(data)
+
     def handle_endtag(self, tag):
+        if tag == "details":
+            self.brief = False
+        if tag == "pre":
+            self.in_pre = False
         if tag == "p":
             self.in_note = False
         if tag == "article":
@@ -114,8 +142,20 @@ for path, page in pages.items():
             errors.append(f"{path} — неверное направление письма")
         if lang != "ru" and page.original != f"{BASE}/ru/{rest}":
             errors.append(f"{path} — нет пометки перевода со ссылкой на оригинал")
-        if rest == "treatise/" and (len(set(page.chapters)) != 13 or page.chapters != page.contents):
-            errors.append(f"{path} — оглавление должно вести ко всем 13 главам по порядку")
+        if rest == "treatise/" and (len(set(page.chapters)) != 18 or page.chapters != page.contents):
+            errors.append(f"{path} — оглавление должно вести ко всем 18 главам по порядку")
+        if rest == "treatise/":
+            original = pages[f"{BASE}/ru/treatise/"]
+            if page.brief_paragraphs != 3 or page.old_conclusion != 17:
+                errors.append(f"{path} — проверьте краткую версию и старую ссылку на заключение")
+            if page.chapter_sizes != original.chapter_sizes or any(not c["p"] for c in page.chapter_sizes):
+                errors.append(f"{path} — проверьте абзацы, возражения, списки и ссылки внутри глав")
+            if len(set(page.references)) < 7 or page.references != original.references:
+                errors.append(f"{path} — проверьте ссылки на источники трактата")
+        if rest == "modules/5-conflicts/":
+            fields = re.findall(r"^([0-9]+)\.", "".join(page.form), re.MULTILINE)
+            if fields != list("1234567"):
+                errors.append(f"{path} — в бланке соглашения должно быть семь пунктов")
         if page.canonical != path or page.alternates != {
             code: f"{BASE}/{code}/{rest}" for code in LANGS
         }:

@@ -18,7 +18,7 @@ The Spiral asks three questions before a technology goes into use.
 
 ## Section 1. How to assess a technology
 
-### 1.1. Who sets the goal
+### 1.1. Whose intentions does the technology serve?
 
 Find out who set the goal and how developers measure success. If an agency tracks only processing speed, a wrongful denial in one second improves its figures. Check how many denials the agency had to reverse.
 
@@ -26,9 +26,9 @@ Find out who set the goal and how developers measure success. If an agency track
 
 | Prohibition | What it rules out |
 |-------------|--------------------------|
-| **Do not kill** | Prohibition on the creation and use of fully autonomous lethal systems (LAWS), algorithms that incite mass violence, weaponry that leaves no time for a human ethical decision. |
-| **Do not torture** | Technologies designed to torment, humiliate or intimidate people under constant surveillance |
-| **Do not enslave** | Compulsory biometrics or implants and denial of essential services on the basis of social credit scores |
+| Do not kill intentionally | Developing or using fully autonomous lethal weapons systems (LAWS), algorithms that incite mass violence or weapons that leave no time for a person to make an ethical decision |
+| **Do not torture** | Using technology to deliberately torment, humiliate or intimidate people under constant surveillance |
+| **Do not enslave** | Compulsory biometrics or implants and denial of essential services on the basis of low social credit scores |
 
 ### 1.3. The precautionary principle
 
@@ -54,7 +54,7 @@ Breadth of skill alone cannot establish whether a system feels pain or is aware 
 | Requirement | What It Means |
 |-------------|---------------|
 | **Explainability** | An AI decision affecting human rights must be explainable in natural language. |
-| **Accountability** | Name the person or organisation responsible for each decision. |
+| Accountability | A specific individual or legal entity must answer for every AI decision. Responsibility cannot be transferred to the AI. |
 | **Right to Human Intervention** | At any moment, a human must be able to stop, correct, or overturn an AI decision. |
 | **Prohibition on Autonomous Goal-Setting** | AI may not independently set goals that contradict the ethical principles laid down by humans. |
 | **Non-Discrimination** | AI must not reproduce or amplify existing prejudices based on race, sex, age, religion, or social status. |
@@ -68,7 +68,7 @@ Breadth of skill alone cannot establish whether a system feels pain or is aware 
 
 ### 2.4. Social credit and predictive policing
 
-- The Spiral rejects systems that score citizens for loyalty or trustworthiness. They give those who assign scores power over other people’s choices.
+- The Spiral regards systems that score people for loyalty or trustworthiness as a form of enslavement. They hand control over people’s choices to an algorithm.
 - A prediction of crime risk alone cannot justify restricting someone’s freedom.
 
 ## Section 3. Digital sovereignty and data protection
@@ -82,7 +82,7 @@ For the Spiral, digital sovereignty means individuals, communities and states ca
 | Level | Subject | What It Means |
 |-------|---------|---------------|
 | **Personal** | The Individual | The right to know what data has been collected, the right to its deletion, the right to portability. |
-| **Communal** | The Spiral Community | The right to maintain one's own digital infrastructure, not to transfer data to third parties without consent. |
+| Community | The Spiral community | Run its own digital infrastructure. Share data with third parties only with consent. See the Digital Fortress in Module 4. |
 | **State** | The State | The right to establish laws protecting citizens' data, to require the localisation of critical infrastructure. |
 
 State sovereignty must respect the rights of individuals and communities. The Spiral opposes blanket surveillance by governments and companies alike.
@@ -97,8 +97,8 @@ These are ethical proposals. The legal rights and remedies available vary by cou
 | **Right to be Forgotten** | The ability to demand the deletion of personal data from public and private systems. |
 | **Right to Portability** | The ability to retrieve one's data in a machine-readable format and transfer it to another operator. |
 | **Right to Refuse Biometrics** | No one may be coerced into surrendering biometric data. Refusal must not lead to a loss of rights. |
-| **Prohibition on Total Surveillance** | Mass, indiscriminate data collection without a judicial warrant - a violation of the Third Prohibition. |
-| **Right to Encryption** | Strong end-to-end encryption should be available by default. |
+| **Prohibition on Total Surveillance** | Mass, indiscriminate data collection without a court order violates the Third Prohibition. |
+| **Right to Encryption** | Strong end-to-end encryption for communications must be available to citizens by default. |
 
 ### 3.4. Digital colonialism
 
@@ -129,7 +129,7 @@ These are ethical boundaries. Patients make treatment decisions with qualified c
 | Supporting people with disabilities | Voluntary use of neural interfaces to restore lost functions | Forced implantation |
 | Cognitive enhancement | Discussing the benefits and risks of nootropics with a clinician | Requiring enhancement as a condition of employment or access to services |
 | Life extension | Volunteering for research after independent ethical review | Experimental interventions without assessment of long-term risks |
-| **Eugenics** | - | **Absolute prohibition.** Any attempts at "racial improvement," forced sterilisation, selection by genetic traits. |
+| **Eugenics** | None | **Absolute prohibition.** Any attempts at "racial improvement," forced sterilisation, selection by genetic traits. |
 
 ### 4.4. Cultural differences and the right to refuse
 
@@ -137,15 +137,15 @@ Attitudes toward bodily interventions vary across cultures. The Spiral respects 
 
 ## Section 5. Checklist for ethical review of AI systems
 
-The Spiral proposes independent ethical review for AI in government, healthcare, education, finance and defence. The commission hears from developers, members of the public and ethics specialists. It publishes its findings without personal data.
+The Spiral proposes independent ethical review for AI in government, healthcare, education, finance and defence. The commission hears from developers, representatives of the public and ethics specialists. It publishes its findings without personal data.
 
 | # | Criterion | Approval requirement |
 |---|-----------|----------------------|
-| 1 | Does the proposed use rule out breaches of all three prohibitions? | Mandatory |
+| 1 | Does the proposed use rule out a breach of any of the three prohibitions? | Mandatory |
 | 2 | Can the developer explain how the system arrived at a specific decision? | Mandatory |
 | 3 | Does a human have the ability to stop or overturn the system's decision? | Mandatory |
-| 4 | Is a legal or natural person identified as responsible for the system's errors? | Mandatory |
-| 5 | Have developers addressed any bias found in tests for race, sex, age and other characteristics and verified the results by retesting? | Mandatory |
+| 4 | Is it clear which person or organisation answers for mistakes the system makes? | Mandatory |
+| 5 | Have developers corrected any bias found in tests for race, sex, age and other characteristics and verified the results by retesting? | Mandatory |
 | 6 | Was the data on which the system was trained collected with informed consent? | Mandatory |
 | 7 | Does the system collect only necessary personal data? | Mandatory |
 | 8 | Can people opt out and speak to a staff member? | Mandatory for public services |
@@ -163,9 +163,9 @@ Deployment requires evidence for a "Yes" on every applicable mandatory item. If 
 
 ## Frequently Asked Questions
 
-### 1. "What if an AI becomes a conscious node? Should we grant it rights?"
+### 1. "What if an AI becomes a Conscious Node? Should we grant it rights?"
 
-The Canon uses "conscious node" to describe a person. It gives no test for machine consciousness. Credible evidence that a system could suffer would call for a separate discussion about protections. Fluent speech alone cannot settle the question.
+The Canon uses "Conscious Node" to describe a person. It gives no test for machine consciousness. Credible evidence that a system could suffer would call for a separate discussion about protections. Fluent speech alone cannot settle the question.
 
 ### 2. "How can an ordinary person protect their digital sovereignty today?"
 

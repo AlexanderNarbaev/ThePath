@@ -1,6 +1,6 @@
 ---
 module_number: 6
-title: Tecnologia e Ética
+title: Tecnologia e ética
 subtitle: IA, soberania digital e biohacking
 lang: pt
 version: '1.1'
@@ -8,114 +8,114 @@ version: '1.1'
 
 ## Quem responde por um erro?
 
-Um pedido de benefícios retorna marcado como "negado" O sistema tem um registro de renda desatualizado, e a única maneira de corrigi-lo é através do mesmo aplicativo. O requerente precisa chegar a alguém que possa verificar os documentos e reverter a decisão.
+O sistema negou um pedido de benefício. O cadastro ainda mostra um dado antigo sobre a renda, e só é possível corrigi-lo pelo mesmo aplicativo. Quem fez o pedido precisa falar com alguém que possa conferir os documentos e anular a recusa.
 
-A Espiral faz três perguntas antes de uma tecnologia entrar em uso.
+A Espiral propõe três perguntas antes de colocar qualquer tecnologia em uso.
 
-1. Como isso ajuda a preservar e multiplicar a consciência?
-2. Poderia violar qualquer uma das três proibições?
-3. As pessoas ainda podem fazer uma escolha, contestar uma decisão e optar por não participar?
+1. Como ela ajuda a preservar e ampliar a consciência?
+2. Ela viola alguma das três proibições?
+3. A pessoa ainda pode escolher, contestar uma decisão e recusar?
 
-## Seção 1. Como avaliar uma tecnologia
+## Seção 1. Princípios gerais da ética da Espiral para a tecnologia
 
-### 1.1. Quem estabelece o objetivo
+### 1.1. A tecnologia como extensão da vontade humana
 
-Descubra quem definiu a meta e como os desenvolvedores medem o sucesso. Se uma agência rastreia apenas a velocidade de processamento, uma negação injustificada em um segundo melhora seus números. Verifique quantas negações a agência teve que reverter.
+Descubra quem definiu a tarefa e como os desenvolvedores medem o sucesso. Se um órgão público considerar apenas a velocidade de processamento dos pedidos, uma recusa indevida em um segundo melhora seus indicadores. Verifique quantas dessas recusas foi preciso anular.
 
-### 1.2. Como as três proibições se aplicam
+### 1.2. Como as três proibições se aplicam à tecnologia
 
-| Proibição | O que ele exclui |
+| Proibição | Aplicação à tecnologia |
 |-------------|--------------------------|
-| **Não matem** | Proibição da criação e uso de sistemas letais totalmente autônomos (LAWS), algoritmos que incitam à violência em massa, armamento que não deixa tempo para uma decisão ética humana. |
-| **Não torture ninguém** | Tecnologias projetadas para atormentar, humilhar ou intimidar pessoas sob vigilância constante |
-| **Não escravize ninguém** | Biometria ou implantes obrigatórios e recusa de serviços essenciais com base em pontuações de crédito social |
+| **Não mate** | É proibido criar ou usar sistemas letais totalmente autônomos (LAWS), algoritmos que incitem a violência em massa ou armas que não deixem tempo para uma decisão ética humana. |
+| **Não torture ninguém** | A Espiral rejeita tecnologias usadas para atormentar, humilhar ou intimidar deliberadamente pessoas sob vigilância constante. |
+| **Não escravize ninguém** | São proibidos a coleta forçada de dados biométricos, os implantes compulsórios e o corte de serviços essenciais por baixa pontuação social. |
 
 ### 1.3. O princípio da precaução
 
-Pausar a implantação se houver motivos credíveis para esperar danos graves ou irreversíveis. A organização que introduz a tecnologia deve explicar como reduziu o risco e o que permanece desconhecido.
+Se houver motivo para temer danos graves ou irreversíveis, suspenda a implantação. A organização que introduz o sistema deve mostrar como reduziu o risco e o que ainda não se sabe.
 
-### 1.4. Revisão independente
+### 1.4. O princípio da transparência
 
-As tecnologias que afectam os direitos e liberdades dos cidadãos devem estar abertas a uma auditoria independente. Uma "caixa negra" não pode servir de base para uma decisão que afete uma vida humana.
+As tecnologias que afetam os direitos e as liberdades dos cidadãos devem estar abertas à auditoria independente. Uma “caixa-preta” não pode fundamentar uma decisão que afete uma vida humana.
 
-## Secção 2. Requisitos éticos para a inteligência artificial
+## Seção 2. Requisitos éticos para a inteligência artificial
 
-### 2.1. Capacidades e consciência da IA
+### 2.1. As capacidades da IA e a questão da consciência
 
 | Termo | O que ele descreve | O que verificar |
 |------|-------------------|---------------|
-| Narrow AI (em inglês) | Um sistema que executa uma tarefa específica | Como os erros afetam as pessoas |
-| Inteligência geral artificial (AGI) | A capacidade de resolver problemas em uma ampla gama de domínios | Onde a autoridade do sistema termina e quem pode detê-lo |
+| IA restrita | Um sistema resolve uma tarefa específica | Como os erros afetam as pessoas |
+| Inteligência artificial geral (AGI) | Capacidade de resolver uma grande variedade de tarefas | Até onde vai a autoridade do sistema e quem pode interrompê-lo |
 
-A amplitude da habilidade por si só não pode estabelecer se um sistema sente dor ou está consciente de si mesmo.
+A variedade de habilidades, por si só, nada prova sobre a capacidade de sentir dor ou de ter consciência de si.
 
 ### 2.2. Requisitos para qualquer sistema de IA
 
 | Requisito | O que significa |
 |-------------|---------------|
-| **Explicabilidade** | Uma decisão de IA que afete os direitos humanos deve ser explicável em linguagem natural. |
-| **Responsabilização** | Nomeie a pessoa ou organização responsável por cada decisão. |
+| **Explicabilidade** (Explainability) | Uma decisão da IA que afete direitos humanos deve ser explicável em linguagem natural. |
+| **Responsabilização** (Accountability) | Uma pessoa física ou jurídica identificada responde por cada decisão da IA. A responsabilidade não pode ser atribuída à própria IA. |
 | **Direito à Intervenção Humana** | A qualquer momento, um ser humano deve ser capaz de parar, corrigir ou reverter uma decisão de IA. |
-| **Proibição de Definição de Metas Autônoma** | A IA não pode estabelecer de forma independente metas que contradigam os princípios éticos estabelecidos pelos seres humanos. |
+| **Proibição de definir objetivos de forma autônoma** | A IA não estabelece objetivos que contrariem os princípios definidos pelos seres humanos. |
 | **Não discriminação** | A IA não deve reproduzir ou amplificar preconceitos existentes baseados em raça, sexo, idade, religião ou status social. |
 
 ### 2.3. Limites aos usos militares da IA
 
-1. **Proibição de sistemas de armas letais autônomos (LAWS).** Só um ser humano pode decidir usar a força letal. O Cânone requer uma ameaça direta, iminente e comprovada à vida. Uma revisão pública deve seguir cada uso.
+1. **Proibição de sistemas de armas letais autônomos (LAWS).** Só um ser humano pode decidir usar força letal. O Cânone exige uma ameaça direta, iminente e comprovada à vida. Após cada uso, é obrigatória uma análise pública.
 2. **Controle humano.** Os operadores precisam de tempo, informação e autoridade para verificar uma recomendação e parar a ação. Um botão de confirmação sozinho não pode fornecer esse controle.
-3. **Proibição de ataques preventivos baseados em previsões de IA.** Uma previsão de ameaça algorítmica não é uma ameaça direta e iminente. Atacar com base em uma previsão de IA é uma violação da Primeira Proibição.
-4. **Tratado internacional.** A Espiral apela a todos os Estados para que concluam um tratado vinculativo que proíba sistemas letais autônomos, modelado nas convenções que proíbem armas químicas e biológicas.
+3. **Proibição de ataques preventivos baseados em previsões da IA.** Uma ameaça prevista por um algoritmo não constitui ameaça direta e iminente. Atacar com base nessa previsão viola a primeira proibição.
+4. **Tratado internacional.** A Espiral propõe aos Estados um tratado de cumprimento obrigatório que proíba os LAWS, a exemplo das convenções sobre armas químicas e biológicas.
 
-### 2.4. Crédito social e policiamento preditivo
+### 2.4. Pontuação social e previsão de infrações
 
-- A Espiral rejeita sistemas que pontuam os cidadãos por lealdade ou confiabilidade. Eles dão a quem atribui pontuações poder sobre as escolhas de outras pessoas.
-- Uma previsão de risco de crime por si só não pode justificar a restrição da liberdade de alguém.
+- **Atribuir pontos por lealdade é inadmissível.** Sistemas que dão notas de lealdade e confiabilidade são uma forma de escravização. A pessoa passa a ser controlada por um algoritmo.
+- A previsão do risco de uma infração, por si só, não justifica restringir a liberdade de alguém.
 
-## Secção 3. Soberania digital e proteção de dados
+## Seção 3. Soberania digital e proteção de dados
 
 ### 3.1. O que é soberania digital?
 
-Para a Espiral, soberania digital significa que indivíduos, comunidades e estados podem decidir quem coleta, armazena e compartilha seus dados.
+Para a Espiral, soberania digital significa que pessoas, comunidades e Estados podem decidir quem coleta, armazena e transmite seus dados.
 
 ### 3.2. Níveis de soberania digital
 
-| Nível | Assunto | O que significa |
+| Nível | Quem decide | O que significa |
 |-------|---------|---------------|
 | **Pessoal** | O indivíduo | O direito de saber quais dados foram coletados, o direito de exclusão, o direito à portabilidade. |
-| **Comunal** | A Comunidade da Espiral | O direito de manter a própria infraestrutura digital, não transferir dados para terceiros sem consentimento. |
-| **Estado** | O Estado | O direito de estabelecer leis que protejam os dados dos cidadãos, de exigir a localização de infraestruturas críticas. |
+| **Comunitário** | A comunidade da Espiral | Infraestrutura digital própria. Os dados só podem ser enviados a terceiros com consentimento. Veja “Fortaleza Digital” no módulo 4. |
+| **Nacional** | O Estado | Leis de proteção dos dados dos cidadãos e manutenção da infraestrutura crítica em território nacional. |
 
-A soberania do Estado deve respeitar os direitos dos indivíduos e das comunidades. A Espiral se opõe à vigilância generalizada por governos e empresas.
+A Espiral reconhece os três níveis. A soberania do Estado não pode suprimir a das pessoas e das comunidades. A vigilância total por parte do Estado é uma violação tão grave quanto a das empresas.
 
 ### 3.3. Direitos digitais que a Espiral defende
 
-Estas são propostas éticas. Os direitos legais e as soluções disponíveis variam de acordo com o país.
+São exigências éticas do projeto. A extensão dos direitos e as formas de defendê-los dependem das leis de cada país.
 
-| Certo. | Descrição |
+| Direito | Descrição |
 |-------|-------------|
 | **Consentimento informado** | Os dados são recolhidos apenas com o consentimento explícito e informado. O silêncio não é consentimento. |
 | **Direito de ser esquecido** | A possibilidade de exigir a eliminação de dados pessoais de sistemas públicos e privados. |
-| **Direito à portabilidade** | A capacidade de recuperar os dados em um formato legível por máquina e transferi-lo para outro operador. |
+| **Direito à portabilidade** | Receber os próprios dados em formato legível por máquina e transferi-los a outro operador. |
 | **Direito de recusar a biometria** | Ninguém pode ser obrigado a entregar dados biométricos. A recusa não deve implicar a perda de direitos. |
-| **Proibição da Vigilância Total** | Coleta indiscriminada de dados em massa sem mandado judicial - uma violação da Terceira Proibição. |
-| **Direito à Encriptação** | A criptografia forte de ponta a ponta deve estar disponível por padrão. |
+| **Proibição da vigilância total** | A coleta em massa e indiscriminada de dados sem decisão judicial viola a terceira proibição. |
+| **Direito à criptografia** | Os cidadãos devem contar, por padrão, com criptografia robusta de ponta a ponta em suas comunicações. |
 
 ### 3.4. O colonialismo digital
 
 A Espiral condena práticas em que corporações ou estados de uma região impõem seus padrões digitais, plataformas e práticas de coleta de dados a outras regiões sem diálogo equitativo. A soberania digital dos países em desenvolvimento e dos povos indígenas (Módulo 11) requer proteção especial.
 
-## Seção 4: Biohacking e edição genética
+## Seção 4. Biohacking e edição genética
 
 ### 4.1. Tecnologias em discussão
 
 - Edição de genes humanos (somática e germinal).
 - **Implantes e interfaces neurais.**
 - **Nootrópicos e melhoria cognitiva farmacológica.**
-- **Tecnologias de extensão de vida.**
+- **Tecnologias de prolongamento da vida.**
 
 ### 4.2. O princípio das sete gerações
 
-Quando uma mudança genética pode passar para os descendentes, a Espiral nos pede para olharmos sete gerações à frente. O exercício chama a atenção para pessoas que não podem consentir. Não pode prever o que acontecerá ao longo de sete gerações.
+Quando uma alteração no genoma pode passar aos descendentes, a Espiral propõe olhar sete gerações à frente. É uma forma de levar em conta quem não pode dar seu consentimento. Essa abordagem não permite fazer previsões precisas para sete gerações.
 
 Enquanto os riscos a longo prazo permanecem incertos, a Espiral se opõe ao uso clínico de alterações hereditárias. A prevenção de doenças hereditárias graves quando não existe alternativa permanece uma questão em aberto. Nem mesmo um amplo acordo público pode substituir as provas de segurança.
 
@@ -125,39 +125,39 @@ Estes são limites éticos. Os pacientes tomam decisões de tratamento com médi
 
 | Categoria | Admissível | Proibido |
 |----------|-------------|------------|
-| Tratando a doença | Terapia genética somática clinicamente indicada com consentimento informado | Edição genética para melhoria sem indicação médica |
+| Tratamento de doenças | Terapia gênica somática com indicação médica e consentimento informado | Edição genética para “melhoramento” sem indicação médica |
 | Apoiar pessoas com deficiência | Uso voluntário de interfaces neurais para restaurar funções perdidas | Implantação forçada |
-| Melhoria cognitiva | Discutindo os benefícios e os riscos dos nootropics com um clínico | Exigir melhorias como condição de emprego ou acesso a serviços |
-| Extensão da vida | Voluntariado para pesquisa após revisão ética independente | Intervenções experimentais sem avaliação de riscos a longo prazo |
-| **Eugenia** | - | **Proibição absoluta.** Qualquer tentativa de "melhoramento racial", esterilização forçada, seleção por características genéticas. |
+| Aprimoramento de capacidades | Discutir com um médico os benefícios e os riscos dos nootrópicos | Exigir “aprimoramento” como condição para ocupar um cargo ou obter um serviço |
+| Prolongamento da vida | Participação voluntária em pesquisas após avaliação ética independente | Intervenções experimentais sem avaliação dos riscos de longo prazo |
+| **Eugenia** | Nenhuma prática é admissível | **Proibição absoluta.** Qualquer tentativa de “melhoramento racial”, esterilização forçada ou seleção por características genéticas. |
 
 ### 4.4. Diferenças culturais e o direito de recusar
 
-As atitudes em relação às intervenções corporais variam entre as culturas. A Espiral respeita isso e não impõe um padrão uniforme. Um membro da comunidade que se recusa a biohacking por razões religiosas ou culturais não deve enfrentar discriminação.
+A maneira de encarar intervenções no corpo varia entre culturas. A Espiral não impõe um padrão único. Nenhum membro da comunidade pode sofrer discriminação por recusar o biohacking por motivos religiosos ou culturais.
 
-## Seção 5: Lista de verificação para análise ética de sistemas de IA
+## Seção 5. Lista de verificação para a certificação ética de sistemas de IA
 
-A Espiral propõe uma revisão ética independente para a IA no governo, saúde, educação, finanças e defesa. A comissão ouve desenvolvedores, membros do público e especialistas em ética. Publica as suas conclusões sem dados pessoais.
+A Espiral propõe uma avaliação ética independente da IA na administração pública, na medicina, na educação, nas finanças e na defesa. A comissão ouve os desenvolvedores, representantes dos cidadãos e especialistas em ética. Publica suas conclusões sem dados pessoais.
 
-| # | Critério | Requisito de aprovação |
+| Nº | Critério | Condição para a implantação |
 |---|-----------|----------------------|
-| 1 | O uso proposto exclui violações de todas as três proibições? | Obrigatório |
+| 1 | O uso proposto exclui a possibilidade de violar qualquer uma das três proibições? | Obrigatório |
 | 2 | O desenvolvedor pode explicar como o sistema chegou a uma decisão específica? | Obrigatório |
 | 3 | Um ser humano tem a capacidade de parar ou reverter a decisão do sistema? | Obrigatório |
-| 4 | Existe uma pessoa singular ou colectiva identificada como responsável pelos erros do sistema? | Obrigatório |
-| 5 | Os desenvolvedores abordaram qualquer viés encontrado nos testes para raça, sexo, idade e outras características e verificaram os resultados por reteste? | Obrigatório |
-| 6 | Os dados sobre os quais o sistema foi treinado foram coletados com consentimento informado? | Obrigatório |
+| 4 | Está identificada a pessoa física ou jurídica que responde pelos erros do sistema? | Obrigatório |
+| 5 | Os desenvolvedores eliminaram os vieses identificados em relação a raça, sexo, idade e outras características e confirmaram o resultado em novos testes? | Obrigatório |
+| 6 | Os dados de treinamento foram coletados com consentimento informado? | Obrigatório |
 | 7 | O sistema recolhe apenas os dados pessoais necessários? | Obrigatório |
-| 8 | As pessoas podem optar por não participar e falar com um membro da equipe? | Obrigatório para serviços públicos |
-| 9 | Alguém avaliou o impacto social com pelo menos dez anos de antecedência? | Recomendado |
+| 8 | É possível recusar o uso da IA e falar com um funcionário? | Obrigatório para serviços públicos |
+| 9 | O impacto social foi avaliado para um horizonte de pelo menos dez anos? | Recomendado |
 | 10 | Os algoritmos podem ser auditados por especialistas independentes sob salvaguardas de confidencialidade? | Obrigatório quando estão em jogo direitos e liberdades |
 
-A implantação requer evidência de um "Sim" em cada item obrigatório aplicável. Se a resposta for negativa ou se faltarem evidências, a comissão especifica o que deve ser corrigido ou verificado antes de outra revisão.
+Para colocar o sistema em uso, é preciso comprovar a resposta “sim” a cada item obrigatório aplicável. Se a resposta for negativa ou faltarem dados, a comissão indica o que corrigir ou verificar antes de uma nova avaliação.
 
 ## Seção 6 - Módulos relacionados
 
-- Módulo 0 (Cânone) - as Três Proibições, os Princípios, relação com o estado.
-- Módulo 2 (Ética) - ética do poder e da força, ordens criminais.
+- Módulo 0 (Cânone) — três proibições, princípios e relação com o Estado.
+- Módulo 2 (Ética) — ética do poder e do uso da força, ordens criminosas.
 - Módulo 4 (Resiliência) - o protocolo "Fortaleza Digital", segurança digital comunitária.
 - Módulo 11 (Síntese Global) - colonialismo digital, soberania de dados indígenas.
 
@@ -165,7 +165,7 @@ A implantação requer evidência de um "Sim" em cada item obrigatório aplicáv
 
 ### 1. "E se uma IA se tornar um nó consciente? Devemos conceder-lhe direitos?"
 
-O Cânone usa "nó consciente" para descrever uma pessoa. Não dá nenhum teste para a consciência da máquina. Evidência credível de que um sistema poderia sofrer exigiria uma discussão separada sobre proteções. A fala fluente sozinha não pode resolver a questão.
+O Cânone chama o ser humano de “nó consciente”. Não oferece um teste para avaliar a consciência de uma máquina. Se surgirem razões convincentes para acreditar que um sistema pode sofrer, será preciso discutir separadamente como protegê-lo. A capacidade de falar de modo convincente, por si só, não resolve a questão.
 
 ### 2. "Como uma pessoa comum pode proteger sua soberania digital hoje?"
 
@@ -177,10 +177,10 @@ Uma proibição poderia limitar as opções de defesa de um país. A Espiral ace
 
 ### 4. "Onde está a linha entre biohacking e experimentação antiética?"
 
-Suponha que um empregador oferece um implante "opcional", mas proíbe qualquer pessoa que o recuse de trabalhar. Essa escolha existe apenas no papel. Mesmo com o livre consentimento, os riscos, a reversibilidade e os efeitos sobre os outros ainda são importantes.
+Imagine que um empregador ofereça um implante “opcional”, mas impeça de trabalhar quem o recusa. A possibilidade de dizer “não” existe só no papel. Mesmo com consentimento livre, restam questões sobre riscos, irreversibilidade e consequências para outras pessoas.
 
 ### 5. "Como aplicar o Princípio das Sete Gerações às decisões tecnológicas?"
 
-Registre o que permanecerá quando o projeto terminar, quem herdará os custos e se as gerações futuras poderão reverter a decisão. Para um arquivo genético, pergunte aos participantes quem deve controlar as amostras décadas depois. Compare as alternativas, incluindo não coletar nada.
+Anote o que restará quando o projeto terminar, quem herdará os custos e se será possível rever a decisão. Por exemplo, ao planejar um arquivo de dados genéticos, discuta de antemão com os participantes quem poderá decidir o destino das amostras daqui a décadas. Compare as alternativas, inclusive a de não coletar dados.
 
-*Este documento faz parte da Espiral da Consciência. Por favor, faça um link para o conjunto completo de módulos quando você compartilhá-lo.*
+*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

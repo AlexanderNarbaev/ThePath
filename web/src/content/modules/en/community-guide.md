@@ -1,6 +1,6 @@
 ---
 module_number: 98
-title: "Community Startup Guide"
+title: "How to Start a Community"
 subtitle: "From First Gathering to Sustainable Network — A Practical Guide"
 lang: en
 audience: "Mentors, coordinators, everyone"
@@ -13,9 +13,9 @@ path: mentor
 
 ### Who to invite
 
-Share the Manifesto and Canon with one to three people you know. Try a colleague, a neighbour, a parent from school or someone you've volunteered with. In an interest group, say what you'd like to try and suggest a time to meet.
+Share the Manifesto and Canon with one to three people you know. Try a colleague, a neighbor, someone from a parents’ group chat or someone you've volunteered with. In an interest group, say what you'd like to try and suggest a time to meet.
 
-Notice whether you can listen to each other for three minutes without interrupting. Someone who's sceptical but willing to try a practice already gives you something to discuss next time.
+Notice whether you can listen to each other for three minutes without interrupting. Someone who's skeptical but willing to try a practice already gives you something to discuss next time.
 
 ### How to meet
 
@@ -43,10 +43,11 @@ By the end of the meeting, decide whether you want to meet again. Attending does
 
 **1. Introduction Circle (20 minutes)**
 
-Each participant (including the initiator) speaks — without interruption — about three things:
-- Why am I here? What brought me to the Spiral — personal experience, not abstract reasoning.
-- What do I hope for? What do I want from the community — support, joint projects, practices, meaning?
-- What concerns me? Do I have worries, doubts, fears — name them.
+Invite everyone, including the organizer, to speak about three questions without interruption.
+
+- Why am I here? What experience drew me to the Spiral?
+- What do I hope for? Am I looking for support, a shared project, practices or a sense of purpose?
+- What worries me? Share any doubts or fears you feel comfortable talking about.
 
 When one person speaks, the rest listen. It's fine to pass. Divide the 20 minutes evenly, including the facilitator. With five people that's four minutes each.
 
@@ -56,7 +57,7 @@ Take turns reading the first three sections of the Canon aloud. They cover the t
 
 **3. Discussion (40 minutes)**
 
-Three rounds of ~13 minutes. The facilitator asks questions — everyone answers voluntarily:
+Allow about 13 minutes per round. The facilitator asks the questions. Anyone who wants to answer may do so.
 
 - **Round 1: What resonated?** Which axiom, prohibition, or principle triggered an inner "yes"? What felt self-evident?
 - **Round 2. What do you question?** You can challenge the prohibitions themselves and the way we interpret them. Give an example. Who could suffer from the proposed decision? Nobody at this meeting can vote to suspend a prohibition.
@@ -79,7 +80,7 @@ Concrete agreements to leave with:
 
 - **Meeting rhythm:** how often? Weekly? Biweekly? Day of the week, time, duration.
 - **Format:** in-person, online, mixed? Where do we meet next time?
-- Choose how to stay in touch, for instance by messaging or email. Ask before adding anyone to a chat.
+- Choose how to stay in touch, for instance by messaging or email. Add people to a group chat only with their permission.
 - **Next meeting topic:** what do we read / discuss? Suggest Module 2 (Ethics) or Module 3 (Practices).
 - **Who does what:** who brings tea? Who prepares a brief module summary? Who facilitates the next meeting?
 
@@ -97,8 +98,8 @@ If there are two of you, one can lead the meeting and the other can take notes a
 
 | Role | What They Do | Term |
 |------|-------------|------|
-| **Meeting Facilitator** | Prepares agenda, watches time, holds the circle | One meeting, then passes on |
-| **Note Keeper** | Records agreements, sends a brief summary | 1–2 months, then passes on |
+| Facilitator | Prepares the agenda, keeps time and gives everyone a chance to speak | One meeting, then someone else takes over |
+| Note taker | Records agreements and shares a short summary | 1–2 months, then someone else takes over |
 | Contact person | Manages the chat and sends reminders | 3 to 6 months |
 
 These time limits apply to meeting roles. Anyone can try a role or turn it down.
@@ -128,10 +129,10 @@ Choose a pace you can keep. Some groups can spare only half an hour a week.
 ## When the group runs out of room
 
 Consider growing if the following sound familiar.
-- Meetings have been stable for 3+ months.
+- You are in at least your third month of regular meetings.
 - A core of 5–7 regular participants exists.
 - New people are showing interest.
-- The current format (home, apartment) is struggling to fit everyone.
+- There is barely enough room at home for everyone.
 
 ### When to Split?
 
@@ -151,7 +152,7 @@ Independent communities can share events and resources.
 
 Each community makes its own decisions. If communities disagree, invite an independent mediator (Module 5).
 
-## Space and Resources: What It's Made Of
+## Meeting places and shared resources
 
 ### Where to Gather?
 
@@ -159,11 +160,11 @@ Each community makes its own decisions. If communities disagree, invite an indep
 |-----------|----------|------|------|
 | **Home gatherings** | Up to 8 | Free, cozy, kitchen access | Host burden, personal boundaries |
 | **Rented room** | 10–30 | Neutral territory, spacious | Money, booking, formality |
-| **Park / nature** | Any | Free, physicality, seasonal | Weather, no electricity |
+| Park or other outdoor space | Any | Free, room to move, contact with the seasons | Weather, no electricity |
 | **Coworking / café** | 5–15 | Convenient, coffee, projector | Noise, someone else's space |
-| **Online (Zoom, Jitsi)** | Any | No geography, recording | Screen fatigue, weaker connection |
+| Online (Zoom, Jitsi) | Any | People can join from anywhere. Recording is possible with everyone’s consent. | Screen fatigue, poor connections |
 
-Recommendation: start with home gatherings. It's cheap, intimate, and requires no bureaucracy. When you outgrow it — rent a room and split the cost.
+Consider meeting at home first. It is inexpensive, informal and simple to arrange. Once you run out of room, you could rent a hall and split the cost.
 
 ### Shared Resources
 
@@ -195,7 +196,7 @@ For the first six months, a chat, calendar and notes may be all you need.
 | **"Eternal guest"** | Someone attends but doesn't engage | Don't push. Participation is voluntary. Accept it. |
 | **Attendance drop** | Was 10, now 3 | Normal. Don't panic. Ask those who left "why?" without reproach. |
 | **Dominance** | One voice is always loudest | Facilitator balances; "uninterrupted circle" rule |
-| Disappointment | "I thought it would be different" | Revisit what people expected from the first meeting |
+| Disappointment | “I thought it would be different” | Talk openly about the gap between expectations and what actually happened. |
 
 ### Reconciliation Circles
 
@@ -214,27 +215,27 @@ If the parties agree on how to repair the harm, write down who will do what and 
 
 People move, tire or have different ideas about working together. Return borrowed items, account for shared money and decide what to do with the chat. Write down what you'd want to repeat if you started a group again in a month or a year.
 
-## The community and its neighbours
+## The community and its neighbors
 
 ### Meetings at home
 
-If you're expecting regular visitors, let neighbours know when meetings end and how to reach you if it's noisy. There's no need to name those attending. If publicity puts anyone at risk, see Module 4, Section 6.
+If you're expecting regular visitors, let neighbors know when meetings end and how to reach you if it's noisy. There's no need to name those attending. If publicity puts anyone at risk, see Module 4, Section 6.
 
 ### Open meetings
 
 Once a month you can host a Civic Ritual (Module 3, Part 3.3). Introduce the Spiral briefly, talk about a local issue and make time for conversation over tea. Guests decide for themselves whether to return.
 
-### Projects for the neighbourhood
+### Projects for the neighborhood
 
-Ask neighbours what would help. Pick one project and set a date.
+Ask neighbors what would help. Pick one project and set a date.
 
 | Project | What We Do | Resources |
 |---------|-----------|-----------|
 | **Cleanup** | Clean a park, yard, riverbank | Gloves, bags, 2 hours |
 | **Repair Café** | Free repair of neighbors' belongings | Tools, skills |
 | **Skill-sharing** | Free mini-lessons: languages, programming, crafts | Members' knowledge |
-| **Childcare coop** | Shared childcare, babysitting exchange | Trust, scheduling |
-| **Elderly assistance** | Groceries, medicine, conversation for lonely neighbors | Coordination, transport |
+| **Childcare co-op** | Shared childcare, babysitting exchange | Trust, scheduling |
+| **Support for older neighbors** | Groceries, medicine, conversation for lonely neighbors | Coordination, transport |
 
 ### What to ask a local lawyer
 
@@ -261,7 +262,7 @@ These dates are suggestions. If one step takes longer, adjust the dates that fol
 
 ### After 6 Months
 
-Go back to the notes from your first meeting. Which plans still appeal? If others are interested in mentoring, study Modules 0, 2, 3, 4, 5, 9 and 10 together. If the next neighbourhood asks for help, offer your agenda or visit their first meeting.
+Go back to the notes from your first meeting. Which plans still appeal? If others are interested in mentoring, study Modules 0, 2, 3, 4, 5, 9 and 10 together. If the next neighborhood asks for help, offer your agenda or visit their first meeting.
 
 ## A note for newcomers
 

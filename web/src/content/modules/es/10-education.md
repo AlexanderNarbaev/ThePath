@@ -2,7 +2,7 @@
 lang: es
 module_number: 10
 title: "Educación y mentoría"
-subtitle: "Pedagogía del diálogo y certificación de mentores"
+subtitle: "Pedagogía del diálogo y formación de mentores"
 version: "1.1"
 ---
 
@@ -16,7 +16,7 @@ Un adolescente discute con su mentor y encuentra un error en el ejemplo que acab
 - Módulo 2, «Ética y virtudes». La ética del poder, el código de honor y el dilema de las manos sucias.
 - Módulo 3, «Prácticas y rituales». El rito de paso a la edad adulta.
 - Módulo 5, «Resolución de conflictos». Los Círculos de reconciliación y cómo enseñar a resolver disputas sin violencia.
-- Módulo 9, «Psicología y salud». Las necesidades de cada edad, la prevención del agotamiento y el daño moral.
+- Módulo 9, «Psicología y salud». Las necesidades de cada edad, la prevención del agotamiento y la lesión moral.
 
 ## 1. La pedagogía de la liberación de Paulo Freire en la Espiral
 
@@ -30,7 +30,7 @@ Propón al grupo una escena ficticia. Un profesor lee en voz alta, delante de to
 
 ### 1.3. Cómo reconocer el criterio propio
 
-Fíjate en si el alumno distingue los hechos de las suposiciones, ve cómo afecta su decisión a los demás y sabe explicar por qué la tomó. Cualquiera puede optar por guardar silencio. Evita pedir a los niños que cuenten experiencias parecidas de su propia vida.
+Fíjate en si el alumno distingue los hechos de las suposiciones, ve cómo afecta su decisión a los demás y sabe explicar por qué la tomó. Cualquiera puede optar por guardar silencio. No pidas a los niños que cuenten experiencias parecidas de su propia vida.
 
 ## 2. Formación de mentores en cuatro semanas
 
@@ -82,7 +82,7 @@ El mentor ayuda al personal a examinar los dilemas éticos del servicio, incluid
 | Área | Contenidos |
 |---|---|
 | Ética del poder y del uso de la fuerza | Cómo aplicar las tres prohibiciones en el ejercicio del cargo. El deber de rechazar una orden criminal. El dilema de las manos sucias (módulo 2). |
-| Psicología de las situaciones extremas | Trauma de combate, traumatización secundaria y daño moral (módulo 9). Principios de los primeros auxilios psicológicos. |
+| Psicología de las situaciones extremas | Trauma de combate, traumatización secundaria y lesión moral (módulo 9). Principios de los primeros auxilios psicológicos. |
 | Asesoramiento ético | El «minuto ético» consiste en dedicar un breve espacio de la jornada a analizar un dilema del servicio. ¿Dónde termina el deber de obedecer una orden? |
 | Límites de la mentoría | El mentor no da órdenes, no emite diagnósticos ni reúne información para presionar al personal. |
 | Carácter laico | La participación en las conversaciones es voluntaria. El mentor no predica ni recluta a nadie para la comunidad. |
@@ -94,7 +94,7 @@ El mentor ayuda al personal a examinar los dilemas éticos del servicio, incluid
 - Prepara a los nuevos integrantes para afrontar decisiones difíciles durante el servicio.
 - Después de un suceso grave, ofrece apoyo mediante Círculos de empatía y ayuda a quien lo necesite a encontrar un especialista.
 
-Cualquiera puede rechazar la invitación, incluso si la iniciativa parte de los mandos. Al mentor no le corresponde justificar las decisiones de los superiores.
+Cualquiera puede rechazar la invitación, incluso si la iniciativa parte de los mandos. El mentor no debe justificar las decisiones de los superiores.
 
 ## 4. Programas para niños y adolescentes
 
@@ -114,7 +114,7 @@ Después pueden ensayar un breve Círculo de reconciliación a partir de una pel
 
 Propón a los adolescentes debates o proyectos independientes, o bien un ciclo de encuentros.
 
-#### Curso optativo «Fundamentos de la Espiral»
+#### Curso optativo «Fundamentos de la Espiral» para escuelas y universidades
 
 El curso es laico y la participación es voluntaria. Puede formar parte de las clases de ciencias sociales, ética o filosofía, o impartirse como actividad independiente.
 

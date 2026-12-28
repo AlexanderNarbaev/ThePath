@@ -2,7 +2,7 @@
 lang: es
 module_number: 9
 title: "Psicología y salud"
-subtitle: "Cómo prevenir el agotamiento y acompañar a quien ha vivido un trauma"
+subtitle: "Cómo prevenir el agotamiento y abordar el trauma colectivo"
 version: "1.1"
 ---
 
@@ -14,11 +14,18 @@ Todas las prácticas de este módulo son voluntarias. La comunidad puede ayudar 
 
 ### Otros módulos
 
-El Canon (0) define los límites éticos. Los módulos 2 y 5 tratan la responsabilidad y la reparación del daño. Para organizar actividades, repartir tareas y respetar tradiciones locales, consulta los módulos 3, 4 y 11.
+- El módulo 0 (Canon) presenta los axiomas, las prohibiciones, los principios y la relación con el Estado.
+- El módulo 2 aborda la ética del poder y del uso de la fuerza, y cómo tratar el sentimiento de culpa.
+- El módulo 3 explica el silencio apofático y las actividades en contacto con la tierra.
+- El módulo 4 trata la rotación de funciones y la vida comunitaria bajo la represión.
+- El módulo 5 explica los círculos de reconciliación y el apoyo a quienes han sufrido un trauma.
+- El módulo 11 aborda la sensibilidad cultural y el ubuntu.
 
 ## 1. Cómo describimos el bienestar
 
 ### 1.1. El modelo PERMA de Martin Seligman
+
+Seligman distingue cinco aspectos del bienestar. La tabla propone ejemplos para la comunidad.
 
 | Aspecto | Qué significa | Ejemplo en la comunidad |
 |---|---|---|
@@ -26,11 +33,11 @@ El Canon (0) define los límites éticos. Los módulos 2 y 5 tratan la responsab
 | E. Implicación | Concentrarse tanto en una actividad que se pierde la noción del tiempo | Ejercicios de atención, retiros |
 | R. Relaciones | Vínculos y apoyo | Círculos de empatía, Asamblea de la Razón, cuidados Ubuntu |
 | M. Sentido | Sentirse parte de algo más amplio | Mito del Primer Nodo, proyectos compartidos, servicio |
-| A. Logro | Percibir lo que se ha aprendido y avanzado | Compromisos personales y mentoría |
+| A. Logro | Percibir lo que se ha aprendido y avanzado | Grados de pertenencia y mentoría |
 
 ### 1.2. Crecimiento postraumático
 
-Después de una experiencia traumática, algunas personas se acercan a su familia, cambian de oficio o descubren fortalezas que desconocían. Otras cuentan que aprecian más la vida o que cambió su experiencia espiritual.
+Después de una experiencia traumática, algunas personas valoran más a sus seres queridos, cambian de oficio o descubren fortalezas que desconocían. Otras cuentan que aprecian más la vida o que cambió su experiencia espiritual.
 
 Alguien puede pasar años de duelo sin encontrar nada bueno en lo ocurrido. Evita pedirle que extraiga una lección de su pérdida.
 
@@ -48,12 +55,12 @@ Estas señales por sí solas no permiten diagnosticar nada. Pregunta qué le gus
 
 ### 2.2. Un ejemplo para distribuir la carga
 
-Los plazos sirven para organizar sustituciones. Cada persona se recupera a su ritmo.
+Los plazos sirven para organizar sustituciones. Nadie sabe de antemano cuánto tardará la persona en recuperarse.
 
 | Etapa | Qué puedes hacer | Plazo orientativo |
 |---|---|---|
 | Pausa | Delega tus turnos, descansa, sal a caminar. Si quieres tranquilidad, aparta el teléfono unas horas. | 3 días |
-| Revisión | Habla con un mentor o terapeuta sobre lo que más te desgasta y a qué podrías renunciar. | 1 a 2 semanas |
+| Revisión | Habla con un mentor o psicólogo sobre lo que más te desgasta y a qué podrías renunciar. | 1 a 2 semanas |
 | Regreso | Cuando te sientas en condiciones, empieza con una tarea ligera y reserva días de descanso desde el principio. | 1 mes |
 
 ### 2.3. Prevención en la comunidad
@@ -66,11 +73,11 @@ Los plazos sirven para organizar sustituciones. Cada persona se recupera a su ri
 
 ## 3. Depresión, anhedonia y ansiedad
 
-### 3.1. Activación conductual
+### 3.1. Activación conductual ante la depresión y la anhedonia
 
 La anhedonia es la pérdida del placer que antes daban ciertas actividades. A veces ayuda probar una acción pequeña, aunque aún falten ganas.
 
-Si salir de casa te cuesta, hoy podrías abrir la puerta. Otro día quizá te apetezca detenerte en el umbral o dar cinco pasos fuera. Observa cómo te has sentido. Si el desánimo o la falta de interés interfieren en tu día a día, busca atención profesional.
+Si salir de casa te cuesta, hoy podrías abrir la puerta. Otro día quizá te apetezca detenerte en el umbral o dar cinco pasos fuera. Observa qué lograste hacer y cómo te has sentido. Si el desánimo o la falta de interés interfieren en tu día a día, busca atención profesional.
 
 ### 3.2. Volver al presente cuando sientes ansiedad
 
@@ -119,29 +126,33 @@ Pregunta a la persona a quién quiere tener cerca y qué costumbres le importan.
 
 ### 7.1. Qué cambia para el grupo
 
-Un suceso puede alterar la confianza entre vecinos y la sensación compartida de seguridad. El efecto varía de una persona a otra. Evita dar por hecho que todas necesitan hablar de lo ocurrido.
+Tras una guerra, un genocidio, un desplazamiento forzoso, un atentado o un terremoto, las personas pueden perder la confianza incluso en sus vecinos. También hay que reconstruir la vida cotidiana. ¿Con quién puedo dejar a mi hijo? ¿Dónde podemos reunirnos mañana si la casa quedó destruida?
 
 ### 7.2. Cómo ayudar
 
-Los plazos son orientativos. Si alguien apenas puede comer o dormir, sufre ataques de pánico o revive la experiencia una y otra vez, ayúdale a contactar con un profesional sin esperar a que pase un mes.
+Los plazos son orientativos. Si alguien apenas puede comer o dormir, sufre ataques de pánico o revive la experiencia una y otra vez, ayúdale a contactar con un médico sin esperar a que pase un mes.
 
 **Primeras 72 horas**
 
 1. Contacta con los servicios de emergencia y sigue sus indicaciones. Cuando sea seguro, ayuda a conseguir refugio, agua, alimentos y atención sanitaria.
 2. Facilita el contacto con sus seres queridos según lo acordado en el módulo 4.
-3. Para ofrecer primeros auxilios psicológicos, pregunta si puedes quedarte. Habla con calma y ofrece agua, una manta o ayuda para llamar a alguien. Respeta el silencio. Evita exigir detalles, pedirle que se calme o comparar su pérdida con otras. Promete solo lo que puedas cumplir, por ejemplo «Me quedaré hasta que llegue tu hermana».
+3. Ofrece primeros auxilios psicológicos.
+   - Pregunta si puedes quedarte. No pidas detalles de lo sucedido.
+   - Habla con calma y ofrece agua, una manta o ayuda para llamar a alguien.
+   - Promete solo lo que puedas cumplir. «Me quedaré hasta que llegue tu hermana».
+   - Evita pedirle que se calme o comparar su pérdida con la de otra persona.
 
 **Primeras dos semanas**
 
 1. Si hay interés, organiza un círculo de empatía cada día o cada dos días. Se puede asistir en silencio.
-2. Preparen comidas juntos. Para empezar a limpiar la zona, esperen a que los equipos de emergencia confirmen que es seguro.
+2. Cocina en compañía de otras personas. Espera la autorización de los equipos de emergencia antes de limpiar la zona.
 3. Procura que los niños puedan jugar, dibujar o escuchar cuentos con adultos de confianza.
 
 **Meses siguientes**
 
 1. Pregunta a las familias si quieren hacer un homenaje, plantar un árbol o encender velas.
 2. Para un Libro de la Memoria, pide permisos separados para registrar cada relato y para compartirlo. Acuerda con quien lo cuenta cómo figurará su nombre.
-3. Mantén el apoyo para consultas y desplazamientos, también para quien empiece a tener dificultades más tarde.
+3. Ofrece ayuda para pagar las consultas y los desplazamientos, también para quien empiece a tener dificultades más tarde.
 
 ### 7.3. La recuperación
 
@@ -160,12 +171,12 @@ Para la Espiral, la guerra representa un fracaso de la razón y de la ética. Es
 1. Ofrece un círculo de empatía con alguien que conozca el trauma de combate. Un especialista puede compartir la facilitación.
 2. Propón alternativas a hablar, como trabajar en el huerto o compartir un rato de silencio (módulo 3).
 3. En el rito voluntario de «Dejar la carga», cada persona escribe lo que le preocupa. Puede guardárselo.
-4. Invita a participar en un arreglo o una cena y facilita que quien lo necesite se marche antes.
+4. Invita a ayudar con reparaciones o a preparar la cena y facilita que quien lo necesite se marche antes.
 5. Si alguien lo solicita, reserva tiempo para hablar de lo ocurrido. El Canon admite la defensa ante una amenaza directa, inminente y demostrada contra la vida y exige una revisión pública. La venganza y la obediencia a una orden criminal quedan fuera de esa excepción.
 
 ### 8.3. Responsabilidad del Estado
 
-La Espiral pide a los Estados que ofrezcan rehabilitación psicológica y acceso a terapia a los veteranos y que financien la investigación del trauma de combate. La comunidad puede acompañar a las personas entre consultas.
+La Espiral pide a los Estados programas de rehabilitación para veteranos, financiación para investigar el trauma de combate y acceso a terapias de calidad. La comunidad puede colaborar ofreciendo apoyo informal.
 
 ## 9. Profesionales que se enfrentan a la violencia
 
@@ -173,7 +184,7 @@ Personal sanitario, de rescate, policial, de bomberos y de servicios sociales, a
 
 ### 9.1. Prevención
 
-1. Al menos una vez al mes, revisa los casos difíciles en supervisión con colegas o con un mentor con formación psicológica. Respeta la confidencialidad.
+1. Al menos una vez al mes, revisa los casos difíciles en supervisión con colegas o con un mentor que tenga la preparación necesaria. Respeta la confidencialidad.
 2. Al terminar el turno, prueba el rito de «Quitarse el uniforme». Lávate las manos, cámbiate de ropa y respira tres veces sin esfuerzo. Puedes decirte «Dejo aquí el dolor ajeno. Vuelvo a casa».
 3. Acuerda de antemano quién puede relevarte tras una guardia difícil.
 
@@ -187,9 +198,9 @@ Cuando hablar abiertamente acarrea castigos, se aprende a decir una cosa en casa
 
 - Busca a unas pocas personas de confianza, dentro o fuera de la comunidad.
 - Lleva un diario solo si las anotaciones no ponen a nadie en peligro.
-- Ayúdense cuando sea seguro. El módulo 4 aborda la respuesta colectiva a las amenazas.
+- Busca formas seguras de ayuda mutua. El módulo 4 aborda la respuesta colectiva a las amenazas.
 
-## 11. Lista de comprobación de la comunidad
+## 11. Lista de comprobación del bienestar psicológico de la comunidad
 
 - [ ] Se realiza al menos una encuesta anónima al año sobre bienestar psicológico.
 - [ ] Hay al menos un círculo de cuidados de cuatro a seis personas.
@@ -202,18 +213,20 @@ Cuando hablar abiertamente acarrea castigos, se aprende a decir una cosa en casa
 
 ## Preguntas frecuentes
 
-### ¿Es agotamiento laboral o solo cansancio?
+### 1. ¿Es agotamiento laboral o solo cansancio?
 
 Un fin de semana no basta para saberlo. Piensa cómo ha cambiado tu trabajo estos meses. Si siempre te tocan turnos extra, pide revisar el horario. Si el cansancio persiste o interfiere con tu vida, consulta con un médico para valorar otras causas.
 
-### ¿Se puede reparar un trauma que atraviesa generaciones?
+### 2. ¿Se puede reparar un trauma que atraviesa generaciones?
 
 Algunas familias guardan silencio durante décadas. Si las personas mayores quieren contar su historia, deja que decidan quién podrá oírla o leerla. Consulta el Libro de la Memoria del apartado 7.
 
-### ¿Cómo ayudar a un veterano que violó las prohibiciones y ahora sufre?
+### 3. ¿Cómo ayudar a un veterano que infringió las prohibiciones durante la guerra y ahora sufre?
 
-Escucha y ayuda a buscar un profesional con experiencia en veteranos. No prometas encubrir lo sucedido. Protege a las víctimas y sigue el apartado 8 del módulo 5. Incluso después de la expulsión, la persona puede recibir ayuda.
+Escucha y ayuda a buscar un profesional con experiencia en la atención a veteranos. No prometas encubrir lo sucedido. Protege a las víctimas y sigue el apartado 8 del módulo 5. Incluso después de la expulsión, la persona puede recibir ayuda.
 
-### ¿Y si no encuentro un terapeuta que comparta los principios de la Espiral?
+### 4. ¿Y si no encuentro un terapeuta que comparta los principios de la Espiral?
 
-Busca a alguien con experiencia en tu problema que respete tus decisiones. En la primera sesión, pregunta por el método, el respeto a tus valores y los límites de la confidencialidad. Si no hay un profesional adecuado cerca, consulta la posibilidad de sesiones a distancia.
+Un profesional puede tener otras convicciones. Busca a alguien con experiencia en tu problema que respete tus decisiones. En la primera sesión, pregunta por el método, el respeto a tus valores y los límites de la confidencialidad. Si no hay un profesional adecuado cerca, consulta la posibilidad de sesiones a distancia.
+
+*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye un enlace a la colección completa de módulos.*

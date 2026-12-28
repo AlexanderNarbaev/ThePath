@@ -7,7 +7,7 @@ lang: en
 
 ## What we can test
 
-Can you finish a chapter without losing your place if you turn off notifications? You can try it and see. Whether to spend the evening reading when a friend is waiting for your call is a different question.
+Can you finish a chapter without losing your place if you turn off notifications? You can try it and see. Whether to spend the evening reading when a friend is waiting for your call is a choice only you can make.
 
 The Canon starts with two axioms. Our actions as conscious beings have real consequences, and the future is open to our choices. Preserving consciousness is one of the Spiral’s four principles. Experience can tell us whether a particular practice helps us live by that choice. If it gets in the way, we can change the practice.
 
@@ -15,7 +15,7 @@ The Canon starts with two axioms. Our actions as conscious beings have real cons
 
 The entropy of an isolated system cannot decrease. A living organism exchanges matter and energy with its surroundings. It can maintain internal order while the total entropy of the organism and its surroundings increases.
 
-In *What Is Life?* (1944), Erwin Schrödinger described this as feeding on "negative entropy." Ilya Prigogine studied how patterns such as chemical waves can persist far from equilibrium. Physicists call them dissipative structures.
+In *What Is Life?* (1944), Erwin Schrödinger described this as feeding on "negative entropy." Ilya Prigogine studied how patterns such as chemical waves arise and persist far from equilibrium. Physicists call them dissipative structures.
 
 The Spiral uses "negentropy" as a metaphor. Sorting through scattered notes might reveal why a joint project fell apart. You cannot measure the value of that discovery in units of entropy. Even in information theory, Shannon entropy measures uncertainty about a message before it arrives. It tells us nothing about the meaning of the message.
 
@@ -26,12 +26,12 @@ You pick up your phone to check the time. Ten minutes later you're still scrolli
 Try one of the Digital Shield practices over a few evenings.
 
 1. Pick something you regularly do, such as reading. Note how often you stop and why.
-2. Another evening, read for the same amount of time with nonessential notifications off. Leave a way for people close to you to reach you in an emergency.
+2. Another evening, repeat the activity for the same amount of time with nonessential notifications off. Leave a way for people close to you to reach you in an emergency.
 3. Compare your notes. Could you follow the author's argument? Did you check your phone more often for fear of missing a call?
 
 Studies of attention practices call for similar care. In 2011, Britta Hölzel, Sara Lazar and colleagues reported increased gray matter concentration in the left hippocampus after an eight-week mindfulness course. In 2022, Tammi Kral and colleagues pooled two randomized trials with 218 participants. After the course they found no statistically significant differences in structural brain changes between participants taking the course and the control groups.
 
-We have little basis for promising specific changes in brain structure after eight weeks. To find out whether reading feels easier, pay attention to what happens when you read.
+These findings give us no basis for promising specific changes in brain structure after eight weeks. To find out whether reading feels easier, pay attention to what happens when you read.
 
 ## 3. Evolutionary ethics and cooperation
 

@@ -6,330 +6,346 @@ lang: de
 version: '1.1'
 ---
 
-Ein Mitglied leiht sich ein Werkzeug und gibt es kaputt zurück. Der Besitzer muss bis Freitag einen Job erledigen. Wer wird die Reparatur bezahlen, und wo kann sie für die nächsten drei Tage einen Ersatz finden? Ein Versöhnungskreis könnte mit diesem Gespräch beginnen.
+Ein Mitglied der Gemeinschaft leiht sich ein Werkzeug und gibt es kaputt zurück. Die Besitzerin muss ihre Arbeit bis Freitag abschließen. Wer bezahlt die Reparatur und wo bekommt sie für die nächsten drei Tage Ersatz? Mit diesem Gespräch kann ein Versöhnungskreis beginnen.
 
-Wenn Menschen in Gefahr sind, geh in Sicherheit und rufe um Hilfe. Verzögern Sie niemals den Notruf für eine interne Überprüfung.
+Sind Menschen in Gefahr, sorgt zuerst für ihre Sicherheit und ruft Hilfe. Wartet mit dem Notruf nicht auf eine interne Klärung.
 
 ### Verwandte Module
 
-- Modul 0 (Kanon) behandelt die Verbote und die Rolle des Staates.
-- Modul 2 (Ethik) legt die Größenordnung der Konsequenzen dar. Modul 3 (Praktikum) behandelt die Planung eines Meetings.
+- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
+- Modul 2 (Ethik) – abgestufte Folgen von Verstößen. Modul 3 (Praktiken) – ein Treffen organisieren.
 - Modul 4 (Resilienz) – Krisenpläne, die Gemeinschaft unter einem repressiven Staat.
 - Modul 9 (Psychologie) — Arbeit mit Trauma, Burnout, kulturelle Sensibilität.
 
-## Abschnitt 1. Die Philosophie der restaurativen Gerechtigkeit
+## Abschnitt 1. Die Philosophie der wiederherstellenden Gerechtigkeit
 
-### 1.1. Was ein Kreis entscheiden kann
+### 1.1. Welche Fragen im Kreis geklärt werden
 
 | Frage | Wer entscheidet |
 |----------|-------------|
-| Was ist passiert und was ist jetzt nötig? | Die geschädigte Person beschreibt die Auswirkungen und was sie braucht |
-| Wie kann der Schaden wiedergutgemacht werden? | Die Parteien vereinbaren Aktionen, Fristen und wie der Fortschritt überprüft werden kann |
-| Wurde die Charta verletzt und was passiert mit der Mitgliedschaft? | Der Rat oder die Generalversammlung folgt § 8 |
-| Ist jemand eines Verbrechens schuldig? | Ein Gericht |
+| Welcher Schaden ist entstanden und was ist jetzt nötig? | Die geschädigte Person beschreibt selbst die Folgen und ihre Bedürfnisse |
+| Wie lässt sich der Schaden wiedergutmachen? | Die Beteiligten vereinbaren konkrete Schritte, Fristen und eine Form der Überprüfung |
+| Liegt ein Verstoß gegen die Satzung vor und was folgt daraus für die Mitgliedschaft? | Der Rat oder die Mitgliederversammlung entscheidet nach dem Verfahren in Abschnitt 8 |
+| Hat sich jemand einer Straftat schuldig gemacht? | Ein Gericht |
 
 ### 1.2. Grundsätze für ein Treffen
 
-Zuerst fragt der Moderator, wer verletzt wurde und wie. Die verantwortliche Person kann eine Entschuldigung, Entschädigung oder Arbeit anbieten, die sie tun kann, um die Dinge zu beheben. Die Gemeinschaft hilft ihnen, diese Versprechen einzuhalten. Niemand muss vergeben oder eine Beziehung wieder aufnehmen.
+Der Moderator klärt zuerst, wem wie geschadet wurde. Wer den Schaden verursacht hat, kann sich entschuldigen, eine Entschädigung anbieten oder eine Arbeit übernehmen, zu der er bereit ist. Die Gemeinschaft hilft dabei, die Vereinbarung einzuhalten. Niemand muss verzeihen oder eine Beziehung wieder aufnehmen.
 
 Die Regeln für die Durchführung eines Kreises sind öffentlich. Die Parteien vereinbaren im Voraus, wer anwesend sein kann und wer das Ergebnis erfahren darf. Vor Beginn erklärt der Moderator die Grenzen der Vertraulichkeit (Abschnitt 9).
 
-## Abschnitt 2. Wann man den Versöhnungskreis benutzt
+## Abschnitt 2. Wann ein Versöhnungskreis infrage kommt
 
-### 2.1. Angemessene Fälle
+### 2.1. Geeignete Fälle
 
-Ein Zirkel kann helfen, kleinere oder mittlere Streitigkeiten zwischen Mitgliedern zu lösen.
+Ein Kreis kann bei kleineren und mittelschweren Konflikten zwischen Mitgliedern der Gemeinschaft helfen.
 
 - Verletzende Bemerkungen, Verleumdungen und Klatsch.
 - Kleiner Diebstahl oder Sachbeschädigung.
-- Gebrochene Verpflichtungen.
-- Verstöße gegen die Charta, die nicht die Drei Verbote beinhalten.
+- Nicht eingehaltene Verpflichtungen.
+- Verstöße gegen die Satzung, die keines der drei Verbote berühren.
 - Meinungsverschiedenheiten in Arbeitsgruppen.
 
-Auch bei einem Streit um Eigentum prüfen Sie zunächst, ob beide Parteien frei sind, abzulehnen.
+Prüft auch bei einem Streit um Gegenstände zuerst, ob beide Seiten die Teilnahme am Treffen aus freien Stücken ablehnen können.
 
-### 2.2. Unangemessene Fälle (erfordern andere Maßnahmen)
+### 2.2. Fälle, die andere Maßnahmen erfordern
 
-- **Ein Verstoß gegen ein Verbot.** Befolgen Sie die Abschnitte 8 und 9. Ein gemeinsamer Kreis kann nur nach einer Gerichtsentscheidung, auf Antrag der geschädigten Person, mit Zustimmung aller und wo das Gesetz es erlaubt, stattfinden.
-- **Sexuelle Gewalt.** Vereinbaren Sie kein Treffen mit dem Täter, bieten Sie medizinische und juristische Hilfe an und einen separaten Unterstützungskreis, wenn die Überlebende einen wünscht. Siehe Abschnitt 9.1 zur Meldung.
-- **Keine freie Einwilligung.** Drohungen, Abhängigkeit von der anderen Partei oder Schwierigkeiten, die Bedingungen eines Treffens zu verstehen, können eine Person daran hindern, eine freie Wahl zu treffen. Halten Sie unter diesen Umständen keinen Kreis.
+- **Verstoß gegen eines der drei Verbote.** Geht nach den Abschnitten 8 und 9 vor. Ein gemeinsamer Kreis kommt erst nach einer Gerichtsentscheidung infrage, und auch dann nur auf Initiative der geschädigten Person, mit Zustimmung aller Beteiligten und soweit das Gesetz es zulässt.
+- **Sexuelle Gewalt.** Organisiert keine Begegnung mit der Person, die die Gewalt ausgeübt hat. Bietet der betroffenen Person medizinische und rechtliche Hilfe und auf Wunsch einen eigenen Unterstützungskreis an. Wie ihr euch an die Polizei wendet, beschreibt Abschnitt 9.1.
+- **Keine freie Zustimmung.** Drohungen, Abhängigkeit von der anderen Seite oder die Unfähigkeit, die Bedingungen des Treffens zu verstehen, können eine freie Entscheidung unmöglich machen. Dann findet kein Kreis statt.
 
 ### 2.3. Einwilligung
 
-Jede Partei kann ohne Angabe von Gründen ablehnen, auch während eines Meetings. Der Moderator stoppt dann den Kreis. Die Ablehnung ist weder ein Beweis für Schuld noch ein Grund für die Ausweisung.
+Jede Seite kann ohne Angabe von Gründen ablehnen oder ihre Zustimmung während des Treffens zurückziehen. Der Moderator beendet dann den Kreis. Die Ablehnung allein ist weder ein Schuldbeweis noch ein Grund für den Ausschluss.
 
 ## Abschnitt 3. Separate Unterstützungskreise
 
-Bevor ein gemeinsames Treffen geplant wird, bietet der Moderator jeder Partei ein separates Gespräch mit vertrauensvollen Personen an. Sie können dieses Angebot annehmen und es so belassen.
+Bevor der Moderator ein gemeinsames Treffen vorbereitet, bietet er jeder Seite ein eigenes Gespräch mit ihren Vertrauenspersonen an. Jeder kann diese Hilfe annehmen und es dabei belassen.
 
-### 3.1. Support Circle für das Opfer
+### 3.1. Unterstützungskreis für die geschädigte Person
 
-- **Teilnehmer:** das Opfer, der Vermittler (einer speziell geschulten oder externen Mediatorin), Vertrauenspersonen des Opfers (nach Wahl, 1–3 Personen). Der Täter ist nicht anwesend.
-- **Zweck:** Das Opfer einen sicheren Raum zu geben, um Schmerz, Wut, Ängste auszudrücken und ihre Bedürfnisse zu formulieren. Kein Druck, keine Urteile.
-- **Ergebnis:** Das Opfer bestimmt, was es zur Wiederherstellung braucht (Entschuldigung, Sicherheitsgarantien, Entschädigung, öffentliches Eingeständnis des Schadens, Aufklärung des Täters) und ob es bereit ist für einen gemeinsamen Versöhnungskreis oder andere Maßnahmen bevorzugt.
+- **Teilnehmer.** Die geschädigte Person, ein eigens geschulter Moderator oder ein externer Mediator und 1–3 von der geschädigten Person gewählte Vertrauenspersonen. Wer den Schaden verursacht hat, ist nicht dabei.
+- **Ziel.** In sicherer Umgebung ohne Druck und Bewertung über Schmerz, Wut und Ängste sprechen und die eigenen Bedürfnisse formulieren können.
+- **Ergebnis.** Die geschädigte Person entscheidet, was sie braucht, um sich zu erholen. Das kann eine Entschuldigung, eine Sicherheitsgarantie, eine Entschädigung, die öffentliche Anerkennung des Schadens oder eine Schulung für die verantwortliche Person sein. Sie entscheidet, ob sie zu einem gemeinsamen Kreis bereit ist oder andere Maßnahmen vorzieht.
 
-### 3.2. Unterstützungskreis für die Täter
+### 3.2. Unterstützungskreis für die Person, die den Schaden verursacht hat
 
-- **Teilnehmer:** der Täter, der Vermittler, Vertrauenspersonen (nach Wahl des Täters).
-- **Zweck:** Hilfestellung, den Schaden ohne Aggression und Verurteilung anzuerkennen. Motive zu verstehen, Verantwortung zu erkennen, Bereitschaft zur Korrektur zu entwickeln.
-- **Ergebnis:** Der Täter formuliert, ob er bereit ist, den Schaden anzuerkennen, sich zu entschuldigen und am gemeinsamen Kreis teilzunehmen.
+- **Teilnehmer.** Die verantwortliche Person, der Moderator und Vertrauenspersonen, die die verantwortliche Person selbst auswählt.
+- **Ziel.** Der Person ohne Aggression und Verurteilung helfen, den Schaden zu erkennen, die eigenen Beweggründe zu verstehen, Verantwortung zu übernehmen und zur Wiedergutmachung bereit zu werden.
+- **Ergebnis.** Die Person sagt, ob sie bereit ist, den Schaden anzuerkennen, sich zu entschuldigen und am gemeinsamen Kreis teilzunehmen.
 
-### 3.3. Beschluss über die Durchführung des Gemeinsamen Kreises
+### 3.3. Entscheidung über einen gemeinsamen Kreis
 
-Der Moderator prüft die Zustimmung der einzelnen Parteien und überlegt, ob ein Treffen sicher wäre. Wenn jemand Zweifel hat, setzt den gemeinsamen Kreis auf die Warteschlange. Support bleibt verfügbar.
+Der Moderator klärt mit jeder Seite einzeln, ob sie einverstanden ist, und prüft, ob das Treffen sicher wäre. Hat auch nur eine Person Zweifel, wird der gemeinsame Kreis verschoben. Unterstützung bleibt verfügbar.
 
 ## Abschnitt 4. Vorbereitung auf den gemeinsamen Versöhnungskreis
 
-### 4.1. Wer nimmt teil
+### 4.1. Wer welche Rolle übernimmt
 
-| Rolle | Wer nimmt es | Was sie tun |
+| Rolle | Wer übernimmt sie? | Aufgaben |
 |---|---|---|
-| Facilitator | Ein geschulter Mentor, der nicht am Streit beteiligt ist | Erklären Sie die Regeln, halten Sie die Zeit ein, stellen Sie Fragen und beenden Sie das Meeting, wenn jemand gefährdet ist. |
-| Geschädigte Person | Wer auch immer den Schaden erlitt | Beschreiben Sie, was passiert ist, wie es sie beeinflusst hat und was helfen würde. |
-| Verantwortlich gemachte Person | Die Person, die die Beschwerde betrifft | Geben Sie ihren Bericht ab, sagen Sie, welche Verantwortung sie akzeptieren und schlagen Sie Wege vor, den Schaden zu beheben. |
-| Unterstützer | Ein oder zwei Personen, denen jede Partei vertraut | Biete Unterstützung an und hilf jeder Person, ihre Gedanken in Worte zu fassen. |
-| Zeugen, falls erforderlich | Menschen mit Wissen aus erster Hand | Beschreiben Sie, was sie beobachtet haben, ohne ein Urteil abzugeben. |
+| Moderator | Ein geschulter Mentor, der am Konflikt nicht beteiligt ist | Den Kreis eröffnen, die Regeln erklären, auf die Zeit achten, Fragen stellen, für eine sichere Atmosphäre sorgen und den Kreis beenden. |
+| Betroffene Person | Wem geschadet wurde | Eigene Gefühle, den Schaden und den Bedarf an Unterstützung zur Erholung beschreiben. |
+| Verantwortliche Person | Wer den Schaden verursacht hat | Die eigene Sicht schildern, erklären, ob man die Schuld anerkennt, und Möglichkeiten der Wiedergutmachung vorschlagen. |
+| Unterstützungskreis | Je 1–2 Vertrauenspersonen pro Seite | Emotionalen Beistand leisten und helfen, Gedanken in Worte zu fassen. |
+| Zeugen (bei Bedarf) | Mitglieder der Gemeinschaft, die etwas zum Vorfall wissen | Beobachtungen ohne Wertung schildern. |
 
-Jede Partei wählt, wen sie mitbringt. Wenn der eine vom anderen abhängig ist, laden Sie einen externen Mediator ein und bewerten Sie das Risiko von Druck unter vier Augen.
+Die Beteiligten entscheiden selbst. Ist eine Seite von der anderen abhängig, zieht einen externen Mediator hinzu und prüft gesondert, ob Druck ausgeübt werden könnte.
 
-### 4.2. Vor dem Treffen
+### 4.2. Vorgespräche
 
-Nimm dir 30 bis 60 Minuten Zeit, um mit jeder Partei privat zu sprechen. Erklären Sie, wie der Kreis funktioniert, einschließlich der Möglichkeit, eine Pause einzulegen oder zu verlassen. Fragen Sie, worauf sie hoffen und was sie beunruhigt. Bespreche, was du tun kannst, wenn die Emotionen hoch sind.
+Vor dem gemeinsamen Kreis spricht der Moderator mit jeder Seite einzeln (je 30–60 Minuten). Diese Gespräche haben sechs Aufgaben.
 
-Fragen Sie die Person, der Schaden zugefügt wurde: „Was würde Ihnen jetzt helfen?“ Fragen Sie den anderen: „Bist du bereit, den Schaden anzuerkennen und ihn zu beheben?“
+- Die Grundsätze der wiederherstellenden Gerechtigkeit erklären.
+- Sicherstellen, dass beide Seiten freiwillig teilnehmen.
+- Erwartungen, Befürchtungen und Bedürfnisse klären.
+- Auf die Gefühle vorbereiten, die im Gespräch aufkommen können.
+- Die geschädigte Person fragen „Was würde Ihnen jetzt helfen?“
+- Die verantwortliche Person fragen „Bist du bereit, den Schaden anzuerkennen und wiedergutzumachen?“
 
-Halten Sie ein Treffen nur ab, wenn beide Parteien ausdrücklich zustimmen.
+Das gemeinsame Treffen findet nur statt, wenn beide Seiten ausdrücklich zugestimmt haben.
 
 ### 4.3. Raum und Symbole
 
 - **Ort:** Ein gemütlicher Raum, Stühle im Kreis (ohne Tische, um Barrieren zu vermeiden).
-- **Mittelpunkt des Kreises:** Eine Kerze (Symbol der Wahrheit und Aufmerksamkeit) oder ein sinnvoller Gegenstand.
-- "Sprechendes Stück" (ein Stab, Stein, Plüschtier) — nur die Person, die es hält, kann sprechen. Um den Kreis oder auf Anfrage übergeben.
+- **Mitte des Kreises:** eine Kerze als Symbol für Wahrheit und Aufmerksamkeit oder ein Gegenstand mit persönlicher Bedeutung.
+- **Redegegenstand** (Stab, Stein oder Stofftier). Nur wer ihn in der Hand hält, hat das Wort. Gebt ihn reihum oder auf Wunsch weiter.
 
-## Abschnitt 5. Szenario des gemeinsamen Versöhnungskreises (Schritt für Schritt)
+## Abschnitt 5. Der gemeinsame Versöhnungskreis Schritt für Schritt
 
 **Gesamtdauer:** 1,5 bis 2,5 Stunden.
 
 ### 5.1. Eröffnung (10 Minuten)
-- Begrüße alle und zünde eine Kerze an, wenn die Gruppe eine für das Treffen ausgewählt hat.
-- Erklären Sie, wie Sie eine Pause oder einen Urlaub einlegen können, wer eine schriftliche Vereinbarung sehen wird und wann eine Meldung erforderlich ist. Bitten Sie die Leute, sich abzuwechseln.
+- Der Moderator begrüßt alle. Hat die Gruppe die Kerze als Symbol gewählt, zündet er sie an.
+- Er erinnert daran, wie man um eine Pause bittet oder den Kreis verlässt, wer die schriftliche Vereinbarung einsehen darf und wann der Vorfall gemeldet werden muss. Die Teilnehmer sprechen nacheinander.
 
 ### 5.2. Die betroffene Person spricht (15–20 Minuten)
 
-Gib ihnen das sprechende Stück. Fragen Sie, was passiert ist, wie es sie beeinflusst hat und was sie jetzt brauchen. Alle anderen hören zu, ohne zu unterbrechen.
+- Der Moderator gibt der geschädigten Person den Redegegenstand.
+- Sie schildert, was geschehen ist, wie sie sich fühlt, welchen Schaden sie erlitten hat und was sie braucht, um sich zu erholen.
+- Die verantwortliche Person und die Zeugen hören schweigend zu.
 
-### 5.3. Die andere Partei spricht (15–20 Minuten)
+### 5.3. Die verantwortliche Person spricht (15–20 Minuten)
 
-Fragen Sie nach ihrem Bericht. Wie haben sie sich damals gefühlt? Welchen Schaden erkennen sie? Was sind sie bereit, dagegen zu tun?
+- Sie schildert ihre Sicht. Was hat sie damals empfunden? Erkennt sie den Schaden an? Was ist sie bereit zu tun?
 
 ### 5.4. Fragen aus dem Kreis (10–15 Minuten)
 
-Zeugen und Unterstützer können Fragen stellen, um zu klären, was passiert ist. Hör auf mit allen Anschuldigungen.
+- Zeugen und Vertrauenspersonen aus dem Unterstützungskreis stellen klärende Fragen, ohne Vorwürfe zu erheben.
 
-### 5.5. Gespräch zwischen den Parteien (15–20 Minuten)
+### 5.5. Gespräch zwischen der geschädigten und der verantwortlichen Person (15–20 Minuten)
 
-Bitten Sie jede Person, die andere direkt anzusprechen. Fragen Sie beide, was sie gehört haben und geben Sie der anderen Person die Möglichkeit, Missverständnisse zu korrigieren.
+- Der Moderator lädt die beiden ein, direkt miteinander zu sprechen. Er kann fragen „Was möchtest du der Person, die dir geschadet hat, jetzt sagen?“ und „Was möchtest du der geschädigten Person sagen?“
 
-### 5.6. Einigung erzielen (20–30 Minuten)
-- Nennen Sie für jeden Schritt die verantwortliche Person, legen Sie einen Termin fest und vereinbaren Sie, wie das Ergebnis überprüft wird.
-- Im Beispiel mit dem Werkzeug könnte jemand versprechen: "Ich bringe Ihnen heute bis 18 Uhr einen Ersatz und bezahle die Reparaturrechnung am Freitag."
-- Lesen Sie die Verpflichtungen laut vor und fragen Sie jede Person, ob sie ihre Versprechen halten kann.
+### 5.6. Eine Vereinbarung suchen (20–30 Minuten)
+- Die Beteiligten schlagen Wege zur Wiedergutmachung vor. Für jeden Schritt halten sie fest, wer ihn bis wann übernimmt und wie sich das Ergebnis überprüfen lässt.
+- Im Beispiel mit dem Werkzeug könnte die Vereinbarung lauten „Ich bringe dir heute bis 18 Uhr Ersatz und bezahle am Freitag die Reparaturrechnung.“
+- Der Moderator liest die Vereinbarung vor und fragt jeden Einzelnen, ob er sein Versprechen einhalten kann.
 
 ### 5.7. Abschluss (10 Minuten)
 
-- Wenn die Parteien zustimmen, unterzeichnen sie und der Moderator und setzen einen Termin für die Überprüfung des Fortschritts fest.
-- Ansonsten notieren Sie die offenen Fragen. Das Meeting kann ohne Unterschriften enden.
+- Sind die Beteiligten einverstanden, unterzeichnen sie und der Moderator den Text und legen einen Termin zur Überprüfung fest.
+- Gibt es keine Einigung, hält der Moderator die offenen Fragen fest. Das Treffen kann auch ohne Unterschriften enden.
 
-### 5.8. Nachbeobachtung nach einer bis vier Wochen
+### 5.8. Überprüfung nach 1–4 Wochen
 
-Überprüfe den Fortschritt mit jeder Partei. Wenn jemand eine Frist verpasst hat, frage, was ihm im Weg stand. Ein zweiter Kreis erfordert eine neue Zustimmung von allen. Angelegenheiten, die die Charta betreffen, können an das interne Schiedsverfahren (Abschnitt 11) weitergeleitet werden.
+Der Moderator fragt bei beiden Seiten nach, was gelungen ist. Wurden Fristen versäumt? Klärt, woran es lag. Ein weiterer Kreis setzt die erneute Zustimmung aller Beteiligten voraus. Fragen zur Satzung können an das Schiedsgericht gehen (Abschnitt 11).
 
-## Abschnitt 6. Verhaltenskodex für den Versöhnungskreis-Moderator
+## Abschnitt 6. Verhaltenskodex für die Moderation eines Versöhnungskreises
 
-Wenn du eine enge Bindung zu einer der Parteien hast oder von ihr abhängig bist, bitte jemanden, die Vermittlung zu leisten.
+Ist der Moderator mit einer Seite verbunden oder von ihr abhängig, übertragt die Leitung des Treffens einer anderen Person.
 
-| Prinzip | Was zu tun ist | Was die Linie überschreitet |
+| Grundsatz | Was bedeutet er? | Beispiel für einen Verstoß |
 |---|---|---|
-| Unparteilichkeit | Gib beiden Parteien die gleiche Chance zu sprechen. | Die Seite eines engen Freundes einnehmen. |
-| Zuhören ohne Urteil | Fragen Sie nach Handlungen und ihren Auswirkungen. | „Wisst ihr, wie schlecht ihr euch verhalten habt?“ |
-| Freie Wahl | Lassen Sie jeden Menschen entscheiden, ob er sich entschuldigen oder vergeben soll. | „Wir können nicht fertig werden, bis du dich entschuldigst.“ |
-| Sicherheit | Unterbrechen Sie das Treffen, wenn jemand eine andere Person bedroht, beleidigt oder demütigt. | Jemanden die Person, die verletzt wurde, herunterschreien lassen. |
-| Vertraulichkeit | Vereinbaren Sie, wie mit personenbezogenen Daten umgegangen wird. Erklären Sie die Ausnahmen in Abschnitt 9 vorab. | Details zu einem Familienstreit im Community-Chat veröffentlichen. |
-| Vorbereitung | Zeit halten, Vereinbarungen protokollieren und Diskriminierungen bekämpfen. | Die kulturellen Praktiken eines Teilnehmers abzulehnen. |
+| Neutralität | Keine Partei ergreifen, niemanden bevorzugen und frei von Interessenkonflikten sein | Der Moderator ist ein enger Freund einer der Parteien |
+| Ohne Wertung zuhören | Fragen stellen, auf moralische Urteile wie „Das ist schlecht“ oder „Du liegst falsch“ verzichten | „Begreifst du, wie schrecklich du dich verhalten hast?“ |
+| Keinen Druck ausüben | Schuldeingeständnis, Vergebung und Entschuldigung müssen von den Beteiligten selbst ausgehen | „Du musst dich entschuldigen, sonst hören wir hier nicht auf“ |
+| Sicherheit gewährleisten | Drohungen, Beleidigungen und Demütigungen unterbinden, bei Eskalation den Ablauf stoppen | Der Moderator lässt zu, dass die verantwortliche Person der geschädigten gegenüber laut wird |
+| Vertraulichkeit | Vereinbarungen zum Umgang mit persönlichen Informationen einhalten und die Ausnahmen aus Abschnitt 9 vorher erklären | Einen Familienstreit im Chat der Gemeinschaft nacherzählen |
+| Vorbereitung | Auf die Zeit achten, Vereinbarungen protokollieren und gegen Diskriminierung einschreiten | Die Bräuche einer Seite übergehen |
 
-Beide Parteien können vor Beginn des Kreises einen anderen Moderator anfordern. Wenn jemand den Code während des Meetings knackt, pausieren Sie die Sitzung. Der Rat prüft die Beschwerde und bestellt einen anderen Vermittler oder einen externen Mediator. Wer den Code wiederholt bricht, verliert das Recht, Kreise zu ermöglichen.
+Folgen von Verstößen
 
-## Abschnitt 7. Wie kann man gegen eine Kreisentscheidung Berufung einlegen?
+- Jede Seite kann vor Beginn des Kreises einen anderen Moderator verlangen.
+- Bei einem Verstoß während des Kreises wird das Verfahren unterbrochen. Der Gemeinschaftsrat prüft die Beschwerde und bestellt einen neuen Moderator oder einen externen Mediator.
+- Wer systematisch gegen den Kodex verstößt, darf keine Kreise mehr leiten.
 
-Jede Partei kann den Prozess oder das Ergebnis anfechten, wenn der Moderator Partei ergriffen hat, sich jemand unsicher fühlte, Druck oder Täuschung zur Vereinbarung führte oder wichtige neue Fakten auftauchten.
+## Abschnitt 7. Einwände gegen die Entscheidung eines Versöhnungskreises
 
-1. Schreibe innerhalb von 14 Tagen nach dem Kreis an den Gemeinderat und erkläre, was schief gelaufen ist.
-2. Der Rat hat 7 Tage Zeit, um die Beschwerde zu prüfen. Sie kann den Moderator und die Teilnehmer nach ihren Rechenschaften fragen.
-3. Ist die Beschwerde begründet, lädt der Rat einen externen Mediator ein. Eine weitere Besprechung bedarf der Zustimmung der Parteien. Charterfragen können an interne Schiedsgerichte weitergeleitet werden.
-4. Damit ist die interne Überprüfung beendet. Jeder kann unabhängig von einem Gemeinschaftsverfahren Hilfe bei einem Gericht beantragen.
+Jede Seite kann den Ablauf oder das Ergebnis anfechten, wenn sie einen der folgenden Gründe sieht.
 
-## § 8. Ausschluss eines Mitglieds
+- Die Regeln wurden verletzt, etwa durch Zwang, Parteilichkeit des Moderators oder fehlende Sicherheit.
+- Eine Vereinbarung wurde durch Täuschung oder Druck erzwungen.
+- Neue wesentliche Umstände sind bekannt geworden.
 
-Die Ausweisung ist das letzte Mittel. Es beendet die Mitgliedschaft und die damit verbundenen Rechte. Die Gemeinschaft darf niemals Gewalt anwenden oder die Person in Gefahr bringen.
+Ablauf der Beschwerde
 
-### 8.1. Ausweisungsgründe
+1. **Einreichen.** Die betreffende Seite richtet innerhalb von 14 Tagen nach dem Kreis eine schriftliche, begründete Beschwerde an den Gemeinschaftsrat.
+2. **Prüfung durch den Rat.** Der Rat prüft die Beschwerde innerhalb von 7 Tagen und kann den Moderator und die Teilnehmer um Stellungnahmen bitten.
+3. Ist die Beschwerde begründet, zieht der Rat einen externen Mediator hinzu. Ein weiteres Treffen ist mit Zustimmung der Beteiligten möglich. Interne Satzungsfragen können an das Schiedsgericht gehen.
+4. Damit endet die interne Überprüfung. Unabhängig vom Verfahren in der Gemeinschaft kann jeder ein staatliches Gericht anrufen.
 
-1. Eine bestätigte Verletzung eines Verbots (Level 4 in Modul 2). Die Ausweisung tritt sofort in Kraft.
-2. Ein Mitglied verursacht wiederholt ernsthaften Schaden unter Verletzung der Charta (Stufe 3) und andere Maßnahmen sind gescheitert. Unstimmigkeiten über die Auslegung eines Grundsatzes sind kein Grund für den Ausschluss.
+## Abschnitt 8. Einheitliches Verfahren zum Ausschluss eines Mitglieds
 
-### 8.2. Beschleunigte Verfahren bei Verletzung eines Verbots
+Der Ausschluss ist das letzte Mittel. Er beendet die Mitgliedschaft und alle damit verbundenen Rechte. Die Gemeinschaft wendet keine Gewalt an und gefährdet die persönliche Sicherheit des Menschen nicht.
 
-1. Melde glaubwürdige Informationen sofort an den Rat. Die Meldung an die Strafverfolgungsbehörden hängt nicht vom Ergebnis einer Abstimmung ab (Abschnitt 9).
-2. Der Rat von drei bis fünf Mitgliedern trifft sich innerhalb von 24 Stunden. Er prüft die Beweise und hört die Person an, gegen die die Beschwerde erhoben wurde. Wird der Verstoß nachgewiesen oder eingestanden, bedarf der Ausschluss mindestens zwei Drittel der Stimmen des Rates.
-3. Bei Zweifeln tritt innerhalb von drei Tagen eine Mitgliederversammlung zusammen, um die Aussage und Verteidigung des Mitglieds zu hören. Der Ausschluss bedarf der Zustimmung von zwei Dritteln der anwesenden Mitglieder.
-4. In beiden Fällen kann das Mitglied ein anderes Mitglied wählen, das sich zu seiner Verteidigung äußert. Sie können sich an die Bürgerversammlung der Gemeinde wenden, wenn es eine gibt, oder an eine externe Schlichtung.
+### 8.1. Gründe für einen Ausschluss
 
-Während der Prüfung der Tatsachen trennen Sie Schichten oder beschränken Sie vorübergehend den Zugang zu einem Gefahrenort. Legen Sie eine Zeit für die Überprüfung fest und benennen Sie einen Überprüfer. Beschwerdeführer und Streitparteien können nicht über den Fall urteilen. Um den Verstoß festzustellen, ist eine Zweidrittelmehrheit erforderlich. Der Ausschluss tritt sofort nach Bestätigung ohne zweite Abstimmung über die Verdienste des Mitglieds in Kraft. Wenn die Beweise zu kurz kommen, notieren Sie, was unbewiesen bleibt. Wenn eine falsche Entscheidung aufgehoben wird, stellen Sie die Rechte der Person wieder her und korrigieren Sie die Aufzeichnung mit allen, die die frühere Benachrichtigung erhalten haben.
+1. Ein Verstoß gegen mindestens eines der Verbote ist bestätigt (Stufe 4 in Modul 2). Der Ausschluss tritt sofort in Kraft.
+2. Ein Mitglied verursacht durch systematische Satzungsverstöße schweren Schaden (Stufe 3), und andere Maßnahmen haben nicht geholfen. Uneinigkeit über die Auslegung eines Prinzips allein rechtfertigt keinen Ausschluss.
 
-### 8.3. Sonstige Ausweisungsgründe
+### 8.2. Beschleunigtes Verfahren bei einem Verstoß gegen ein Verbot
 
-1. Der Vorstand, der Kreiskoordinator oder eine Gruppe, die mindestens 10% der Mitglieder vertritt, kann den Ausschluss vorschlagen.
-2. Innerhalb von 14 Tagen hört der Rat oder die Mitgliederversammlung das Mitglied und seine Zeugen an.
-3. Der Ausschluss erfordert zwei Drittel der Stimmen des Rates. Verweist der Rat die Sache an die Generalversammlung, so gilt dort die gleiche Schwelle.
-4. Ein ausgeschlossenes Mitglied kann sich an die Bürgerversammlung oder einen externen Schiedsrichter wenden.
+1. Informiert den Rat sofort, sobald euch verlässliche Angaben vorliegen. Die Meldung an die Strafverfolgungsbehörden hängt nicht vom Ergebnis einer Abstimmung ab (Abschnitt 9).
+2. Der Rat aus 3–5 Personen tritt innerhalb von 24 Stunden zusammen. Er prüft die Belege und hört das Mitglied an, gegen das sich die Beschwerde richtet. Selbst bei eindeutigen Belegen oder einem Geständnis müssen mindestens zwei Drittel der Ratsmitglieder bestätigen, dass der Verstoß vorliegt.
+3. Bleiben Zweifel, wird innerhalb von drei Tagen die Mitgliederversammlung einberufen. Sie hört die Zeugenaussagen und die Argumente zur Verteidigung des Mitglieds an. Um den Verstoß festzustellen, sind zwei Drittel der Stimmen der anwesenden Mitglieder erforderlich.
+4. In beiden Phasen kann das Mitglied ein anderes Mitglied der Gemeinschaft zu seiner Verteidigung wählen. Die Entscheidung kann vor der Bürgerversammlung, sofern es eine gibt, oder vor einem externen Schiedsgericht angefochten werden.
 
-## Abschnitt 9. Interaktion mit dem staatlichen Justizwesen
+Bis zur Klärung könnt ihr die Schichten trennen und den Zugang zum Ort der Gefahr vorübergehend beschränken. Legt fest, wer diese Maßnahmen bis wann überprüft. Wer Beschwerde eingelegt hat oder am Streit beteiligt ist, entscheidet nicht über den Fall. Die Zweidrittelmehrheit ist nötig, um den Verstoß festzustellen. Sobald er bestätigt ist, tritt der Ausschluss automatisch und sofort in Kraft. Eine zweite Abstimmung über die Verdienste des Mitglieds findet nicht statt. Reichen die Belege nicht aus, haltet fest, was sich nicht klären ließ. Wird eine Fehlentscheidung aufgehoben, stellt die Rechte des Mitglieds wieder her und berichtigt den Eintrag bei allen, die die frühere Mitteilung erhalten haben.
 
-Der Kanon erkennt die Befugnis des Staates an, innerhalb der drei Verbote rechtmäßigen Zwang auszuüben. Die Gemeinschaft kann keine strafrechtliche Schuld feststellen oder die Gerechtigkeit behindern.
+### 8.3. Verfahren zum Ausschluss aus anderen Gründen
+
+1. **Antrag.** Der Gemeinschaftsrat, der Koordinator des Kreises oder eine Gruppe von mindestens 10 % der Mitglieder kann den Ausschluss beantragen.
+2. **Anhörung.** Innerhalb von 14 Tagen tritt der Rat oder die Mitgliederversammlung zusammen. Das Mitglied kommt zu Wort und kann Zeugen benennen.
+3. **Abstimmung.** Der Ausschluss erfordert 2/3 der Stimmen des Rats oder, wenn der Rat dies beschließt, der Mitgliederversammlung.
+4. **Anfechtung.** Das ausgeschlossene Mitglied kann sich an die Bürgerversammlung oder einen externen Schiedsrichter wenden.
+
+## Abschnitt 9. Zusammenarbeit mit der staatlichen Justiz
+
+Der Kanon erkennt das Recht des Staates an, unter Wahrung der drei Verbote rechtmäßigen Zwang auszuüben. Die Gemeinschaft entscheidet nicht über strafrechtliche Schuld und behindert die Justiz nicht.
 
 ### 9.1. Wann melden?
 
-- Bei unmittelbarer Gefahr rufen Sie den Rettungsdienst an. Spiralregeln verlangen von Mitgliedern, dass sie einen tatsächlichen oder versuchten Verstoß gegen ein Verbot unverzüglich den Strafverfolgungsbehörden melden.
-- In anderen Fällen, einschließlich sexueller Gewalt, konsultieren Sie einen lokalen Anwalt, um herauszufinden, wer was nach dem Gesetz melden muss. Wenn die Meldung obligatorisch ist, erklären Sie dies der betroffenen Person und helfen Sie ihr, Schutz zu finden. Wenn es keine Meldepflicht gibt, überlasse die Entscheidung ihnen.
-- Mache Hilfe niemals davon abhängig, dass du einem Treffen zustimmst oder eine Polizeianzeige einreichst.
+- Ruft bei unmittelbarer Gefahr die Notdienste. Nach den Regeln der Spirale muss jeder Verstoß gegen eines der Verbote und schon der Versuch unverzüglich den Strafverfolgungsbehörden gemeldet werden.
+- Klärt in anderen Fällen, auch bei sexueller Gewalt, mit einem Juristen vor Ort, wer gesetzlich verpflichtet ist, was zu melden. Ist eine Meldung vorgeschrieben, erklärt dies der betroffenen Person und helft ihr, Schutz zu bekommen. Besteht keine solche Pflicht, entscheidet die betroffene Person selbst, ob sie sich an die Polizei wendet.
+- Macht Hilfe weder von der Zustimmung zu einem Treffen noch von einer Anzeige bei der Polizei abhängig.
 
-### 9.2. Was neben Gerichtsverfahren passieren kann
+### 9.2. Was parallel möglich ist
 
-Biete sofort einen separaten Unterstützungskreis an. In einem zivilrechtlichen Streitfall können die Parteien eine Mediation beantragen. Fragen Sie einen Anwalt, wie eine Vereinbarung formalisiert werden kann und welches Gewicht sie vor Gericht haben kann. Bei Verstößen gegen die Verbote gelten die Einschränkungen in Ziffer 2.2.
+Ihr könnt sofort einen eigenen Unterstützungskreis anbieten. Bei einem zivilrechtlichen Streit können die Parteien einen Mediator hinzuziehen. Klärt mit einem Juristen, wie die Vereinbarung festzuhalten ist und welche Bedeutung sie vor Gericht haben kann. Für Verstöße gegen die Verbote gelten die Einschränkungen aus Abschnitt 2.2.
 
-### 9.3. Wenn Beamte selbst eine Bedrohung darstellen
+### 9.3. Wenn die Gefahr von den Behörden selbst ausgeht
 
-Wenn die Annäherung an bestimmte Beamte Folter oder Vergeltungsmassnahmen riskiert, setzen Sie die Sicherheit der Menschen an erster Stelle. Bitten Sie einen unabhängigen Anwalt, Ihnen zu helfen, einen sicheren, rechtmäßigen Weg zu finden, um das Geschehene zu melden (Modul 4).
+Drohen bei der Meldung an bestimmte Amtsträger Folter oder Vergeltung, hat die Sicherheit der Menschen Vorrang. Sucht mit einem unabhängigen Anwalt einen sicheren und rechtmäßigen Weg, den Vorfall zu melden (Modul 4).
 
-## § 10. Mediation und Vermittlung
+## Abschnitt 10. Mediation als Zwischenschritt
 
-Wenn die Parteien den Streit ohne Zeugen besprechen wollen, bieten Sie eine Mediation an. Mit Zustimmung beider Parteien hört ein neutraler Mediator jeden Bericht an, klärt die Meinungsverschiedenheiten und hilft, die Lösung schriftlich zu fassen. Nach Vereinbarung kann der Mediator Vorschläge ohne persönliches Treffen zwischen ihnen übertragen.
+Möchten die Beteiligten ihren Streit ohne Zeugen besprechen, bietet eine Mediation an. Mit Zustimmung beider Seiten hört ein neutraler Vermittler jede Seite an, hilft, die Streitfrage zu klären, und hält mit ihnen die Lösung schriftlich fest. Nach Absprache kann er Vorschläge zwischen den beiden Seiten übermitteln, ohne dass sie einander persönlich begegnen.
 
-## § 11. Interne Schlichtung
+## Abschnitt 11. Internes Schiedsverfahren
 
-Eine ungelöste Streitigkeit über die Charter oder Sicherheit kann an ein Gremium von drei Mitgliedern ohne Beteiligung am Konflikt gehen. Sie hören beide Seiten an, stellen Fragen und geben innerhalb von drei Tagen eine Mehrheitsentscheidung bekannt.
+Bleibt ein Streit über die Satzung oder die Sicherheit ungelöst, kann er an eine Kommission aus drei unbeteiligten Mitgliedern der Gemeinschaft gehen. Die Kommission hört die Parteien an, stellt Fragen und gibt innerhalb von drei Tagen ihre Mehrheitsentscheidung bekannt.
 
-Im Rahmen seiner Befugnisse gemäß der Charta kann das Gremium den Zugang zu gemeinsam genutzten Ressourcen vorübergehend einschränken, Entschädigungen vorschlagen oder einen vorgeschlagenen Ausschluss zur Überprüfung gemäß Abschnitt 8 überweisen. Sie kann keine Arbeit, Entschuldigungen oder Versöhnung erzwingen. Interne Beschwerden gegen eine Panelentscheidung betreffen Verfahrensfehler.
+Im Rahmen der Satzung kann die Kommission den Zugang zu gemeinsamen Mitteln vorübergehend beschränken, eine Entschädigung vorschlagen oder die Frage eines Ausschlusses zur Prüfung nach Abschnitt 8 weiterleiten. Niemand darf zu Arbeit, Entschuldigung oder Versöhnung gezwungen werden. Bei Verfahrensfehlern kann die Entscheidung der Kommission innerhalb der Gemeinschaft angefochten werden.
 
-## § 12. Nach einer Spaltung oder einem Vertrauensverlust
+## Abschnitt 12. Nach einer Spaltung oder einem Vertrauensverlust
 
-Wenn Neulinge "diese Geschichte" in ihrem ersten Monat hören, während langjährige Mitglieder das Thema jahrelang meiden, dann frage, was ungelöst bleibt.
+Wenn Neulinge schon im ersten Monat „die Geschichte von damals“ hören, während langjährige Mitglieder das Thema seit Jahren meiden, klärt, was noch offen ist.
 
-1. Der Rat nennt das Ereignis, wie ein Datenleck, ohne private Details preiszugeben.
-2. In einem separaten Treffen kann jeder, der möchte, beschreiben, wie es ihn betroffen hat. Für Verantwortungsfragen gibt es ein eigenes Verfahren.
-3. Laden Sie alle ein, die eine Kerze zum Ende der Versammlung anzünden möchten. Schreibe auf, was die Gemeinschaft zu ändern vereinbart hat.
-4. Überprüfen Sie den Fortschritt in den nächsten drei Monaten. Wenn die Geschichte jedes Treffen wieder übernimmt, laden Sie einen externen Moderator ein. Siehe Modul 9 über Unterstützung nach Trauma und Modul 4 über äußeren Druck.
+1. Der Rat benennt das Ereignis, etwa ein Datenleck, ohne persönliche Einzelheiten offenzulegen.
+2. Bei einem eigenen Treffen kann jeder, der möchte, erzählen, wie sich das Ereignis auf ihn ausgewirkt hat. Die Verantwortung wird gesondert geklärt.
+3. Wer möchte, kann zum Abschluss eine Kerze anzünden. Haltet fest, was die Gemeinschaft ändern will.
+4. Prüft in den nächsten drei Monaten, ob die Änderung gelingt. Beherrscht die Geschichte erneut jedes Treffen, ladet einen externen Moderator ein. Hilfe nach einem Trauma beschreibt Modul 9, den Umgang mit äußerem Druck Modul 4.
 
-In einem langwierigen Konflikt zwischen Gemeinschaften sollte eine gemeinsame Sitzung nur dann abgehalten werden, wenn beide daran teilnehmen möchten.
+Bei einem langjährigen Konflikt zwischen zwei Gemeinschaften findet ein gemeinsames Treffen nur im beiderseitigen Einvernehmen statt.
 
-## Abschnitt 13. Checkliste für den Versöhnungskreis-Moderator
+## Abschnitt 13. Checkliste für die Moderation eines Versöhnungskreises
 
 - [ ] Ich habe die Schulung und Zertifizierung absolviert (mindestens acht Stunden plus Praxis).
-- [ ] Ich habe keinen Interessenkonflikt mit einer der Parteien.
-- [ ] Ich habe auf Machtmissverhältnisse geachtet und bei Bedarf einen externen Mediator eingeladen.
-- [ ] Ich sprach mit jeder Partei privat, um die Zustimmung zu bestätigen.
-- [ ] Ich bot beiden Parteien separate Unterstützungskreise an.
-- [ ] Der Raum ist vorbereitet (Kreis, Kerze, Sprechstück, Protokollvorlage).
-- [ ] Ich kenne den Aktionsplan, wenn die Parteien sich weigern, fortzufahren.
-- [ ] Ich habe die Kontakte eines Anwalts und eines Psychologen für Notfälle.
-- [ ] Ich verspreche, mich an den Verhaltenskodex des Facilitatoren zu halten.
+- [ ] Gegenüber keiner der beiden Seiten besteht für mich ein Interessenkonflikt.
+- [ ] Ich habe ein mögliches Machtgefälle geprüft und bei Bedarf einen externen Mediator eingeladen.
+- [ ] Ich habe mich in Vorgesprächen vergewissert, dass beide Seiten freiwillig teilnehmen.
+- [ ] Ich habe beiden Seiten getrennte Unterstützungskreise angeboten.
+- [ ] Der Raum ist vorbereitet (Stuhlkreis, Kerze, Redegegenstand, Protokollvorlage).
+- [ ] Ich weiß, was ich tue, wenn die Beteiligten nicht weitermachen wollen.
+- [ ] Für Notfälle habe ich die Kontaktdaten eines Anwalts und eines Psychologen.
+- [ ] Ich verpflichte mich, den Verhaltenskodex für die Moderation einzuhalten.
 
 ## Abschnitt 14. Häufige Fehler und wie man sie vermeidet
 
-| Fehler | Consequence | Wie man vermeidet |
+| Fehler | Folge | So lässt sich der Fehler vermeiden |
 |---------|-------------|--------------|
-| Der Moderator gibt Ratschläge statt Fragen zu stellen | Druck auf die Parteien | Verwenden Sie nur offene Fragen. |
-| Unterbrechen, abschneiden | Eskalation | Beachten Sie streng die Regel des Sprechstücks. |
-| Zwang zum Vergeben | Sekundärtrauma für das Opfer | Sag niemals "du musst vergeben." |
-| Macht-Ungleichgewicht ignorieren | Missbräuchliche Vereinbarung | Führen Sie separate Kreise durch, laden Sie einen externen Mediator ein. |
-| Mangelnde Nachverfolgung der Einhaltung | Der Konflikt kehrt zurück | Ernennen Sie jemanden, der für die Überwachung verantwortlich ist, setzen Sie Fristen. |
-| Der Kreis wird zu einer Prüfung | Der Täter wird defensiv, der Prozess scheitert | Am Anfang, erinnern Sie sich an die Ziele, moderate Vorwürfe. |
+| Der Moderator gibt Ratschläge, statt zu fragen | Druck auf die Beteiligten | Nur offene Fragen stellen |
+| Anderen ins Wort fallen | Eskalation | Die Regel zum Redegegenstand konsequent einhalten |
+| Verzeihen erzwingen | Erneute Traumatisierung der geschädigten Person | Niemals sagen „Du musst verzeihen“ |
+| Ein Machtgefälle übersehen | Ungerechte Vereinbarung | Getrennte Kreise anbieten und einen externen Mediator einladen |
+| Die Umsetzung nicht prüfen | Der Konflikt kehrt zurück | Zuständigkeit für die Überprüfung und Fristen festlegen |
+| Der Kreis wird zum Tribunal | Die verantwortliche Person geht in die Defensive, das Verfahren scheitert | Anfangs an die Ziele erinnern und bei Vorwürfen moderierend eingreifen |
 
-## Abschnitt 15. Ausbildung von Mentoren zur Unterstützung von Kreisen
+## Abschnitt 15. Ausbildung von Mentoren für die Leitung von Kreisen
 
-Kandidaten müssen mindestens ein Jahr in der Community sein, eine Empfehlung eines Mentors haben und in den letzten zwei Jahren keine Disziplinarmaßnahmen über Level 1 ergriffen haben.
+Wer sich bewirbt, muss seit mindestens einem Jahr am Gemeinschaftsleben teilnehmen und die Empfehlung eines Mentors haben. In den vergangenen zwei Jahren darf gegen die Person keine Disziplinarmaßnahme oberhalb von Stufe 1 verhängt worden sein.
 
-Der Kurs dauert mindestens acht Stunden und beinhaltet praktische Übungen.
+Das Programm umfasst mindestens 8 Stunden Theorie und Praxis.
 
-- Restaurative Justiz und ihre Grenzen.
-- Der Facilitatoren-Kodex, Berufungen und Falldiskussionen.
-- Separate Stützkreise.
-- Machtungleichgewichte erkennen und angehen.
-- Wissen, wann ein Meeting angehalten oder beendet werden muss.
-- Aufzeichnungen führen und Vereinbarungen nachverfolgen.
+- Philosophie der wiederherstellenden Gerechtigkeit und Grenzen der Methode. Was muss ein Kreis nicht leisten?
+- Verhaltenskodex für die Moderation mit Besprechung realer Fälle.
+- Getrennte Unterstützungskreise anleiten.
+- Ein Machtgefälle erkennen und ausgleichen.
+- Mit Eskalation umgehen und das Verfahren stoppen.
+- Protokoll führen und die Umsetzung der Vereinbarungen überprüfen.
 
-Beobachten Sie zwei Kreise und moderieren Sie einen dritten mit einem erfahrenen Kollegen.
+In der Praxis beobachtest du zwei Kreise und moderierst einen dritten gemeinsam mit einem erfahrenen Kollegen.
 
-Überprüfen Sie Fälle mit einem erfahrenen Moderator oder externen Mediator jedes Quartal und nach jedem schwierigen Fall. Der Gemeinderat vergibt die Zertifizierung auf Empfehlung eines Mentors und überprüft sie alle zwei Jahre.
+Besprich in der Supervision jedes Quartal die von dir geleiteten Kreise mit einem erfahrenen Moderator oder einem externen Mediator. Nach jedem schwierigen Fall ist eine Supervision Pflicht.
 
-## § 16. Beispiele und Vorlagen
+Über die Zertifizierung entscheidet der Gemeinschaftsrat auf Vorschlag eines Mentors. Die Zertifizierung wird alle zwei Jahre bestätigt.
 
-### 16.1. Vorlage für eine Versöhnungsvereinbarung
+## Abschnitt 16. Beispiele und Vorlagen
+
+### 16.1. Was in die Vereinbarung gehört
 
 ```
-RÜCKWERTVEREINBARUNG
-Datum: _______________
-Community: _______________
-Moderator: _______________
-
-Die Konfliktparteien:
-  Opfer: _______________
-  Täter: _______________
-
-Die Parteien haben folgende Vereinbarung getroffen:
-
-1. Der Täter erkennt den verursachten Schaden an (kurze Beschreibung: _______________).
-2. Maßnahmen zur Reparatur des Schadens:
-   a. ________________________________________
-   b. ________________________________________
-   c. ________________________________________
-3. Frist für die Fertigstellung: _______________
-4. Verantwortliche Person für die Überwachung der Einhaltung: _______________
-5. Wenn eine Frist verschwindet, verpflichten wir uns: _______________
-6. Unterstützung von der Community und nächstes Check-in Datum: _______________
-
-Unterschriften:
-  Opfer: _______________
-  Täter: _______________
-  Moderator: _______________
+VEREINBARUNG ZUR WIEDERGUTMACHUNG
+Gemeinschaft __________________
+1. Beteiligte und Rollen
+   Geschädigte Person __________________
+   Verantwortliche Person __________________
+   Moderator __________________
+2. Was ist geschehen und welcher Schaden ist entstanden?
+   Ein Satz, dem beide Seiten zustimmen
+   ________________________________________
+3. Was die verantwortliche Person bis wann tut und wie sich
+   die Erfüllung jedes einzelnen Schritts überprüfen lässt
+   a. __________________ bis __________ Nachweis __________________
+   b. __________________ bis __________ Nachweis __________________
+   c. __________________ bis __________ Nachweis __________________
+4. Etwaige Zusagen von Unterstützungskreis und Gemeinschaft __________________
+5. Wer überprüft wann die Umsetzung? __________________
+6. Was tun wir, wenn eine Frist verstreicht? __________________
+   Wann nehmen wir wieder Kontakt auf? __________________
+7. Datum __________________ und Unterschriften
+   Geschädigte Person __________________
+   Verantwortliche Person __________________
+   Moderator __________________
 ```
 
 ### 16.2. Ein Beispiel ohne gemeinsame Sitzung
 
-Ein Mitglied übte immer wieder Druck auf seinen Nachbarn aus. Sie hatte Angst, ihn zu treffen. Der Rat behandelte den Vorfall als eine Angelegenheit der Stufe 3. Sie ging zur Polizei und traf sich zweimal mit ihrem Unterstützungskreis. Sie wollte keinen weiteren Kontakt mit ihrer Nachbarin und Entschädigung für beschädigtes Eigentum.
+Ein Mitglied setzte seine Nachbarin immer wieder unter Druck. Sie hatte Angst vor einer Begegnung mit ihm. Der Rat behandelte den Fall als Verstoß der Stufe 3. Die Frau wandte sich an die Polizei und traf sich zweimal mit ihrem Unterstützungskreis. Sie bat um Schutz vor weiteren Kontakten mit dem Nachbarn und um Ersatz für ihre beschädigten Sachen.
 
-Nachdem die Behörden eine Entscheidung getroffen hatten, stimmte der Nachbar einem separaten Gespräch zu, bezahlte den Schaden und verließ die Gemeinde freiwillig. Es gab keinen gemeinsamen Kreis.
+Nach der Entscheidung der Behörden stimmte der Nachbar einem getrennten Gespräch zu, ersetzte den Schaden und verließ die Gemeinschaft aus eigenem Entschluss. Einen gemeinsamen Kreis gab es nicht.
 
 ## Häufig gestellte Fragen und Praxisfälle
 
-### 1. "Was tun, wenn der Täter sich weigert, am Versöhnungskreis teilzunehmen?"
+### 1. „Was tun, wenn die verantwortliche Person die Teilnahme am Versöhnungskreis ablehnt?“
 
-Akzeptiere die Ablehnung. Fragen Sie die betroffene Person, welche Hilfe sie jetzt braucht. Betrachten Sie Charterfragen separat. Wenn es eine Bedrohung oder ein Verbrechen gibt, folgen Sie Abschnitt 9.
+Akzeptiere die Ablehnung. Frag die geschädigte Person, welche Hilfe sie jetzt braucht. Kläre Streitfragen zur Satzung gesondert. Bei einer Bedrohung oder Straftat gilt Abschnitt 9.
 
-### 2. "Kann ein Versöhnungskreis ein Gericht ersetzen?"
+### 2. „Kann ein Versöhnungskreis ein Gericht ersetzen?“
 
-Nein, die Parteien können sich darauf einigen, wer einen defekten Gegenstand ersetzt. Sie können keine strafrechtliche Schuld feststellen oder eine strafrechtlichen Strafe verhängen.
+Nein. Die Beteiligten können vereinbaren, wer einen kaputten Gegenstand ersetzt. Sie können weder strafrechtliche Schuld feststellen noch eine strafrechtliche Sanktion verhängen.
 
-### 3. "Was ist, wenn das Opfer Angst hat, den Täter zu treffen, auch in einem Kreis?"
+### 3. „Was, wenn die geschädigte Person auch im Kreis Angst vor einer Begegnung mit der verantwortlichen Person hat?“
 
-Stornieren Sie die gemeinsame Besprechung. Bieten Sie separaten Support an (Abschnitt 3). Auch eine schriftliche Entschuldigung über einen Vermittler bedarf der Zustimmung des Empfängers.
+Sagt das gemeinsame Treffen ab. Bietet getrennte Unterstützung an (Abschnitt 3). Übermittelt auch eine schriftliche Entschuldigung durch einen Vermittler nur, wenn die Person, an die sie gerichtet ist, zustimmt.
 
-### 4. "Was ist, wenn die Entscheidung des Zirkels einer der Parteien unfair erscheint?"
+### 4. „Was kann eine Seite tun, wenn sie die Entscheidung des Kreises für ungerecht hält?“
 
-Erklären Sie, wer Druck ausgeübt hat, welche Informationen zurückgehalten wurden oder welche neuen Fakten aufgetaucht sind. Reagieren Sie innerhalb von 14 Tagen nach der Sitzung. Der Rat hat sieben Tage Zeit, um ihn zu überprüfen (Abschnitt 7).
+Beschreibe in der Beschwerde, wer Druck ausgeübt hat, welche Informationen verschwiegen wurden oder welche neuen Umstände bekannt geworden sind. Dafür hast du nach dem Treffen 14 Tage Zeit. Der Rat prüft die Beschwerde innerhalb von 7 Tagen (Abschnitt 7).
 
-### 5. "Wie löst man Konflikte in einer Gemeinschaft, in der es ein Macht-Ungleichgewicht gibt (z.B. ein Chef und ein Untergeordneter)?"
+### 5. „Wie lösen wir Konflikte bei einem Machtgefälle, etwa zwischen einem Vorgesetzten und einem Mitarbeiter?“
 
-Bitten Sie einen externen Mediator, mit jeder Person privat zu sprechen. Könnte der Mitarbeiter ablehnen, ohne seinen Job zu riskieren? Wenn sie Vergeltung fürchten, halten sie keinen Kreis. Wenn beide freiwillig zustimmen, lassen Sie den Mitarbeiter zuerst sprechen und notieren Sie nachprüfbare Verpflichtungen des Vorgesetzten.
+Bittet einen externen Mediator, mit jedem Einzelnen zu sprechen. Kann der Mitarbeiter ablehnen, ohne seinen Arbeitsplatz zu riskieren? Befürchtet er Nachteile, findet kein Kreis statt. Stimmen beide freiwillig zu, lasst den Mitarbeiter zuerst sprechen und haltet überprüfbare Zusagen des Vorgesetzten fest.
 
-*Dieses Dokument ist Teil des Systems "Spirale des Bewusstseins". Achten Sie bei der Verteilung darauf, einen Verweis auf den vollständigen Satz von Modulen einzuschließen.*
+*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*
