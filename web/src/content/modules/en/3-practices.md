@@ -302,6 +302,8 @@ Practitioners voluntarily take on four commitments at their deep joining ceremon
 
 ### 9.1 Obligatory Commitments of a Practitioner
 
+Anyone can take a day of retreat in the ordinary annual cycle or try a short break from screens without joining. The schedule below is for someone choosing the 48-hour joining ceremony. They may give up the additional commitments and remain a Follower. Helping a newcomer cannot replace training to work with children or people in crisis (Modules 9 and 10).
+
 | Commitment | Description |
 |-----|-------------|
 | Daily Hour | At least 60 minutes of practice per day (apophatic silence, deep reading, reflection). |

@@ -31,7 +31,8 @@ const term = topic ?? 'ThePath' + Astro.url.pathname.slice(BASE_PATH.length);
       s.setAttribute('data-emit-metadata', '0');
       s.setAttribute('data-input-position', 'bottom');
       s.setAttribute('data-theme', theme);
-      s.setAttribute('data-lang', lang);
+      // В giscus китайский обозначен как zh-CN, интерфейса на хинди пока нет.
+      s.setAttribute('data-lang', lang === 'zh' ? 'zh-CN' : lang === 'hi' ? 'en' : lang);
       s.setAttribute('data-loading', 'lazy');
       s.crossOrigin = 'anonymous';
       s.async = true;

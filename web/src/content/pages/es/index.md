@@ -12,4 +12,4 @@ Vuelves a la misma pregunta desde otro ángulo. Al principio te distraía la pan
 
 El [Canon](/es/modules/0-canon/) fija límites al ejercicio del poder. La Espiral también tiene un [mito de origen](/es/modules/1-cosmology/) que puedes leer como una parábola. Personas con distintas creencias o sin religión pueden trabajar juntas.
 
-[Cómo nació la Espiral y qué queda por comprobar](/es/project/)
+[Tratado. ¿Para qué avanzar?](/es/treatise/) · [Cómo llegar a un acuerdo](/es/project/)

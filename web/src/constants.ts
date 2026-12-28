@@ -4,5 +4,5 @@ export const SITE_URL = 'https://alexandernarbaev.github.io';
 export const GOATCOUNTER_ORIGIN = BASE_PATH === '/thepath'
   ? 'https://thepath-gitverse.goatcounter.com'
   : 'https://alex-narbaev.goatcounter.com';
-export const LOCALES = ['ru', 'en', 'es'] as const;
+export const LOCALES = ['ru', 'en', 'es', 'fr', 'de', 'pt', 'zh', 'ar', 'hi'] as const;
 export type Lang = (typeof LOCALES)[number];

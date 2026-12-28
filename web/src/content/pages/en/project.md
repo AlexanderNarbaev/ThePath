@@ -1,18 +1,10 @@
 ---
 lang: en
-title: "How the Spiral began"
-description: "The original question, the limits of the Canon and a way to test one agreement in your group."
+title: "Making a decision together"
+description: "Share shifts at a workshop, hear objections and check after two weeks whose needs the schedule missed."
 ---
 
-In March 2026, Alexandr Narbaev wondered what a religion for everyone might look like. The question changed as he realised how much people could do together without agreeing on the origins of the universe. If we disagree about the soul, can we still agree on what we must never do to another person?
-
-## From the Path to the Spiral
-
-April drafts of the Path laid out a short list of prohibitions and four principles of Flourishing. One question lingered. What would bring those principles to mind when you were scared or held someone else’s fate in your hands?
-
-In May the project grew to include [the story of the First Node](/en/modules/1-cosmology/), [daily practices](/en/modules/3-practices/) and [a study of power](/en/modules/8-politics/). The Spiral of Consciousness took shape. The same limits should apply to a person, a group and a state. The more power you have, the more important it is to give people a chance to disagree with you.
-
-Alexandr wrote the first drafts on his own with the help of language models. The reading lists and comparisons of traditions still need checking against primary sources. The communities, funds and councils described here are proposals. This site has no evidence yet of a functioning network or of the benefits it might bring.
+Four neighbours vote unanimously to open a workshop on Saturdays. A fifth looks after his father that day. Must he take a shift? The four can commit their own time. For the fifth, their decision is an invitation.
 
 ## What can change?
 

@@ -1,0 +1,37 @@
+---
+import { getEntry, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getLangPaths } from '@/utils/static-paths';
+import { t, type Lang } from '@/i18n/ui';
+
+export const getStaticPaths = getLangPaths;
+const lang = Astro.params.lang as Lang;
+const page = await getEntry('pages', lang + '/treatise');
+if (!page) throw new Error('Нет трактата для ' + lang);
+const { Content, headings } = await render(page);
+---
+<BaseLayout lang={lang} title={page.data.title} description={page.data.description} ogType="article">
+  <article class="reading">
+    <div class="meta-label">{t('nav.treatise', lang)}</div>
+    <h1>{page.data.title}</h1>
+    <details>
+      <summary>{t('treatise.contents', lang)}</summary>
+      <nav aria-label={t('treatise.contents', lang)}>
+        {headings.filter(h => h.depth === 2).map(h => <a href={'#' + h.slug}>{h.text}</a>)}
+      </nav>
+    </details>
+    <Content />
+  </article>
+</BaseLayout>
+<style>
+  article { max-width: 48rem; margin: 0 auto; padding: clamp(2rem,6vw,4rem) 1.4rem; }
+  h1 { font: normal clamp(2.35rem,5vw,3.65rem)/1.18 var(--font-display); margin-block: .5rem 1.4rem; text-wrap: balance; }
+  summary, .meta-label { color: var(--color-gold); }
+  summary { cursor: pointer; padding-block: .85rem; }
+  details { border-block: 1px solid var(--color-border); margin-block-end: 2rem; }
+  nav { display: grid; gap: .35rem; padding-block-end: 1rem; }
+  nav a { color: var(--color-text-secondary); }
+  nav a:hover { text-decoration: underline; }
+  article :global(h2) { scroll-margin-block-start: 6rem; }
+  article :global(h2:target) { text-decoration: underline; text-underline-offset: .2em; }
+</style>

@@ -166,6 +166,8 @@ La expulsión termina con la condición de miembro y los derechos vinculados a e
 3. Si persisten dudas, la asamblea general se reúne en un plazo de tres días. Escucha testimonios y la defensa del miembro. Se precisan dos tercios de los votos de los presentes para expulsarlo.
 4. En ambas fases, el miembro puede elegir a otra persona de la comunidad para su defensa. Puede recurrir a la asamblea cívica, si existe, o al arbitraje externo.
 
+Durante la investigación pueden separar turnos o restringir temporalmente el acceso al lugar de riesgo. Fijen la fecha de revisión y quién la hará. Quien denuncie o sea parte del conflicto no puede juzgarlo. Se necesitan dos tercios de los votos para dar por probada la infracción. Una vez confirmada, la expulsión es inmediata y no hay otra votación sobre los méritos personales. Si faltan pruebas, indiquen qué sigue sin demostrarse. Si se revoca una decisión errónea, restituyan los derechos y comuniquen la rectificación a quienes recibieron el aviso anterior.
+
 ### 8.3. Otros motivos
 
 El consejo, el coordinador del círculo o un grupo de al menos el 10 % de los miembros puede proponer la expulsión. Dentro de los 14 días siguientes, el consejo o la asamblea escucha al miembro y a sus testigos. Se requieren dos tercios de los votos del consejo o, si este lo remite a la asamblea, de la asamblea general. Se puede recurrir ante la asamblea cívica o un árbitro externo.

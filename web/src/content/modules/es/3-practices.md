@@ -269,6 +269,8 @@ Al ingresar como Practicante se asumen voluntariamente cuatro compromisos. Ningu
 
 ### 9.1. Los compromisos del Practicante
 
+Cualquiera puede dedicar un día al retiro anual ordinario o probar una pausa breve de las pantallas sin ingresar. El horario siguiente corresponde a quien elige el ingreso de 48 horas. Puede dejar los compromisos adicionales y seguir como Seguidor. Orientar a alguien nuevo no sustituye la formación para trabajar con menores o personas en crisis (módulos 9 y 10).
+
 | Compromiso | En qué consiste |
 |------------|-----------------|
 | Una hora diaria | Al menos 60 minutos de práctica al día, por ejemplo de silencio apofático, lectura atenta o reflexión |

@@ -17,6 +17,6 @@ export const GET: APIRoute = ({ params }) => {
     theme_color: '#e6c17b',
     icons: [{ src: `${BASE_PATH}/favicon.ico`, sizes: '32x32', type: 'image/x-icon' }],
     lang,
-    dir: 'ltr',
+    dir: lang === 'ar' ? 'rtl' : 'ltr',
   });
 };

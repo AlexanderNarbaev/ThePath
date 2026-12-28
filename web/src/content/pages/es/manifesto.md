@@ -52,3 +52,5 @@ Defendemos la participación ciudadana pacífica, las decisiones transparentes y
 Puedes [probar la práctica](/es/#practices) por tu cuenta. Si te apetece conversar, cuenta en la [comunidad](/es/community/) una ocasión en que cambiaste de opinión después de escuchar a otra persona. A veces cuesta más cambiar una decisión que defenderla.
 
 *La participación es voluntaria. Puedes marcharte en cualquier momento. Licencia CC BY-SA 4.0.*
+
+[¿Para qué avanzar?](/es/treatise/)

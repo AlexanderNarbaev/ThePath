@@ -7,7 +7,7 @@ export const getStaticPaths = getLangPaths;
 
 export const GET: APIRoute = ({ params }) => {
   const lang = params.lang as Lang;
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" lang="${lang}">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" lang="${lang}" direction="${lang === 'ar' ? 'rtl' : 'ltr'}">
   <rect width="1200" height="630" fill="#0a0a14"/>
   <circle cx="600" cy="235" r="165" fill="none" stroke="#e6c17b" stroke-width="3" opacity="0.6"/>
   <path d="M600 70 Q760 235 600 400 Q440 235 600 70" fill="none" stroke="#e6c17b" stroke-width="2.5" opacity="0.8"/>

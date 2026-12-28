@@ -35,7 +35,7 @@ The Spiral proposes different procedures for communities and governments. A circ
 
 Each sociocratic circle has a defined remit. Members look for a decision that nobody has a reasoned objection to.
 
-- The base circle, or general assembly, includes all members. It approves the charter and sets common goals.
+- The general assembly (base circle) consists of all full members. It approves the charter and sets common goals. Each Follower and Practitioner has one vote. Guests and Sympathizers may speak at open meetings. Discussion at a Gathering of Reason alone cannot amend the charter.
 - Operational circles run projects such as the garden or workshop.
 - The mentors' circle supports members and looks after the quality of practice.
 - The coordinators' circle helps groups work together.

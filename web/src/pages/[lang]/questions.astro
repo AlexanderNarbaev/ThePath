@@ -1,4 +1,5 @@
 ---
+import { BASE_PATH } from '@/constants';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getLangPaths } from '../../utils/static-paths';
 import { t, type Lang } from '../../i18n/ui';
@@ -22,6 +23,7 @@ const faqs = [
   <div class="content">
     <h1>{t('faq.title', lang)}</h1>
     <p class="faq-desc">{t('faq.description', lang)}</p>
+    <p><a href={BASE_PATH + '/' + lang + '/treatise/'}>{t('treatise.contents', lang)} ↗</a></p>
     <div class="faq-list">
       {faqs.map((item) => (
         <details class="faq-item">

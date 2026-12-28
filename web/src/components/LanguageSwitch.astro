@@ -6,23 +6,42 @@ import { localizedPath } from '@/utils/static-paths';
 const { lang, currentPath } = Astro.props as { lang: Lang; currentPath: string };
 ---
 
-<div class="lang-switch" role="group" aria-label={t('language.choose', lang)}>
-  {LOCALES.map((code) => (
-    <a
-      href={localizedPath(currentPath, code)}
-      lang={code}
-      hreflang={code}
-      aria-label={t('language.name', code)}
-      title={t('language.name', code)}
-      aria-current={code === lang ? 'page' : undefined}
-      class="lang-link"
-    >{code.toUpperCase()}</a>
-  ))}
-</div>
-
+<details class="lang-switch">
+  <summary aria-label={t('language.choose', lang)}>{lang.toUpperCase()}</summary>
+  <div role="group" aria-label={t('language.choose', lang)}>
+    {LOCALES.map((code) => (
+      <a
+        href={localizedPath(currentPath, code)}
+        lang={code}
+        dir="auto"
+        hreflang={code}
+        aria-current={code === lang ? 'page' : undefined}
+        class="lang-link"
+      >{t('language.name', code)}</a>
+    ))}
+  </div>
+</details>
+<script>
+  for (const switcher of document.querySelectorAll<HTMLDetailsElement>('.lang-switch')) {
+    document.addEventListener('click', event => {
+      if (event.target instanceof Node && !switcher.contains(event.target)) switcher.open = false;
+    });
+    switcher.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      switcher.open = false;
+      switcher.querySelector('summary')?.focus();
+    });
+    switcher.addEventListener('focusout', event => {
+      if (event.relatedTarget instanceof Node && !switcher.contains(event.relatedTarget)) switcher.open = false;
+    });
+  }
+</script>
 <style>
-  .lang-switch { display: flex; align-items: center; gap: 0.125rem; font-size: 0.8rem; font-weight: 600; }
-  .lang-link { padding: 0.35rem 0.5rem; border-radius: 5px; color: var(--color-text-secondary); text-decoration: none; }
-  .lang-link:hover { background: var(--color-bg-secondary); color: var(--color-text-primary); }
+  .lang-switch { position: relative; font-size: .95rem; font-weight: 600; }
+  summary { cursor: pointer; padding: .5rem; }
+  .lang-switch div { position: absolute; top: 100%; inset-inline-end: -2rem; z-index: 60; padding: .4rem; border: 1px solid var(--color-border); background: var(--color-bg-primary); box-shadow: 0 8px 20px #0002; border-radius: .7rem; width: 10rem; max-height: min(68dvh,28rem); overflow-y: auto; }
+  .lang-link { display: block; padding: .55rem .7rem; border-radius: .35rem; color: var(--color-text-primary); text-align: start; }
+  .lang-link:hover { background: var(--color-bg-secondary); }
   .lang-link[aria-current] { background: var(--color-accent); color: var(--color-bg-primary); }
+  @media (max-width: 500px) { .lang-switch div { inset-inline-end: -3.5rem; } }
 </style>

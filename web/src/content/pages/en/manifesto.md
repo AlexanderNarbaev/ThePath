@@ -52,3 +52,5 @@ We support peaceful civic action, open decisions and regular changes of leadersh
 You can [try the practice](/en/#practices) on your own. If you’d like company, bring one example to the [community](/en/community/) of a time you changed your mind after listening to someone. Changing a decision can be harder than defending it.
 
 *Participation is voluntary. You can leave at any time. Licensed under CC BY-SA 4.0.*
+
+[What is progress for?](/en/treatise/)
