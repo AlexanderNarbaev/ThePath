@@ -37,6 +37,10 @@ class Page(HTMLParser):
         self.in_pre = False
         self.chapters = []
         self.contents = []
+        self.objections = []
+        self.objection_links = []
+        self.in_objection = False
+        self.objection_parts = []
         self.article = []
         self.prose_depth = 0
         markup = file.read_text(encoding="utf-8")
@@ -79,6 +83,12 @@ class Page(HTMLParser):
                 self.chapter_sizes.append(Counter())
             if tag == "details" and "brief" in (attrs.get("class") or "").split():
                 self.brief = True
+            if tag == "details" and "objection" in (attrs.get("class") or "").split():
+                self.in_objection = True
+                self.objections.append((len(self.chapters), attrs.get("id")))
+                self.objection_parts.append(Counter())
+            if self.in_objection and tag in {"summary", "p"}:
+                self.objection_parts[-1][tag] += 1
             if self.brief and tag == "p":
                 self.brief_paragraphs += 1
             if tag == "span" and (attrs.get("id") or "").startswith("13-"):
@@ -88,7 +98,11 @@ class Page(HTMLParser):
             if tag == "a" and attrs.get("href", "").startswith("https://"):
                 self.references.append(attrs["href"])
             if tag == "a" and (attrs.get("href") or "").startswith("#"):
-                self.contents.append(unquote(attrs["href"][1:]))
+                target = unquote(attrs["href"][1:])
+                if target.startswith("objection-"):
+                    self.objection_links.append(target)
+                else:
+                    self.contents.append(target)
         if tag == "h1":
             self.h1 += 1
         if "id" in attrs:
@@ -112,6 +126,7 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "details":
             self.brief = False
+            self.in_objection = False
         if tag == "pre":
             self.in_pre = False
         if tag == "p":
@@ -146,6 +161,11 @@ for path, page in pages.items():
             errors.append(f"{path} — оглавление должно вести ко всем 18 главам по порядку")
         if rest == "treatise/":
             original = pages[f"{BASE}/ru/treatise/"]
+            expected = [(n, f"objection-{n}") for n in (1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 15, 16, 17)]
+            if page.objections != expected or page.objection_links != [name for _, name in expected]:
+                errors.append(f"{path} — проверьте главы, адреса и порядок 14 возражений")
+            if any(parts != Counter(summary=1, p=2) for parts in page.objection_parts):
+                errors.append(f"{path} — у каждого возражения должен быть вопрос и два абзаца")
             if page.brief_paragraphs != 3 or page.old_conclusion != 17:
                 errors.append(f"{path} — проверьте краткую версию и старую ссылку на заключение")
             if page.chapter_sizes != original.chapter_sizes or any(not c["p"] for c in page.chapter_sizes):

@@ -61,3 +61,30 @@ test('Перевод сохраняет ссылки на материалы и 
     }
   }
 });
+
+test('Возражения сохраняют номер главы, вопрос, аргументы и отсылки к источникам', () => {
+  const expected = [1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 15, 16, 17];
+  const sources = {
+    1: /22\.59/, 2: /81:28–29/, 3: /13\.18/, 7: /Te Mana Raraunga/,
+    12: /8[:,]34–36/, 16: /5[:,]12–15/,
+  };
+  for (const lang of Object.keys(choice)) {
+    const chapters = read('pages/' + lang + '/treatise.md').split(/^## /m);
+    assert.equal(chapters.length, 19, lang);
+    const found = [];
+    const questions = new Set();
+    for (const [index, chapter] of chapters.entries()) {
+      const blocks = chapter.matchAll(/<details class="objection" id="objection-(\d+)">\s*<summary>([^<]+)<\/summary>([\s\S]*?)<\/details>/g);
+      for (const [, number, question, body] of blocks) {
+        assert.equal(Number(number), index, lang + '/' + number);
+        assert.ok(question.trim());
+        questions.add(question.trim());
+        assert.equal(body.trim().split(/\n\s*\n/).length, 2, lang + '/' + number);
+        if (sources[number]) assert.match(body, sources[number], lang + '/' + number);
+        found.push(index);
+      }
+    }
+    assert.deepEqual(found, expected, lang);
+    assert.equal(questions.size, expected.length, lang);
+  }
+});
