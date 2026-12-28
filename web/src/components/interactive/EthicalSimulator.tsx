@@ -149,6 +149,7 @@ function readResult(params: URLSearchParams): Scores | null {
 }
 
 export default function EthicalSimulator({ lang }: Props) {
+  const [ready, setReady] = useState(false);
   const [step, setStep] = useState<'start' | number | 'result'>('start');
   const [scores, setScores] = useState<Scores>([0, 0, 0]);
   const [history, setHistory] = useState<Scores[]>([]);
@@ -156,6 +157,7 @@ export default function EthicalSimulator({ lang }: Props) {
   const [showLink, setShowLink] = useState(false);
 
   useEffect(() => {
+    setReady(true);
     const shared = readResult(new URLSearchParams(window.location.search));
     if (shared) {
       setScores(shared);
@@ -214,7 +216,9 @@ export default function EthicalSimulator({ lang }: Props) {
       <div class="simulator">
         <h1>{t('simulator.title', lang)}</h1>
         <p class="sim-subtitle">{t('simulator.subtitle', lang)}</p>
-        <button class="sim-btn" onClick={() => setStep(0)}>{t('simulator.start', lang)}</button>
+        <button class="sim-btn" disabled={!ready} aria-busy={!ready} onClick={() => setStep(0)}>
+          {t(ready ? 'simulator.start' : 'simulator.loading', lang)}
+        </button>
       </div>
     );
   }
