@@ -284,47 +284,47 @@ export const terms: Record<Lang, Entry>[] = [
     ru: {
       term: 'Три запрета',
       definition:
-        'Не убивай умышленно, не пытай, не порабощай. Только первый запрет допускает исключение при прямой, неминуемой и доказанной угрозе своей или чужой жизни. Община обязана затем публично разобрать случившееся. От соблюдения этих границ зависит возможность сотрудничать.',
+        'Не убивай умышленно, не пытай, не порабощай. Только первый запрет допускает исключение при прямой, неминуемой и доказанной угрозе своей или чужой жизни. Община обязана затем публично разобрать случившееся. Эти границы защищают право каждого решать, участвовать ли в общем деле.',
     },
     en: {
       term: 'Three Prohibitions',
       definition:
-        'Do not kill intentionally, do not torture and do not enslave. Only the first prohibition allows an exception, for a direct, imminent, proven threat to your life or someone else’s. A public review by the community must follow. Cooperation depends on respecting these limits.',
+        'Do not kill intentionally, do not torture and do not enslave. Only the first prohibition allows an exception, for a direct, imminent, proven threat to your life or someone else’s. A public review by the community must follow. These limits protect everyone’s right to decide whether to take part.',
     },
     es: {
       term: 'Tres prohibiciones',
       definition:
-        'No mates de forma intencionada, no tortures y no esclavices. Solo la primera admite una excepción ante una amenaza directa, inminente y demostrada contra tu vida o la de otra persona. Después, la comunidad debe examinar el caso en público. Para la Espiral, de estos límites depende la cooperación.',
+        'No mates de forma intencionada, no tortures y no esclavices. Solo la primera admite una excepción ante una amenaza directa, inminente y demostrada contra tu vida o la de otra persona. Después, la comunidad debe examinar el caso en público. Estos límites protegen el derecho de cada persona a decidir si participa.',
     },
     fr: {
       term: 'Les trois interdits',
       definition:
-        'Ne tuez pas intentionnellement. Ne torturez personne. Ne réduisez personne en esclavage. Seul le premier interdit admet une exception en cas de menace directe, imminente et avérée pour votre vie ou celle d’autrui. La communauté doit ensuite examiner les faits publiquement. La coopération dépend du respect de ces limites.',
+        'Ne tuez pas intentionnellement. Ne torturez personne. Ne réduisez personne en esclavage. Seul le premier interdit admet une exception en cas de menace directe, imminente et avérée pour votre vie ou celle d’autrui. La communauté doit ensuite examiner les faits publiquement. Ces limites protègent le droit de chacun de décider de sa participation.',
     },
     de: {
       term: 'Drei Verbote',
       definition:
-        'Töte nicht vorsätzlich. Foltere niemanden. Versklave niemanden. Nur die erste Regel lässt eine Ausnahme zu, wenn dein Leben oder das eines anderen Menschen direkt, unmittelbar und nachweislich bedroht ist. Die Gemeinschaft muss den Vorfall anschließend öffentlich prüfen. Zusammenarbeit setzt die Achtung dieser Grenzen voraus.',
+        'Töte nicht vorsätzlich. Foltere niemanden. Versklave niemanden. Nur die erste Regel lässt eine Ausnahme zu, wenn dein Leben oder das eines anderen Menschen direkt, unmittelbar und nachweislich bedroht ist. Die Gemeinschaft muss den Vorfall anschließend öffentlich prüfen. Diese Grenzen schützen das Recht jedes Einzelnen, selbst über die Teilnahme zu entscheiden.',
     },
     pt: {
       term: 'Três proibições',
       definition:
-        'Não mate intencionalmente, não torture e não escravize. Só a primeira proibição admite exceção, em caso de ameaça direta, iminente e comprovada à sua vida ou à de outra pessoa. A comunidade deve depois examinar o caso em público. A cooperação depende do respeito a esses limites.',
+        'Não mate intencionalmente, não torture e não escravize. Só a primeira proibição admite exceção, em caso de ameaça direta, iminente e comprovada à sua vida ou à de outra pessoa. A comunidade deve depois examinar o caso em público. Esses limites protegem o direito de cada pessoa de decidir se participa.',
     },
     zh: {
       term: '三条禁令',
       definition:
-        '不得故意杀人，不得施行酷刑，不得奴役他人。只有第一条允许例外，前提是有证据证明自己或他人的生命受到直接且迫在眉睫的威胁。事后社群必须公开审查此事。能否合作取决于人们是否守住这些界限。',
+        '不得故意杀人，不得施行酷刑，不得奴役他人。只有第一条允许例外，前提是有证据证明自己或他人的生命受到直接且迫在眉睫的威胁。事后社群必须公开审查此事。这些界限保障每个人自行决定是否参与的权利。',
     },
     ar: {
       term: 'المحظورات الثلاثة',
       definition:
-        'لا تقتل عمدًا، ولا تعذّب أحدًا، ولا تستعبد أحدًا. وحده الحظر الأول يقبل استثناءً عند وجود خطر مباشر ووشيك ومثبت على حياتك أو حياة غيرك. وعلى الجماعة أن تراجع ما حدث علنًا بعد ذلك. ويتوقّف إمكان التعاون على احترام هذه الحدود.',
+        'لا تقتل عمدًا، ولا تعذّب أحدًا، ولا تستعبد أحدًا. وحده الحظر الأول يقبل استثناءً عند وجود خطر مباشر ووشيك ومثبت على حياتك أو حياة غيرك. وعلى الجماعة أن تراجع ما حدث علنًا بعد ذلك. تحمي هذه الحدود حقّ كلّ إنسان في أن يقرّر هل يشارك أم لا.',
     },
     hi: {
       term: 'तीन निषेध',
       definition:
-        'जानबूझकर किसी की जान न लें। किसी को यातना न दें। किसी को गुलाम न बनाएँ। केवल पहले निषेध में अपवाद है, जब अपनी या किसी और की जान को सीधा, आसन्न और प्रमाणित ख़तरा हो। बाद में समुदाय को घटना की सार्वजनिक समीक्षा करनी होगी। इन सीमाओं का सम्मान ही सहयोग को संभव बनाता है।',
+        'जानबूझकर किसी की जान न लें। किसी को यातना न दें। किसी को गुलाम न बनाएँ। केवल पहले निषेध में अपवाद है, जब अपनी या किसी और की जान को सीधा, आसन्न और प्रमाणित ख़तरा हो। बाद में समुदाय को घटना की सार्वजनिक समीक्षा करनी होगी। ये सीमाएँ हर व्यक्ति के इस हक़ की रक्षा करती हैं कि वह ख़ुद तय करे कि उसे हिस्सा लेना है या नहीं।',
     },
   },
   {
@@ -553,7 +553,7 @@ export const terms: Record<Lang, Entry>[] = [
     ru: {
       term: 'Симпатизант',
       definition:
-        'Первый уровень принадлежности: принимает аксиомы и запреты, практикует по желанию. Без обязательств.',
+        'Первый уровень принадлежности: принимает аксиомы и запреты, выбирает практики по желанию. Дополнительных обязательств нет.',
     },
     en: {
       term: 'Sympathizer',
@@ -595,47 +595,47 @@ export const terms: Record<Lang, Entry>[] = [
     ru: {
       term: 'Последователь',
       definition:
-        'После двухчасового вступления и Слов выбора человек становится полноправным членом общины. Может голосовать и участвовать в закрытых собраниях. Встреча для знакомства не заменяет вступление.',
+        'После добровольного двухчасового вступления со Словами выбора и приёма общим собранием человек получает полное членство и один голос. Он может участвовать в закрытых собраниях. Знакомство не заменяет вступление.',
     },
     en: {
       term: 'Follower',
       definition:
-        'After the two-hour joining ceremony and the Words of Choice, a person becomes a full member. They can vote and attend closed meetings. The introductory meeting is separate.',
+        'After the voluntary two-hour joining ceremony with the Words of Choice and admission by the general assembly, each full member has one vote and can attend closed meetings. The introductory meeting is separate.',
     },
     es: {
       term: 'Seguidor',
       definition:
-        'Tras el ingreso de dos horas y las Palabras de elección, la persona es miembro de pleno derecho. Puede votar y asistir a las asambleas cerradas. La reunión de presentación es aparte.',
+        'Tras el ingreso voluntario de dos horas con las Palabras de elección y la admisión por la asamblea general, cada miembro de pleno derecho tiene un voto y puede asistir a reuniones cerradas. La presentación es un encuentro aparte.',
     },
     fr: {
       term: 'Adepte',
       definition:
-        'Après le rite d’adhésion de deux heures et les Paroles du choix, la personne devient membre à part entière. Elle peut voter et assister aux réunions réservées aux membres. La rencontre de présentation ne remplace pas l’adhésion.',
+        'Après l’adhésion volontaire de deux heures avec les Paroles du choix et l’admission par l’assemblée générale, chaque membre de plein droit dispose d’une voix et peut assister aux réunions réservées aux membres. La rencontre de présentation est distincte.',
     },
     de: {
       term: 'Anhänger',
       definition:
-        'Wer die zweistündige Aufnahme durchläuft und die Worte der Entscheidung spricht, wird Vollmitglied. Damit darf man abstimmen und an geschlossenen Versammlungen teilnehmen. Das Kennenlernen ersetzt die Aufnahme nicht.',
+        'Nach der freiwilligen zweistündigen Aufnahme mit den Worten der Entscheidung und der Aufnahme durch die Mitgliederversammlung hat jedes Vollmitglied eine Stimme und Zugang zu geschlossenen Sitzungen. Das Kennenlernen findet gesondert statt.',
     },
     pt: {
       term: 'Seguidor',
       definition:
-        'Quem participa da cerimônia de adesão de duas horas e diz as Palavras de Escolha torna-se membro de pleno direito. Pode votar e participar das reuniões reservadas aos membros. O encontro de apresentação não substitui a adesão.',
+        'Após a adesão voluntária de duas horas com as Palavras de Escolha e a admissão pela assembleia geral, cada membro pleno tem um voto e pode participar de reuniões fechadas. O encontro de apresentação é separado.',
     },
     zh: {
       term: '追随者',
       definition:
-        '参加两小时的入会仪式并说出《选择之词》后，追随者成为享有完整权利的社群成员，可以投票和参加内部会议。初次见面会不能代替入会仪式。',
+        '自愿参加两小时的入会仪式，表达《选择之词》，经成员大会接纳后，成为正式成员，享有一票表决权，可参加内部会议。初次见面会不能代替入会仪式。',
     },
     ar: {
       term: 'متابع',
       definition:
-        'يصبح المتابع عضوًا كامل العضوية بعد مراسم الانضمام التي تستغرق ساعتين والنطق بكلمات الاختيار. يحقّ له التصويت وحضور اللقاءات المغلقة. ولقاء التعارف لا يغني عن الانضمام.',
+        'بعد مراسم الانضمام الطوعي التي تستغرق ساعتين وتتضمّن كلمات الاختيار وقبول الجمعيّة العامّة للعضو، يتمتّع بعضويّة كاملة وصوت واحد وله حضور الاجتماعات المغلقة. لقاء التعارف منفصل عن ذلك.',
     },
     hi: {
       term: 'अनुयायी',
       definition:
-        'दो घंटे की प्रवेश प्रक्रिया पूरी करके और चुनाव के शब्द बोलकर व्यक्ति समुदाय का पूर्ण सदस्य बनता है। उसे वोट देने और केवल सदस्यों की बैठकों में आने का अधिकार मिलता है। परिचय की बैठक से सदस्यता नहीं मिलती।',
+        'चुनाव के शब्दों के साथ दो घंटे की स्वैच्छिक प्रवेश प्रक्रिया और आम सभा की मंज़ूरी के बाद व्यक्ति पूर्ण सदस्य बनता है। उसे एक वोट और बंद बैठकों में भाग लेने का अधिकार है। परिचय की बैठक अलग है।',
     },
   },
   {

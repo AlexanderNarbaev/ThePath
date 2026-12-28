@@ -10,7 +10,7 @@ Asumir la responsabilidad implica saber a quién afectará la decisión, escucha
 
 ## Qué nos une
 
-Nuestros actos tienen consecuencias. El futuro sigue abierto. De estas dos ideas parte el [Canon](/es/modules/0-canon/). Llama «Nodo consciente» a cada persona. Cada uno ve lo que pasa desde su lugar y comparte la responsabilidad de lo que ocurra después.
+Nuestros actos tienen consecuencias. El futuro sigue abierto. De estas dos ideas parte el [Canon](/es/modules/0-canon/). Llama «Nodo consciente» a cada persona. Cada uno ve lo que pasa desde su lugar y comparte la responsabilidad de lo que ocurra después. Lo importante para el trabajo en común es que nuestras decisiones influyen en el futuro. Podemos discrepar sobre el destino y asumir juntos la responsabilidad de nuestros actos.
 
 El mito de la Espiral llama a nuestra época la Gran Prueba. ¿Qué pasa con nuestra atención cuando alguien gana dinero por cada minuto de más que pasamos frente a una pantalla? Si un funcionario dice que un programa informático denegó una ayuda, ¿quién responde por esa decisión? Podemos hablar de estas preguntas con personas de cualquier creencia. Para participar basta con querer buscar respuestas en común.
 

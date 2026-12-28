@@ -10,7 +10,7 @@ Taking responsibility means knowing who will live with our decision, listening t
 
 ## What holds us together
 
-Our actions have consequences. The future is open. The [Canon](/en/modules/0-canon/) starts with those two ideas. It calls each of us a “Conscious Node”, someone with a particular view of events and a share of responsibility for what happens next.
+Our actions have consequences. The future is open. The [Canon](/en/modules/0-canon/) starts with those two ideas. It calls each of us a “Conscious Node”, someone with a particular view of events and a share of responsibility for what happens next. What matters when we work together is that our choices shape the future. We can disagree about fate and still share responsibility for our actions.
 
 The Spiral’s founding story calls our time the Great Trial. What happens to our attention when someone earns money for every extra minute we spend on a screen? Who answers for a refusal of aid when a public official says a computer made the decision? People of any faith or none can work through these questions together. All it takes to join in is a willingness to explore them together.
 

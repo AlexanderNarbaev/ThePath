@@ -26,7 +26,7 @@ Averigua quién definió la tarea y cómo mide el equipo el éxito. Si la admini
 
 | Prohibición | Qué excluye |
 |-------------|-------------|
-| No mates de forma intencionada | Crear o emplear sistemas de armas letales totalmente autónomas (LAWS), algoritmos que inciten a la violencia masiva o armas que no dejen tiempo para que una persona evalúe la decisión |
+| No mates de forma intencionada | Crear o emplear sistemas de armas autónomas letales (LAWS), algoritmos que inciten a la violencia masiva o armas que no dejen tiempo para que una persona valore si su decisión es ética |
 | No tortures | Usar la tecnología para atormentar, humillar o intimidar deliberadamente a personas sometidas a vigilancia constante |
 | No esclavices | Imponer la identificación biométrica o los implantes y privar a alguien de servicios esenciales por una puntuación social baja |
 
@@ -55,13 +55,13 @@ La variedad de tareas que resuelve un sistema no permite determinar por sí sola
 |-----------|------------|
 | Explicabilidad | Las decisiones de la IA que afecten a los derechos de una persona deben poder explicarse en lenguaje natural |
 | Rendición de cuentas | Una persona física o jurídica concreta responde por cada decisión. Esa responsabilidad no se puede delegar en la IA |
-| Intervención humana | Una persona debe poder detener, corregir o revocar la decisión del sistema en cualquier momento |
-| Límites a la autonomía | El sistema no puede fijarse objetivos que contradigan los principios éticos acordados por las personas responsables |
+| Intervención humana | Si una decisión te afecta, puedes impugnarla. La persona responsable debe poder detener su ejecución, corregirla o revocarla en cualquier momento |
+| Límites a la autonomía | Las personas fijan los objetivos dentro de los límites de las tres prohibiciones. La IA no puede cambiarlos por su cuenta |
 | No discriminación | La IA no debe reproducir ni agravar los prejuicios por motivos de raza, sexo, edad, religión o condición social |
 
 ### 2.3. Límites al uso militar de la IA
 
-1. **Prohibición de los sistemas de armas autónomas letales (LAWS).** Solo una persona puede decidir emplear fuerza letal. El Canon exige una amenaza directa, inminente y demostrada contra la vida. Después es obligatorio examinar cada caso públicamente.
+1. **Prohibición de los sistemas de armas autónomas letales (LAWS).** Solo una persona puede decidir emplear fuerza letal. El Canon solo lo permite para defender la vida propia o ajena ante una amenaza directa, inminente y demostrada. Después es obligatorio examinar cada caso públicamente.
 2. **Control humano.** Quien opera el sistema necesita tiempo, información y autoridad para comprobar la recomendación y detener la acción. Un botón de confirmación por sí solo no basta.
 3. **Prohibición de ataques preventivos basados en predicciones de la IA.** Una predicción no demuestra que exista una amenaza directa e inminente. Atacar solo por ese motivo vulnera la primera prohibición.
 4. **Tratado internacional.** La Espiral propone que los Estados suscriban un tratado vinculante para prohibir las LAWS, siguiendo el ejemplo de las convenciones sobre armas químicas y biológicas.
@@ -82,7 +82,7 @@ Para la Espiral, las personas, las comunidades y los Estados deben poder decidir
 | Nivel | Quién decide | Qué implica |
 |-------|--------------|-------------|
 | Personal | Cada persona | Saber qué datos se han recogido y poder solicitar su eliminación o traslado |
-| Comunitario | La comunidad de la Espiral | Mantener infraestructura propia y compartir datos con terceros solo con consentimiento. El módulo 4 propone la Fortaleza digital |
+| Comunitario | La comunidad de la Espiral | Infraestructura propia (Fortaleza digital, módulo 4). Para compartir datos personales con terceros hace falta el consentimiento de las personas afectadas. Los avisos obligatorios sobre infracciones se rigen por el apartado 9 del módulo 5 |
 | Estatal | El Estado | Legislar para proteger los datos de la ciudadanía y decidir dónde ubicar la infraestructura crítica |
 
 La soberanía estatal debe respetar la autonomía personal y comunitaria. La Espiral rechaza la vigilancia indiscriminada tanto de los gobiernos como de las empresas.
@@ -97,7 +97,7 @@ Son propuestas éticas. Las leyes de cada país determinan qué derechos reconoc
 | Derecho al olvido | Pedir que se eliminen los datos personales de sistemas públicos y privados |
 | Portabilidad | Obtener los datos en un formato legible por máquina y transferirlos a otro proveedor |
 | Rechazo de la biometría | Negarse a entregar datos biométricos sin perder derechos |
-| Protección frente a la vigilancia masiva | La recogida indiscriminada de datos sin autorización judicial vulnera la tercera prohibición |
+| Protección frente a la vigilancia masiva | La recopilación masiva e indiscriminada de datos vulnera la tercera prohibición. Una orden judicial para un caso concreto no autoriza a vigilar a toda la población |
 | Cifrado | Disponer por defecto de cifrado seguro de extremo a extremo en las comunicaciones |
 
 ### 3.4. Colonialismo digital
@@ -149,7 +149,7 @@ Para el uso de IA en la administración pública, la salud, la educación, las f
 | 6 | ¿Se recogieron los datos de entrenamiento con consentimiento informado? | Obligatorio |
 | 7 | ¿Recoge el sistema únicamente los datos personales necesarios? | Obligatorio |
 | 8 | ¿Puede una persona rechazar el uso de IA y hablar con alguien del equipo? | Obligatorio en los servicios públicos |
-| 9 | ¿Se han evaluado las consecuencias sociales a un plazo de al menos diez años? | Recomendado |
+| 9 | ¿Se han evaluado los efectos sociales a 10 años y a un plazo de al menos 100 años? ¿Se indica qué no se puede prever aún? | Recomendado |
 | 10 | ¿Pueden especialistas independientes auditar los algoritmos con garantías de confidencialidad? | Obligatorio cuando se afectan derechos y libertades |
 
 Cada requisito obligatorio aplicable exige un «sí» respaldado por pruebas. Si la respuesta es negativa o faltan datos, la comisión indica qué corregir o verificar antes de volver a evaluar el sistema.

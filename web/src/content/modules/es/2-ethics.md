@@ -19,7 +19,7 @@ El Canon prohíbe matar de forma intencionada, torturar y esclavizar. La única 
 | Piensa a largo plazo | ¿Quién pagará el precio de la ventaja de hoy? |
 | Preserva y amplía la conciencia | ¿A qué dedico mi atención? |
 
-Estos principios nos orientan. A nadie se le expulsa por saltarse una práctica.
+Estos principios nos orientan. A nadie se le expulsa por saltarse una práctica. Incumplir un deber no siempre implica infringir una de las tres prohibiciones. Una mentira puede destruir la confianza sin equivaler a matar intencionadamente. Ante un robo, averigüemos qué se sustrajo y cómo reparar el daño. Para afirmar que hubo esclavización hay que establecer qué se le hizo a la persona.
 
 ## Sección 2. Los cuatro principios del florecimiento en la práctica
 
@@ -51,7 +51,7 @@ La Espiral admite el uso de la fuerza necesaria y proporcionada solo en tres cir
 2. Para detener un acto de violencia en curso.
 3. Para ejecutar una resolución judicial legítima tras un procedimiento justo y público.
 
-**El uso de fuerza letal solo se admite ante una amenaza directa, inminente y demostrada contra la vida.** Después es obligatorio examinar públicamente lo ocurrido. Una orden judicial por sí sola no basta para autorizar ese uso de la fuerza.
+**El uso de fuerza letal solo se admite para proteger la vida propia o ajena ante una amenaza directa, inminente y demostrada.** Cada caso exige una revisión pública. Haz públicos los motivos y las conclusiones sin identificar a quienes puedan correr peligro. Ni una orden ni una resolución judicial bastan por sí solas para autorizar el uso de fuerza letal.
 
 La defensa de bienes, la venganza y la intimidación no justifican el uso de la fuerza. Tampoco se admite para castigar sin juicio, reprimir una protesta pacífica u obtener información.
 
@@ -73,7 +73,7 @@ Quien juzgue y comparta los principios de la Espiral debe respetar tres criterio
 
 Imagina que un superior autoriza torturar a un detenido para averiguar dónde hay una bomba. Está dispuesto a cargar con la culpa y cree que así salvará vidas.
 
-Puede equivocarse al suponer que el detenido conoce la respuesta y que dará la ubicación correcta. Entretanto, la autorización sentará un precedente para quien ocupe el cargo después. Aun si se pudiera prever el resultado con certeza, el Canon prohíbe la tortura sin excepciones.
+Puede equivocarse al suponer que el detenido conoce la respuesta y que dará la ubicación correcta. Entretanto, la autorización sentará un precedente para quien ocupe el cargo después. Aun si se pudiera prever el resultado con certeza, el Canon prohíbe la tortura sin excepciones. Quien autoriza la tortura responde por esa decisión. Quien la ejecuta responde por sus propios actos. Nadie puede asumir la responsabilidad del otro.
 
 ## Sección 5. Cuestiones controvertidas
 
@@ -95,7 +95,7 @@ Quienes defienden la posibilidad de admitir la eutanasia invocan el derecho al a
 - Una comisión independiente de profesionales de la medicina y especialistas en ética ha examinado las circunstancias.
 - Se exige un trato lo más humano e indoloro posible para el paciente.
 
-**La contradicción persiste.** El Canon no contempla esta excepción a la prohibición de matar de forma intencionada. La comunidad no puede establecerla por su cuenta, aunque se cumplan todas las condiciones anteriores.
+**¿Qué le debemos a quien sufre así?** Escuchar a esa persona y ayudarla a encontrar alivio. De ese deber no se deriva el derecho a quitarle la vida deliberadamente. Aunque se cumplan todas las condiciones mencionadas, la comunidad no puede establecer por ese motivo una excepción a la primera prohibición del Canon.
 
 ### 5.3. El aborto
 
@@ -113,7 +113,7 @@ Recuerda una acción que una persona calificó de valiente y otra de imprudente.
 | Moderación | Regular los deseos sin anularlos | Negar las propias necesidades | Desenfreno | Hacer una pausa digital o renunciar a un exceso durante una semana |
 | Generosidad | Compartir tiempo, dinero o atención | Avaricia | Derroche | Si lo deseas, aportar entre el 5 y el 10 % de lo que te quede tras cubrir los gastos necesarios al fondo común |
 | Veracidad | Decir la verdad con tacto y respeto | Mentira | Falta de tacto | Preguntarte por la noche «¿En qué mentí o exageré hoy?» |
-| Justicia | Dar a cada cual lo que le corresponde sin perder la compasión | Afán de venganza | Pasar por alto todo daño | Participar en un Círculo de reconciliación (módulo 5) |
+| Justicia | Dar a cada cual lo que le corresponde sin perder la compasión | Pasar por alto el daño | Castigo desproporcionado | Participar en un Círculo de reconciliación (módulo 5) |
 | Amabilidad | Tratar bien a los demás y evitar conflictos innecesarios | Evitar el trato con los demás | Complacer a costa de uno mismo | Asistir con regularidad a la Asamblea de la Razón y practicar la escucha activa |
 | Humildad | Conocer los propios límites y aceptar críticas | Soberbia que impide aprender | Menospreciarse hasta dejar pasar oportunidades | La hora de reconocer lo que ignoramos (módulo 3) |
 
@@ -121,22 +121,22 @@ Recuerda una acción que una persona calificó de valiente y otra de imprudente.
 
 ### Simpatizante
 
-- Comparto los dos axiomas de la Espiral y asumo las tres prohibiciones como norma moral personal.
+- Acepto los dos axiomas de la Espiral en su sentido práctico. Mis actos tienen consecuencias y mis decisiones influyen en el futuro. Asumo las tres prohibiciones como norma moral personal. Nadie puede exigir una prueba de fe para aceptar a un nuevo miembro.
 - Procuro seguir los cuatro principios del florecimiento en la medida de mis posibilidades.
-- Cuando puedo, dedico tres minutos al día a ejercitar la atención.
-- Evito desacreditar a la Espiral con actos que contradigan abiertamente su espíritu.
+- Si quiero, dedico tres minutos al día a ejercitar la atención.
+- Respondo de mis actos y no oculto ningún daño para proteger la reputación de la Espiral.
 
 ### Seguidor
 
-- Cumplo todos los compromisos del Simpatizante sin excepción.
-- He aceptado en público las Palabras de elección y reconozco mi responsabilidad ante la comunidad.
+- Mantengo los compromisos del Simpatizante. La práctica básica sigue siendo voluntaria.
+- Expresé las Palabras de elección por voluntad propia y de una forma accesible para mí. Comprendo mi responsabilidad ante la comunidad.
 - Practico las virtudes y participo en la Asamblea de la Razón.
 - Evito las promesas vacías y procuro cumplir mi palabra.
 - No me valgo de mi pertenencia a la Espiral para obtener poder o beneficios personales.
 
 ### Practicante
 
-- Mantengo los compromisos del Seguidor.
+- Mantengo los compromisos del Seguidor. Solo asumo cuatro compromisos adicionales en el ingreso intensivo de 48 horas. Puedo renunciar a ellos y seguir siendo Seguidor.
 - Practico una hora diaria, hago una pausa digital al mes, participo en un retiro anual y enseño a una persona que empieza.
 - No exijo trato especial ni impongo mi camino a quien aprende conmigo. El distintivo de Practicante no me da poder sobre los demás.
 
@@ -150,13 +150,15 @@ Recuerda una acción que una persona calificó de valiente y otra de imprudente.
 | 1 | Falta leve y deliberada | Insultar durante una discusión | Conversación en privado, disculpas y compensación |
 | 2 | Falta de gravedad intermedia y repetida | Mentiras sistemáticas, apropiación de recursos comunes | Amonestación pública, compensación y suspensión del derecho a voto de uno a tres meses |
 | 3 | Falta grave que no infringe ninguna de las tres prohibiciones del Canon | Sabotear proyectos comunes, calumniar | Separación de los grupos de trabajo y suspensión del voto durante un año. Puede haber un Círculo de reconciliación si todas las partes consienten |
-| 4 | Infringir cualquiera de las tres prohibiciones | Asesinato, tortura, esclavitud | Expulsión inmediata al confirmarse la infracción. Se informa a las autoridades sin esperar a la votación |
+| 4 | Infracción de una de las tres prohibiciones | Matar intencionadamente fuera de la excepción del apartado 3.1, torturar o esclavizar | Proteger y avisar de inmediato a las autoridades encargadas de hacer cumplir la ley según el apartado 9 del módulo 5. Expulsión inmediata al confirmarse la infracción según el apartado 8.2 |
+
+En los niveles 0 a 3, las medidas se eligen tras examinar cada caso. Nadie puede ser obligado a disculparse ni a reconciliarse. Si se suspende el derecho a voto, la decisión debe indicar el plazo, de uno a tres meses en el nivel 2 y de un año en el nivel 3. La persona conserva el derecho a ser oída, defenderse, presentar quejas y recurrir la suspensión.
 
 ### 8.2. Cómo se decide una expulsión
 
-Cualquier miembro puede informar al consejo de una infracción. Si hay personas en peligro, atiende primero a su seguridad. Ante una posible infracción de nivel 4, el consejo se reúne en un plazo de 24 horas. Si hace falta aclarar los hechos, se convoca una asamblea general en un plazo de tres días.
+Cualquiera puede avisar al consejo. Ante una infracción o un intento de infringir una prohibición, protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley según el apartado 9 del módulo 5, sin esperar una votación. Si todas las vías disponibles suponen un riesgo concreto de tortura o represalias violentas, sigue el apartado 9.3 de ese módulo.
 
-Para dar por probada la infracción de una prohibición hacen falta dos tercios de los votos. La expulsión se hace efectiva en cuanto se confirma la infracción. La protección de las personas y el aviso a las autoridades no pueden esperar a la votación. La persona acusada tiene derecho a defenderse y a recurrir la decisión. La [sección 8 del módulo 5](/es/modules/5-conflicts/) detalla los procedimientos para los niveles 3 y 4.
+Ante una posible infracción de nivel 4, el consejo se reúne en las 24 horas siguientes al aviso. Si persisten dudas o una recusación impide decidir, la asamblea general se reúne en los tres días siguientes a la reunión del consejo. Para confirmar que ese miembro infringió la prohibición se requiere el voto de al menos dos tercios de los miembros del consejo o de dos tercios de los presentes en la asamblea con derecho a voto en el caso. La expulsión surte efecto inmediato al confirmarse la infracción. La queja por sí sola no la prueba. El miembro tiene derecho a defenderse y a recurrir. La [sección 8 del módulo 5](/es/modules/5-conflicts/) detalla los procedimientos para los niveles 3 y 4.
 
 ## Sección 9. Responsabilidades según la función
 
@@ -170,7 +172,7 @@ Rinde cuentas del dinero, evita el favoritismo y atiende las quejas. Presenta un
 
 ### Si trabajas en el servicio público
 
-Rechaza las órdenes criminales. No uses tu cargo en beneficio propio ni encubras infracciones de las tres prohibiciones. Si presencias vulneraciones sistemáticas en tu organismo, denúncialas por las vías legales disponibles. Si fallan los mecanismos internos, consulta a un abogado sobre la posible denuncia pública y los riesgos para las personas afectadas.
+Rechaza las órdenes criminales. No uses tu cargo en beneficio propio ni encubras infracciones de las tres prohibiciones. Incluso si se trata de una sola infracción o de un intento, avisa de inmediato según el apartado 9 del módulo 5. Si fallan los mecanismos internos, consulta a un abogado sobre la posible denuncia pública y los riesgos para las personas afectadas.
 
 ## Sección 10. Cómo decidir y revisar la semana
 
@@ -218,7 +220,7 @@ Si la orden infringe una prohibición, recházala. De ser posible, deja constanc
 
 ### 2. ¿Cómo conciliar el trabajo policial con la prohibición de torturar?
 
-Recoge pruebas, entrevista a testigos y recurre a especialistas. Denuncia la tortura por las vías legales (sección 9). Para revisar dilemas profesionales con colegas, puedes usar el formato del apartado 6.2 del módulo 3.
+Recoge pruebas, entrevista a testigos y recurre a especialistas. Ante un acto o intento de tortura, protege a las personas y avisa de inmediato según el apartado 9 del módulo 5. Para revisar dilemas profesionales con colegas, puedes usar el formato del apartado 6.2 del módulo 3.
 
 ### 3. ¿Se puede engañar por una buena causa? ¿Puedo mentir para salvar una vida?
 
@@ -230,10 +232,10 @@ Un gobernante construyó escuelas y carreteras y mató a miles de inocentes. Al 
 
 ### 5. ¿Y si infringí una prohibición por ignorancia o en un momento de intensa conmoción?
 
-Interrumpe el daño e informa de lo ocurrido. Al examinar los hechos hay que tener en cuenta lo que sabías y tu estado de ánimo. Ninguna de esas circunstancias convierte una infracción grave en un error menor. El módulo 9 trata el apoyo psicológico.
+Deja de causar daño, protege a las personas y avisa de inmediato según el apartado 9 del módulo 5. Al examinar los hechos hay que tener en cuenta lo que sabías y tu estado de ánimo. Ninguna de esas circunstancias convierte una infracción grave en un error menor. El módulo 9 trata el apoyo psicológico.
 
 ### 6. ¿Debo informar de que otro miembro ha infringido una prohibición?
 
-Sí. Avisa al consejo sin demora y sigue las secciones 8 y 9 del módulo 5. No tienes que reunirte con la persona denunciada para dar ese paso.
+Sí. Protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley según el apartado 9 del módulo 5. Informa al consejo al mismo tiempo según el apartado 8. No tienes que reunirte con la persona denunciada para dar ese paso.
 
 *Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye un enlace a la colección completa de módulos.*

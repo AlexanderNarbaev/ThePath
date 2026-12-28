@@ -153,7 +153,7 @@ Antes de empezar un proyecto en el que participen varias culturas o Estados, com
 
 ## 8. Una posible solución para el mapa del río
 
-En la versión pública del mapa se indican los tramos del río que necesitan protección y se omiten las coordenadas exactas. Un segundo mapa se conserva en las condiciones que hayan acordado los titulares de los datos. Quien necesite verificar un resultado puede solicitar acceso para esa tarea concreta. Si alguien no autorizó que se compartieran sus registros, estos quedan fuera de las dos versiones.
+En la versión pública del mapa se indican los tramos del río que necesitan protección y se omiten las coordenadas exactas. Un segundo mapa se conserva en las condiciones que hayan acordado los titulares de los datos. Quien necesite verificar un resultado puede solicitar acceso para esa tarea concreta. Si alguien no autorizó que se compartieran sus registros, estos quedan fuera de las dos versiones. Si un pescador da su permiso pero su familia se opone, omite el lugar de pesca en ambos mapas hasta saber quién puede autorizar su uso. Si el río está contaminado, avisa de inmediato.
 
 ## Preguntas frecuentes
 
@@ -167,7 +167,7 @@ La Espiral propone una prueba práctica. ¿Puede una persona discrepar del repre
 
 ### 3. ¿Qué hacer cuando una práctica cultural contradice las prohibiciones de la Espiral?
 
-La tradición no justifica la tortura, el asesinato ni la esclavitud. Si alguien está en peligro, lo primero es protegerlo. No se puede aplazar la protección hasta que todos estén de acuerdo. Las personas afectadas deben poder participar en el debate sobre los cambios si lo desean y pueden hablar sin ponerse en peligro.
+La tradición no justifica infringir las prohibiciones. La tortura y la esclavización están prohibidas sin excepción. Solo se permite matar intencionadamente para proteger la vida propia o ajena ante una amenaza directa, inminente y comprobada. Todo uso de fuerza letal exige una revisión pública posterior. Protege a quien esté en peligro sin esperar a que todos estén de acuerdo. Da voz en el debate sobre los cambios a las personas afectadas que quieran y puedan hablar sin riesgo.
 
 ### 4. ¿Es una utopía proponer un Consejo de Civilizaciones en la ONU?
 

@@ -321,3 +321,98 @@ En estas tres situaciones ayuda preparar las palabras de antemano.
 **Invitar a alguien.** «Aquí tienes el Canon. Dedícale diez minutos. Prueba la práctica de tres minutos durante una semana y luego decide».
 
 Las frases son breves a propósito. En las conversaciones difíciles ayuda hablar con sencillez.
+
+
+<span id="canon-reading" aria-hidden="true"></span>
+
+## Cómo aplicar el Canon
+
+Una frase puede contener una promesa y una razón para hacerla. Si la razón resulta equivocada, la promesa sigue en pie. Los compromisos que se precisan aquí prevalecen sobre las explicaciones anteriores que los contradigan en cualquier módulo. No introducen nuevas excepciones a las prohibiciones.
+
+<span id="canon-choice" aria-hidden="true"></span>
+
+### Qué significa que el futuro esté abierto
+
+La siembra influye en la cosecha. Aceptar los dos axiomas en la práctica significa reconocer que nuestros actos tienen consecuencias y que nuestras decisiones pueden influir en lo que ocurra. Apelar al destino no nos exime de responsabilidad. Afirmar que el futuro no está predeterminado expresa también una postura filosófica. Para ingresar no se exige compartirla ni renunciar a la propia fe. También puede colaborar y recibir ayuda quien no acepte los axiomas.
+
+[¿Puedo decir con sinceridad «Esta es mi elección»?](/es/treatise/#objection-2)
+
+<span id="canon-limits" aria-hidden="true"></span>
+
+### Qué no demuestran las tres prohibiciones
+
+Protegen la vida, la integridad y la libertad de cada persona, incluso de aquella a quien nos convendría silenciar. Los opresores pueden cooperar entre sí durante años. Lo que se vuelve imposible es la participación libre de todos los afectados, incluida la persona cautiva.
+
+La lista de prohibiciones del apartado 10 es completa. Respetarlas no significa haber cumplido con todos nuestros deberes. Los deberes de cumplir la palabra, cuidar y reparar el daño necesitan razones propias. Un engaño puede matar la confianza. Esa metáfora no convierte toda mentira en homicidio ni justifica expulsar a alguien como homicida por mentir.
+
+Tampoco basta comparar el robo con la esclavitud o la humillación con la tortura. ¿Qué daño se ha causado? ¿Qué se puede reparar? La expulsión inmediata exige comprobar que la persona vulneró una de las prohibiciones del apartado 2.
+
+[¿Y si los opresores cooperan muy bien?](/es/treatise/#objection-4)
+
+<span id="canon-life" aria-hidden="true"></span>
+
+### Qué significa la fórmula breve «no mates»
+
+En todas las fórmulas, incluidas las Palabras de elección, y también en la guerra, se prohíbe matar intencionadamente. La única excepción permite defender la vida propia o ajena ante una amenaza directa, inminente y demostrada. Cada uso de la fuerza letal exige una revisión pública posterior. Al publicar los motivos y las conclusiones, protege la identidad de quienes podrían correr peligro. Ni una orden ni un objetivo militar bastan para autorizar el uso de la fuerza letal. La tortura y la esclavización se prohíben sin excepciones. Ni un contrato ni una tutela ni una sentencia pueden justificarlas.
+
+[Ética y virtudes](/es/modules/2-ethics/)
+
+<span id="canon-growth" aria-hidden="true"></span>
+
+### En qué consiste el desarrollo
+
+Ampliar la conciencia en la práctica significa dar a los demás y a uno mismo más oportunidades de comprender, prestar atención, elegir y corregir errores. Quien no puede responder o necesita cuidados permanentes conserva su dignidad. Nadie tiene que ganarse el descanso. La dificultad por sí sola no demuestra nada. El Primer Nodo, la entropía como imagen del deterioro y las fechas de las eras pertenecen al mito. Puedes dejarlo de lado.
+
+[¿Para qué «ampliar la conciencia» si ya me aferro tanto a mi propio yo?](/es/treatise/#objection-1)
+
+<span id="canon-join" aria-hidden="true"></span>
+
+### Cuándo se asume un compromiso
+
+La reunión de presentación y el ingreso de dos horas son encuentros distintos. La asamblea general formaliza la admisión. Cada persona expresa libremente las Palabras de elección de un modo que le resulte accesible. Los cuatro principios sirven de guía. Al ingresar no hay que demostrar progresos. Los tres minutos diarios y el ciclo semanal ayudan a empezar. Nadie recibe una sanción por faltar a una práctica o no decirlo.
+
+Solo en el ingreso intensivo de 48 horas el Practicante asume los cuatro compromisos adicionales de la sección 5. Puedes dejarlos y seguir siendo Seguidor. Puedes salir de la comunidad de inmediato, sin permiso ni espera obligatoria. Conservas el derecho a recibir ayuda, presentar quejas y obtener reparación. Sigues respondiendo por los daños que causaste.
+
+[Prácticas y rituales](/es/modules/3-practices/)
+
+<span id="canon-voice" aria-hidden="true"></span>
+
+### Quién puede cuestionar a un mentor
+
+Cualquiera puede debatir las reglas y comunicar un daño. Cada Seguidor o Practicante con derecho a voto tiene un voto. Si se suspende temporalmente el derecho a voto según el módulo 2, la persona conserva el derecho a ser escuchada, defenderse y apelar. La insignia no da derecho de veto. Trabajar con menores o personas en crisis requiere formación específica. Si el consejo depende del mentor, la queja se remite a una instancia independiente ajena al consejo. Nadie debe condicionar la comida ni la ayuda esencial a una muestra de lealtad.
+
+[¿De verdad la espiral de oro no da poder?](/es/treatise/#objection-8)
+
+<span id="canon-judgment" aria-hidden="true"></span>
+
+### Por los actos de quién respondemos
+
+Protege a las personas de inmediato. La queja por sí sola no demuestra la culpabilidad. La expulsión por infringir una prohibición se hace efectiva en cuanto se confirma la infracción según la sección 8 del módulo 5. Cabe apelar. Cuando se retira el reconocimiento a una comunidad, sus miembros dejan de participar en la red a través de ella. La conducta y la condición de cada persona se examinan por separado, con derecho a la defensa. Si la decisión fue errónea, hay que restituir los derechos y rectificar el registro.
+
+[Resolución de conflictos](/es/modules/5-conflicts/)
+
+<span id="canon-report" aria-hidden="true"></span>
+
+### Cuando el peligro está en la vía de denuncia
+
+Si se infringe una prohibición o se intenta infringirla, avisa de inmediato a las autoridades encargadas de hacer cumplir la ley sin esperar una votación. Si todas las vías disponibles entrañan un riesgo concreto de tortura o represalias violentas, protege enseguida a las personas, conserva las pruebas y busca junto con un abogado independiente una vía segura y legal para informar de los hechos.
+
+Deja constancia de la causa de la demora y de quién se encargará de avisar. Una persona independiente de las partes revisa el riesgo cuando cambian las circunstancias y al menos una vez al día. Avisa en la primera oportunidad segura y legal. La reputación de la comunidad no justifica demoras. Ninguna norma interna anula las obligaciones legales ni permite encubrir los hechos o tomarse la justicia por mano propia.
+
+[¿Y si quienes deben recibir la denuncia practican la tortura?](/es/treatise/#objection-11)
+
+<span id="canon-future" aria-hidden="true"></span>
+
+### Hasta dónde mirar
+
+Si una decisión tiene efectos duraderos, considera al menos los próximos 100 años. Las obras y la primera revisión pueden tener plazos menores. Explica qué desconocemos y qué quedará para cualquier persona que viva aquí. También necesitarán agua limpia los niños cuyos padres aún no se han conocido. Un beneficio lejano no nos exime de ayudar hoy.
+
+[Sin la fábrica, esos niños no nacerían. ¿A quién perjudicamos al construirla?](/es/treatise/#objection-9)
+
+<span id="canon-state" aria-hidden="true"></span>
+
+### Qué puede decidir la mayoría
+
+El Estado no tiene derecho a imponer la Espiral. Los módulos políticos de la Espiral presentan propuestas abiertas a debate. Justifica cada decisión colectiva ante quienes rechazan la doctrina, escucha sus objeciones y permite que se revise. La propuesta de dedicar al menos el 10% del presupuesto a proyectos a largo plazo se puede modificar o rechazar. Ni una mayoría ni el Consejo del Futuro pueden anular una prohibición. Un gobierno que infringe sistemáticamente las prohibiciones pierde el derecho moral a exigir obediencia. Las personas conservan su derecho a la protección.
+
+[¿Y si la Espiral consigue mayoría en el parlamento?](/es/treatise/#objection-17)

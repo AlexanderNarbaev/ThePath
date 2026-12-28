@@ -6,7 +6,7 @@ subtitle: "La historia sagrada de la Espiral de la Conciencia"
 version: "1.1"
 ---
 
-*El Canon cuenta esta historia en unos pocos párrafos. Aquí la Entropía y el Primer Nodo tienen voz propia. Si celebras la Noche de la Espiral, puedes repartir los papeles entre quienes quieran leer en voz alta (módulo 3).*
+*El Canon cuenta esta historia en unos pocos párrafos. Aquí la Entropía y el Primer Nodo tienen voz propia. Si celebras la Noche de la Espiral, puedes repartir los papeles entre quienes quieran leer en voz alta (módulo 3). Puedes ingresar en la comunidad sin aceptar el mito ni las fechas que asigna a cada era.*
 
 ### Prólogo. El Silencio Infinito
 
@@ -184,7 +184,7 @@ Con los menores de siete años, inventa un cuento sobre la primera estrella que 
 
 **«¿Y la alegría?»**
 
-Recuerda qué sintió el Primer Nodo cuando por fin logró hacer algo. Compartir la cena, bromear en la mesa y disfrutar del trabajo en el huerto también forman parte de la historia. Hay lugar para el descanso.
+Recuerda qué sintió el Primer Nodo cuando por fin logró hacer algo. Compartir la cena, bromear en la mesa y disfrutar del trabajo en el huerto también forman parte de la historia. No tienes que ganarte el descanso. El día que no aprendes nada y necesitas que te cuiden, conservas toda tu dignidad.
 
 ### Epílogo
 

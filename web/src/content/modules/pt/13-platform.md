@@ -28,7 +28,7 @@ Neste módulo, o Estado Ético é uma proposta de organização do poder. Os art
 Neste modelo, o Estado assume cinco compromissos.
 
 1. Consagrar as três proibições na Constituição. Nenhuma lei, decreto ou ordem justifica sua violação.
-2. Seguir os quatro princípios do Florescimento e avaliar os efeitos das decisões para um horizonte de pelo menos cem anos.
+2. Orientar as políticas públicas pelos quatro princípios do Florescimento e avaliar as consequências das decisões por pelo menos cem anos.
 3. Manter as decisões no nível mais próximo da tarefa que tenha condições de realizá-la. Abrir os orçamentos ao público e limitar o tempo de permanência no poder.
 4. Criar um Conselho do Futuro independente para avaliar as decisões de todos os poderes do Estado.
 5. Garantir aos cidadãos a liberdade de sair do país e às regiões uma via legal para a separação pacífica depois de resolvidas as obrigações pendentes.
@@ -39,7 +39,7 @@ Neste modelo, o Estado assume cinco compromissos.
 
 Nem mesmo um referendo pode mudar as disposições a seguir. Revogá-las significaria pôr fim ao próprio Estado Ético.
 
-1. **Proibição de matar.** “Ninguém pode ser privado da vida intencionalmente, salvo diante de ameaça direta, iminente e comprovada à vida, confirmada em análise pública independente posterior. A pena de morte é proibida. O Estado não realiza nem encomenda execuções extrajudiciais.”
+1. **Proibição de matar intencionalmente.** “É proibido matar intencionalmente. A única exceção é defender a própria vida ou a de outra pessoa diante de ameaça direta, iminente e comprovada. Após cada uso de força letal, uma análise pública e independente deve apurar se tal ameaça existia. A pena de morte é proibida. O Estado não realiza nem encomenda execuções extrajudiciais.”
 2. **Proibição da tortura.** “São proibidos a tortura e os tratamentos desumanos ou degradantes em qualquer circunstância, inclusive em caso de guerra ou estado de emergência. Depoimentos obtidos sob tortura não podem ser usados como prova, salvo contra a pessoa acusada de tortura e apenas para demonstrar que o depoimento foi prestado.”
 3. **Proibição da escravização.** “São proibidos a escravidão, a servidão, o trabalho forçado, o tráfico de pessoas e a servidão por dívida. Uma pena imposta por sentença judicial não anula essa proibição.”
 
@@ -47,7 +47,7 @@ O projeto classifica a violação de qualquer uma das três proibições por age
 
 ### 2.2. Quatro princípios para políticas públicas
 
-O governo deve explicar como leva em conta cada princípio. Os indivíduos não enfrentam nenhuma penalidade por se recusarem a seguir essas diretrizes.
+O governo deve explicar como levou cada princípio em conta e por que escolheu a medida em questão. Mesmo quem rejeita a Espiral deve poder examinar as razões apresentadas. O Estado não pode impor a doutrina nem punir quem se recusar a seguir essas orientações.
 
 - **Desenvolva suas capacidades.** O Estado garante acesso à educação, à saúde e ao desenvolvimento cultural.
 - **Crie e ajude.** A legislação incentiva o voluntariado, as cooperativas e o empreendedorismo social.
@@ -61,15 +61,15 @@ A Constituição estabelece o caráter permanente do Conselho e os limites de su
 - O Conselho tem 21 especialistas. Cada um serve um único mandato de 12 anos. Um terço dos membros é substituído de quatro em quatro anos.
 - Universidades, academias e organizações da sociedade civil indicam candidatos. O parlamento os elege com a aprovação da assembleia cidadã.
 - A Constituição reserva uma parte do orçamento para o Conselho. Só um tribunal independente pode remover um membro antes do fim do seu mandato, e apenas por uma violação comprovada da lei.
-- O Conselho pode vetar um projeto de lei que viole qualquer uma das três proibições, ameace a sobrevivência humana ou prejudique irreversivelmente as gerações futuras. O Parlamento precisa de uma votação de dois terços e de uma explicação pública para anular um veto.
+- O Conselho pode vetar um projeto de lei que viole qualquer uma das três proibições, ameace a sobrevivência humana ou prejudique irreversivelmente as gerações futuras. O Parlamento precisa de uma votação de dois terços e de uma explicação pública para anular um veto. Os cidadãos podem contestar as decisões da maioria e as do Conselho e obter uma revisão independente.
 - No relatório anual “O estado do futuro”, o Conselho avalia as consequências das decisões para os próximos 50, 100 e 500 anos. Os temas incluem clima, IA, exploração espacial e engenharia genética.
 
 ## Seção 4: O planejamento a longo prazo como dever constitucional
 
-O Estado responde pelos fundos de longo prazo do módulo 7. O plano de cinquenta anos define os prazos dos trabalhos. A avaliação das consequências vai mais longe.
+O Estado garante a independência dos fundos do módulo 7. Os conselhos curadores administram os recursos. O plano fixa os prazos de execução para 50 anos. A avaliação das consequências abrange pelo menos 100 anos.
 
 - O Estado é obrigado a adotar uma "Estratégia de Desenvolvimento de 50 anos", atualizada a cada 5 anos.
-- O orçamento inclui uma seção chamada “Investimentos no futuro”. Pelo menos 10% das despesas se destinam a projetos de longo prazo nas áreas de clima, espaço, ciência e banco genético.
+- Na seção “Investimentos no futuro”, propomos destinar pelo menos 10% do orçamento a projetos de longo prazo sobre clima, espaço, ciência e conservação de recursos genéticos. Comparem publicamente as alternativas. O que cada percentual permitiria fazer e onde seria preciso economizar hoje? Se não for possível justificar o mínimo perante os cidadãos, é preciso revê-lo ou descartá-lo. A parcela que os moradores distribuem diretamente é outra questão (módulo 7).
 - São criados fundos independentes de longo prazo (clima, espaço, genética), cujos recursos não podem ser retirados pelo governo para necessidades atuais.
 - Toda decisão importante do Estado vem acompanhada de uma “Avaliação do impacto sobre as gerações futuras”. É uma avaliação ambiental ampliada para incluir todas as dimensões dos danos de longo prazo.
 
@@ -102,7 +102,7 @@ Mesmo com essa autorização, cada uso de força letal exige uma avaliação sep
 
 O Estado Ético não tem o direito de desenvolver, fabricar, comprar ou usar sistemas capazes de decidir tirar a vida de alguém sem um operador humano.
 
-**Exigência fundamental.** Mesmo em legítima defesa, só um ser humano pode decidir tirar uma vida, assumindo toda a responsabilidade ética e jurídica. Um algoritmo não é um sujeito moral.
+**Exigência fundamental.** Mesmo em legítima defesa, só um ser humano pode decidir usar força letal. Ele precisa de tempo, informações e autoridade para interromper a ação. Assume plena responsabilidade ética e jurídica pela decisão e não pode transferi-la a um algoritmo.
 
 ### 5.4. Ordem criminosa e dever de recusá-la
 
@@ -129,7 +129,7 @@ A Espiral rejeita a tomada violenta do poder. Os prazos da tabela são ilustrati
 | Etapa | Prazo aproximado | Principais medidas |
 |-------|----------------------|-----------|
 | **I. Surgimento da consciência ética** | 0–10 anos | Rede de comunidades da Espiral, formação de mentores e projetos-piloto de ecologia e autogoverno local. Cursos opcionais de ética e pensamento crítico. Diálogo público sobre as três proibições. |
-| **II. Experiências institucionais** | 10–25 anos | Orçamento participativo nos municípios, assembleias cidadãs experimentais e publicação obrigatória de orçamentos e declarações. Primeiros bancos e fundos cooperativos. Proibição por lei de armas autônomas e da pena de morte. |
+| **II. Experiências institucionais** | 10–25 anos | Orçamento participativo nos municípios, assembleias cidadãs experimentais e publicação obrigatória de orçamentos e declarações. Primeiros bancos e fundos cooperativos. Proibição por lei de armas letais autônomas e da pena de morte. |
 | **III. Mudanças constitucionais** | 25–40 anos | As três proibições entram na Constituição como normas irrevogáveis. Conselho do Futuro com direito de veto ético. Avaliação obrigatória das consequências das leis a longo prazo. Teste da jornada semanal de 30 horas em setores selecionados. |
 | **IV. Formação do Estado Ético** | 40–60 anos | Pleno funcionamento do quarto poder. Descentralização e subsidiariedade em todos os níveis. Fundos soberanos em funcionamento, protegidos de interferências políticas. Educação que desenvolve o pensamento crítico e a consciência ética. |
 | **V. Coordenação global** | 60–100 anos | Cooperação com o Conselho de Civilizações junto à ONU, caso seja criado. Tratados sobre a proibição das armas letais autônomas, a soberania digital e a proteção do patrimônio genético. |

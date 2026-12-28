@@ -189,6 +189,8 @@ This section is for situations when the state begins to view the community as a 
 
 In the Spiral's view, a state that systematically violates the Canon's prohibitions loses ethical legitimacy. The prohibitions still apply. Nonviolent responses include legal action, public testimony and civil disobedience. Each person decides which risks to take.
 
+Each person decides whether to speak publicly. If anyone breaches one of the three prohibitions or attempts to do so, protect people and report it to law enforcement immediately. Do not wait for a vote. If every available way of reporting poses a specific risk of torture or violent reprisals, protect people immediately, preserve evidence and work with an independent lawyer to find a safe, lawful way to report. Report at the first such opportunity. Module 5, Section 9.3 covers recording the reason for the delay, assigning responsibility and arranging an independent review of the risk at least every 24 hours and whenever circumstances change.
+
 ## Section 7. Civic Mutual Aid in Emergency Situations
 
 In a fire, flood or accident, follow emergency services' instructions. Report any immediate threat to life at once. Stay out of danger zones.

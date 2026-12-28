@@ -146,7 +146,7 @@ Before starting any project involving different cultures or states:
 
 ## Section 8. One possible agreement on the river map
 
-The public version marks stretches of river that need protection without giving precise coordinates. The group holds a second map under conditions agreed by the data owners. Reviewers can request access for a specific purpose. If a participant has not agreed to share their records, neither version includes them.
+The public version marks stretches of river that need protection without giving precise coordinates. The group holds a second map under conditions agreed by the data owners. Reviewers can request access for a specific purpose. If a participant has not agreed to share their records, neither version includes them. If a fisher agrees but the family objects, leave their fishing spot off both maps until it is clear who can give permission. Warn people of any river pollution immediately.
 
 ## Frequently Asked Questions
 
@@ -160,7 +160,7 @@ The Spiral proposes a practical test. Can someone challenge a community represen
 
 ### 3. "What about cultural practices that contradict the Spiral's prohibitions?"
 
-Tradition cannot justify torture, killing or enslavement. Someone in danger needs protection without waiting for agreement. Those affected must have a say in any changes if they wish and can speak safely.
+Tradition cannot excuse a breach of the prohibitions. Torture and enslavement are forbidden without exception. Intentional killing is permissible only to protect your own life or someone else’s from a direct, imminent and proven threat. Any use of lethal force must be reviewed publicly afterwards. Protect anyone in danger without waiting for consensus. Give those affected a say in the changes if they want to speak and can do so safely.
 
 ### 4. "Isn't the Council of Civilizations at the UN a utopia?"
 

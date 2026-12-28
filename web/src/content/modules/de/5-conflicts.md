@@ -50,7 +50,7 @@ Prüft auch bei einem Streit um Gegenstände zuerst, ob beide Seiten die Teilnah
 
 ### 2.2. Fälle, die andere Maßnahmen erfordern
 
-- **Verstoß gegen eines der drei Verbote.** Geht nach den Abschnitten 8 und 9 vor. Ein gemeinsamer Kreis kommt erst nach einer Gerichtsentscheidung infrage, und auch dann nur auf Initiative der geschädigten Person, mit Zustimmung aller Beteiligten und soweit das Gesetz es zulässt.
+- **Verstoß gegen eines der drei Verbote oder der Versuch dazu.** Handelt sofort nach Abschnitt 9. Über die Mitgliedschaft wird gesondert nach Abschnitt 8 entschieden. Ein gemeinsamer Kreis kommt erst nach einer Gerichtsentscheidung infrage, und auch dann nur auf Initiative der geschädigten Person, mit Zustimmung aller Beteiligten und soweit das Gesetz es zulässt. Bei sexueller Gewalt findet selbst nach dem Urteil kein gemeinsames Treffen statt.
 - **Sexuelle Gewalt.** Organisiert keine Begegnung mit der Person, die die Gewalt ausgeübt hat. Bietet der betroffenen Person medizinische und rechtliche Hilfe und auf Wunsch einen eigenen Unterstützungskreis an. Wie ihr euch an die Polizei wendet, beschreibt Abschnitt 9.1.
 - **Keine freie Zustimmung.** Drohungen, Abhängigkeit von der anderen Seite oder die Unfähigkeit, die Bedingungen des Treffens zu verstehen, können eine freie Entscheidung unmöglich machen. Dann findet kein Kreis statt.
 
@@ -113,7 +113,7 @@ Das gemeinsame Treffen findet nur statt, wenn beide Seiten ausdrücklich zugesti
 
 ## Abschnitt 5. Der gemeinsame Versöhnungskreis Schritt für Schritt
 
-**Gesamtdauer:** 1,5 bis 2,5 Stunden.
+**Plant für die sieben Schritte 95–125 Minuten ein.** Mit Pausen kann das Treffen bis zu zweieinhalb Stunden dauern. Brecht es ab, sobald die Sicherheit gefährdet ist.
 
 ### 5.1. Eröffnung (10 Minuten)
 - Der Moderator begrüßt alle. Hat die Gruppe die Kerze als Symbol gewählt, zündet er sie an.
@@ -181,33 +181,37 @@ Jede Seite kann den Ablauf oder das Ergebnis anfechten, wenn sie einen der folge
 Ablauf der Beschwerde
 
 1. **Einreichen.** Die betreffende Seite richtet innerhalb von 14 Tagen nach dem Kreis eine schriftliche, begründete Beschwerde an den Gemeinschaftsrat.
-2. **Prüfung durch den Rat.** Der Rat prüft die Beschwerde innerhalb von 7 Tagen und kann den Moderator und die Teilnehmer um Stellungnahmen bitten.
+2. **Prüfung durch den Rat.** Der Rat prüft die Beschwerde innerhalb von 7 Tagen und kann den Moderator und die Teilnehmer um Stellungnahmen bitten. Ist der Rat von dem Mentor abhängig, gegen den sich die Beschwerde richtet, lasst sie innerhalb derselben Frist unabhängig außerhalb des Rates prüfen.
 3. Ist die Beschwerde begründet, zieht der Rat einen externen Mediator hinzu. Ein weiteres Treffen ist mit Zustimmung der Beteiligten möglich. Interne Satzungsfragen können an das Schiedsgericht gehen.
-4. Damit endet die interne Überprüfung. Unabhängig vom Verfahren in der Gemeinschaft kann jeder ein staatliches Gericht anrufen.
+4. Damit endet die interne Überprüfung. Unabhängig vom Verfahren in der Gemeinschaft kann jeder ein staatliches Gericht anrufen. Diese Fristen gelten nur für die Beschwerde über den Kreis. Schutz und Meldung nach Abschnitt 9 dürfen nicht auf das Ergebnis warten.
 
 ## Abschnitt 8. Einheitliches Verfahren zum Ausschluss eines Mitglieds
 
-Der Ausschluss ist das letzte Mittel. Er beendet die Mitgliedschaft und alle damit verbundenen Rechte. Die Gemeinschaft wendet keine Gewalt an und gefährdet die persönliche Sicherheit des Menschen nicht.
+Der Ausschluss beendet die Mitgliedschaft und die damit verbundenen Rechte. Niemand darf ausgeschlossen werden, weil er Beschwerde eingelegt hat. Eine Beschwerde allein beweist keinen Verstoß. Jeder ist für sein eigenes Handeln verantwortlich. Die Gemeinschaft wendet keine Gewalt an und gefährdet niemanden. Ist der Rat von dem Mentor abhängig, gegen den sich eine Beschwerde richtet, wird sie unabhängig außerhalb des Rates geprüft.
 
 ### 8.1. Gründe für einen Ausschluss
 
-1. Ein Verstoß gegen mindestens eines der Verbote ist bestätigt (Stufe 4 in Modul 2). Der Ausschluss tritt sofort in Kraft.
+1. Sobald nach Abschnitt 8.2 feststeht, dass das Mitglied gegen eines der drei Verbote verstoßen hat (Stufe 4 in Modul 2), tritt der Ausschluss unmittelbar in Kraft.
 2. Ein Mitglied verursacht durch systematische Satzungsverstöße schweren Schaden (Stufe 3), und andere Maßnahmen haben nicht geholfen. Uneinigkeit über die Auslegung eines Prinzips allein rechtfertigt keinen Ausschluss.
 
 ### 8.2. Beschleunigtes Verfahren bei einem Verstoß gegen ein Verbot
 
-1. Informiert den Rat sofort, sobald euch verlässliche Angaben vorliegen. Die Meldung an die Strafverfolgungsbehörden hängt nicht vom Ergebnis einer Abstimmung ab (Abschnitt 9).
-2. Der Rat aus 3–5 Personen tritt innerhalb von 24 Stunden zusammen. Er prüft die Belege und hört das Mitglied an, gegen das sich die Beschwerde richtet. Selbst bei eindeutigen Belegen oder einem Geständnis müssen mindestens zwei Drittel der Ratsmitglieder bestätigen, dass der Verstoß vorliegt.
-3. Bleiben Zweifel, wird innerhalb von drei Tagen die Mitgliederversammlung einberufen. Sie hört die Zeugenaussagen und die Argumente zur Verteidigung des Mitglieds an. Um den Verstoß festzustellen, sind zwei Drittel der Stimmen der anwesenden Mitglieder erforderlich.
+1. Liegen verlässliche Hinweise auf einen Verstoß gegen eines der Verbote oder einen entsprechenden Versuch vor, schützt die Betroffenen sofort und informiert die Strafverfolgungsbehörden nach Abschnitt 9. Benachrichtigt zugleich den Rat. Wartet keine Abstimmung ab.
+2. Der Rat aus 3–5 Personen tritt innerhalb von 24 Stunden nach Eingang der Meldung zusammen. Er prüft die Belege und hört das Mitglied an, gegen das sich die Beschwerde richtet. Selbst bei eindeutigen Belegen oder einem Geständnis müssen mindestens zwei Drittel der Ratsmitglieder bestätigen, dass der Verstoß vorliegt.
+3. Bleiben Zweifel oder kann der Rat wegen Befangenheit nicht entscheiden, tritt die Mitgliederversammlung innerhalb von drei Tagen nach der Ratssitzung zusammen. Sie hört die Zeugenaussagen und die Argumente zur Verteidigung des Mitglieds an. Mindestens zwei Drittel der Anwesenden, die in diesem Fall stimmberechtigt sind, müssen den Verstoß bestätigen.
 4. In beiden Phasen kann das Mitglied ein anderes Mitglied der Gemeinschaft zu seiner Verteidigung wählen. Die Entscheidung kann vor der Bürgerversammlung, sofern es eine gibt, oder vor einem externen Schiedsgericht angefochten werden.
 
-Bis zur Klärung könnt ihr die Schichten trennen und den Zugang zum Ort der Gefahr vorübergehend beschränken. Legt fest, wer diese Maßnahmen bis wann überprüft. Wer Beschwerde eingelegt hat oder am Streit beteiligt ist, entscheidet nicht über den Fall. Die Zweidrittelmehrheit ist nötig, um den Verstoß festzustellen. Sobald er bestätigt ist, tritt der Ausschluss automatisch und sofort in Kraft. Eine zweite Abstimmung über die Verdienste des Mitglieds findet nicht statt. Reichen die Belege nicht aus, haltet fest, was sich nicht klären ließ. Wird eine Fehlentscheidung aufgehoben, stellt die Rechte des Mitglieds wieder her und berichtigt den Eintrag bei allen, die die frühere Mitteilung erhalten haben.
+Bis zur Klärung könnt ihr die Schichten trennen und den Zugang zum Ort der Gefahr vorübergehend beschränken. Legt fest, wer diese Maßnahmen bis wann überprüft. Wer Beschwerde eingelegt hat oder am Streit beteiligt ist, entscheidet nicht über den Fall.
+
+Die Zweidrittelmehrheit ist nötig, um den Verstoß festzustellen. Sobald er bestätigt ist, tritt der Ausschluss automatisch und sofort in Kraft. Eine zweite Abstimmung über die Verdienste des Mitglieds findet nicht statt. Reichen die Belege nicht aus, haltet fest, was sich nicht klären ließ. Wird eine Fehlentscheidung aufgehoben, stellt die Rechte des Mitglieds wieder her und berichtigt den Eintrag bei allen, die die frühere Mitteilung erhalten haben.
+
+Auf den Stufen 3 und 4 ist eine Zweidrittelmehrheit erforderlich. Die Satzung regelt die Beschlussfähigkeit. Wer befangen ist, darf auf keiner der beiden Stufen mitentscheiden.
 
 ### 8.3. Verfahren zum Ausschluss aus anderen Gründen
 
 1. **Antrag.** Der Gemeinschaftsrat, der Koordinator des Kreises oder eine Gruppe von mindestens 10 % der Mitglieder kann den Ausschluss beantragen.
 2. **Anhörung.** Innerhalb von 14 Tagen tritt der Rat oder die Mitgliederversammlung zusammen. Das Mitglied kommt zu Wort und kann Zeugen benennen.
-3. **Abstimmung.** Der Ausschluss erfordert 2/3 der Stimmen des Rats oder, wenn der Rat dies beschließt, der Mitgliederversammlung.
+3. **Abstimmung.** Bei Stufe 3 müssen mindestens zwei Drittel der Ratsmitglieder für den Ausschluss stimmen. Überträgt der Rat die Entscheidung der Mitgliederversammlung, müssen mindestens zwei Drittel der Anwesenden, die in diesem Fall stimmberechtigt sind, dafür stimmen.
 4. **Anfechtung.** Das ausgeschlossene Mitglied kann sich an die Bürgerversammlung oder einen externen Schiedsrichter wenden.
 
 ## Abschnitt 9. Zusammenarbeit mit der staatlichen Justiz
@@ -216,8 +220,8 @@ Der Kanon erkennt das Recht des Staates an, unter Wahrung der drei Verbote recht
 
 ### 9.1. Wann melden?
 
-- Ruft bei unmittelbarer Gefahr die Notdienste. Nach den Regeln der Spirale muss jeder Verstoß gegen eines der Verbote und schon der Versuch unverzüglich den Strafverfolgungsbehörden gemeldet werden.
-- Klärt in anderen Fällen, auch bei sexueller Gewalt, mit einem Juristen vor Ort, wer gesetzlich verpflichtet ist, was zu melden. Ist eine Meldung vorgeschrieben, erklärt dies der betroffenen Person und helft ihr, Schutz zu bekommen. Besteht keine solche Pflicht, entscheidet die betroffene Person selbst, ob sie sich an die Polizei wendet.
+- Ruft bei unmittelbarer Gefahr die Notdienste. Verstößt jemand gegen eines der drei Verbote oder versucht es, schützt die Betroffenen und meldet den Vorfall sofort den Strafverfolgungsbehörden. Wartet keine Abstimmung ab. Geht die Gefahr von den Behörden selbst aus, gilt Abschnitt 9.3.
+- Ist sexuelle Gewalt zugleich ein Verstoß gegen eines der Verbote oder ein Versuch dazu, gilt der erste Punkt. Klärt in allen anderen Fällen mit einem Juristen vor Ort, wer gesetzlich verpflichtet ist, was zu melden. Ist eine Meldung vorgeschrieben, erklärt dies der betroffenen Person und helft ihr, Schutz zu bekommen. Besteht keine solche Pflicht, entscheidet die betroffene Person selbst, ob sie sich an die Polizei wendet.
 - Macht Hilfe weder von der Zustimmung zu einem Treffen noch von einer Anzeige bei der Polizei abhängig.
 
 ### 9.2. Was parallel möglich ist
@@ -226,17 +230,19 @@ Ihr könnt sofort einen eigenen Unterstützungskreis anbieten. Bei einem zivilre
 
 ### 9.3. Wenn die Gefahr von den Behörden selbst ausgeht
 
-Drohen bei der Meldung an bestimmte Amtsträger Folter oder Vergeltung, hat die Sicherheit der Menschen Vorrang. Sucht mit einem unabhängigen Anwalt einen sicheren und rechtmäßigen Weg, den Vorfall zu melden (Modul 4).
+Drohen bei einer Meldung an bestimmte Amtsträger konkret Folter oder gewaltsame Vergeltung, nutzt sofort einen anderen sicheren und rechtmäßigen Meldeweg (Modul 4). Besteht diese Gefahr derzeit bei allen verfügbaren Meldewegen, schützt die Betroffenen sofort, sichert die Belege und sucht mit einem unabhängigen Anwalt einen sicheren und rechtmäßigen Weg für die Meldung.
+
+Haltet fest, worin die Gefahr besteht und wer für die Meldung verantwortlich ist. Eine von den Streitparteien unabhängige Person prüft die Gefahr mindestens einmal in 24 Stunden und bei jeder Änderung der Lage erneut. Meldet den Vorfall bei der ersten sicheren und rechtmäßigen Gelegenheit, ohne die nächste Prüfung abzuwarten. Gesetzliche Pflichten gelten weiter. Niemand darf den Fall vertuschen oder die Meldung zum Schutz des Rufs der Gemeinschaft hinauszögern.
 
 ## Abschnitt 10. Mediation als Zwischenschritt
 
-Möchten die Beteiligten ihren Streit ohne Zeugen besprechen, bietet eine Mediation an. Mit Zustimmung beider Seiten hört ein neutraler Vermittler jede Seite an, hilft, die Streitfrage zu klären, und hält mit ihnen die Lösung schriftlich fest. Nach Absprache kann er Vorschläge zwischen den beiden Seiten übermitteln, ohne dass sie einander persönlich begegnen.
+Möchten die Beteiligten ihren Streit ohne Zeugen besprechen, bietet eine Mediation an. Mit Zustimmung beider Seiten hört ein neutraler Vermittler jede Seite an, hilft, die Streitfrage zu klären, und hält mit ihnen die Lösung schriftlich fest. Nach Absprache kann er Vorschläge zwischen den beiden Seiten übermitteln, ohne dass sie einander persönlich begegnen. Auch bei einer Mediation gelten die Grenzen aus Abschnitt 2.2 und die Pflichten aus Abschnitt 9.
 
 ## Abschnitt 11. Internes Schiedsverfahren
 
 Bleibt ein Streit über die Satzung oder die Sicherheit ungelöst, kann er an eine Kommission aus drei unbeteiligten Mitgliedern der Gemeinschaft gehen. Die Kommission hört die Parteien an, stellt Fragen und gibt innerhalb von drei Tagen ihre Mehrheitsentscheidung bekannt.
 
-Im Rahmen der Satzung kann die Kommission den Zugang zu gemeinsamen Mitteln vorübergehend beschränken, eine Entschädigung vorschlagen oder die Frage eines Ausschlusses zur Prüfung nach Abschnitt 8 weiterleiten. Niemand darf zu Arbeit, Entschuldigung oder Versöhnung gezwungen werden. Bei Verfahrensfehlern kann die Entscheidung der Kommission innerhalb der Gemeinschaft angefochten werden.
+Im Rahmen der Satzung kann die Kommission den Zugang zu gemeinsamen Mitteln vorübergehend beschränken, eine Entschädigung vorschlagen oder die Frage eines Ausschlusses zur Prüfung nach Abschnitt 8 weiterleiten. Niemand darf zu Arbeit, Entschuldigung oder Versöhnung gezwungen werden. Bei Verfahrensfehlern kann die Entscheidung der Kommission innerhalb der Gemeinschaft angefochten werden. Alle behalten während des Streits und nach dem Ausscheiden aus der Gemeinschaft Zugang zu Nahrung und notwendiger Hilfe.
 
 ## Abschnitt 12. Nach einer Spaltung oder einem Vertrauensverlust
 

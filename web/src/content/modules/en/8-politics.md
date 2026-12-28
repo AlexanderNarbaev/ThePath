@@ -10,7 +10,7 @@ version: "1.1"
 
 The workshop circle can choose a paint colour for the fence. If painting it would use up the community's annual reserve, the general assembly decides. What matters is who else the decision would bind.
 
-The Spiral proposes different procedures for communities and governments. A circle works through objections, a citizens' assembly votes, and parliament answers for the laws it passes. The Ethical State model depends on public consent.
+The Spiral proposes different procedures for communities and governments. A circle works through objections, a citizens' assembly votes, and parliament answers for the laws it passes. The Ethical State model depends on public consent. The state may not impose the Spiral’s teachings. It must publicly justify its decisions to everyone, including those who reject the Spiral.
 
 ### Related modules
 
@@ -35,7 +35,7 @@ The Spiral proposes different procedures for communities and governments. A circ
 
 Each sociocratic circle has a defined remit. Members look for a decision that nobody has a reasoned objection to.
 
-- The general assembly (base circle) consists of all full members. It approves the charter and sets common goals. Each Follower and Practitioner has one vote. Guests and Sympathizers may speak at open meetings. Discussion at a Gathering of Reason alone cannot amend the charter.
+- The general assembly (base circle) consists of all full members. It approves the charter and sets common goals. Each Follower and Practitioner eligible to vote has one vote. Status confers no authority. Voting rights may be suspended temporarily after a hearing (Module 2, Section 8). Everyone retains the right to be heard, defend themselves and appeal. Guests and Sympathizers may speak at open meetings. Discussion at a Gathering of Reason alone cannot amend the charter.
 - Operational circles run projects such as the garden or workshop.
 - The mentors' circle supports members and looks after the quality of practice.
 - The coordinators' circle helps groups work together.
@@ -46,7 +46,7 @@ Each sociocratic circle has a defined remit. Members look for a decision that no
 2. Invite clarifying questions from everyone.
 3. Hear objections. "I dislike that colour" expresses a preference. "That paint won't last outdoors" identifies a risk to the group's goal.
 4. Address the risk in a revised proposal.
-5. Ask each person again. If nobody has a reasoned objection, the decision stands.
+5. Ask each person again. If nobody has a reasoned objection, the decision stands. Each person must still agree to any task they take on.
 
 To fill a role without self-nominations, define it first. Members then suggest someone and explain why. For example, "Irina is the best bookkeeper among us." Discuss the reasons and check that both the circle and Irina consent.
 
@@ -72,7 +72,7 @@ Elections give citizens a choice of representatives. Drawing lots gives people w
 
 1. **Drawing lots.** Select residents at random from the whole population, grouping by sex, age, region and education to reflect its diversity. Participation is voluntary. Compensate people for their time and cover expenses.
 2. **Learning phase:** participants receive balanced information from experts and stakeholders.
-3. **Deliberation:** discussion in small groups with professional facilitators, formulation of a shared position.
+3. **Deliberation.** Participants seek common ground in small groups with professional facilitators. The report includes minority objections.
 4. **Voting:** recommendations are adopted by a qualified majority (typically 2/3 or higher).
 5. **Government response:** parliament or government is obliged to consider the recommendations and publicly explain which were adopted, which were rejected, and why.
 
@@ -86,7 +86,7 @@ In the traditional model, a state has three branches of power: legislative, exec
 
 ### 4.1. Whose interests would it represent?
 
-Closing a railway line that runs at a loss could save money this year. The Council would consider what life in the district might look like in fifty years if the line could never reopen.
+Closing a railway line that runs at a loss could save money this year. The Council would consider what life in the district might look like in fifty years, in a century and beyond if the line could never reopen.
 
 ### 4.2. Membership and appointment
 
@@ -99,7 +99,7 @@ Closing a railway line that runs at a loss could save money this year. The Counc
 
 1. **Veto.** The Council may block a bill that threatens human survival, breaches any of the three prohibitions or irreversibly harms future generations. Parliament can override a veto with a two-thirds vote and a public explanation. The constitutional prohibitions stand regardless of the vote.
 2. **Monitoring and reports.** An annual public report, "The State of the Future," assessing state policy over a 50-, 100-, and 500-year horizon.
-3. **Access to information.** Government and parliament must provide any information the Council requests for an ethical assessment.
+3. **Access to information.** Government and parliament must provide the information the Council needs for its ethical assessment on request, subject to the data protection rules in Module 6.
 4. **Initiating public hearings.** On matters of civilisational significance (gene editing, strong AI, space colonisation, nuclear policy).
 
 ### 4.4. Safeguards for independence
@@ -126,7 +126,7 @@ A proposed constitutional clause reads, "Individuals, families and communities d
 
 ## Section 6. The Spiral and political parties
 
-The Spiral does not field candidates, take part in campaigns or endorse parties. Communities may work on a specific project with groups that share the three prohibitions and four principles.
+The Spiral does not field candidates, take part in campaigns or endorse parties. Partners can agree on a project’s aim and observe the three prohibitions without sharing the Spiral’s beliefs.
 
 **Members of the Spiral may be members of parties and run for public office** on the condition that:
 
@@ -151,8 +151,8 @@ While the parties are willing to negotiate, the community offers the following o
 If all measures have been exhausted and the factions can no longer coexist, the following procedure applies:
 
 1. **Initiation:** one faction formally notifies the community council of its intention to withdraw from the community.
-2. **Division negotiations:** the parties agree on the division of common resources (funds, property, archives) in proportion to the number of members and contributions made. An external arbitrator is invited if agreement is not reached.
-3. **Protect rights.** Everyone retains access to shared resources until the division is complete. Nobody may be expelled because of the split. Each person chooses freely.
+2. **Negotiating the division of assets.** The groups divide funds and property in proportion to membership and contributions. They agree separately on access to archives under the privacy rules in Module 6. If talks fail, they invite an outside arbitrator.
+3. **Protect rights.** Everyone retains access to shared resources until the split is complete, subject to the safety measures in Module 5. Each person chooses freely. The split is never grounds for expulsion.
 4. The parties' representatives sign the agreement. If an arbitrator took part, they sign too.
 5. **New communities:** after the split, two (or more) independent communities are formed. Both retain the right to be called Spiral communities, provided they observe the Canon.
 
@@ -204,7 +204,7 @@ A meeting can drag on if the agenda covers both the charter and the colour of th
 
 ### 2. "Who holds the Council of the Future accountable?"
 
-Citizens do not elect it directly. Parliament elects members with approval from a citizens’ assembly. Public findings let people challenge the Council's reasoning. Overriding a veto and removing a member follow different rules (Sections 4.3 and 4.4).
+Citizens do not elect the Council directly. Parliament elects its members with a citizens’ assembly’s approval. The Council publishes its reasons. Citizens can challenge decisions by the Council or a majority and obtain an independent review. Separate procedures govern veto overrides and the removal of Council members (Sections 4.3 and 4.4).
 
 ### 3. "How do you prevent citizens' assemblies from being hijacked by populists?"
 

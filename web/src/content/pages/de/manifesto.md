@@ -10,7 +10,7 @@ Wir sind bereit, für eine Entscheidung einzustehen, wenn wir sagen können, wen
 
 ## Was uns verbindet
 
-Unser Handeln hat Folgen. Die Zukunft ist offen. Mit diesen beiden Gedanken beginnt der [Kanon](/de/modules/0-canon/). Er bezeichnet den Menschen als „bewussten Knoten“. Jeder von uns hat seinen eigenen Blick auf das Geschehen und trägt einen Teil der Verantwortung.
+Unser Handeln hat Folgen. Die Zukunft ist offen. Mit diesen beiden Gedanken beginnt der [Kanon](/de/modules/0-canon/). Er bezeichnet den Menschen als „bewussten Knoten“. Jeder von uns hat seinen eigenen Blick auf das Geschehen und trägt einen Teil der Verantwortung. Für die gemeinsame Arbeit zählt, dass unsere Entscheidungen die Zukunft beeinflussen. Wir können unterschiedliche Vorstellungen vom Schicksal haben und gemeinsam für unser Handeln einstehen.
 
 Im Mythos der Spirale heißt unsere Zeit die Große Prüfung. Was geschieht mit unserer Aufmerksamkeit, wenn jemand an jeder zusätzlichen Minute verdient, die wir vor einem Bildschirm verbringen? Wer trägt die Verantwortung, wenn ein Beamter Hilfe verweigert und sich auf die Entscheidung eines Programms beruft? Menschen mit den unterschiedlichsten Überzeugungen können darüber sprechen. Es genügt, dass sie gemeinsam nach Antworten suchen wollen.
 

@@ -34,13 +34,13 @@ Nous appelons progrès ce qui accroît notre capacité réelle à comprendre le 
 
 Dans un des premiers discours bouddhiques (SN 22.59), le Bouddha nous met en garde contre la tentation de nous identifier même à notre propre conscience. Ma vie spirituelle peut, elle aussi, se réduire à deux questions qui ne me quittent plus. Qui suis-je devenu ? Quelle avance ai-je prise sur les autres ?
 
-Imaginons que l’enfant cesse de compter ses points de couture réussis et remarque la fatigue de sa grand-mère. La Spirale a de bonnes raisons d’apprécier cette attention. Il reste à nous entendre sur ce que voudrait dire multiplier la conscience et sur l’intérêt de le faire.
+Le garçon cesse de compter ses points réussis et remarque combien sa grand-mère est fatiguée. Il peut lui demander s’il est temps de s’arrêter. C’est ainsi que nous comprenons [le développement de la conscience au quotidien](/fr/modules/0-canon/#canon-growth). Nous n’avons pas de mesure qui nous permette de dire lequel des deux a le plus de conscience.
 
 </details>
 
 ## 2. D’où vient le devoir ?
 
-Le [Canon](/fr/modules/0-canon/) affirme que nos actes ont des conséquences et que l’avenir n’est pas déterminé d’avance. Ce sont deux affirmations distinctes. On peut croire à la prédestination tout en pensant que la récolte dépend de notre décision de semer ou non. Nous pouvons aller aux champs ensemble et continuer à débattre du second axiome.
+La section 1 du [Canon](/fr/modules/0-canon/) présente deux affirmations côte à côte. Nos actes ont des conséquences. L’avenir n’est pas déterminé d’avance. On peut croire à la prédestination tout en pensant que la récolte dépend de notre décision de semer ou non. Nous pouvons aller aux champs ensemble et continuer à débattre du second axiome.
 
 Ces deux idées ne suffisent pas à m’imposer le devoir de protéger la vie d’autrui. Un tyran habile sait lui aussi prévoir les conséquences de ses actes. C’est ici que nous faisons un choix moral. **La douleur d’autrui compte pour la personne qui la ressent. Le seul fait que ce ne soit pas moi qui souffre ne me donne aucune raison d’en faire peu de cas.**
 
@@ -51,7 +51,7 @@ Ces deux idées ne suffisent pas à m’imposer le devoir de protéger la vie d�
 
 Le Coran (81:28–29) évoque à la fois la volonté humaine de suivre le droit chemin et sa dépendance à l’égard de la volonté divine. Une personne musulmane peut sincèrement faire sien un choix et voir dans la faculté même de choisir un don de Dieu.
 
-À elle de décider si elle souscrit au second axiome du Canon. Si adhérer à la Spirale l’obligeait à professer une conviction qui lui est étrangère, elle aurait de bonnes raisons de rester en dehors de la communauté. Cela ne diminue en rien la part de la récolte qui lui revient pour le travail accompli ensemble.
+C’est à elle de décider, au moment d’adhérer, si elle est prête à répondre des conséquences de ses choix. [Le sens pratique des axiomes](/fr/modules/0-canon/#canon-choice) laisse place à des avis différents sur la prédestination. Si elle choisit de rester en dehors de la communauté, elle garde toute sa part de la récolte à laquelle elle a contribué.
 
 </details>
 
@@ -82,12 +82,12 @@ Les [trois interdits](/fr/modules/2-ethics/) s’imposent au vainqueur comme à 
 
 **Supposons qu’en torturant quelqu’un, on sauve à coup sûr une ville.** Acceptons sans réserve l’hypothèse de cette expérience de pensée. Refuser la torture a alors un prix terrible. Nous refusons malgré tout de donner à un être humain le droit d’en torturer un autre. C’est ici que nous traçons la limite. Quiconque cherche en toute circonstance à maximiser l’utilité totale peut être en désaccord avec nous. Dans une ville bien réelle, une autre question se pose. Qui aura le pouvoir d’ériger une conjecture en certitude, et comment le prisonnier pourra-t-il contester cette affirmation ?
 
-Selon le Canon, tous nos autres devoirs découlent des trois interdits. Prenons une promesse. J’ai dit à ma voisine que je passerais à sept heures arroser ses plantes. J’ai changé d’avis sans la prévenir. Je n’ai tué personne. Je n’ai ni torturé ni réduit qui que ce soit en esclavage. Les plantes ont survécu à la chaleur. Pourquoi lui dois-je des excuses ? Je lui ai donné des raisons de compter sur moi. Dire que la tromperie tue la confiance exprime ce que peut ressentir une personne déçue. Cette métaphore ne suffit pas à déduire de l’interdiction de tuer le devoir de tenir parole.
+À la fin du texte fondateur du Canon, une réponse aux questions fréquentes présente [l’argument selon lequel les trois interdits suffisent à eux seuls](/fr/modules/0-canon/#canon-limits). Prenons une promesse. J’ai dit à ma voisine que je passerais à sept heures arroser ses fleurs. J’ai changé d’avis sans la prévenir. Je n’ai tué personne. Je n’ai ni torturé ni réduit qui que ce soit en esclavage. Les fleurs ont survécu à la chaleur. Pourquoi lui dois-je des excuses ? Je lui ai donné des raisons de compter sur moi. Dire que la tromperie tue la confiance exprime ce que peut ressentir une personne trompée. Cette métaphore ne suffit pas à déduire de l’interdiction de tuer le devoir de tenir parole.
 
 <details class="objection" id="objection-4">
 <summary>Et si les oppresseurs coopéraient à merveille ?</summary>
 
-Des trafiquants d’êtres humains peuvent se faire confiance pendant des années, tenir parole et se partager les bénéfices. Le Canon affirme que la transgression des interdits rend impossible toute coopération durable. Mais qui coopère avec qui ?
+Des trafiquants d’êtres humains peuvent se faire confiance pendant des années, tenir parole et se partager les bénéfices. La section 2 du texte fondateur affirme que la transgression des interdits rend impossible toute coopération durable. Mais qui coopère avec qui ?
 
 Si nous parlons de l’entreprise des trafiquants, voilà un contre-exemple. Si nous parlons de la libre coopération de toutes les personnes concernées, nous avons déjà reconnu à la personne captive le droit de décider si elle veut participer ou non. Nous défendons ce droit même s’il faut pour cela mettre fin à un ordre stable. Les seuls avantages de la coopération ne suffisent pas à le fonder.
 
@@ -200,9 +200,9 @@ Selon une interprétation de l’idée sud-africaine d’[Ubuntu](https://www.sc
 <details class="objection" id="objection-11">
 <summary>Et si ceux qui doivent recevoir le signalement torturent les détenus ?</summary>
 
-Le Canon impose de transmettre l’affaire aux forces de l’ordre et interdit la torture. La section 9 du module 5 exige de signaler les faits sans délai et de chercher un moyen sûr de le faire. Supposons que le seul service accessible torture les détenus et qu’aucune voie sûre ne soit disponible dans l’immédiat.
+Le Canon impose de transmettre l’affaire aux forces de l’ordre et interdit la torture. La section 9 du module 5 exige un signalement dès qu’une voie sûre et légale est disponible. Supposons que le seul service accessible torture les détenus et qu’aucune voie sûre ne soit disponible dans l’immédiat.
 
-Dans cette expérience de pensée, nous donnons la priorité à la protection des personnes contre la torture, quitte à différer le signalement. Nous protégeons la victime, préservons les preuves et cherchons avec un juriste indépendant une voie légale et sûre. Le devoir de signalement demeure. Nous aurons aussi à répondre du retard et du risque de nouveaux préjudices. Cela ne justifie pas de se faire justice soi-même.
+Nous protégeons immédiatement la victime, conservons les preuves et cherchons avec un avocat indépendant une voie sûre et légale. Nous précisons par écrit pourquoi il a fallu différer le signalement et qui doit s’en charger. Une personne indépendante réévalue le risque à chaque changement de circonstances et au moins une fois par période de vingt-quatre heures. Nous remplissons [l’obligation de signalement](/fr/modules/0-canon/#canon-report) dès la première occasion sûre et légale. Nous devons aussi répondre du retard et du risque de nouveaux préjudices.
 
 </details>
 
@@ -307,7 +307,7 @@ Une autre fois, nous irons peut-être plus loin. Décrivez avec vos propres mots
 
 Le Canon interdit de faire de la Spirale une idéologie d’État. Selon le projet du module 13, le gouvernement doit expliquer comment il tient compte de chacun des quatre principes. Les citoyens qui refusent de les suivre ne sont passibles d’aucune sanction. Mais le budget est commun à tous. Dans l’esprit du libéralisme politique de John Rawls, comment justifier le pouvoir exercé sur des citoyens qui rejettent notre doctrine ?
 
-Le module 13 réserve au moins un dixième du budget aux projets à long terme. Pourquoi précisément un dixième si, aujourd’hui, un hôpital ferme un service ? Il faut montrer ce que permettraient différentes répartitions et qui en pâtirait dans chaque cas. Si nous ne parvenons pas à justifier ce seuil devant nos concitoyens, c’est notre projet qu’il faut revoir, même si nous avons assez de voix pour le faire adopter tel quel.
+Le module 13 propose de consacrer au moins un dixième du budget aux projets à long terme. Pourquoi cette part précise si l’hôpital ferme un service aujourd’hui ? Montrons ce que permettraient différentes répartitions du budget et qui en pâtirait dans chaque cas. Si nous ne pouvons justifier ce seuil devant nos concitoyens, il faudra [réexaminer ou rejeter la proposition](/fr/modules/0-canon/#canon-state), même avec assez de voix pour l’adopter.
 
 </details>
 

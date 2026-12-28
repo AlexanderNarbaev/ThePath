@@ -9,7 +9,7 @@ Cuatro personas deciden por unanimidad abrir el taller los sábados. Una quinta 
 ## ¿Qué se puede cambiar?
 
 - **El núcleo.** El [Canon](/es/modules/0-canon/) recoge dos supuestos de partida, tres prohibiciones y cuatro principios. Puedes cuestionar cualquier formulación. Participar es voluntario y puedes irte sin pedir permiso.
-- **Las reglas locales.** Cada grupo decide cuánto duran los cargos, cómo se reúne y cómo reparte el dinero. Los módulos ofrecen ejemplos. Si alguien teme expresar su desacuerdo, el grupo puede cambiar de facilitador o interrumpir la reunión. Nadie tiene que unirse a la comunidad para recibir ayuda.
+- **Las reglas locales.** Dentro de los límites de sus estatutos, el grupo acuerda reuniones, atribuciones y gastos. Para modificar los estatutos hay que seguir el procedimiento que establecen. Ninguna votación puede anular una prohibición ni privar de protección a nadie. Si hay peligro, detén la reunión. La ayuda no depende de la pertenencia al grupo.
 - **Las ideas que podemos comprobar.** Un relato puede infundir valor. Para saber si una práctica ayuda, hay que observar sus consecuencias. [Dónde termina la analogía y empieza la comprobación](/es/modules/scientific-foundations/).
 
 ## Una reunión y una prueba

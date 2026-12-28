@@ -50,7 +50,7 @@ Even in a dispute over property, first check whether both parties are free to de
 
 ### 2.2. Inappropriate Cases (require other measures)
 
-- **A breach of any prohibition.** Follow Sections 8 and 9. A joint Circle can take place only after a court decision, at the request of the person harmed, with everyone's consent and where the law allows.
+- **An actual or attempted breach of any of the three prohibitions.** Follow Section 9 immediately. Membership is a separate matter under Section 8. A joint Circle is possible only after a court decision, at the request of the person harmed, with everyone’s consent and where the law allows. In cases of sexual violence, never arrange a joint meeting, even after a court decision.
 - **Sexual violence.** Don't arrange a meeting with the offender. Offer medical and legal help and a separate support circle if the survivor wants one. See Section 9.1 on reporting to the police.
 - **No free consent.** Threats, dependence on the other party or difficulty understanding the terms of a meeting may prevent a person from making a free choice. Do not hold a Circle in these circumstances.
 
@@ -114,7 +114,7 @@ Hold a meeting only if both parties explicitly agree.
 
 ## Section 5. Scenario of the Joint Reconciliation Circle (Step by Step)
 
-**Total duration:** 1.5–2.5 hours.
+**Allow 95–125 minutes for the seven stages, or up to two and a half hours with breaks.** Stop the meeting if it becomes unsafe.
 
 ### 5.1. Opening (10 minutes)
 - Welcome everyone and light a candle if the group chose one for the meeting.
@@ -182,33 +182,37 @@ Either party can challenge the process or the outcome on the following grounds.
 **How to appeal**
 
 1. Within 14 days of the Circle, write to the community council explaining what went wrong.
-2. The council has 7 days to examine the complaint. It may ask the facilitator and participants for their accounts.
+2. The council has 7 days to examine the complaint. It may ask the facilitator and participants for their accounts. If the complaint concerns a mentor on whom the council depends, refer it for independent review outside the council within the same time limit.
 3. If the complaint has merit, the council invites an external mediator. A further meeting requires the parties' consent. Charter issues can go to internal arbitration.
-4. This ends the internal review. Anyone may seek help from a court independently of community proceedings.
+4. This ends the internal review. Anyone may seek help from a court independently of community proceedings. These deadlines concern the review of the Circle alone. Protection and reporting under Section 9 cannot wait for its outcome.
 
 ## Section 8. Expelling a member
 
-Expulsion is a last resort. It ends membership and the rights that come with it. The community must never use violence or put the person in danger.
+Expulsion ends membership and the rights that come with it. Filing a complaint is never grounds for expulsion. A complaint alone does not establish a breach. Each person answers for their own actions. The community must never use violence or put anyone in danger. If the council depends on the mentor named in a complaint, arrange an independent review outside the council.
 
 ### 8.1. Grounds for expulsion
 
-1. A confirmed violation of any one prohibition (Level 4 in Module 2). Expulsion takes effect immediately.
+1. Once the procedure in Section 8.2 establishes that the member breached any of the three prohibitions (Level 4 in Module 2), expulsion takes effect immediately.
 2. A member repeatedly causes serious harm in breach of the charter (Level 3) and other measures have failed. Disagreeing over how to interpret a principle is no ground for expulsion.
 
 ### 8.2. Expedited procedure for a breach of a prohibition
 
-1. Report credible information to the council immediately. Reporting to law enforcement does not depend on the outcome of a vote (Section 9).
-2. The council of three to five members meets within 24 hours. It considers the evidence and hears the person facing the complaint. Even where the evidence is clear or the member admits the breach, at least two thirds of the council must vote to confirm it.
-3. If doubts remain, a general assembly meets within three days to hear testimony and the member's defence. Confirmation requires two thirds of the votes of members present.
+1. On receiving credible information about an actual or attempted breach of a prohibition, immediately protect people and notify law enforcement under Section 9. Alert the council at the same time. Do not wait for a vote.
+2. The council of three to five members meets within 24 hours of receiving the report. It considers the evidence and hears the person facing the complaint. Even where the evidence is clear or the member admits the breach, at least two thirds of the council must vote to confirm it.
+3. If doubts remain or a conflict of interest prevents the council from deciding, the general assembly meets within three days of the council meeting. It hears testimony and the member’s defence. At least two thirds of the members present and entitled to vote on the case must confirm the breach.
 4. At either stage, the member may choose another member to speak in their defence. They may appeal to the community's civic assembly, if it has one, or to external arbitration.
 
-While checking the facts, you may separate shifts or temporarily restrict access to a place of danger. Set a time for review and name a reviewer. Complainants and parties to the dispute cannot judge the case. A two-thirds vote is needed to establish the breach. Once confirmed, expulsion takes effect immediately without a second vote on the member’s merits. If evidence falls short, record what remains unproven. If a mistaken decision is reversed, restore the person’s rights and correct the record with everyone who received the earlier notice.
+While checking the facts, you may separate shifts or temporarily restrict access to a place of danger. Set a time for review and name a reviewer. Complainants and parties to the dispute cannot judge the case.
+
+A two-thirds vote is needed to establish the breach. Once confirmed, expulsion takes effect immediately without a second vote on the member’s merits. If evidence falls short, record what remains unproven. If a mistaken decision is reversed, restore the person’s rights and correct the record with everyone who received the earlier notice.
+
+Levels 3 and 4 both require a two-thirds majority. The charter sets the quorum. The same conflict-of-interest rule applies at both levels.
 
 ### 8.3. Other grounds for expulsion
 
 1. The council, the Circle coordinator or a group representing at least 10% of the members may propose expulsion.
 2. Within 14 days, the council or general assembly hears the member and their witnesses.
-3. Expulsion requires two thirds of the council’s votes. If the council refers the case to the general assembly, the same threshold applies there.
+3. At Level 3, at least two thirds of the council members must vote for expulsion. If the council refers the case to the general assembly, at least two thirds of the members present and entitled to vote on the case must vote in favour.
 4. An expelled member may appeal to the civic assembly or an external arbitrator.
 
 ## Section 9. Interaction with the State Judicial System
@@ -217,8 +221,8 @@ The Canon recognises the state's authority to exercise lawful coercion within th
 
 ### 9.1. When to report
 
-- If there's immediate danger, call emergency services. Spiral rules require members to report an actual or attempted breach of any prohibition to law enforcement without delay.
-- In other cases, including sexual violence, consult a local lawyer about who must report what under the law. If reporting is mandatory, explain this to the person harmed and help them find protection. If there's no duty to report, leave the decision to them.
+- Call emergency services if anyone is in immediate danger. If someone breaches or attempts to breach any of the three prohibitions, protect people and report it to law enforcement immediately. Do not wait for a vote. If the authorities themselves pose a threat, follow Section 9.3.
+- The first rule also applies when sexual violence involves an actual or attempted breach of a prohibition. In all other cases, consult a local lawyer about who must report what under the law. If reporting is mandatory, explain this to the person harmed and help them find protection. If there's no duty to report, leave the decision to them.
 - Never make help conditional on agreeing to a meeting or filing a police report.
 
 ### 9.2. What can happen alongside legal proceedings
@@ -227,17 +231,19 @@ Offer a separate support circle right away. In a civil dispute, the parties can 
 
 ### 9.3. When officials themselves pose a threat
 
-If approaching particular officials risks torture or reprisals, put people's safety first. Ask an independent lawyer to help find a safe, lawful way to report what happened (Module 4).
+If reporting to particular officials poses a specific risk of torture or violent reprisals, use another safe, lawful channel immediately (Module 4). If every available channel currently poses that risk, protect people at once, preserve the evidence and work with an independent lawyer to find a safe, lawful way to report.
+
+Record the specific risk and who is responsible for reporting. Someone independent of the parties to the dispute reassesses the risk at least once every 24 hours and whenever circumstances change. Report at the first safe, lawful opportunity, without waiting for the next review. Legal obligations still apply. Never conceal a case or delay reporting to protect the community’s reputation.
 
 ## Section 10. Mediation
 
-If the parties want to discuss the dispute without witnesses, offer mediation. With both parties' consent a neutral mediator hears each account, clarifies the disagreement and helps put the solution in writing. By agreement the mediator can carry proposals between them without a face-to-face meeting.
+If the parties want to discuss the dispute without witnesses, offer mediation. With both parties' consent a neutral mediator hears each account, clarifies the disagreement and helps put the solution in writing. By agreement the mediator can carry proposals between them without a face-to-face meeting. Mediation does not override the limits in Section 2.2 or the duties in Section 9.
 
 ## Section 11. Internal arbitration
 
 An unresolved dispute about the charter or safety can go to a panel of three members with no part in the conflict. They hear both sides, ask questions and announce a majority decision within three days.
 
-Within its powers under the charter, the panel may temporarily restrict access to shared resources, suggest compensation or refer a proposed expulsion for review under Section 8. It cannot compel work, apologies or reconciliation. Internal appeals against a panel decision concern procedural errors.
+Within its powers under the charter, the panel may temporarily restrict access to shared resources, suggest compensation or refer a proposed expulsion for review under Section 8. It cannot compel work, apologies or reconciliation. Internal appeals against a panel decision concern procedural errors. Everyone must retain access to food and essential help during a dispute and after leaving the community.
 
 ## Section 12. After a split or a loss of trust
 

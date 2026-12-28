@@ -35,9 +35,9 @@ For a short trial, pick one task and agree on how anyone can opt out. Open the [
 
 ## A two-hour first meeting
 
-The introductory meeting and the joining ceremony each take two hours. They are separate occasions. Guests may listen, skip the exercises and leave. To become a Follower, a person learns about rights and duties, asks questions and freely speaks the Words of Choice. Allow time for doubts. Silence, helping out or receiving help never makes someone a member.
+The introductory meeting and the ceremony for joining as a Follower each take two hours. They are separate occasions. Guests may listen, skip the exercises and leave. To become a Follower, a person learns about rights and duties, asks questions and freely expresses the Words of Choice in a way accessible to them. Allow time for doubts. Silence, helping out or receiving help never makes someone a member.
 
-By the end of the meeting, decide whether you want to meet again. Attending doesn't commit you to membership. The ceremony for joining as a Follower is a separate event (Module 0).
+Before you leave, decide whether to meet again. Nobody has to join. A Sympathizer accepts the two axioms in their practical sense and the three prohibitions. The three minutes of daily practice are optional. Becoming a Practitioner is a separate, voluntary choice involving a 48-hour in-depth ceremony and the four commitments in Section 5 of the Canon (Module 0).
 
 ### Agenda Template
 
@@ -67,7 +67,7 @@ If you run out of time, jot down an open question for next time.
 
 **4. Three Practices (10 minutes)**
 
-Do three practices from Module 3 together:
+Anyone who wants to can try three exercises from Module 3 together.
 - **Morning Intention** (adapted: "What intention do I bring to this community?")
 - **Digital Shield** (adapted: a minute of silence without phones)
 - **Evening Reflection** (adapted: "What am I taking away from this meeting?")
@@ -102,7 +102,7 @@ If there are two of you, one can lead the meeting and the other can take notes a
 | Note taker | Records agreements and shares a short summary | 1–2 months, then someone else takes over |
 | Contact person | Manages the chat and sends reminders | 3 to 6 months |
 
-These time limits apply to meeting roles. Anyone can try a role or turn it down.
+These time limits apply to meeting roles. Anyone can try a role or turn it down. Facilitating introductions and leading a Reconciliation Circle are different tasks. The latter requires separate approval (Module 5, Section 15).
 
 ### Reaching agreement
 
@@ -110,7 +110,7 @@ Write down the proposal, take questions and hear objections. Suppose you plan to
 
 ### When you need an assembly and a council
 
-In an established community, the general assembly admits members, approves the budget, elects the council and can recall its members. It usually meets monthly. One third of members can call for an extraordinary meeting. Changing the charter requires a quorum of two thirds of the membership.
+In an established community the general assembly formalizes the admission of new members. Where there is no assembly yet, the first people joining hold a founding assembly themselves. The general assembly approves the budget, elects the council and can recall its members. It usually meets monthly. One third of members can request an extraordinary meeting. Changing the charter requires a quorum of two thirds of the membership. Each Follower and Practitioner has one vote unless their voting rights have been suspended under Module 2. Everyone retains the right to object, be heard, present a defense and appeal. You can discuss the rules at an open meeting without wearing a symbol. Mentors have no veto.
 
 The council has three to five members. Each serves for one to two years, with no consecutive terms. The council handles business between meetings within the approved budget (Module 8, Section 9). Expulsion and appeals follow the separate procedure in Module 5, Section 8.
 
@@ -168,10 +168,10 @@ Consider meeting at home first. It is inexpensive, informal and simple to arrang
 
 ### Shared Resources
 
-There are no membership fees. Lend something, volunteer your time or contribute what you can towards room hire.
+There are no compulsory fees. If you wish, lend an item, volunteer some time or contribute what you can towards rent. You can also pay nothing.
 - **Library** — books on philosophy, science, ethics; members bring their own, borrow to read.
 - **Practice kit** — candles, mats, timer, paper, pens for circles.
-- **Emergency fund.** Agree in advance on a spending limit for emergencies and who reports back to the assembly.
+- **Emergency fund.** Agree in advance on a spending limit for emergencies and who reports back to the assembly. Offer help according to need, regardless of membership, symbols or contributions.
 - **Tools** — for joint projects: repairs, cleanup, building.
 
 ### Digital Tools
@@ -190,12 +190,12 @@ For the first six months, a chat, calendar and notes may be all you need.
 
 | Problem | How It Shows Up | What to Do |
 |---------|----------------|------------|
-| **Active member burnout** | "I'm carrying everything," resentment, departure | Role rotation, "no guilt" policy, mandatory rest |
+| **Active member burnout** | "I'm carrying everything," resentment, departure | Rotate roles and plan time off and cover in advance, without blaming anyone for needing a break |
 | **Disagreements about direction** | Arguments about "where we're going" | Gathering of Reason with facilitation, consent |
 | Personal conflict | Two people can no longer share a room | Speak to them separately and check if meeting is safe (Module 5) |
 | **"Eternal guest"** | Someone attends but doesn't engage | Don't push. Participation is voluntary. Accept it. |
 | **Attendance drop** | Was 10, now 3 | Normal. Don't panic. Ask those who left "why?" without reproach. |
-| **Dominance** | One voice is always loudest | Facilitator balances; "uninterrupted circle" rule |
+| **Dominance** | One voice is always loudest | Let everyone finish speaking. Arrange independent review of complaints about the facilitator and protect anyone who speaks up from pressure |
 | Disappointment | “I thought it would be different” | Talk openly about the gap between expectations and what actually happened. |
 
 ### Reconciliation Circles
@@ -207,8 +207,8 @@ If the parties agree on how to repair the harm, write down who will do what and 
 ### Burnout Prevention
 
 - Take turns facilitating meetings.
-- Anyone can take a month off without explaining why.
-- Ask people who leave if they want to stay in touch.
+- Anyone can take a month off without explaining why. You can also leave the community today without permission or penalty. If the community runs the only dining hall, you must still have access to meals during a dispute and after leaving. After leaving, you keep the right to help, to file a complaint and to seek redress. You remain responsible for any harm you caused.
+- Ask people who leave if they want to stay in touch. They can decline without giving a reason. If someone has promised to look after a child, arrange a safe handover.
 - Celebrate your tenth meeting or finishing a module together.
 
 ### If meetings stop

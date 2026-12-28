@@ -1,5 +1,6 @@
 ---
 import { review } from '@/i18n/review';
+import CanonReading from '@/components/module/CanonReading.astro';
 import TaskLists from '@/components/module/TaskLists.astro';
 import BaseLayout from './BaseLayout.astro';
 import Sidebar from '../components/Sidebar.astro';
@@ -39,6 +40,7 @@ const base = BASE_PATH;
         <h1>{title}</h1>
         {subtitle && <p class="module-subtitle">{subtitle}</p>}
       </div>
+      <CanonReading lang={lang} moduleNumber={moduleNumber} />
       <BookmarkButton module_number={moduleNumber} lang={lang} client:visible />
       <TableOfContents headings={headings} lang={lang} />
       <div class="prose">

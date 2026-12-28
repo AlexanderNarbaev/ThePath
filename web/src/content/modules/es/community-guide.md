@@ -35,15 +35,15 @@ Para una primera prueba, elijan una tarea y acuerden cómo podrá retirarse cada
 
 ## Primera reunión de dos horas
 
-El encuentro de presentación y la ceremonia de ingreso duran dos horas cada uno. Son reuniones distintas. Quien viene de visita puede escuchar, omitir las prácticas y marcharse. Para ser Seguidor, la persona se informa de sus derechos y deberes, plantea sus dudas y pronuncia libremente las Palabras de elección. Dale tiempo si duda. Ni el silencio ni el hecho de colaborar o recibir ayuda convierten a nadie en miembro.
+El encuentro de presentación y el ingreso sencillo como Seguidor duran dos horas cada uno. Son reuniones distintas. Quien viene de visita puede escuchar, omitir las prácticas y marcharse. Para ser Seguidor, la persona se informa de sus derechos y deberes, plantea sus dudas y expresa libremente las Palabras de elección por un medio que le resulte accesible. Dale tiempo si duda. Ni el silencio ni el hecho de colaborar o recibir ayuda convierten a nadie en miembro.
 
-Al terminar, decidan si quieren volver a verse. La asistencia no implica ingresar como miembro. La ceremonia de ingreso como Seguidor se organiza por separado (módulo 0).
+Antes de despedirse, decidan si quieren volver a verse. Nadie tiene que ingresar. El Simpatizante acepta los dos axiomas en su sentido práctico y las tres prohibiciones. Los tres minutos de práctica diaria son opcionales. Ser Practicante es otra decisión voluntaria. Supone un ingreso de 48 horas y los cuatro compromisos del apartado 5 del Canon (módulo 0).
 
 ### Propuesta de agenda
 
 **1. Presentaciones (20 minutos)**
 
-Invita a todos, incluida la persona que convocó la reunión, a hablar de tres cuestiones.
+Invita a todos, incluida la persona que convocó la reunión, a hablar de tres cuestiones. Escuchen sin interrumpir.
 
 - ¿Por qué estoy aquí? ¿Qué experiencia personal me acercó a la Espiral?
 - ¿Qué espero de la comunidad? ¿Apoyo, proyectos, prácticas, un sentido para lo que hago?
@@ -67,7 +67,7 @@ Si se acaba el tiempo, anoten una pregunta pendiente para la próxima vez.
 
 **4. Prácticas (10 minutos)**
 
-Prueben juntos estas tres adaptaciones del módulo 3.
+Quienes lo deseen pueden probar juntos estas tres adaptaciones del módulo 3.
 
 - Intención de la mañana. «¿Con qué intención vengo a esta comunidad?»
 - Escudo digital. Un minuto de silencio sin teléfonos.
@@ -103,7 +103,7 @@ Si son dos, una persona puede facilitar y la otra tomar notas y enviar recordato
 | Actas | Anota y distribuye los acuerdos | 1 a 2 meses |
 | Contacto | Gestiona el chat y envía avisos | 3 a 6 meses |
 
-Estos plazos se refieren a las reuniones. Cualquiera puede probar una función o rechazarla.
+Estos plazos se refieren a las reuniones. Cualquiera puede probar una función o rechazarla. Facilitar las presentaciones y dirigir un Círculo de reconciliación son tareas distintas. La segunda requiere una autorización específica (módulo 5, sección 15).
 
 ### Cómo llegar a un acuerdo
 
@@ -111,7 +111,7 @@ Escribe la propuesta, deja tiempo para preguntas y escucha las objeciones. Si qu
 
 ### Cuándo hacen falta una asamblea y un consejo
 
-En una comunidad estable, la asamblea general admite miembros, aprueba el presupuesto, elige al consejo y puede revocar los cargos. Suele reunirse una vez al mes. Un tercio de los miembros puede convocar una sesión extraordinaria. Para modificar los estatutos se exige un cuórum de dos tercios de los miembros.
+En una comunidad ya constituida, la asamblea general formaliza el ingreso de nuevos miembros. Si todavía no hay asamblea, las primeras personas que ingresan celebran su propia asamblea constituyente. La asamblea general aprueba el presupuesto, elige al consejo y puede destituir a sus integrantes. Suele reunirse una vez al mes. Un tercio de los miembros puede exigir una reunión extraordinaria. Para modificar los estatutos se exige un cuórum de dos tercios de los miembros. Cada Seguidor y cada Practicante tiene un voto salvo que se le haya suspendido el derecho a votar según el módulo 2. Todos conservan el derecho a objetar, a ser escuchados, a defenderse y a recurrir la decisión. En las reuniones abiertas puedes debatir las reglas sin llevar distintivo. Los mentores no tienen poder de veto.
 
 El consejo tiene entre tres y cinco miembros, con mandatos de uno a dos años sin reelección consecutiva. Entre asambleas se ocupa de los asuntos ordinarios dentro del presupuesto aprobado (módulo 8, apartado 9). Las expulsiones y los recursos siguen el procedimiento del módulo 5, apartado 8.
 
@@ -172,11 +172,11 @@ Una casa puede ser un buen comienzo por el bajo coste, la cercanía y la facilid
 
 ### Recursos comunes
 
-No hay cuotas de afiliación. Puedes prestar objetos, aportar tiempo o contribuir voluntariamente al alquiler.
+No hay cuotas obligatorias. Si quieres, presta algo, aporta tiempo o contribuye al alquiler con lo que puedas. También puedes no pagar nada.
 
 - Biblioteca. Compartan libros propios de filosofía, ciencia y ética y tomen prestados los de otras personas.
 - Materiales para las prácticas. Velas, esterillas, temporizador, papel y bolígrafos para los círculos.
-- Fondo de emergencia para ayudar a quien pase un mal momento. Acuerden de antemano el límite de gasto urgente y quién rendirá cuentas a la asamblea.
+- Fondo de emergencia para ayudar a quien pase un mal momento. Acuerden de antemano el límite de gasto urgente y quién rendirá cuentas a la asamblea. Ayuden según las necesidades de cada persona, sin exigir que sea miembro, lleve un distintivo o haya aportado dinero.
 - Herramientas para proyectos de reparación, limpieza y construcción.
 
 ### Herramientas digitales
@@ -195,12 +195,12 @@ Los primeros seis meses quizá basten un chat, un calendario y algunas notas.
 
 | Situación | Cómo se nota | Qué probar |
 |---|---|---|
-| Agotamiento de quienes más colaboran | «Todo recae sobre mí», resentimiento, abandono | Rotar las tareas, evitar culpar a nadie y garantizar descansos |
+| Agotamiento de quienes más colaboran | «Todo recae sobre mí», resentimiento, abandono | Roten las funciones y prevean descansos y relevos sin reproches |
 | Desacuerdos sobre el rumbo | Se discute hacia dónde va el grupo | Convocar una Asamblea de la Razón con facilitación y buscar el consentimiento |
 | Conflicto personal | Dos personas ya no comparten sala | Hablar por separado y comprobar si es seguro reunirse (módulo 5) |
 | Visita habitual | Alguien asiste sin asumir tareas | Aceptarlo sin presionar. La participación es voluntaria. |
 | Menor asistencia | Antes venían diez, ahora tres | Mantener la calma y preguntar a quienes se fueron sin reproches si quieren explicar por qué |
-| Una persona monopoliza la conversación | Los demás se quedan sin turno | Quien facilita equilibra los turnos y propone una ronda sin interrupciones |
+| Una persona monopoliza la conversación | Los demás se quedan sin turno | Dejen terminar a cada persona. Si la queja se refiere a quien facilita la reunión, garanticen una revisión independiente y protejan a quien la presentó frente a presiones |
 | Decepción | «Pensaba que sería distinto» | Hablar de las diferencias entre lo esperado y lo ocurrido |
 
 ### Círculos de reconciliación
@@ -212,8 +212,8 @@ Si acuerdan reparar el daño, anoten quién hará qué y para cuándo. Fijen una
 ### Prevenir el agotamiento
 
 - Túrnense para dirigir las reuniones.
-- Cualquiera puede tomarse un mes libre sin dar explicaciones.
-- Pregunten a quienes se van si desean mantener el contacto.
+- Cualquiera puede tomarse un mes libre sin dar explicaciones. También puedes dejar la comunidad hoy mismo, sin pedir permiso ni pagar una multa. Si la comunidad gestiona el único comedor, conservarás el acceso a la comida durante una disputa y después de salir. Al salir conservas el derecho a recibir ayuda, presentar una queja y obtener reparación. Sigues respondiendo por el daño que hayas causado.
+- Pregunten a quienes se van si desean mantener el contacto. Pueden decir que no sin dar explicaciones. Si alguien se comprometió a cuidar a un niño, acuerden un relevo seguro.
 - Celebren la décima reunión o el final de un módulo.
 
 ### Si las reuniones terminan

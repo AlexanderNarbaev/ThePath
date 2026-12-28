@@ -9,7 +9,7 @@ Quatre voisins décident à l’unanimité d’ouvrir l’atelier le samedi. Un 
 ## Que peut-on changer ?
 
 - **Le noyau.** Le [Canon](/fr/modules/0-canon/) énonce deux idées de départ, trois interdits et quatre principes. Vous avez le droit d’en contester chaque formulation. La participation est volontaire et vous pouvez partir sans demander la permission.
-- **Les règles locales.** Le groupe discute lui-même de la durée des mandats, du déroulement des rencontres et de la répartition des fonds. Les modules donnent des exemples. Si prendre la parole pour exprimer un désaccord présente un danger, changez d’animateur ou interrompez la réunion. Personne ne doit avoir à rejoindre la communauté pour recevoir de l’aide.
+- **Les règles locales.** Dans les limites fixées par les statuts, le groupe s’accorde sur les réunions, la répartition des pouvoirs et les dépenses. Les statuts peuvent être modifiés selon la procédure qu’ils prévoient. Aucun vote ne peut lever un interdit ni priver quelqu’un de protection. En cas de danger, interrompez la réunion. L’aide est accessible sans condition d’adhésion.
 - **Les hypothèses vérifiables.** Les images du mythe peuvent donner du courage. Pour savoir si une pratique a aidé quelqu’un, il faut en examiner les effets. [Où s’arrête l’analogie et où commence la vérification ?](/fr/modules/scientific-foundations/)
 
 ## Une réunion, un essai

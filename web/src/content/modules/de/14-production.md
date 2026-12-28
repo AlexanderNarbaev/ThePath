@@ -46,7 +46,7 @@ In einer Gemeinschaftswerkstatt kannst du Werkzeug ausleihen und lernen, damit u
 1. Sucht einen geeigneten Raum und prüft, welche Arbeiten dort sicher und erlaubt sind.
 2. Fragt, wer bereit ist, vorübergehend Werkzeuge zur Verfügung zu stellen.
 3. Kauft fehlendes Werkzeug mit freiwilligen Spenden oder sammelt das Geld über den Gemeinschaftsfonds.
-4. Einigt euch auf Regeln für das Pfand. Tragt in ein Verzeichnis ein, wer welches Werkzeug ausgeliehen hat und wann es zurückkommt.
+4. Einigt euch auf Regeln für die Kaution. Haltet mit Zustimmung der Entleihenden fest, wer welches Werkzeug mitnimmt und wann es zurückkommt.
 5. Gebt vor dem ersten Gebrauch eine Sicherheitseinweisung. Für die Arbeit mit Maschinen und Elektrowerkzeugen ist eine entsprechend geschulte Person verantwortlich.
 
 Welche Ausstattung ihr braucht, hängt von euren Aufgaben und Fähigkeiten ab.
@@ -103,7 +103,7 @@ Für Gemüseschalen, Gras und trockenes Laub eignen sich drei Abteile. Während 
 
 Eine Saatgutbibliothek bewahrt Samen örtlicher Sorten und Informationen darüber auf, wo diese gut gewachsen sind.
 
-- Vermerkt auf jeder Packung Sorte, Ort und Jahr der Ernte. Notiert, wer Saatgut ausgeliehen und wer es zurückgebracht hat.
+- Vermerkt Sorte, Erntejahr und Ort. Notiert nur mit Einwilligung der Beteiligten, wer Saatgut ausleiht oder zurückgibt. Veröffentlicht genaue Standorte nur mit Erlaubnis der Betroffenen.
 - Gebt nach der Ernte möglichst ebenso viele Samen zurück, wie ihr ausgeliehen habt, oder mehr.
 - Zur Erhaltung einer Sorte nehmt kein Saatgut von Hybriden der ersten Generation (F1). Die Nachkommen können sich deutlich von den Elternpflanzen unterscheiden.
 
@@ -150,14 +150,14 @@ Schneidet ein Hochwasser den Ort von seinen Lieferanten ab, kann die Werkstatt e
 **Die Idee.** Ein freiwilliges Gütezeichen soll Waren und Dienstleistungen kennzeichnen, die den Grundsätzen der regenerativen Wirtschaft und den ethischen Anforderungen der Spirale entsprechen.
 
 **Zertifizierungskriterien (Entwurf):**
-1. **Produktion:** Das Unternehmen ist eine Genossenschaft oder erfüllt die Kriterien einer fairen Arbeitsentlohnung und der Mitwirkung der Arbeitnehmer an der Geschäftsführung.
+1. **Produktion.** Bei allen Betrieben, auch Genossenschaften, prüfen die Gutachter, ob die Beschäftigten fair bezahlt werden und an der Leitung mitwirken.
 2. **Materialien.** Die Rohstoffe stammen aus Recycling oder wachsen nach. Giftige Stoffe sind ausgeschlossen oder auf ein Minimum begrenzt.
 3. **Langlebigkeit.** Das Produkt ist für eine lange Lebensdauer ausgelegt und lässt sich reparieren.
 4. **Verpackung:** Minimal, wiederverwendbar oder kompostierbar.
 5. **Transparenz:** Der Hersteller veröffentlicht Informationen über die Lieferkette und die Umweltauswirkungen.
-6. **Verbote.** Das Produkt steht mit keinem Verstoß gegen die drei Verbote in Verbindung. Dazu gehören der Ausschluss von Zwangsarbeit und grausamen Tierversuchen sowie der Verzicht auf die Herstellung von Werkzeugen zur Folter oder Versklavung.
+6. **Verbote.** Die Herstellung verstößt gegen keines der drei Verbote. Zwangsarbeit und die Herstellung von Werkzeugen zur Folter oder Versklavung sind ausgeschlossen. Das Gütezeichen verlangt zusätzlich den Verzicht auf grausame Tierversuche.
 
-Im Entwurf vergeben unabhängige Prüfer das Gütezeichen. Der Staat kann die Ergebnisse bei der Beschaffung berücksichtigen. Allein das Fehlen dieser freiwilligen Kennzeichnung darf den Zugang zum Markt nicht versperren.
+Im Entwurf vergeben unabhängige Prüfer das Gütezeichen. Bei öffentlichen Aufträgen zählen nachgewiesene Produkteigenschaften. Der Nachweis ist auch ohne Siegel möglich. Allein sein Fehlen darf den Marktzugang nicht versperren.
 
 ## Abschnitt 6. Fähigkeiten vermitteln und teilen
 
@@ -172,7 +172,7 @@ Im Entwurf vergeben unabhängige Prüfer das Gütezeichen. Der Staat kann die Er
 
 ### 6.2. Mentoring und Austausch von Fertigkeiten
 
-„Du bringst mir Englisch bei, ich dir das Tischlern.“ Für diesen Austausch genügt eine Tabelle mit drei Spalten. Wie heißt die Person? Was kann sie? Was möchte sie lernen?
+„Du bringst mir Englisch bei, ich dir das Tischlern.“ Für diesen Austausch genügt eine Tabelle mit drei Spalten. Wie heißt die Person? Was kann sie? Was möchte sie lernen? Tragt jede Person nur mit ihrer Zustimmung ein.
 
 ### 6.3. Kurse für Kinder
 
@@ -187,7 +187,7 @@ Prüft den Plan vor dem Start und geht die Liste in der Probephase noch einmal d
 - [ ] Grundstücke, Gebäude, Werkzeuge und Fähigkeiten der Mitglieder sind erfasst.
 - [ ] Eine Arbeitsgruppe von 3–5 Personen steht bereit.
 - [ ] Der Plan enthält Ziele, Etappen, Budget, Finanzierungsquellen und Fristen.
-- [ ] Die Mitgliederversammlung hat den Plan gebilligt und die Rollen verteilt.
+- [ ] Die Mitgliederversammlung hat den Plan gebilligt. Alle Beteiligten haben ihrer jeweiligen Aufgabe zugestimmt.
 - [ ] Die Rechtsform ist eingetragen, falls erforderlich.
 - [ ] Ein Pilotprojekt für 3–6 Monate läuft.
 - [ ] Die Arbeitsgruppe zieht alle zwei Wochen Bilanz, die Mitgliederversammlung alle drei Monate.
@@ -205,7 +205,7 @@ SATZUNG DER GEMEINSCHAFTSWERKSTATT „NAME“
 3. Rechte: Mitglieder dürfen Werkzeuge gegen Eintrag ins Verzeichnis bis zu 7 Tage ausleihen.
 4. Pflichten: Werkzeuge sauber zurückgeben und Schäden melden.
 5. Finanzierung: freiwillige Beiträge (empfohlen 1 US-Dollar pro Nutzung) und Crowdfunding.
-6. Kaution für teure Werkzeuge (nach Ermessen des Koordinators).
+6. Die Versammlung legt die Kaution für teure Werkzeuge und die Bedingungen für ihre Rückzahlung fest. Die Koordination wendet die vereinbarten Regeln an.
 7. Sicherheit: Einweisung vor dem ersten Gebrauch.
 ```
 

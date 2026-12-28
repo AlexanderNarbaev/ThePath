@@ -9,7 +9,7 @@ lang: fr
 
 Si vous désactivez les notifications, parviendrez-vous à finir un chapitre sans vous laisser distraire ? Faites l’essai. Mais à vous de décider s’il vaut la peine de consacrer la soirée à la lecture quand un ami attend votre appel.
 
-Le Canon part de deux axiomes. Nos actes ont des conséquences réelles. L’avenir reste ouvert et dépend de nos décisions. La Spirale fait de la préservation de la conscience l’un de ses quatre principes. L’expérience permet de juger si telle ou telle pratique nous aide à vivre en accord avec ce choix. Si elle nous en empêche, il vaut mieux la revoir.
+Le Canon part de deux axiomes. Nos actes ont des conséquences réelles. L’avenir est ouvert et dépend de nos décisions. Le second axiome ne découle pas du premier. En pratique, l’accepter, c’est s’engager à tenir compte de ce que nos choix vont changer. Nous pouvons être en désaccord sur la prédestination et décider ensemble quand semer. Personne n’a pour cela à renier sa foi ou ses convictions philosophiques. Préserver et multiplier la conscience est l’un des quatre principes de la Spirale. L’expérience permet de juger si un exercice nous aide à vivre en accord avec ce choix. S’il nous en empêche, mieux vaut le revoir.
 
 ## 1. Le deuxième principe de la thermodynamique et la néguentropie
 
@@ -45,7 +45,7 @@ Dans le dilemme du prisonnier, si la partie se joue en un seul tour, chaque joue
 
 La stratégie « Tit for Tat » (« donnant-donnant ») a remporté les tournois que Robert Axelrod décrit dans *The Evolution of Cooperation* (1984). Le joueur coopère au premier tour, puis reproduit le coup précédent de son partenaire. Le résultat dépend des règles du jeu et des participants. Si l’un d’eux se trompe par inadvertance, deux joueurs qui suivent cette stratégie peuvent se rendre la pareille pendant de nombreux tours.
 
-Un joueur peut escompter que son partenaire lui pardonnera de l’avoir trompé. Une personne menacée de violences peut se soumettre. La seule observation de ce que font les gens ne suffit pas à dire ce qu’ils ont le droit de faire. La Spirale rejette le meurtre, la torture et la réduction en esclavage pour des raisons éthiques. La section 2 du Canon précise la portée de ces interdits.
+Un joueur peut compter sur le pardon de son partenaire après l’avoir trompé. Une personne menacée de violences peut se soumettre. Même des trafiquants d’êtres humains peuvent coopérer pendant des années. Observer ce que font les gens ne suffit pas à dire ce qu’ils ont le droit de faire. Les interdits de la section 2 du Canon expriment un choix éthique. La torture et la réduction en esclavage sont interdites sans exception. On ne peut tuer intentionnellement que pour protéger sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Tout recours à la force létale doit ensuite faire l’objet d’un examen public.
 
 ## 4. Pensée systémique et planification à long terme
 
@@ -56,7 +56,7 @@ C’est ainsi que peut se manifester la préférence pour le présent. L’un de
 Une ville rencontre une difficulté semblable lorsqu’elle doit à la fois réparer une fuite et remplacer un réseau de distribution d’eau vieillissant. La Spirale propose deux moyens de tenir compte des dépenses à venir.
 
 - Un fonds pour les générations futures permet de réserver une partie des recettes actuelles pour des projets à long terme (module 7).
-- Le Conseil de l’avenir publie son évaluation des conséquences d’un projet de loi. Dans la version complète du modèle, il dispose d’un droit de veto. Le Parlement peut passer outre à la majorité des deux tiers en motivant publiquement sa décision (modules 8 et 13).
+- Le Conseil de l’avenir publie son évaluation des conséquences d’un projet de loi. Dans la version complète du modèle, il dispose d’un droit de veto. Le Parlement peut passer outre à la majorité des deux tiers en motivant publiquement sa décision (modules 8 et 13). Quel que soit le résultat du vote, les interdits constitutionnels restent en vigueur.
 
 Nick Bostrom et Toby Ord écrivent sur les risques qui pèsent sur l’avenir de l’humanité. Ord les aborde dans *The Precipice* (2020). Dans *What We Owe the Future* (2022), William MacAskill examine nos devoirs envers nos lointains descendants. Pour la Spirale, penser à long terme reste l’un des quatre principes. Quel que soit le nombre de vies qu’un projet promet de sauver à l’avenir, il ne donne à personne le droit de torturer quelqu’un aujourd’hui.
 

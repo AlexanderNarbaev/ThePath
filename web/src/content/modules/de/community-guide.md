@@ -35,9 +35,9 @@ Wählt für einen kurzen Versuch eine Aufgabe und klärt vorab, wie jeder ablehn
 
 ## Zwei Stunden für das erste Treffen
 
-Das Kennenlernen und die einfache Aufnahme dauern jeweils zwei Stunden. Es sind zwei getrennte Treffen. Gäste können allen zuhören, Übungen ablehnen und gehen. Wer Anhänger werden möchte, lernt bei einem eigenen Termin Rechte und Pflichten kennen, stellt Fragen und spricht aus freiem Willen die Worte der Entscheidung. Gebt der Person Zeit, wenn sie Zweifel hat. Weder Schweigen noch Mitarbeit noch die Annahme von Hilfe machen jemanden zum Mitglied.
+Das Kennenlernen und die einfache Aufnahme dauern jeweils zwei Stunden. Es sind zwei getrennte Treffen. Gäste können allen zuhören, Übungen ablehnen und gehen. Wer Anhänger werden möchte, lernt bei einem eigenen Termin Rechte und Pflichten kennen, stellt Fragen und bekundet die Worte der Entscheidung freiwillig auf eine für ihn zugängliche Weise. Gebt der Person Zeit, wenn sie Zweifel hat. Weder Schweigen noch Mitarbeit noch die Annahme von Hilfe machen jemanden zum Mitglied.
 
-Entscheidet am Ende des Treffens, ob ihr euch wiedersehen wollt. Das Kennenlernen verpflichtet niemanden zum Beitritt. Die einfache Aufnahme als Anhänger findet gesondert statt (Modul 0).
+Entscheidet am Ende des Treffens, ob ihr euch wiedersehen wollt. Niemand muss beitreten. Ein Sympathisant erkennt die beiden Axiome in ihrem praktischen Sinn und die drei Verbote an. Die drei Minuten täglicher Übung sind freiwillig. Wer sich aus eigenem Willen für die Stufe des Praktizierenden entscheidet, durchläuft die vertiefte Aufnahme von 48 Stunden und übernimmt die vier Verpflichtungen aus Abschnitt 5 des Kanons (Modul 0).
 
 ### Vorlage für die Tagesordnung
 
@@ -66,7 +66,7 @@ Reicht die Zeit nicht für eine Antwort, notiert die offene Frage für das näch
 
 **4. Drei Übungen (10 Minuten)**
 
-Probiert gemeinsam drei Übungen aus Modul 3 in einer angepassten Form aus.
+Wer möchte, probiert mit den anderen drei Übungen aus Modul 3 in angepasster Form aus.
 - Morgendlicher Vorsatz. „Mit welchem Vorsatz komme ich in diese Gemeinschaft?“
 - Digitaler Schild. Eine Minute Stille ohne Handys.
 - Rückblick am Abend. „Was nehme ich von diesem Treffen mit?“
@@ -101,7 +101,7 @@ Seid ihr zu zweit, kann einer das Treffen leiten, während der andere die Beschl
 | **Protokoll** | Vereinbarungen notieren und eine kurze Zusammenfassung verschicken | Nach 1–2 Monaten wechseln |
 | **Kommunikation** | Chat betreuen und an Treffen erinnern | 3–6 Monate |
 
-Die Zeitangaben gelten für die Aufgaben rund um die Treffen. Jeder darf eine Rolle ausprobieren und sie wieder abgeben.
+Die Zeitangaben gelten für die Aufgaben rund um die Treffen. Jeder darf eine Rolle ausprobieren und sie wieder abgeben. Ein Kennenlernen zu moderieren und einen Versöhnungskreis zu leiten sind verschiedene Aufgaben. Für die zweite braucht es eine eigene Zulassung (Modul 5, Abschnitt 15).
 
 ### Einigung erzielen
 
@@ -109,7 +109,7 @@ Schreibt den Vorschlag auf, lasst alle Fragen stellen und hört euch die Einwän
 
 ### Wann brauchen wir eine Mitgliederversammlung und einen Rat?
 
-In einer etablierten Gemeinschaft nimmt die Mitgliederversammlung neue Mitglieder auf, beschließt den Haushalt, wählt den Rat und kann seine Mitglieder abberufen. Sie tritt gewöhnlich einmal im Monat zusammen. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung verlangen. Für eine Satzungsänderung ist die Versammlung nur beschlussfähig, wenn mindestens zwei Drittel der Mitglieder anwesend sind.
+In einer bestehenden Gemeinschaft vollzieht die Mitgliederversammlung die Aufnahme neuer Mitglieder. Gibt es noch keine Mitgliederversammlung, halten die ersten Beitretenden selbst eine Gründungsversammlung ab. Die Mitgliederversammlung beschließt den Haushalt, wählt den Rat und kann seine Mitglieder abberufen. Sie tritt gewöhnlich einmal im Monat zusammen. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung verlangen. Für eine Satzungsänderung müssen mindestens zwei Drittel der Mitglieder anwesend sein. Jeder Anhänger und jeder Praktizierende hat eine Stimme, sofern das Stimmrecht nicht nach den Regeln von Modul 2 ausgesetzt ist. Alle behalten das Recht, Einwände zu erheben, gehört zu werden, sich zu verteidigen und die Entscheidung anzufechten. Bei offenen Treffen können auch Menschen ohne Abzeichen die Regeln diskutieren. Mentoren haben kein Vetorecht.
 
 Der Rat hat 3–5 Mitglieder. Die Amtszeit beträgt 1–2 Jahre. Zwei Amtszeiten in Folge sind ausgeschlossen. Zwischen den Versammlungen führt der Rat die Geschäfte im Rahmen des genehmigten Haushalts (Modul 8, Abschnitt 9). Für Ausschluss und Anfechtung gilt das gesonderte Verfahren aus Modul 5, Abschnitt 8.
 
@@ -167,10 +167,10 @@ Wir empfehlen zu Beginn Treffen zu Hause. Sie sind günstig, persönlich und unk
 
 ### Gemeinsam genutzte Ressourcen
 
-Es gibt keine Mitgliedsbeiträge. Du kannst etwas zur gemeinsamen Nutzung anbieten, Zeit einbringen oder dich freiwillig an der Miete beteiligen.
+Es gibt keine Pflichtbeiträge. Wenn du möchtest, kannst du etwas verleihen, Zeit einbringen oder dich im Rahmen deiner Möglichkeiten an der Miete beteiligen. Du kannst auch ganz auf Zahlungen verzichten.
 - **Bibliothek.** Die Teilnehmer bringen eigene Bücher zu Philosophie, Wissenschaft und Ethik mit und leihen sich die Bücher anderer aus.
 - **Material für die Übungen.** Kerzen, Matten, Timer, Papier und Stifte für die Kreise.
-- **Notfallfonds.** Er hilft in Notlagen. Legt vorher eine Obergrenze für dringende Ausgaben fest und vereinbart, wer der Versammlung Rechenschaft ablegt.
+- **Notfallfonds.** Er hilft in Notlagen. Legt vorher eine Obergrenze für dringende Ausgaben fest und vereinbart, wer der Versammlung Rechenschaft ablegt. Helft nach Bedarf, unabhängig von Mitgliedschaft, Abzeichen oder gezahlten Beiträgen.
 - **Werkzeuge.** Für gemeinsame Reparaturen, Aufräumaktionen und Bauarbeiten.
 
 ### Digitale Werkzeuge
@@ -189,12 +189,12 @@ Für die ersten sechs Monate genügen ein Chat, ein Kalender und gemeinsame Noti
 
 | Problem | Wie es sich zeigt | Was zu tun ist |
 |---------|----------------|------------|
-| **Burnout bei besonders Aktiven** | „Alles bleibt an mir hängen“, Verbitterung, Rückzug | Rollen wechseln, niemandem Vorwürfe machen, feste Erholungszeiten einplanen |
+| **Burnout bei besonders Aktiven** | „Alles bleibt an mir hängen“, Verbitterung, Rückzug | Wechselt die Rollen und plant rechtzeitig Pausen und Vertretungen, ohne jemandem Vorwürfe zu machen |
 | **Uneinigkeit über den Kurs** | „Wohin wollen wir eigentlich?“ | Eine moderierte Versammlung der Vernunft abhalten und im Konsent entscheiden |
 | **Persönlicher Konflikt** | Zwei Menschen ertragen es nicht mehr, im selben Raum zu sein | Mit jedem einzeln sprechen und prüfen, ob ein Treffen sicher ist (Modul 5) |
 | **„Dauergast“** | Jemand kommt, beteiligt sich aber nicht | Das stehen lassen und keinen Druck ausüben. Die Teilnahme ist freiwillig |
 | **Weniger Teilnehmer** | Erst kamen 10, jetzt 3 | Das kann passieren. Ruhig und ohne Vorwurf bei den Ferngebliebenen nachfragen, warum sie nicht mehr kommen |
-| **Dominanz** | Eine Stimme ist immer am lautesten | Der Moderator sorgt für ausgewogene Redezeiten. Im Kreis darf jeder ausreden |
+| **Dominanz** | Eine Stimme ist immer am lautesten | Lasst alle ausreden. Sorgt für eine unabhängige Prüfung von Beschwerden über die Sitzungsleitung und schützt die Person, die sich beschwert, vor Druck |
 | **Enttäuschung** | „Ich hatte mir das anders vorgestellt“ | Offen darüber sprechen, wo die Erwartungen und die Wirklichkeit auseinandergehen |
 
 ### Versöhnungskreise
@@ -206,8 +206,8 @@ Wenn die Beteiligten sich einigen, schreibt auf, wer den Schaden bis wann wieder
 ### Burnout vorbeugen
 
 - Wechselt euch bei der Leitung der Treffen ab.
-- Jeder kann sich einen Monat freinehmen, ohne zu erklären, warum.
-- Fragt diejenigen, die gehen, ob sie in Kontakt bleiben möchten.
+- Jeder kann sich einen Monat freinehmen, ohne zu erklären, warum. Du kannst auch heute noch ohne Erlaubnis und ohne Strafe aus der Gemeinschaft austreten. Betreibt die Gemeinschaft die einzige Kantine, muss der Zugang zum Essen im Streit und nach dem Austritt erhalten bleiben. Nach dem Austritt bleiben der Anspruch auf Hilfe und Wiedergutmachung, das Beschwerderecht und die Verantwortung für verursachte Schäden bestehen.
+- Fragt diejenigen, die gehen, ob sie in Kontakt bleiben möchten. Ein Nein braucht keine Begründung. Wer die Betreuung eines Kindes zugesagt hat, klärt, wer sie sicher übernehmen kann.
 - Feiert gemeinsam das zehnte Treffen oder den Abschluss eines Moduls.
 
 ### Wenn keine Treffen mehr stattfinden

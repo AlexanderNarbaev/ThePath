@@ -358,3 +358,98 @@ Dans ces trois situations, il est utile de préparer ses mots.
 **Inviter quelqu’un à découvrir la Spirale.** « Voici le Canon. Il se lit en dix minutes. Voici trois minutes de pratique par jour. Essaie pendant une semaine. Ensuite, c’est à toi de décider. »
 
 Ces formules sont simples à dessein. Dans les conversations difficiles, les phrases courtes sont celles qui portent.
+
+
+<span id="canon-reading" aria-hidden="true"></span>
+
+## Comment appliquer le Canon
+
+Une même phrase peut contenir une promesse et une raison de la faire. La raison peut être fausse. La promesse tient toujours. Les engagements précisés ici priment, dans tous les modules, sur les explications antérieures qui les contredisent. Aucune nouvelle exception aux interdits n’en découle.
+
+<span id="canon-choice" aria-hidden="true"></span>
+
+### Sur quoi nous accordons-nous quand nous parlons de l’avenir ?
+
+Les semailles influent sur la récolte. En pratique, accepter les deux axiomes, c’est reconnaître que nos actes ont des conséquences et que nos choix peuvent infléchir le cours des événements. Invoquer le destin ne nous décharge pas de nos responsabilités. La phrase sur la prédestination exprime aussi une position philosophique. L’adhésion n’exige ni de la partager ni de renoncer à sa foi. Même les personnes qui n’acceptent pas les axiomes peuvent travailler avec nous et recevoir de l’aide.
+
+[Puis-je dire en toute sincérité « C’est mon choix » ?](/fr/treatise/#objection-2)
+
+<span id="canon-limits" aria-hidden="true"></span>
+
+### Ce que les trois interdits ne prouvent pas
+
+Ils protègent la vie, l’intégrité et la liberté de chacun, y compris de la personne que nous aurions intérêt à faire taire. Des oppresseurs peuvent coopérer entre eux pendant des années. Quand nous parlons de coopération impossible, nous pensons à la libre participation de toutes les personnes concernées, y compris de celle qu’ils retiennent captive.
+
+La liste des interdits est exhaustive au chapitre 10. Les respecter ne suffit pas à remplir tous nos devoirs. Les devoirs de tenir parole, de prendre soin d’autrui et de réparer le tort causé demandent chacun une justification. La tromperie peut détruire la confiance. Dire qu’elle la « tue » ne transforme pas tout mensonge en meurtre et ne permet pas d’exclure une personne qui a menti en la traitant comme un meurtrier.
+
+Comparer le vol à la mise en esclavage ou l’humiliation à la torture ne suffit pas non plus pour trancher. Quel tort a été causé ? Que peut-on réparer ? Pour exclure quelqu’un sur-le-champ, il faut établir que cette personne a enfreint l’un des interdits de la section 2.
+
+[Et si les oppresseurs coopéraient à merveille ?](/fr/treatise/#objection-4)
+
+<span id="canon-life" aria-hidden="true"></span>
+
+### Que signifie la formule « Ne tue pas » ?
+
+Dans toutes les formulations, y compris les Paroles du choix, et même à la guerre, il est interdit de tuer intentionnellement. La seule exception permet de protéger sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Tout recours à la force létale doit ensuite faire l’objet d’un examen public. Publiez les motifs et les conclusions en protégeant l’identité des personnes que leur divulgation mettrait en danger. Ni un ordre ni un objectif militaire ne suffisent à autoriser un tel recours. La torture et la réduction en esclavage sont interdites sans exception. Aucun contrat, aucune tutelle ni aucune condamnation ne les justifient.
+
+[Éthique et vertus](/fr/modules/2-ethics/)
+
+<span id="canon-growth" aria-hidden="true"></span>
+
+### Qu’est-ce qui grandit quand on se développe ?
+
+En pratique, « multiplier la conscience », c’est se donner, à soi et aux autres, davantage de possibilités de comprendre, de remarquer, de choisir et de corriger ses erreurs. Une personne qui ne peut pas répondre ou qui a besoin de soins constants garde toute sa dignité. Personne n’a à mériter le repos. La difficulté à elle seule ne prouve rien. Le Premier Nœud, l’entropie comme image du déclin et les dates des ères relèvent du mythe. Chacun peut le laisser de côté.
+
+[Pourquoi « multiplier la conscience » quand je suis déjà si attaché à moi-même ?](/fr/treatise/#objection-1)
+
+<span id="canon-join" aria-hidden="true"></span>
+
+### Quand s’engage-t-on ?
+
+La rencontre de découverte et le rite d’adhésion de deux heures ont lieu séparément. L’assemblée générale officialise l’admission. Chacun exprime librement les Paroles du choix par un moyen qui lui est accessible. Les quatre principes donnent une direction. Nul n’a à faire la preuve de ses progrès pour adhérer. Les trois minutes quotidiennes et le rythme hebdomadaire facilitent les débuts. Aucune sanction n’est prévue si vous manquez un exercice ou si vous n’en parlez pas.
+
+Le Pratiquant ne prend les quatre engagements supplémentaires de la section 5 que lors du rite d’adhésion approfondi de 48 heures. Vous pouvez y renoncer et rester Adepte. Vous pouvez quitter la communauté immédiatement, sans autorisation ni délai imposé. Vous gardez le droit de recevoir de l’aide, de déposer une plainte et d’obtenir réparation. Vous restez responsable du tort que vous avez causé.
+
+[Pratiques et rituels](/fr/modules/3-practices/)
+
+<span id="canon-voice" aria-hidden="true"></span>
+
+### Qui peut contester l’avis d’un mentor ?
+
+Chacun peut débattre des règles et signaler un préjudice. Chaque Adepte ou Pratiquant ayant le droit de vote dispose d’une voix. Une suspension temporaire prévue au module 2 laisse intacts les droits d’être entendu, de se défendre et de faire appel. L’insigne ne confère aucun droit de veto. Travailler avec des enfants ou des personnes en crise exige une formation spécifique. Si le conseil dépend du mentor, la plainte est examinée par une instance indépendante extérieure au conseil. Ni la nourriture ni l’aide indispensable ne doivent dépendre de la loyauté.
+
+[La spirale en or ne donne-t-elle vraiment aucun pouvoir ?](/fr/treatise/#objection-8)
+
+<span id="canon-judgment" aria-hidden="true"></span>
+
+### Des actes de qui répondons-nous ?
+
+Protégez les personnes sans attendre. Une plainte ne prouve pas à elle seule la culpabilité. L’exclusion pour violation d’un interdit prend effet dès que les faits sont établis selon la section 8 du module 5. Un recours est possible. Si une communauté perd sa reconnaissance, on ne peut plus participer au réseau par son intermédiaire. La conduite et le statut de chacun sont examinés séparément, dans le respect des droits de la défense. En cas d’erreur, rétablissez les droits et rectifiez le dossier.
+
+[Résolution des conflits](/fr/modules/5-conflicts/)
+
+<span id="canon-report" aria-hidden="true"></span>
+
+### Quand le signalement met des personnes en danger
+
+Signalez immédiatement aux forces de l’ordre toute violation ou tentative de violation d’un interdit, sans attendre de vote. Si toutes les voies disponibles présentent un risque concret de torture ou de représailles violentes, protégez les personnes sur-le-champ, conservez les preuves et cherchez avec un avocat indépendant une voie légale et sûre.
+
+Consignez la raison du retard et précisez qui est chargé du signalement. Une personne indépendante des parties réévalue le risque à chaque changement de circonstances et au moins une fois par période de vingt-quatre heures. Faites le signalement dès la première occasion sûre et légale. La réputation de la communauté ne justifie aucun retard. Une règle interne ne dispense pas de respecter la loi et n’autorise ni à dissimuler les faits ni à se faire justice soi-même.
+
+[Et si ceux qui doivent recevoir le signalement torturent les détenus ?](/fr/treatise/#objection-11)
+
+<span id="canon-future" aria-hidden="true"></span>
+
+### Jusqu’où porter le regard ?
+
+Pour une décision aux effets durables, envisagez au moins les 100 prochaines années. La durée du chantier et le délai avant le premier bilan peuvent être plus courts. Précisez ce qui reste incertain et ce qui restera à quiconque vivra ici. Les enfants dont les parents ne se sont pas encore rencontrés auront aussi besoin d’eau potable. Un bénéfice lointain ne dispense pas d’aider aujourd’hui.
+
+[À qui faisons-nous du tort si, sans l’usine, ces enfants ne voient jamais le jour ?](/fr/treatise/#objection-9)
+
+<span id="canon-state" aria-hidden="true"></span>
+
+### Ce que peut décider une majorité
+
+L’État ne peut imposer la Spirale. Les modules politiques proposent des projets ouverts au débat. Justifiez chaque décision commune devant ceux qui rejettent la doctrine, écoutez leurs objections et prévoyez un réexamen. La proposition de consacrer au moins 10% du budget aux projets à long terme peut être modifiée ou rejetée. Ni la majorité ni le Conseil de l’avenir ne peuvent lever un interdit. Un pouvoir qui enfreint systématiquement les interdits perd le droit moral d’exiger l’obéissance. Chacun garde le droit à la protection.
+
+[Et si la Spirale avait la majorité au parlement ?](/fr/treatise/#objection-17)

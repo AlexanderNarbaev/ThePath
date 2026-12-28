@@ -358,3 +358,98 @@ It helps to have a few words ready.
 **Inviting someone new.** "Here's the Canon. Give it ten minutes. Try the three-minute practice for a week, then decide for yourself."
 
 These phrases are short by design. It helps to keep things simple when a conversation is hard.
+
+
+<span id="canon-reading" aria-hidden="true"></span>
+
+## Applying the Canon
+
+A sentence may contain both a promise and a reason for making it. The reason can be mistaken. The promise still stands. Here is what we commit to. Where these clarifications conflict with earlier explanations in any module, the clarifications take precedence. They introduce no new exceptions to the prohibitions.
+
+<span id="canon-choice" aria-hidden="true"></span>
+
+### What we mean by an open future
+
+Sowing affects the harvest. In practice, accepting the two axioms means recognising that our actions have consequences and that our choices can influence what happens. An appeal to fate does not relieve us of responsibility. The claim that the future is not predetermined also expresses a philosophical view. You can join without accepting that view or giving up your faith. People who reject the axioms can still work with us and receive help.
+
+[Can I honestly say “This is my choice”?](/en/treatise/#objection-2)
+
+<span id="canon-limits" aria-hidden="true"></span>
+
+### What the three prohibitions cannot prove
+
+They protect everyone’s life, bodily integrity and freedom, even when we might benefit from silencing someone. Oppressors can work together for years. The cooperation that becomes impossible is the free participation of everyone affected, including the captive.
+
+The list of prohibitions in section 10 is exhaustive. Keeping them does not fulfil every duty. Duties to keep promises, care for others and repair harm need reasons of their own. Deception can kill trust. That metaphor does not make a lie an act of killing or justify expelling someone who lied as though they had taken a life.
+
+Nor does comparing theft to enslavement or humiliation to torture settle a case. What harm was done? What can be put right? Immediate expulsion requires a finding that the person actually breached a prohibition in section 2.
+
+[What if oppressors cooperate very well?](/en/treatise/#objection-4)
+
+<span id="canon-life" aria-hidden="true"></span>
+
+### What the shorthand “do not kill” means
+
+Every version of the rule, including the one in the Words of Choice, prohibits intentional killing. It applies even in war. The sole exception is defending your own life or another person’s against a direct, imminent and proven threat. Every use of lethal force requires a public review. Publish the reasons and findings while protecting the identities of people whom disclosure would endanger. Neither an order nor a military objective alone authorises lethal force. Torture and enslavement are prohibited without exception. No contract, guardianship or sentence can justify them.
+
+[Ethics and Virtues](/en/modules/2-ethics/)
+
+<span id="canon-growth" aria-hidden="true"></span>
+
+### What grows when we develop
+
+In practice, expanding consciousness means giving ourselves and others more opportunities to understand, notice, choose and correct mistakes. A person who cannot respond or needs constant care retains their dignity. No one has to earn rest. Difficulty alone proves nothing. The First Node, entropy as an image of decline and the dates of the eras belong to the myth. You are free to set it aside.
+
+[Why “multiply consciousness” when I’m already so attached to myself?](/en/treatise/#objection-1)
+
+<span id="canon-join" aria-hidden="true"></span>
+
+### When a commitment begins
+
+The introductory meeting and the two-hour joining ceremony are separate. The general assembly admits members. Each person expresses the Words of Choice freely, in a way accessible to them. The four principles guide us. No one has to show proof of progress to join. Three minutes a day and a weekly routine can help you get started. You face no penalty for missing a practice or keeping that to yourself.
+
+Only during the 48-hour intensive initiation does a Practitioner take on the four additional commitments in section 5. You can give them up and remain a Follower. You may leave immediately, without permission or a waiting period. You retain the right to receive help, lodge a complaint and obtain redress. You remain accountable for harm you caused.
+
+[Practices and Rituals](/en/modules/3-practices/)
+
+<span id="canon-voice" aria-hidden="true"></span>
+
+### Who can challenge a mentor
+
+Anyone may discuss the rules and report harm. Followers and Practitioners entitled to vote have one vote each. If your voting rights are temporarily suspended under Module 2, you still have the right to be heard, to present a defence and to appeal. A badge confers no veto. Work with children or people in crisis requires separate training. If the council depends on the mentor, the complaint goes outside the council for independent review. Food and essential help must never depend on loyalty.
+
+[Does a gold spiral really confer no power?](/en/treatise/#objection-8)
+
+<span id="canon-judgment" aria-hidden="true"></span>
+
+### Whose conduct is at issue
+
+Protect people immediately. A complaint alone does not establish guilt. Expulsion for violating a prohibition takes effect as soon as the violation is confirmed under Module 5, section 8. The decision can be appealed. If a community loses recognition, its members can no longer participate in the network through it. Each person’s conduct and status must be considered separately. Everyone has the right to present a defence. Restore rights and correct the record if the decision was wrong.
+
+[Conflict Resolution](/en/modules/5-conflicts/)
+
+<span id="canon-report" aria-hidden="true"></span>
+
+### When reporting itself puts people at risk
+
+Report a violation or attempted violation of a prohibition to law enforcement immediately, without waiting for a vote. If every available channel poses a specific risk of torture or violent reprisals, protect people at once, preserve evidence and work with an independent lawyer to find a safe, lawful way to report.
+
+Record why the report was delayed and who is responsible for making it. A person independent of the parties reassesses the risk whenever circumstances change and at least once a day. Report at the first safe, lawful opportunity. A community’s reputation cannot justify a delay. Internal rules cannot override the law or excuse a cover-up or vigilante action.
+
+[What if the people we must report to are the torturers?](/en/treatise/#objection-11)
+
+<span id="canon-future" aria-hidden="true"></span>
+
+### How far ahead to look
+
+For decisions with lasting consequences, look at least 100 years ahead. Construction can take less time, and the first review can come sooner. Say what remains uncertain and what you will leave for whoever lives here. Children whose parents have yet to meet will also need clean water. The promise of a future benefit does not relieve us of our duty to help today.
+
+[Without the factory, these children would never be born. Whom do we harm by building it?](/en/treatise/#objection-9)
+
+<span id="canon-state" aria-hidden="true"></span>
+
+### What a majority can decide
+
+The state has no right to impose the Spiral. The Spiral’s political modules put forward proposals for debate. Justify each collective decision to people who reject the teaching, hear their objections and allow for review. The proposal to devote at least 10% of the budget to long-term projects may be changed or rejected. Neither a majority nor the Council of the Future can waive a prohibition. A government that systematically violates the prohibitions loses its moral right to demand obedience. People retain their right to protection.
+
+[What if the Spiral wins a majority in parliament?](/en/treatise/#objection-17)

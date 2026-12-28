@@ -46,7 +46,7 @@ Dans un atelier partagé, on peut emprunter des outils et apprendre à s’en se
 1. Trouvez un local adapté et vérifiez quels travaux y sont autorisés et peuvent se faire en sécurité.
 2. Demandez qui est prêt à prêter des outils quelque temps.
 3. Utilisez les dons volontaires ou le fonds communautaire pour acheter les outils manquants.
-4. Convenez des règles de dépôt de garantie. Notez dans un registre qui emprunte chaque outil et quand il le rendra.
+4. Convenez des règles du dépôt de garantie. Avec l’accord de la personne qui emprunte l’outil, notez son nom et la date de retour prévue.
 5. Expliquez les consignes de sécurité avant la première utilisation. Confiez la responsabilité du travail sur les machines et avec les outils électriques à une personne formée à cet effet.
 
 Choisissez l’équipement qui convient aux projets et aux compétences du groupe.
@@ -103,7 +103,7 @@ Prévoyez trois compartiments pour les épluchures, l’herbe et les feuilles s�
 
 La grainothèque conserve des semences de variétés locales et des informations sur les endroits où elles ont bien poussé.
 
-- Étiquetez chaque paquet avec la variété, le lieu et l’année de la récolte. Conservez les noms des personnes qui ont pris les semences et qui les ont retournées.
+- Indiquez la variété, l’année et le lieu de la récolte. Demandez l’accord des personnes avant de noter qui emprunte et qui rapporte les semences. Ne publiez les coordonnées précises qu’avec l’autorisation des personnes concernées.
 - Après la récolte, retournez au moins autant de graines que vous avez empruntées si vous le pouvez.
 - Pour préserver une variété, évitez de conserver des semences d’hybrides de première génération (F1). Leur progéniture peut différer considérablement des plantes mères.
 
@@ -150,14 +150,14 @@ Si une crue isole un village de ses fournisseurs, l’atelier ne pourra réparer
 **L’idée.** Les biens et les services conformes aux principes de l’économie régénératrice et aux normes éthiques de la Spirale pourraient porter un label facultatif.
 
 **Projet de critères de certification**
-1. **Production :** l’entreprise est une coopérative ou répond aux critères de rémunération équitable du travail et de participation des travailleurs à la gestion.
+1. **Production.** Dans toute entreprise, y compris une coopérative, les auditeurs vérifient que les travailleurs reçoivent une rémunération équitable et participent à la gestion.
 2. **Matériaux.** Les matières sont recyclées ou renouvelables. Les substances toxiques sont exclues ou réduites au minimum.
 3. **Durabilité.** Le produit est conçu pour durer et peut être réparé.
 4. **Emballage.** Il est réduit au minimum, réutilisable ou compostable.
 5. **Transparence :** Le producteur publie des informations sur la chaîne d’approvisionnement et l’impact environnemental.
-6. **Interdits.** Le produit n’est lié à aucune violation des trois interdits. La production exclut le travail forcé, les essais cruels sur les animaux et la fabrication d’instruments de torture ou d’asservissement.
+6. **Interdits.** La production respecte les trois interdits. Elle exclut le travail forcé et la fabrication d’instruments de torture ou d’asservissement. Le label exige en outre l’absence d’essais cruels sur les animaux.
 
-Dans ce projet, des auditeurs indépendants attribuent le label. L’État peut tenir compte des résultats lors de ses achats. L’absence de ce label volontaire ne doit pas à elle seule fermer l’accès au marché.
+Dans ce projet, des auditeurs indépendants attribuent le label. Les acheteurs publics tiennent compte des qualités vérifiées du produit, que l’on peut aussi établir sans le label. Son absence ne suffit pas à fermer l’accès au marché.
 
 ## Section 6. Formation et transmission des savoir-faire
 
@@ -172,7 +172,7 @@ Dans ce projet, des auditeurs indépendants attribuent le label. L’État peut 
 
 ### 6.2. Mentorat et échange de savoir-faire
 
-« Tu m’apprends l’anglais, je t’apprends la menuiserie. » Pour mettre en relation les participants, tenez un simple tableau à trois colonnes. Pour chacun, notez son nom, ce qu’il sait faire et ce qu’il souhaite apprendre.
+« Tu m’apprends l’anglais, je t’apprends la menuiserie. » Pour mettre en relation les participants, tenez un simple tableau à trois colonnes. Pour chacun, notez son nom, ce qu’il sait faire et ce qu’il souhaite apprendre. Demandez à chaque personne son accord avant de l’inscrire.
 
 ### 6.3. Cours pour enfants
 
@@ -187,7 +187,7 @@ Examinez le plan avant le lancement et revenez à la liste pendant la période d
 - [ ] Vérification des ressources (terres, bâtiments, outils, compétences des membres).
 - [ ] Groupe de travail formé (3 à 5 personnes).
 - [ ] Plan établi (objectifs, étapes, budget, sources de financement, calendrier).
-- [ ] Assemblée générale tenue (approbation du plan, répartition des rôles).
+- [ ] L’assemblée générale a approuvé le plan. Chaque personne a accepté son rôle.
 - [ ] Forme juridique enregistrée (si nécessaire).
 - [ ] Une phase pilote de 3 à 6 mois est lancée.
 - [ ] Le groupe de travail fait le point toutes les deux semaines et l’assemblée tous les trois mois.
@@ -205,7 +205,7 @@ STATUTS DE L’ATELIER COMMUNAUTAIRE « NOM »
 3. Droits des membres. Emprunter un outil pendant 7 jours au maximum après inscription au registre.
 4. Obligations. Rendre l’outil propre et signaler toute panne ou casse.
 5. Financement. Contributions volontaires (montant suggéré de 1 $ par utilisation) et financement participatif.
-6. Dépôt de garantie pour les outils coûteux, à la discrétion du coordinateur.
+6. L’assemblée fixe le montant du dépôt de garantie pour les outils coûteux et les conditions de sa restitution. Le coordinateur applique les règles convenues.
 7. Sécurité. Consignes avant la première utilisation.
 ```
 

@@ -9,7 +9,7 @@ lang: pt
 
 Se desligar as notificações, você consegue terminar de ler um capítulo sem se distrair? Faça a experiência. Já a decisão de passar a noite lendo quando um amigo espera uma ligação sua cabe a você.
 
-O Cânone parte de dois axiomas. Nossas ações têm consequências reais. O futuro está em aberto e depende das nossas escolhas. Preservar a consciência é um dos quatro princípios da Espiral. A experiência mostra se uma prática específica ajuda a viver de acordo com essa escolha. Se ela atrapalha, vale a pena revê-la.
+O Cânone parte de dois axiomas. Nossas ações têm consequências reais. O futuro está em aberto e depende das nossas escolhas. O segundo axioma não decorre do primeiro. Na prática, aceitá-lo significa assumir o compromisso de considerar o que nossas escolhas vão mudar. Podemos discordar sobre a predestinação e decidir juntos quando semear. Para isso, ninguém precisa renunciar à sua fé ou às suas convicções filosóficas. Preservar e ampliar a consciência é um dos quatro princípios da Espiral. A experiência mostra se um exercício ajuda a viver de acordo com essa escolha. Se atrapalha, vale a pena revê-lo.
 
 ## 1. A segunda lei da termodinâmica e a negentropia
 
@@ -45,7 +45,7 @@ Em uma única rodada do dilema do prisioneiro, é mais vantajoso para cada jogad
 
 Nos torneios descritos por Robert Axelrod no livro “A evolução da cooperação” (1984), venceu a estratégia Tit for Tat. O jogador coopera na primeira rodada e depois repete a jogada anterior do parceiro. O resultado depende das regras do jogo e de quem participa. Se um deles errar sem querer, dois jogadores que usam essa estratégia podem passar muito tempo revidando um ao outro.
 
-Um jogador pode contar com o perdão do parceiro depois de traí-lo. Uma pessoa ameaçada de violência pode se submeter. Só observar o que as pessoas fazem não basta para saber o que têm o direito de fazer. A Espiral rejeita o homicídio, a tortura e a escravização por razões éticas. A seção 2 do Cânone define os limites exatos dessas proibições.
+Um jogador pode contar com o perdão do parceiro depois de traí-lo. Uma pessoa ameaçada de violência pode se submeter. Até traficantes de pessoas podem cooperar entre si por anos. Só observar o que as pessoas fazem não basta para saber o que têm o direito de fazer. As proibições da seção 2 do Cânone expressam uma escolha ética. A tortura e a escravização são proibidas sem exceção. Só se admite matar intencionalmente para defender a própria vida ou a de outra pessoa de uma ameaça direta, iminente e comprovada. Todo uso de força letal exige uma análise pública posterior.
 
 ## 4. Pensamento sistêmico e planejamento de longo prazo
 
@@ -56,7 +56,7 @@ Imagine que você possa escolher entre receber mil rublos hoje ou mil e duzentos
 Uma cidade enfrenta um problema parecido quando precisa tanto consertar um vazamento quanto substituir a antiga rede de água. A Espiral sugere duas maneiras de levar em conta os custos futuros.
 
 - Um fundo para as gerações futuras permite reservar parte da receita de hoje para projetos de longo prazo (módulo 7).
-- O Conselho do Futuro publica uma avaliação das consequências de cada projeto de lei. Na versão completa do modelo, o Conselho tem poder de veto. O Parlamento pode derrubar o veto com dois terços dos votos e uma justificativa pública (módulos 8 e 13).
+- O Conselho do Futuro publica uma avaliação das consequências de cada projeto de lei. Na versão completa do modelo, o Conselho tem poder de veto. O Parlamento pode derrubar o veto com dois terços dos votos e uma justificativa pública (módulos 8 e 13). As proibições constitucionais continuam em vigor qualquer que seja o resultado da votação.
 
 Nick Bostrom e Toby Ord escrevem sobre os riscos para o futuro da humanidade. Ord trata do tema em *The Precipice* (2020). Em *What We Owe the Future* (2022), William MacAskill discute nossos deveres para com os descendentes distantes. Para a Espiral, pensar no futuro distante continua sendo um dos quatro princípios. Por mais vidas que um projeto prometa salvar no futuro, isso não dá a ninguém o direito de torturar uma pessoa hoje.
 

@@ -34,13 +34,13 @@ Entwicklung heißt für uns, die Welt tatsächlich besser verstehen, wählen, f�
 
 In einer frühen buddhistischen Lehrrede (SN 22.59) warnt der Buddha davor, sich sogar mit dem eigenen Bewusstsein gleichzusetzen. Selbst bei meiner spirituellen Entwicklung können meine Gedanken ständig darum kreisen, wer ich geworden bin und wie weit ich den anderen voraus bin.
 
-Stell dir vor, der Junge hört auf, seine gelungenen Stiche zu zählen, und merkt, wie müde Oma ist. Die Spirale hat gute Gründe, diese Aufmerksamkeit zu schätzen. Darüber, was es heißt, das Bewusstsein zu erweitern, und wozu wir das tun sollten, sind wir uns noch nicht einig.
+Der Enkel hört auf, gelungene Stiche zu zählen, und merkt, wie müde Oma ist. Jetzt kann er fragen, ob sie aufhören sollten. So verstehen wir [die Erweiterung des Bewusstseins im Alltag](/de/modules/0-canon/#canon-growth). Uns fehlt ein Maßstab, um zu sagen, wer von beiden mehr Bewusstsein hat.
 
 </details>
 
 ## 2. Woher kommt die Pflicht?
 
-Der [Kanon](/de/modules/0-canon/) sagt, dass unser Handeln Folgen hat und dass die Zukunft nicht vorherbestimmt ist. Das sind zwei verschiedene Aussagen. Auch wer an Vorherbestimmung glaubt, kann überzeugt sein, dass die Ernte davon abhängt, ob er das Korn aussät. Wir können gemeinsam aufs Feld gehen und weiter über das zweite Axiom streiten.
+Abschnitt 1 des [Kanons](/de/modules/0-canon/) stellt zwei Aussagen nebeneinander. Unser Handeln hat Folgen. Die Zukunft ist nicht vorherbestimmt. Auch wer an Vorherbestimmung glaubt, kann überzeugt sein, dass die Ernte davon abhängt, ob er das Korn aussät. Wir können gemeinsam aufs Feld gehen und weiter über das zweite Axiom streiten.
 
 Aus diesen beiden Annahmen folgt noch keine Pflicht, das Leben eines anderen Menschen zu schützen. Auch ein gerissener Tyrann kann Folgen vorhersehen. Hier treffen wir eine moralische Entscheidung. **Der Schmerz eines anderen Menschen ist für denjenigen, der ihn spürt, von Bedeutung. Ich habe keinen Grund, diesen Schmerz außer Acht zu lassen, nur weil ich ihn nicht selbst spüre.**
 
@@ -51,7 +51,7 @@ Aus diesen beiden Annahmen folgt noch keine Pflicht, das Leben eines anderen Men
 
 Der Koran (81:28–29) spricht vom menschlichen Willen, den geraden Weg zu gehen, und davon, dass dieser Wille von Gottes Willen abhängt. Ein Muslim kann eine Entscheidung aufrichtig als seine eigene betrachten und die Fähigkeit zu wählen als Geschenk Gottes verstehen.
 
-Ob er dem zweiten Axiom des Kanons zustimmt, entscheidet er selbst. Müsste er sich für den Beitritt zur Spirale zu einer Überzeugung bekennen, die er nicht teilt, hätte er guten Grund, der Gemeinschaft fernzubleiben. Sein Anteil an der gemeinsam erarbeiteten Ernte bleibt derselbe.
+Beim Beitritt entscheidet er selbst, ob er bereit ist, für die Folgen seiner Entscheidungen einzustehen. [Die praktische Bedeutung der Axiome](/de/modules/0-canon/#canon-choice) lässt unterschiedliche Auffassungen über Vorherbestimmung zu. Entscheidet er sich gegen den Beitritt, bleibt sein Anteil an der gemeinsam erarbeiteten Ernte unverändert.
 
 </details>
 
@@ -82,12 +82,12 @@ Was aber, wenn der Hirte schon beschuldigt wird? Um ihn zu entlasten, sage ich, 
 
 **Angenommen, durch Folter ließe sich mit Sicherheit eine Stadt retten.** Nehmen wir das Gedankenexperiment beim Wort. Dann hat die Weigerung einen furchtbaren Preis. Trotzdem verweigern wir einem Menschen das Recht, einen anderen zu foltern. Hier verläuft eine Grenze unserer Ethik. Wer konsequent den größtmöglichen Gesamtnutzen anstrebt, mag uns widersprechen. In einer wirklichen Stadt stellt sich noch eine weitere Frage. Wer bekommt die Macht, eine Vermutung zur Gewissheit zu erklären, und wie kann ein Gefangener dem widersprechen?
 
-Dem Kanon zufolge ergeben sich alle weiteren Pflichten aus den drei Verboten. Nehmen wir ein Versprechen. Ich habe meiner Nachbarin zugesagt, um sieben ihre Blumen zu gießen. Dann habe ich es mir anders überlegt und ihr nicht Bescheid gesagt. Ich habe niemanden getötet, gefoltert oder versklavt. Die Blumen haben die Hitze überstanden. Warum schulde ich ihr eine Entschuldigung? Ich selbst habe ihr Grund gegeben, sich auf mich zu verlassen. Wer sagt, Täuschung töte Vertrauen, beschreibt, wie es sich anfühlt, im Stich gelassen zu werden. Aus dem Verbot zu töten lässt sich mit dieser Metapher keine Pflicht ableiten, sein Wort zu halten.
+In den Antworten auf häufige Fragen am Ende des Kerntexts des Kanons findet sich [das Argument, aus den drei Verboten ließen sich alle weiteren moralischen Pflichten ableiten](/de/modules/0-canon/#canon-limits). Nehmen wir ein Versprechen. Ich habe meiner Nachbarin zugesagt, um sieben ihre Blumen zu gießen. Dann habe ich es mir anders überlegt und ihr nicht Bescheid gesagt. Ich habe niemanden getötet, gefoltert oder versklavt. Die Blumen haben die Hitze überstanden. Warum schulde ich ihr eine Entschuldigung? Ich selbst habe ihr Grund gegeben, sich auf mich zu verlassen. Wer sagt, Täuschung töte Vertrauen, beschreibt, wie es sich anfühlt, im Stich gelassen zu werden. Aus dem Verbot zu töten lässt sich mit dieser Metapher keine Pflicht ableiten, sein Wort zu halten.
 
 <details class="objection" id="objection-4">
 <summary>Was, wenn die Unterdrücker bestens zusammenarbeiten?</summary>
 
-Menschenhändler können einander jahrelang vertrauen, Wort halten und die Gewinne teilen. Laut Kanon machen Verstöße gegen die Verbote dauerhafte Zusammenarbeit unmöglich. Von wessen Zusammenarbeit reden wir?
+Menschenhändler können einander jahrelang vertrauen, Wort halten und die Gewinne teilen. Laut Abschnitt 2 des Kerntexts machen Verstöße gegen die Verbote dauerhafte Zusammenarbeit unmöglich. Von wessen Zusammenarbeit reden wir?
 
 Geht es um die Geschäfte der Händler, haben wir ein Gegenbeispiel. Geht es um die freiwillige Zusammenarbeit aller Betroffenen, haben wir der gefangenen Person bereits das Recht zugestanden, selbst über ihre Teilnahme zu entscheiden. Wir verteidigen dieses Recht auch um den Preis, eine stabile Ordnung zu stürzen. Aus dem Nutzen der Zusammenarbeit allein lässt es sich nicht ableiten.
 
@@ -200,9 +200,9 @@ Eine Deutung der südafrikanischen Idee des [Ubuntu](https://www.scielo.org.za/j
 <details class="objection" id="objection-11">
 <summary>Was, wenn ausgerechnet die Menschen foltern, denen wir den Fall melden sollen?</summary>
 
-Der Kanon verlangt, den Fall den staatlichen Strafverfolgungsbehörden zu melden, und verbietet Folter. Abschnitt 9 von Modul 5 fordert eine sofortige Meldung und die Suche nach einem sicheren Weg. Angenommen, die einzige erreichbare Dienststelle foltert Festgenommene und es gibt derzeit keinen sicheren Weg.
+Der Kanon verlangt, den Fall den staatlichen Strafverfolgungsbehörden zu melden, und verbietet Folter. Abschnitt 9 von Modul 5 verlangt die Meldung bei der ersten sicheren und rechtmäßigen Gelegenheit. Angenommen, die einzige erreichbare Dienststelle foltert Festgenommene und es gibt derzeit keinen sicheren Weg.
 
-In diesem Gedankenexperiment geben wir dem Schutz vor Folter Vorrang vor der sofortigen Meldung. Wir schützen die geschädigte Person, sichern Beweise und suchen mit einem unabhängigen Anwalt nach einem sicheren, rechtmäßigen Weg, den Fall zu melden. Die Pflicht zur Meldung bleibt. Auch für die Verzögerung und die Gefahr weiteren Schadens tragen wir Verantwortung. Selbstjustiz lässt sich damit nicht rechtfertigen.
+Wir schützen sofort die betroffene Person, sichern Beweise und suchen mit unabhängigem anwaltlichem Beistand einen sicheren, rechtmäßigen Weg. Wir halten fest, warum sich die Meldung verzögert und wer den Fall melden muss. Eine unabhängige Person prüft das Risiko bei jeder Änderung der Lage und mindestens einmal täglich. Wir erfüllen [die Meldepflicht](/de/modules/0-canon/#canon-report) bei der ersten sicheren und rechtmäßigen Gelegenheit. Auch für die Verzögerung und das Risiko weiteren Schadens müssen wir einstehen.
 
 </details>
 
@@ -307,7 +307,7 @@ Ein andermal gelingt uns vielleicht mehr. Benenne mit eigenen Worten eine Sache,
 
 Der Kanon verbietet es, die Spirale zur Staatsideologie zu machen. Nach dem Vorschlag in Modul 13 muss die Regierung erklären, wie sie jeden der vier Grundsätze berücksichtigt. Wer sich als Bürger nicht daran hält, wird dafür nicht bestraft. Den Staatshaushalt teilen wir uns aber alle. Stellen wir eine Frage im Sinne des politischen Liberalismus von John Rawls. Wie lässt sich Macht über Bürger rechtfertigen, die unsere Lehre ablehnen?
 
-Modul 13 sieht mindestens ein Zehntel des Haushalts für langfristige Projekte vor. Warum gerade so viel, wenn heute ein Krankenhaus eine Station schließt? Wir müssen zeigen, was unterschiedliche Anteile bewirken und wer jeweils darunter leidet. Können wir diese Untergrenze vor unseren Mitbürgern nicht rechtfertigen, müssen wir unseren Entwurf ändern, selbst wenn wir genug Stimmen hätten, ihn unverändert zu verabschieden.
+Modul 13 schlägt vor, mindestens ein Zehntel des Haushalts für langfristige Vorhaben vorzusehen. Warum gerade so viel, wenn das Krankenhaus heute eine Station schließt? Wir müssen zeigen, was verschiedene Anteile ermöglichen und wer jeweils darunter leidet. Können wir diese Untergrenze vor unseren Mitbürgern nicht rechtfertigen, müssen wir [den Vorschlag ändern oder verwerfen](/de/modules/0-canon/#canon-state), auch wenn wir die nötigen Stimmen haben.
 
 </details>
 

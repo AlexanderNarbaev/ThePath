@@ -189,6 +189,8 @@ Cette section concerne les situations où l’État commence à voir dans la com
 
 Selon la Spirale, un État qui viole systématiquement les interdits du Canon perd sa légitimité éthique. Les interdits restent en vigueur. Parmi les moyens d’action non violents figurent la défense juridique, le témoignage public et la désobéissance civile. Chacun décide des risques qu’il est prêt à prendre.
 
+Chacun décide de témoigner ou non en public. En cas de violation ou de tentative de violation de l’un des trois interdits, protégez les personnes et prévenez les forces de l’ordre sans délai. N’attendez pas un vote. Si toutes les voies de signalement disponibles exposent à un risque concret de torture ou de représailles violentes, assurez immédiatement la protection des personnes, préservez les preuves et cherchez avec un avocat indépendant une voie sûre et légale. Faites le signalement dès la première occasion qui remplit ces conditions. La section 9.3 du module 5 précise comment consigner le motif du retard, désigner un responsable et faire réévaluer le risque par une personne indépendante au moins toutes les 24 heures et à chaque changement de situation.
+
 ## Section 7. L’entraide civique en situation d’urgence
 
 En cas d’incendie, d’inondation ou d’accident, suivez les instructions des services de secours. Signalez-leur sans délai toute menace directe pour la vie. N’entrez pas dans une zone dangereuse.

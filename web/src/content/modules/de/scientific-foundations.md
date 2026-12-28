@@ -9,7 +9,7 @@ lang: de
 
 Kannst du ein Kapitel ohne Ablenkung zu Ende lesen, wenn du die Benachrichtigungen ausschaltest? Probier es selbst aus. Ob du den Abend überhaupt mit Lesen verbringen möchtest, wenn ein Freund auf deinen Anruf wartet, musst du selbst entscheiden.
 
-Der Kanon beginnt mit zwei Axiomen. Unser Handeln hat reale Folgen. Die Zukunft ist offen und hängt von unseren Entscheidungen ab. Das Bewusstsein zu bewahren gehört zu den vier Prinzipien der Spirale. Die Erfahrung zeigt, ob eine bestimmte Übung uns hilft, im Einklang mit dieser Entscheidung zu leben. Steht sie uns im Weg, sollten wir sie überdenken.
+Der Kanon geht von zwei Axiomen aus. Unser Handeln hat reale Folgen. Die Zukunft ist offen und hängt von unseren Entscheidungen ab. Das zweite Axiom folgt nicht aus dem ersten. Wer das zweite in der Praxis annimmt, verpflichtet sich, die Auswirkungen der eigenen Wahl zu bedenken. Wir können über Vorherbestimmung streiten und doch gemeinsam entscheiden, wann wir säen. Dafür muss niemand seinen Glauben oder seine philosophischen Überzeugungen aufgeben. Das Bewusstsein zu bewahren und zu erweitern gehört zu den vier Prinzipien der Spirale. Die Erfahrung zeigt, ob eine Übung uns hilft, nach diesem Prinzip zu leben. Steht sie uns im Weg, sollten wir sie überdenken.
 
 ## 1. Der zweite Hauptsatz der Thermodynamik und Negentropie
 
@@ -45,7 +45,7 @@ In einer einzelnen Runde des Gefangenendilemmas ist es für den Spieler vorteilh
 
 Bei den Turnieren, die Robert Axelrod in „Die Evolution der Kooperation“ (1984) beschreibt, siegte die Strategie Tit for Tat. In der ersten Runde kooperiert der Spieler, danach wiederholt er den jeweils letzten Zug seines Partners. Der Erfolg hängt von den Spielregeln und den Mitspielern ab. Macht einer versehentlich einen Fehler, können zwei solche Spieler einander lange Gleiches mit Gleichem vergelten.
 
-Ein Spieler kann darauf setzen, dass der Partner ihm die Täuschung verzeiht. Ein Mensch, dem Gewalt angedroht wird, kann sich fügen. Allein aus der Beobachtung, wie Menschen handeln, lässt sich nicht ableiten, was sie tun dürfen. Die Spirale lehnt Tötung, Folter und Versklavung aus ethischen Gründen ab. Abschnitt 2 des Kanons legt die genauen Grenzen der Verbote fest.
+Ein Spieler kann darauf setzen, dass sein Gegenüber ihm einen Betrug verzeiht. Ein Mensch, dem Gewalt angedroht wird, kann sich fügen. Selbst Menschenhändler können jahrelang zusammenarbeiten. Aus der Beobachtung, wie Menschen handeln, lässt sich nicht ableiten, was sie tun dürfen. Die Verbote in Abschnitt 2 des Kanons beruhen auf einer ethischen Entscheidung. Folter und Versklavung sind ausnahmslos verboten. Eine vorsätzliche Tötung ist nur zulässig, um das eigene Leben oder das eines anderen vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Bedrohung zu schützen. Jeder Einsatz tödlicher Gewalt muss anschließend öffentlich überprüft werden.
 
 ## 4. Systemdenken und langfristige Planung
 
@@ -56,7 +56,7 @@ Darin kann sich eine Vorliebe für die Gegenwart zeigen. Ein Modell für dieses 
 Eine Stadt steht vor einem ähnlichen Problem, wenn sie einen Rohrbruch beheben und zugleich das alte Wasserleitungsnetz ersetzen muss. Die Spirale schlägt zwei Wege vor, künftige Kosten zu berücksichtigen.
 
 - Ein Fonds für künftige Generationen erlaubt es, einen Teil der heutigen Einnahmen für langfristige Aufgaben zurückzulegen (Modul 7).
-- Der Zukunftsrat veröffentlicht seine Einschätzung der Folgen eines Gesetzentwurfs. In der vollständigen Fassung des Modells hat er ein Vetorecht. Das Parlament kann das Veto mit einer Zweidrittelmehrheit und einer öffentlichen Begründung überstimmen (Module 8 und 13).
+- Der Zukunftsrat veröffentlicht seine Einschätzung der Folgen eines Gesetzentwurfs. In der vollständigen Fassung des Modells hat er ein Vetorecht. Das Parlament kann das Veto mit einer Zweidrittelmehrheit und einer öffentlichen Begründung überstimmen (Module 8 und 13). Die verfassungsrechtlichen Verbote gelten unabhängig vom Abstimmungsergebnis weiter.
 
 Nick Bostrom und Toby Ord schreiben über Risiken für die Zukunft der Menschheit, Ord etwa in *The Precipice* (2020). William MacAskill erörtert in *What We Owe the Future* (2022) unsere Pflichten gegenüber fernen Nachkommen. Weit vorauszudenken ist eines der vier Prinzipien der Spirale. Wie viele künftige Leben ein Projekt auch zu retten verspricht, es gibt niemandem das Recht, heute einen Menschen zu foltern.
 

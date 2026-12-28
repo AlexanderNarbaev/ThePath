@@ -92,7 +92,7 @@ Você pode pular qualquer item. Se a ansiedade aumentar, pare.
 
 ### 3.3. Círculos de Empatia (apoio em grupo)
 
-No início do encontro, pergunte o que as pessoas esperam. Se vieram em busca de apoio, deixe a discussão de conflitos para outra ocasião.
+No início do encontro, pergunte o que as pessoas esperam. Se vieram em busca de apoio, deixe a discussão de conflitos para outra ocasião. Explique de antemão o que você tem a obrigação de comunicar de acordo com a seção 9 do módulo 5. A pessoa pode ficar em silêncio e receber apoio mesmo sem participar da análise dos fatos.
 
 | | Círculo de Empatia | Círculo de Reconciliação |
 |---|---|---|
@@ -171,7 +171,7 @@ A Espiral vê a guerra como um fracasso da razão humana e da ética. Dê espaç
 2. Ofereça alternativas a quem tem dificuldade para falar agora. É possível trabalhar no jardim ou passar um tempo juntos em silêncio (módulo 3).
 3. No ritual voluntário “Aliviar o fardo”, a pessoa escreve o que a atormenta. Não precisa ler o bilhete em voz alta.
 4. Convide a pessoa para ajudar com um conserto ou com o preparo do jantar. Deixe que saia mais cedo se quiser.
-5. A pedido da pessoa, converse em particular sobre o ocorrido. O Cânone admite a defesa diante de ameaça direta, iminente e comprovada à vida, com análise pública posterior. A vingança e o cumprimento de uma ordem criminosa não se enquadram nessa exceção.
+5. Se a pessoa pedir, converse com ela em particular sobre o ocorrido. O Cânone só admite o uso de força letal para proteger a própria vida ou a de outra pessoa diante de uma ameaça direta, iminente e comprovada. Cada uso de força letal exige uma análise pública posterior, mesmo que não tenha havido uma conversa em particular. A vingança e o cumprimento de uma ordem criminosa não se enquadram nessa exceção.
 
 ### 8.3. A Comunidade e o Estado
 
@@ -191,7 +191,7 @@ Médicos, socorristas, policiais, bombeiros, assistentes sociais e jornalistas p
 
 Uma pessoa pode sofrer intensamente quando o que fez ou presenciou contraria suas convicções. Essa experiência é chamada de trauma moral.
 
-Com um mentor ou psicoterapeuta, você pode discutir pelo que é responsável e como reparar o dano. Só entre em contato com quem sofreu o dano se essa pessoa consentir. Em caso de violação das proibições, siga o procedimento do módulo 5.
+Com um mentor ou psicoterapeuta, você pode discutir pelo que é responsável e como reparar o dano. Só entre em contato com quem sofreu o dano se essa pessoa consentir. Em caso de violência sexual, não organize um encontro entre as partes (seção 2.2 do módulo 5). Em caso de violação ou tentativa de violação de uma das três proibições, proteja as pessoas e avise as autoridades responsáveis pela aplicação da lei imediatamente, conforme a seção 9 do mesmo módulo.
 
 ## Seção 10. Psicologia sob um Estado repressivo
 
@@ -224,7 +224,7 @@ As famílias às vezes passam décadas sem falar sobre o que aconteceu. Se paren
 
 ### 3. "Como posso ajudar um veterano que violou as proibições na guerra e agora sofre?"
 
-Escute o veterano e ajude-o a encontrar um profissional com experiência no atendimento a veteranos. Não prometa encobrir uma violação. Garanta a segurança das vítimas e siga o procedimento da seção 8 do módulo 5. É possível continuar ajudando alguém mesmo após sua exclusão da comunidade.
+Escute o veterano e ajude-o a encontrar um profissional com experiência no atendimento a veteranos. Não prometa encobrir o ocorrido. Em caso de violação ou tentativa de violação de uma proibição, proteja as pessoas e avise as autoridades responsáveis pela aplicação da lei imediatamente, conforme a seção 9 do módulo 5. Não espere por uma votação. Se o procedimento da seção 8 do mesmo módulo confirmar que um membro da comunidade violou uma proibição, a exclusão tem efeito imediato. A ajuda continua disponível depois da exclusão.
 
 ### 4. “E se eu não encontrar um psicólogo que compartilhe os princípios da Espiral?”
 

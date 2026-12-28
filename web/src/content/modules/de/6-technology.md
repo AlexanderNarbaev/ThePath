@@ -26,7 +26,7 @@ Frag nach, wer die Aufgabe gestellt hat und woran die Entwickler den Erfolg mess
 
 | Verbot | Bedeutung für die Technik |
 |-------------|--------------------------|
-| **Töte nicht** | Verboten sind Entwicklung und Einsatz vollständig autonomer tödlicher Waffensysteme (LAWS), von Algorithmen, die Massengewalt auslösen, und von Waffen, die Menschen keine Zeit für eine ethische Entscheidung lassen. |
+| **Töte nicht vorsätzlich** | Verboten sind Entwicklung und Einsatz autonomer tödlicher Waffensysteme (LAWS), von Algorithmen, die Massengewalt auslösen, und von Waffen, die Menschen keine Zeit für eine ethische Entscheidung lassen. |
 | **Foltere niemanden** | Technologien, die dazu dienen, Menschen unter ständiger Überwachung zu quälen, zu demütigen oder einzuschüchtern |
 | **Versklave niemanden** | Verboten sind die erzwungene Erfassung biometrischer Daten, erzwungene Implantationen und die Sperrung lebenswichtiger Dienste wegen einer niedrigen Sozialbewertung. |
 
@@ -55,13 +55,13 @@ Wie vielfältig die Fähigkeiten eines Systems sind, sagt für sich genommen nic
 |-------------|---------------|
 | **Erklärbarkeit (Explainability)** | Eine KI-Entscheidung, die Rechte eines Menschen berührt, muss sich in natürlicher Sprache erklären lassen. |
 | **Rechenschaftspflicht (Accountability)** | Für jede KI-Entscheidung ist eine bestimmte natürliche oder juristische Person verantwortlich. Die KI selbst kann diese Verantwortung nicht tragen. |
-| **Recht auf menschliches Eingreifen** | Ein Mensch kann die Umsetzung einer KI-Entscheidung jederzeit stoppen, die Entscheidung korrigieren oder aufheben. |
-| **Verbot der autonomen Zielsetzung** | Die KI darf sich nicht selbständig Ziele setzen, die den von Menschen festgelegten ethischen Grundsätzen widersprechen. |
+| **Recht auf menschliches Eingreifen** | Betroffene können die Entscheidung anfechten. Die verantwortliche Person muss die Umsetzung jederzeit stoppen und die Entscheidung ändern oder aufheben können. |
+| **Verbot der autonomen Zielsetzung** | Menschen legen die Ziele im Rahmen der drei Verbote fest. Die KI darf sie nicht eigenmächtig ändern. |
 | **Nichtdiskriminierung** | Die KI darf weder rassistische Vorurteile noch Vorurteile aufgrund von Geschlecht, Alter, Religion oder sozialer Stellung reproduzieren oder verstärken. |
 
 ### 2.3. Grenzen für die militärische Nutzung von KI
 
-1. **Verbot autonomer tödlicher Waffensysteme (LAWS).** Nur ein Mensch darf über den Einsatz tödlicher Gewalt entscheiden. Der Kanon verlangt eine direkte, unmittelbar bevorstehende und nachgewiesene Gefahr für das Leben. Nach jedem solchen Einsatz ist eine öffentliche Überprüfung Pflicht.
+1. **Verbot autonomer tödlicher Waffensysteme (LAWS).** Nur ein Mensch darf über den Einsatz tödlicher Gewalt entscheiden. Der Kanon erlaubt dies nur, um das eigene Leben oder das eines anderen Menschen vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr zu schützen. Nach jedem solchen Einsatz ist eine öffentliche Überprüfung Pflicht.
 2. **Menschliche Kontrolle.** Wer das System bedient, braucht Zeit, Informationen und die Befugnis, eine Empfehlung zu prüfen und die Ausführung zu stoppen. Ein Knopf zur formalen Bestätigung reicht nicht.
 3. **Verbot von Präventivschlägen aufgrund von KI-Prognosen.** Die Vorhersage eines Algorithmus ist für sich genommen keine direkte, unmittelbar bevorstehende Gefahr. Ein Angriff allein aufgrund einer Prognose verstößt gegen das erste Verbot.
 4. **Internationaler Vertrag.** Die Spirale fordert alle Staaten auf, einen verbindlichen Vertrag zum Verbot autonomer tödlicher Systeme abzuschließen, der den Konventionen zum Verbot chemischer und biologischer Waffen nachempfunden ist.
@@ -82,7 +82,7 @@ Für die Spirale bedeutet digitale Souveränität, dass Einzelpersonen, Gemeinsc
 | Ebene | Wer entscheidet? | Was bedeutet das? |
 |-------|---------|---------------|
 | **Persönlich** | Der einzelne Mensch | Recht auf Auskunft über erhobene Daten, auf Löschung und auf Datenübertragbarkeit |
-| **Gemeinschaftlich** | Die Gemeinschaft der Spirale | Eigene digitale Infrastruktur und Weitergabe von Daten an Dritte nur mit Einwilligung (siehe „Digitale Festung“ in Modul 4) |
+| **Gemeinschaftlich** | Die Gemeinschaft der Spirale | Eigene Infrastruktur („Digitale Festung“, Modul 4). Die Weitergabe persönlicher Daten an Dritte erfordert die Einwilligung der Betroffenen. Für Pflichtmeldungen von Verstößen gilt Modul 5, Abschnitt 9. |
 | **Staatlich** | Der Staat | Gesetze zum Schutz der Daten der Bürger und Ansiedlung kritischer Infrastruktur im eigenen Land |
 
 Die Spirale erkennt alle drei Ebenen an. Staatliche Souveränität darf die der einzelnen Menschen und der Gemeinschaften nicht unterdrücken. Lückenlose staatliche Überwachung ist ebenso ein Verstoß wie lückenlose Überwachung durch Unternehmen.
@@ -97,7 +97,7 @@ Das sind ethische Forderungen des Projekts. Umfang und Durchsetzung der Rechte h
 | **Recht auf Vergessenwerden** | Die Möglichkeit, die Löschung personenbezogener Daten aus öffentlichen und privaten Systemen zu verlangen. |
 | **Recht auf Übertragbarkeit** | Die Möglichkeit, die eigenen Daten in einem maschinenlesbaren Format abzurufen und an einen anderen Betreiber zu übermitteln. |
 | **Recht auf Ablehnung der Biometrie** | Niemand darf zur Übergabe biometrischer Daten gezwungen werden. Die Ablehnung darf nicht zum Verlust von Rechten führen. |
-| **Verbot lückenloser Überwachung** | Die massenhafte, unterschiedslose Erhebung von Daten ohne Gerichtsbeschluss verstößt gegen das dritte Verbot. |
+| **Verbot lückenloser Überwachung** | Die wahllose Massenerhebung von Daten verletzt das dritte Verbot. Ein Gerichtsbeschluss im Einzelfall erlaubt keine Überwachung aller. |
 | **Recht auf Verschlüsselung** | Den Bürgern steht standardmäßig eine starke Ende-zu-Ende-Verschlüsselung ihrer Kommunikation zur Verfügung. |
 
 ### 3.4. Digitaler Kolonialismus
@@ -149,7 +149,7 @@ Die Spirale schlägt für KI in Verwaltung, Medizin, Bildung, Finanzwesen und Ve
 | 6 | Wurden die Trainingsdaten mit informierter Einwilligung erhoben? | Pflicht |
 | 7 | Erfasst das System nur die notwendigen personenbezogenen Daten? | Pflicht |
 | 8 | Kann man den Einsatz von KI ablehnen und sich an einen Mitarbeiter wenden? | Pflicht bei staatlichen Dienstleistungen |
-| 9 | Wurden die gesellschaftlichen Folgen für mindestens zehn Jahre im Voraus abgeschätzt? | Empfohlen |
+| 9 | Sind die gesellschaftlichen Folgen nach 10 Jahren und für mindestens 100 Jahre abgeschätzt? Ist klar, was sich noch nicht vorhersagen lässt? | Empfohlen |
 | 10 | Können unabhängige Fachleute die Algorithmen unter Wahrung der Vertraulichkeit prüfen? | Pflicht bei Auswirkungen auf Rechte und Freiheiten |
 
 Vor dem Einsatz muss jede zutreffende Pflichtfrage nachweislich mit „Ja“ beantwortet sein. Lautet eine Antwort „Nein“ oder fehlen Daten, benennt die Kommission, was vor einer erneuten Beratung zu korrigieren oder zu prüfen ist.

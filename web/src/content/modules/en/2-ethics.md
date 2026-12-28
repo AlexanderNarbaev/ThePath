@@ -19,7 +19,7 @@ The Canon forbids intentional killing, torture and enslavement. The sole excepti
 | Think long-term | Who will pay for today's gains? |
 | Preserve and multiply consciousness | What gets my attention? |
 
-These principles guide our choices. Missing a practice is no reason to expel anyone.
+These principles guide our choices. Missing a practice is no reason to expel anyone. Failing to meet an obligation does not always breach one of the three prohibitions. A lie can destroy trust without amounting to intentional killing. In a theft, establish what was taken and how to make amends. A finding of enslavement requires evidence of what was done to the person.
 
 ## Section 2. The Four Principles of Flourishing in practice
 
@@ -51,7 +51,7 @@ The Spiral allows only necessary and proportionate force in three circumstances.
 2. To stop violence that is happening now.
 3. To enforce a lawful court decision after a fair and open hearing.
 
-**Lethal force is permissible only in response to a direct, imminent, proven threat to life.** Public review must follow. A court order alone doesn't qualify.
+**Lethal force is permissible only to protect your own life or someone else’s against a direct, imminent and proven threat.** Every use of lethal force requires a public review. Publish the reasons and findings while protecting the identities of anyone who could be put at risk. Neither an order nor a court ruling is enough to justify lethal force.
 
 Never use force to protect property, seek revenge, intimidate, punish without trial, suppress peaceful protest or extract information.
 
@@ -72,7 +72,7 @@ A judge who shares the principles of the Spiral must:
 
 Imagine an official authorising torture to find out where a bomb is hidden. The official accepts personal responsibility and believes the decision will save lives.
 
-The detainee might not know where the bomb is or might give the wrong location. The next official will still have a precedent to cite. Even if the outcome were certain, the Canon makes no exception for torture.
+The detainee might not know where the bomb is or might give the wrong location. The next official will still have a precedent to cite. Even if the outcome were certain, the Canon makes no exception for torture. The official answers for authorising torture. Anyone who carries it out answers for their own actions. Neither can take over the other’s responsibility.
 
 ## Section 5. Questions people disagree about
 
@@ -94,7 +94,7 @@ Supporters of allowing euthanasia cite a person's right to relief from unbearabl
 - An independent panel of clinicians and ethicists has reviewed the circumstances.
 - Supporters call for the most humane and painless care possible.
 
-**A conflict remains.** The Canon makes no such exception to the prohibition on intentional killing. A community cannot create one even if all these conditions hold.
+**What do we owe someone in such pain?** We owe it to them to listen and help them find relief. This duty gives us no right to end their life intentionally. Even if all these conditions hold, the community cannot create an exception to the Canon’s first prohibition on these grounds.
 
 ### 5.3. Abortion
 
@@ -112,27 +112,27 @@ Think of a time when one person called an act brave and another called it reckle
 | **Temperance** | Control of desires without their complete suppression | Asceticism (denial of needs) | Overindulgence | Digital fast, giving up excesses for a week |
 | **Generosity** | Readiness to share resources (time, money, attention) | Stinginess | Wastefulness | If you wish, give 5–10% of the income left after essential expenses to the community fund |
 | **Truthfulness** | Speaking the truth, but with tact and goodwill | Deceitfulness | Tactlessness ("brutal honesty") | Evening reflection: "Where did I lie or exaggerate today?" |
-| **Justice** | Rendering to each their due, but with mercy | Vindictiveness | Universal forgiveness (absence of sanctions) | Participation in Reconciliation Circles (Module 5) |
+| **Justice** | Rendering to each their due, but with mercy | Letting harm go unaddressed | Disproportionate punishment | Participation in Reconciliation Circles (Module 5) |
 | Friendliness | Treating people kindly and avoiding needless conflict | Withdrawing from others | Pleasing others at your own expense | Attend Gatherings of Reason regularly and practise active listening |
 | **Humility** | Knowing one's limits, being open to criticism | Pride (inability to learn) | Self-abasement (refusal of opportunities) | The Hour of Acknowledged Ignorance (Module 3) |
 
 ## Section 7. Code of Honor for Three Levels of Affiliation
 
 ### Sympathizer
-- I share the two axioms of the Spiral and accept the three prohibitions as my personal moral law.
+- I accept both axioms of the Spiral in their practical sense. My actions have consequences and my choices shape the future. I accept the three prohibitions as my personal moral commitments. No one may test a person’s faith as a condition of joining.
 - I strive to follow the four principles of Flourishing to the best of my ability.
-- I practice 3 minutes of attention daily, when I can.
-- I do not dishonor the Spiral with actions that clearly contradict its spirit.
+- If I choose to, I spend three minutes a day practising attention.
+- I answer for my actions and never conceal harm to protect the Spiral’s reputation.
 
 ### Follower
-- I keep all the commitments of a Sympathizer without exception.
-- I have publicly adopted the Words of Choice and I am aware of my responsibility to the community.
+- I keep the commitments of a Sympathizer. The basic practice remains voluntary.
+- I expressed the Words of Choice freely, in a way I could manage. I understand my responsibility to the community.
 - I practise the virtues and take part in Gatherings of Reason.
 - I do not make empty promises and always strive to fulfill the commitments I undertake.
 - I do not use affiliation with the Spiral for personal gain or power.
 
 ### Practitioner
-- I keep the commitments I made as a Follower.
+- I keep the commitments I made as a Follower. I take on four additional commitments only during the 48-hour intensive initiation. I can give them up and remain a Follower.
 - I practice for an hour a day, observe a monthly digital fast, attend an annual retreat and mentor a newcomer.
 - I ask for no special treatment and leave my student free to choose their own path. The Practitioner's sign gives me no power over anyone else.
 
@@ -146,13 +146,15 @@ Think of a time when one person called an act brave and another called it reckle
 | **1** | Minor, deliberate | A harsh word in an argument | Private conversation, apologies, compensation |
 | **2** | Medium, repeated | Systematic lying, appropriation of shared resources | Public remark, compensation, temporary suspension of voting rights (1–3 months) |
 | **3** | Serious misconduct without breaking a prohibition | Sabotage of shared projects, slander | Removal from working groups and suspension of voting rights for a year. A Reconciliation Circle requires consent from all parties |
-| **4** | Violation of any one prohibition | Murder, torture, enslavement | Immediate expulsion once confirmed. Report to law enforcement without waiting for a vote |
+| **4** | Breach of at least one of the three prohibitions | Intentional killing outside the exception in Section 3.1, torture, enslavement | Protect people and notify law enforcement immediately under Module 5, Section 9. Expulsion is immediate on confirmation under Section 8.2 |
+
+At Levels 0–3, a response is chosen after hearing the case. No one can be forced to apologise or reconcile. Any decision to suspend voting rights must specify the duration, one to three months at Level 2 or one year at Level 3. The person retains the right to be heard, present a defence, file complaints and appeal the suspension.
 
 ### 8.2. Procedure for Exclusion from the Community
 
-Any member can report a violation to the council. If someone is at risk, look after their safety first. For Level 4 the council meets within 24 hours. If the facts remain in doubt, a general assembly meets within three days.
+Anyone can alert the council. If someone breaches or attempts to breach a prohibition, protect people and notify law enforcement immediately under Module 5, Section 9, without waiting for a vote. If every available channel poses a specific risk of torture or violent reprisals, follow Section 9.3 of that module.
 
-A two-thirds majority is required to establish that a prohibition was breached. Expulsion takes effect as soon as the breach is confirmed. Protecting people and notifying the authorities cannot wait for a vote. The person concerned has the right to speak in their defence and to appeal the decision. [Module 5, Section 8](/en/modules/5-conflicts/) explains the procedures for Levels 3 and 4.
+For a suspected Level 4 breach, the council meets within 24 hours of receiving the report. If doubts remain or a conflict of interest prevents a decision, the general assembly meets within three days of the council meeting. At least two thirds of the council members or two thirds of those present at the assembly and entitled to vote on the case must confirm that this particular member breached the prohibition. Expulsion then takes effect immediately. A complaint alone proves no breach. The member can present a defence and appeal. [Module 5, Section 8](/en/modules/5-conflicts/) explains the procedures for Levels 3 and 4.
 
 ## Section 9. Ethics for Different Roles
 
@@ -165,7 +167,7 @@ Manage money openly. Never favour relatives or ignore complaints.
 Report to the community each quarter. Hand the role over after a year (Module 4).
 
 ### For the Civil Servant
-Refuse criminal orders. Never use your position for personal gain or cover up a breach of the prohibitions. If you witness systematic violations in your agency, report them through lawful channels. If internal complaints go unanswered, consult a lawyer about public disclosure and the risks to those affected.
+Refuse criminal orders. Never use your position for personal gain or cover up a breach of the prohibitions. Report even a single breach or attempted breach immediately under Module 5, Section 9. If internal complaints go unanswered, consult a lawyer about public disclosure and the risks to those affected.
 
 ## Section 10. Making a decision and reviewing the week
 
@@ -213,7 +215,7 @@ Refuse an order that violates a prohibition. If it's safe, make a record of it a
 
 ### 2. How can I work in the police and uphold the ban on torture?
 
-Gather evidence, interview witnesses and consult forensic experts. Report torture through lawful channels (Section 9). For a way to discuss professional dilemmas with colleagues, see Module 3, Part 6.2.
+Gather evidence, interview witnesses and consult forensic experts. In cases of torture or attempted torture, protect people and report immediately under Module 5, Section 9. For a way to discuss professional dilemmas with colleagues, see Module 3, Part 6.2.
 
 ### 3. Can deception serve a good purpose? May I lie to save a life?
 
@@ -225,10 +227,10 @@ A ruler built schools and roads and killed thousands of innocent people. When yo
 
 ### 5. What if I broke a prohibition without knowing it or under intense emotional strain?
 
-Stop the harm and report what happened. The review should consider what you knew and your state of mind. Neither turns a serious violation into a minor mistake. See Module 9 for psychological support.
+Stop the harm, protect people and report immediately under Module 5, Section 9. The review should consider what you knew and your state of mind. Neither turns a serious violation into a minor mistake. See Module 9 for psychological support.
 
 ### 6. "Must I report a violation of the prohibitions by another community member?"
 
-Yes. Notify the council promptly and follow Sections 8 and 9 of Module 5. You do not need to meet the person named in the complaint in order to report it.
+Yes. Protect people and report to law enforcement immediately under Module 5, Section 9. Alert the council at the same time under Section 8. You do not need to meet the person named in the complaint in order to report it.
 
 *This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

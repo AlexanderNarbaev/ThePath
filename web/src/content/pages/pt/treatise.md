@@ -34,13 +34,13 @@ Chamamos de desenvolvimento o aumento da capacidade real de entender o mundo, fa
 
 Num dos primeiros discursos budistas (SN 22.59), o Buda nos adverte do risco de nos identificarmos até mesmo com a nossa consciência. Posso transformar a própria busca de crescimento espiritual numa preocupação sem fim com a pessoa que me tornei e o quanto estou à frente dos outros.
 
-Imagine que o menino pare de contar os pontos bem-feitos e perceba como a avó está cansada. A Espiral tem bons motivos para valorizar essa atenção. Ainda não chegamos a um acordo sobre o que seria ampliar a consciência e por que fazer isso.
+O neto para de contar os pontos que acertou e percebe como a avó está cansada. Agora pode perguntar se já é hora de parar. É isso que entendemos por [ampliar a consciência no dia a dia](/pt/modules/0-canon/#canon-growth). Não temos uma medida que diga qual dos dois tem mais consciência.
 
 </details>
 
 ## 2. De onde vem o dever?
 
-O [Cânone](/pt/modules/0-canon/) afirma que nossos atos têm consequências e que o futuro não está predeterminado. São duas afirmações distintas. Quem acredita na predestinação também pode pensar que a colheita depende de plantar a semente. Podemos trabalhar juntos no campo e continuar discordando sobre o segundo axioma.
+A seção 1 do [Cânone](/pt/modules/0-canon/) reúne duas afirmações. Nossos atos têm consequências. O futuro não está predeterminado. Quem acredita na predestinação também pode pensar que a colheita depende de plantar a semente. Podemos trabalhar juntos no campo e continuar discordando sobre o segundo axioma.
 
 Dessas premissas, por si sós, não se conclui que tenho o dever de proteger a vida de outra pessoa. Um tirano astuto também sabe prever consequências. Aqui fazemos uma escolha moral. **A dor importa para quem a sente. Não tenho motivo para desconsiderá-la só porque é outra pessoa que a sente.**
 
@@ -51,7 +51,7 @@ Dessas premissas, por si sós, não se conclui que tenho o dever de proteger a v
 
 O Alcorão (81:28–29) fala do desejo humano de seguir o caminho reto e de como esse desejo depende da vontade de Deus. Uma pessoa muçulmana pode dizer com sinceridade que a escolha é sua e considerar a própria capacidade de escolher um dom de Deus.
 
-Cabe a ela decidir se aceita o segundo axioma do Cânone. Se entrar na Espiral exigisse professar uma crença que não tem, haveria bons motivos para ficar fora da comunidade. Isso em nada reduz sua parte na colheita que ajudou a produzir.
+Ao decidir se entra na comunidade, cabe a ela avaliar se está disposta a responder pelas consequências das próprias escolhas. [O sentido prático dos axiomas](/pt/modules/0-canon/#canon-choice) admite posições diferentes sobre a predestinação. Se optar por ficar de fora, conserva sua parte integral na colheita que ajudou a produzir.
 
 </details>
 
@@ -82,12 +82,12 @@ As [três proibições](/pt/modules/2-ethics/) valem tanto para quem venceu quan
 
 **Suponhamos que a tortura salve uma cidade com toda a certeza.** Vamos aceitar a hipótese por inteiro. Nesse caso, a recusa tem um preço terrível. Ainda assim, não reconhecemos a ninguém o direito de torturar outra pessoa. Esse é um limite da nossa ética. Quem defende de forma coerente que se deve buscar o maior benefício total pode discordar de nós. Numa cidade de verdade há ainda outra questão. Quem receberá o poder de declarar que uma suposição é uma certeza? Como a pessoa mantida em cativeiro poderá contestar quem tem esse poder?
 
-Segundo o Cânone, todos os outros deveres decorrem das três proibições. Vejamos o caso de uma promessa. Disse à minha vizinha que passaria às sete para regar as plantas dela. Mudei de ideia e não avisei. Não matei, torturei nem escravizei ninguém. As plantas sobreviveram ao calor. Por que devo desculpas a ela? Fui eu que lhe dei motivos para contar comigo. Dizer que o engano mata a confiança expressa o que pode sentir quem foi deixado na mão. Essa metáfora não basta para deduzir da proibição de matar o dever de cumprir a palavra.
+Nas respostas às perguntas frequentes ao fim do núcleo do Cânone, encontramos [o argumento de que as três proibições bastam por si sós](/pt/modules/0-canon/#canon-limits). Vejamos o caso de uma promessa. Disse à minha vizinha que passaria às sete para regar as flores dela. Mudei de ideia e não avisei. Não matei ninguém, não torturei ninguém nem escravizei ninguém. As flores sobreviveram ao calor. Por que devo desculpas a ela? Fui eu que lhe dei motivos para contar comigo. Dizer que o engano mata a confiança expressa o que sente quem foi enganado. Essa metáfora não basta para deduzir da proibição de matar o dever de cumprir a palavra.
 
 <details class="objection" id="objection-4">
 <summary>E se os opressores cooperarem muito bem entre si?</summary>
 
-Traficantes de pessoas podem confiar uns nos outros por anos, cumprir a palavra e dividir os lucros. O Cânone afirma que violar as proibições inviabiliza a cooperação duradoura. Estamos falando da cooperação de quem?
+Traficantes de pessoas podem confiar uns nos outros por anos, cumprir a palavra e dividir os lucros. A seção 2 do texto central afirma que violar as proibições inviabiliza a cooperação duradoura. Estamos falando da cooperação de quem?
 
 Se falamos do negócio dos traficantes, aí está um contraexemplo. Se falamos da cooperação livre de todas as pessoas afetadas, já reconhecemos que quem está em cativeiro tem o direito de decidir se quer participar. Defendemos esse direito mesmo que para isso seja preciso derrubar uma ordem estável. As vantagens da cooperação, por si sós, não bastam para fundamentar esse direito.
 
@@ -200,9 +200,9 @@ Segundo uma interpretação da ideia sul-africana de [Ubuntu](https://www.scielo
 <details class="objection" id="objection-11">
 <summary>E se os próprios agentes a quem temos de comunicar o caso torturarem os detidos?</summary>
 
-O Cânone exige que o caso seja encaminhado às autoridades responsáveis pela aplicação da lei e proíbe a tortura. A seção 9 do módulo 5 exige que se comunique o caso imediatamente e que se procure uma forma segura de fazê-lo. Imagine que os policiais da única delegacia acessível torturem os detidos e que, no momento, não haja uma forma segura de comunicar o caso.
+O Cânone exige que o caso seja encaminhado às autoridades responsáveis pela aplicação da lei e proíbe a tortura. A seção 9 do módulo 5 exige que se comunique o caso assim que houver uma forma segura e legal de fazê-lo. Imagine que os policiais da única delegacia acessível torturem os detidos e que, no momento, não haja uma forma segura de comunicar o caso.
 
-Neste experimento mental, damos prioridade à proteção das pessoas contra a tortura, mesmo que isso atrase a comunicação. Protegemos quem sofreu o dano, preservamos as provas e buscamos uma via legal e segura com a ajuda de um advogado independente. A obrigação de comunicar o caso permanece. Também teremos de responder pela demora e pelo risco de novos danos. Nada disso justifica fazer justiça com as próprias mãos.
+Protegemos a vítima de imediato, preservamos as provas e procuramos um meio seguro e legal de comunicar o caso com a ajuda de um advogado independente. Registramos por que foi preciso adiar a comunicação e quem é responsável por fazê-la. Uma pessoa independente reavalia o risco a cada mudança das circunstâncias e pelo menos uma vez a cada vinte e quatro horas. Cumprimos [o dever de comunicar](/pt/modules/0-canon/#canon-report) na primeira oportunidade segura e legal. Também respondemos pela demora e pelo risco de novos danos.
 
 </details>
 
@@ -307,7 +307,7 @@ Em outra ocasião talvez consigamos mais. Diga com suas palavras uma coisa pela 
 
 O Cânone proíbe transformar a Espiral em ideologia de Estado. Pela proposta do módulo 13, o governo deve explicar como leva em conta cada um dos quatro princípios. Os cidadãos que se recusam a segui-los não sofrem punição. Mas o orçamento é de todos. No espírito do liberalismo político de John Rawls, como justificar o exercício do poder sobre cidadãos que rejeitam nossa doutrina?
 
-O módulo 13 destina pelo menos um décimo do orçamento a projetos de longo prazo. Por que fixar o mínimo justamente nesse valor se hoje um hospital está fechando uma ala? Precisamos mostrar o que diferentes percentuais permitiriam fazer e quem sofreria em cada caso. Se não conseguirmos justificar esse mínimo perante os demais cidadãos, teremos de rever nossa proposta, mesmo com votos suficientes para aprová-la.
+O módulo 13 propõe destinar pelo menos um décimo do orçamento a projetos de longo prazo. Por que fixar justamente esse percentual se hoje um hospital está fechando uma ala? Mostremos o que cada percentual permitiria fazer e quem sairia prejudicado em cada caso. Se não pudermos justificar esse mínimo aos demais cidadãos, teremos de [rever ou rejeitar a proposta](/pt/modules/0-canon/#canon-state), mesmo com votos suficientes para aprová-la.
 
 </details>
 

@@ -6,7 +6,7 @@ lang: en
 version: "1.1"
 ---
 
-*The Canon tells this story in a few paragraphs. Here Entropy and the First Node have speaking parts. You can read them aloud on the Night of the Spiral (Module 3).*
+*The Canon tells this story in a few paragraphs. Here Entropy and the First Node have speaking parts. You can read them aloud on the Night of the Spiral (Module 3). You can join the community without accepting the myth or the dates it gives for each era.*
 
 ### Prologue. Infinite Silence
 
@@ -184,7 +184,7 @@ With children under seven, invent a story about the First Node seeing a star. Fr
 
 **"Where's the joy in all this?"**
 
-Remember what the First Node felt when it first managed to do something. Sharing a meal, joking around the table and enjoying a day in the garden belong in this story too. There's room for rest.
+Remember what the First Node felt when it first managed to do something. Sharing a meal, joking around the table and enjoying a day in the garden belong in this story too. You don’t have to earn a rest. On a day when you learn nothing and need someone to care for you, your dignity is undiminished.
 
 ### Epilogue
 

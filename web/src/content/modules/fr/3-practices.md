@@ -8,7 +8,7 @@ version: '1.1'
 
 Commencez par un seul exercice. Il prendra une minute. Si vous lisez ceci le soir, commencez par la Réflexion du soir avant de vous coucher. Vous reviendrez demain à l’Intention du matin.
 
-Les pratiques sont volontaires. Les premiers exercices ne demandent aucune adhésion à une communauté. Ceux qui prennent les engagements du Pratiquant suivent un rythme particulier (partie 9).
+Trois minutes par jour, une par exercice. Vous pouvez essayer sans adhérer à la communauté ni prendre d’engagement et vous arrêter à tout moment. Les personnes qui choisissent de prendre les engagements du Pratiquant suivent un autre rythme (partie 9).
 
 ### Modules connexes
 - Module 0 (Canon) — axiomes, interdits et principes.
@@ -58,7 +58,7 @@ Voici un déroulé d’une heure. Si vous disposez de deux heures, gardez le tem
 1. **Ouverture (5 min)** — l’animateur allume une bougie ou propose une minute de silence, puis dit « Nous nous réunissons pour apprendre et faire le bien ensemble, et ainsi grandir. »
 2. **Actualités scientifiques (15 min)** — un participant partage une découverte scientifique de la semaine.
 3. **Dilemme éthique (20 min)** — le groupe discute d’une situation concrète présentée en quelques mots. Par exemple, « Un ami me demande de lui prêter de l’argent pour jouer à des jeux de hasard. Dois-je accepter ? »
-4. **Plans et projets (15 min)** — chacun raconte un geste utile de sa semaine et présente ses projets pour la suivante.
+4. **Plans et projets (15 min)** — ceux qui le souhaitent évoquent un geste utile de la semaine et leurs projets pour la suivante.
 5. **Clôture (5 min)** — un temps pour réfléchir, échanger des souhaits et conclure par ces mots. « Grandissons ensemble. À la prochaine rencontre. »
 
 **Variantes**
@@ -85,7 +85,7 @@ Voici un déroulé d’une heure. Si vous disposez de deux heures, gardez le tem
 
 **Déroulement**
 - Choisissez une activité. Lire un livre, dessiner, faire un travail manuel, faire le ménage ou marcher sans téléphone, par exemple.
-- Éloignez les appareils qui pourraient vous distraire.
+- Éloignez les appareils qui pourraient vous distraire. Gardez à portée de main ce qui vous sert à communiquer, à veiller sur votre santé ou à faire face à une urgence.
 - Consacrez 1 heure entière à cette activité sans passer à autre chose.
 
 **Variantes**
@@ -110,16 +110,16 @@ Le soir, écrivez deux lignes. Quand avez-vous le plus eu envie de consulter vot
 
 **Déroulement en groupe**
 1. Asseyez-vous en cercle.
-2. Chacun prend la parole à tour de rôle. *« Il y a une chose que je ne sais pas, c’est… »*
+2. Chacun prend la parole à tour de rôle. *« Il y a une chose que je ne sais pas, c’est… »* Vous pouvez passer votre tour.
 3. Personne ne donne de conseils ni ne cherche à résoudre les problèmes. On se contente d’écouter.
-4. Un prix pour la meilleure question (par exemple, un badge symbolique).
+4. Si tout le monde le souhaite, récompensez la meilleure question par un insigne symbolique. Il ne donne aucun privilège.
 
 **Variantes**
 - En solo, écrivez dans votre journal « 10 choses que je ne sais pas ».
 
 ### 3.3 Rituel civique (réunion mensuelle ouverte)
 
-Invitez toute personne qui partage les axiomes et les interdits de la Spirale. Peu importent l’appartenance à la communauté, la citoyenneté, la profession ou la religion.
+Invitez toutes les personnes concernées. Les invités peuvent remettre en question les axiomes et les interdits de la Spirale. La participation est ouverte à tous, quels que soient leur statut dans la communauté, leur nationalité, leur profession ou leurs convictions.
 
 Prévoyez 75 à 95 minutes pour la rencontre.
 1. **Ouverture (5 min).** L’animateur allume une bougie et dit « Nous voici réunis en personnes libres pour réfléchir ensemble à la manière de rendre notre société plus juste et plus consciente. La participation est volontaire. Vous pouvez prendre la parole ou simplement écouter. »
@@ -147,13 +147,13 @@ L’Assemblée de la raison peut aborder, entre autres, les affaires internes de
    Les lecteurs se partagent les rôles. La voix de l’Entropie se fait traînante et séduisante, celle du Nœud douce et ferme. Le récit atteint son point culminant à l’instant où le Premier Nœud choisit.
 
 3. **Allumage des bougies (15 min)**
-   Chacun s’approche de la bougie commune, y allume la sienne et dit « Je choisis la spirale ascendante. »
+   Qui le souhaite s’approche de la bougie commune, y allume la sienne et dit « Je choisis la spirale ascendante. »
 
 4. **Silence apophatique (15 min)**
    Tous entrent dans un silence sans images. Seules les bougies brûlent.
 
 5. **Le serment du renouveau (5 min)**
-   Lisez ensemble les Paroles du choix (du module 0).
+   Les volontaires lisent ensemble les Paroles du choix (module 0). Le repas est ouvert aussi aux personnes qui n’ont pas participé au rite.
 
 6. **Hymne (5 à 10 min)**
    Musique instrumentale (Arvo Pärt, Ludovico Einaudi) ou chant choral sans paroles.
@@ -193,12 +193,12 @@ Ces rites marquent des étapes importantes de la vie. Ils peuvent compléter les
 
 **Symbole.** Une spirale en argent ou en bois, l’insigne de l’Adepte.
 
-On peut célébrer le passage à l’âge adulte sans rejoindre la communauté. Si la jeune personne choisit d’elle-même de devenir Adepte, prévoyez deux heures pour le rite d’adhésion simple.
+On peut célébrer le passage à l’âge adulte sans rejoindre la communauté. Si la jeune personne choisit d’elle-même de devenir Adepte, prévoyez deux heures pour le rite d’adhésion simple. Les étapes 4 et 5 concernent uniquement l’adhésion.
 
-1. On écoute le mythe du Premier Nœud.
+1. Ceux qui le souhaitent écoutent le mythe du Premier Nœud.
 2. En silence, l’adolescent écrit ce qu’il laisse derrière lui, par exemple la paresse, une dépendance ou la peur.
 3. S’il le souhaite, l’auteur du billet le déchire ou le laisse se dissoudre dans l’eau.
-4. La jeune personne fait siennes les Paroles du choix en les prononçant à voix haute.
+4. À l’adhésion, la personne exprime les Paroles du choix de son plein gré, à voix haute ou par un autre moyen qui lui est accessible.
 5. On lui remet la spirale.
 
 ### 5.3 Mariage / partenariat
@@ -220,7 +220,7 @@ En cas de séparation, respectez la décision du couple. Proposez de l’aide po
 
 **Déroulement (1 heure)**
 - La communauté se rassemble. Une bougie est allumée.
-- L’animateur dit « (Prénom) était un nœud conscient. Sa conscience n’est plus ici, mais il en reste des traces en nous, dans ses actes, dans nos mémoires. Nous continuerons. »
+- La personne qui anime la cérémonie peut dire « (Prénom) était un nœud conscient. Tu vas nous manquer. Il reste une trace de toi en nous, dans nos actes, dans nos souvenirs. Nous continuerons. »
 - Les proches évoquent ce que la personne disparue leur a appris, ce qu’elle a créé, les personnes qu’elle a aidées.
 - Une minute de silence apophatique.
 - La bougie est éteinte.
@@ -237,7 +237,7 @@ Les militaires et les membres de la police, des tribunaux et de l’administrati
 **Déroulement**
 1. Restez seul dans un endroit calme. Allumez une bougie.
 2. Dites ces mots à voix haute ou intérieurement.
-   > *« J’accepte ces fonctions pour servir les gens. Je ne torturerai ni n’asservirai personne. Le recours à la force létale n’est permis que face à une menace directe, imminente et avérée pour la vie. Un examen public est ensuite obligatoire. Je refuserai d’exécuter tout ordre qui enfreint ces interdits. C’est mon choix. »*
+   > *« J’accepte ces fonctions pour servir les gens. Je ne torturerai ni n’asservirai personne. Je ne tuerai pas intentionnellement, sauf pour protéger ma vie ou celle d’autrui face à une menace directe, imminente et avérée. Tout recours à la force létale doit ensuite faire l’objet d’un examen public. Je refuserai d’exécuter tout ordre qui enfreint ces interdits. C’est mon choix. »*
 3. Éteignez la bougie.
 
 **Important.** Ce rituel ne fait l’objet d’aucun enregistrement ni d’aucune annonce publique et ne confère aucun privilège. C’est un engagement envers soi-même.
@@ -257,7 +257,7 @@ Lorsqu’une personne rompt une promesse ou endommage des biens, les parties peu
 
 ### 7.1 Cercles de soutien séparés
 
-Un animateur formé propose à chaque partie de parler séparément avec des personnes de confiance. La personne lésée peut exprimer ses besoins sans rencontrer l’auteur du tort. Dans l’autre cercle, celui-ci détermine s’il est prêt à reconnaître le tort causé et ce qu’il peut faire.
+Pour animer seul un Cercle, il faut obtenir l’autorisation prévue à la section 15 du module 5. Un animateur formé propose à chaque partie de parler séparément avec des personnes de confiance. La personne lésée peut exprimer ses besoins sans rencontrer l’auteur du tort. Dans l’autre cercle, celui-ci détermine s’il est prêt à reconnaître le tort causé et ce qu’il peut faire.
 
 ### 7.2 Rencontre commune
 
@@ -268,7 +268,7 @@ L’animateur recueille séparément le consentement de chaque partie. Chacun pe
 3. Écoutez les questions et précisez ensemble qui est prêt à faire quoi et pour quelle date.
 4. Si les parties parviennent à un accord, consignez-le par écrit, lisez-le à voix haute et proposez-leur de le signer. Fixez un rendez-vous de suivi dans 1 à 4 semaines.
 
-La section 5 du module 5 décrit tout le déroulement. En cas de violation d’au moins un interdit, suivez les sections 8 et 9 de ce même module. La personne lésée reste seule libre de pardonner ou non.
+La section 5 du module 5 décrit tout le déroulement. Si quelqu’un enfreint un interdit ou tente de le faire, protégez aussitôt les personnes concernées et suivez les sections 8 et 9 du même module. N’attendez ni réunion ni vote. La personne lésée reste seule libre de pardonner ou non.
 
 ## Partie 8. Pratiques liées à la terre (lien au territoire et responsabilité envers la nature)
 
@@ -288,7 +288,7 @@ Choisissez un lieu où vous pourrez revenir à une autre saison. Vous verrez ain
 
 ### 8.2 Pratique individuelle « Du temps au contact de la terre » (1 heure par semaine)
 
-- Sortez dans la nature (forêt, parc, champ). Éteignez le téléphone.
+- Allez en forêt, dans un parc ou dans un champ. Coupez les notifications inutiles et gardez de quoi joindre quelqu’un en cas d’urgence.
 - Contentez-vous d’être là. Regardez, écoutez, respirez. Si vous en avez envie, travaillez de vos mains. Creusez, arrosez ou ramassez des pierres.
 - Le soir, notez une observation dans votre journal.
 
@@ -298,7 +298,7 @@ Fixez la prochaine rencontre avant de vous séparer. Si vous avez planté des ar
 
 ## Partie 9. Pratiques approfondies pour les Pratiquants
 
-Lors du rite d’adhésion approfondi, le Pratiquant prend librement quatre engagements. Aucun ne lui donne de pouvoir sur les autres.
+Lors du rite d’adhésion approfondi, le Pratiquant prend librement quatre engagements. Aucun ne lui donne de pouvoir sur les autres. Prévoyez ensemble l’accès aux locaux, l’interprétariat et la garde des enfants pendant ces 48 heures.
 
 ### 9.1 Engagements du Pratiquant
 
@@ -313,7 +313,7 @@ La journée de retraite du cycle annuel ordinaire est ouverte à tous. On peut e
 
 ### 9.2 Jeûne numérique prolongé (72 heures)
 
-Choisissez trois jours par mois où vous pouvez vous passer des réseaux sociaux, y compris pour le travail. Gardez les moyens de communiquer en cas d’urgence et tout ce dont vous avez besoin pour votre santé. Si vous ne pouvez pas vous libérer trois jours de suite, voyez la question 5 à la fin du module.
+Choisissez trois jours par mois où vous pouvez vous passer des réseaux sociaux, y compris pour le travail. Gardez les moyens de communiquer en cas d’urgence et tout ce dont vous avez besoin pour votre santé. Si vous ne pouvez pas vous libérer trois jours de suite, voyez la question 5 à la fin du module. Gardez aussi les outils dont vous avez besoin pour communiquer ou prendre soin de vos proches.
 
 Tenez un journal. À la fin des trois jours, résumez vos observations en une page. Vous êtes libre de la montrer ou de la garder pour vous.
 
@@ -325,7 +325,7 @@ Voici une organisation à proposer à votre communauté.
 2. **Périodes de silence.** Réservez un mois par an, en août par exemple, sans réunions ni projets obligatoires.
 3. **Relais des responsabilités.** Confiez chaque grand projet à un groupe de travail dont les membres se relaient à la coordination. Évitez de tout faire reposer sur un seul responsable.
 4. **Charge de travail.** Une fois par mois, proposez aux mentors un questionnaire anonyme. Si beaucoup sont surchargés, revoyez le calendrier et proposez un remplacement à tous ceux qui le souhaitent.
-5. **Cercle de soutien** — chaque mentor a 2 à 3 personnes dans la communauté qui peuvent le remplacer en cas de crise.
+5. **Cercle de soutien** — chaque mentor a 2 à 3 personnes dans la communauté qui peuvent le remplacer en cas de crise. Les tâches spécialisées exigent la même formation de la personne qui prend le relais.
 
 **Signes d’épuisement à surveiller**
 - Fatigue constante, même après le sommeil.
@@ -347,7 +347,7 @@ Oui. Vous pouvez dire l’Intention du matin après la prière ou faire coïncid
 
 ### 3. « Que faire si j’ai manqué un jour, une semaine, un mois ? »
 
-Après un jour manqué, reprenez le lendemain matin avec l’Intention du matin. Après une longue pause, choisissez une seule minute. Si vous oubliez souvent, essayez de rattacher l’exercice à un geste familier. Vous n’avez pas à rattraper les jours manqués.
+Après un jour manqué, reprenez le lendemain matin avec l’Intention du matin. Après une longue pause, choisissez une seule minute. Si vous oubliez souvent, essayez de rattacher l’exercice à un geste familier. Vous n’avez pas à rattraper les jours manqués. Nul ne peut vous sanctionner pour avoir manqué un exercice ou pour ne pas en avoir parlé.
 
 ### 4. « Comment puis-je expliquer les pratiques à une famille qui ne partage pas les principes de la Spirale ? »
 

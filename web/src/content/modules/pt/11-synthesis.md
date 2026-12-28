@@ -146,7 +146,7 @@ Antes de iniciar qualquer projeto envolvendo diferentes culturas ou estados:
 
 ## Seção 8. Uma solução possível para o mapa do rio
 
-Na versão pública, os participantes assinalam os trechos do rio que precisam de proteção sem divulgar coordenadas exatas. O segundo mapa é guardado nas condições acordadas pelos titulares dos dados. Quem for conferir os resultados pode solicitar acesso para uma tarefa específica. Se alguém não autorizou o compartilhamento de seus registros, eles ficam de fora das duas versões.
+Na versão pública, os participantes assinalam os trechos do rio que precisam de proteção sem divulgar coordenadas exatas. O segundo mapa é guardado nas condições acordadas pelos titulares dos dados. Quem for conferir os resultados pode solicitar acesso para uma tarefa específica. Se alguém não autorizou o compartilhamento de seus registros, eles ficam de fora das duas versões. Se um pescador concordar e a família dele se opuser, deixem o local de pesca fora dos dois mapas até esclarecer quem pode dar a autorização. Se o rio estiver poluído, avisem as pessoas imediatamente.
 
 ## Perguntas mais frequentes
 
@@ -160,7 +160,7 @@ A Espiral propõe um critério prático. Uma pessoa pode contestar o representan
 
 ### 3. "E as práticas culturais que contradizem as proibições da Espiral?"
 
-A tradição não justifica torturar, matar ou escravizar. Quem está em perigo precisa de proteção imediata, sem esperar por um consenso. As próprias pessoas afetadas devem participar da discussão sobre mudanças se quiserem e puderem falar com segurança.
+A tradição não justifica violar as proibições. A tortura e a escravização são proibidas sem exceção. Só se admite matar intencionalmente para defender a própria vida ou a de outra pessoa de uma ameaça direta, iminente e comprovada. Todo uso de força letal exige uma análise pública posterior. Protejam quem está em perigo sem esperar por um consenso. Garantam às pessoas afetadas a oportunidade de discutir as mudanças se quiserem e puderem falar com segurança.
 
 ### 4. "O Conselho de Civilizações da ONU não é uma utopia?"
 

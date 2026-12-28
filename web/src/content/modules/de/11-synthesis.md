@@ -146,7 +146,7 @@ Vor dem Beginn eines Projekts mit mehreren Kulturen oder Staaten
 
 ## Abschnitt 8. Eine mögliche Einigung über die Flusskarte
 
-Auf der öffentlichen Karte markieren die Teilnehmer schutzbedürftige Flussabschnitte ohne genaue Koordinaten. Die zweite Karte bewahren sie zu den Bedingungen auf, die die Inhaber der Daten vereinbart haben. Wer die Angaben prüfen möchte, kann für eine konkrete Aufgabe Zugang beantragen. Hat jemand der Weitergabe seiner Aufzeichnungen nicht zugestimmt, kommen sie in keine der beiden Fassungen.
+Auf der öffentlichen Karte markieren die Teilnehmer schutzbedürftige Flussabschnitte ohne genaue Koordinaten. Die zweite Karte bewahren sie zu den Bedingungen auf, die die Inhaber der Daten vereinbart haben. Wer die Angaben prüfen möchte, kann für eine konkrete Aufgabe Zugang beantragen. Hat jemand der Weitergabe seiner Aufzeichnungen nicht zugestimmt, kommen sie in keine der beiden Fassungen. Stimmt ein Fischer zu, seine Familie aber nicht, lasst den Fangplatz auf beiden Karten weg, bis geklärt ist, wer die Erlaubnis erteilen darf. Vor einer Verschmutzung des Flusses müsst ihr sofort warnen.
 
 ## Häufig gestellte Fragen (FAQ)
 
@@ -160,7 +160,7 @@ Die Spirale schlägt eine praktische Probe vor. Kann ein Mensch dem Vertreter se
 
 ### 3. „Wie gehen wir mit kulturellen Praktiken um, die den Verboten der Spirale widersprechen?“
 
-Tradition rechtfertigt weder Folter noch Tötung noch Versklavung. Ist ein Mensch in Gefahr, braucht er sofort Schutz. Damit darf niemand auf eine allgemeine Einigung warten. Die Betroffenen selbst müssen an der Diskussion über Veränderungen beteiligt werden, wenn sie es wünschen und gefahrlos sprechen können.
+Tradition rechtfertigt keinen Verstoß gegen die Verbote. Folter und Versklavung sind ausnahmslos verboten. Eine vorsätzliche Tötung ist nur zulässig, um das eigene Leben oder das eines anderen vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Bedrohung zu schützen. Jeder Einsatz tödlicher Gewalt muss im Nachhinein öffentlich überprüft werden. Schützt gefährdete Menschen, ohne auf allgemeine Zustimmung zu warten. Beteiligt die Betroffenen an der Diskussion über Veränderungen, wenn sie es wünschen und gefahrlos sprechen können.
 
 ### 4. „Ist ein Rat der Zivilisationen bei den Vereinten Nationen nicht utopisch?“
 

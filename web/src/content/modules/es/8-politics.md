@@ -10,7 +10,7 @@ version: "1.1"
 
 El círculo del taller puede elegir el color de la cerca. Si pintarla supone gastar toda la reserva anual de la comunidad, decide la asamblea general. La clave está en saber a quién más compromete la decisión.
 
-La Espiral propone distintos procedimientos para la comunidad y el Estado. En un círculo se examinan las objeciones, en una asamblea ciudadana se vota y el parlamento responde por las leyes que aprueba. El modelo del Estado ético requiere el respaldo libre de la ciudadanía.
+La Espiral propone distintos procedimientos para la comunidad y el Estado. En un círculo se examinan las objeciones, en una asamblea ciudadana se vota y el parlamento responde por las leyes que aprueba. El modelo del Estado ético requiere el respaldo libre de la ciudadanía. El Estado no puede imponer la doctrina de la Espiral. Debe justificar públicamente sus decisiones también ante quienes la rechazan.
 
 ### Módulos relacionados
 
@@ -35,7 +35,7 @@ La Espiral propone distintos procedimientos para la comunidad y el Estado. En un
 
 En la sociocracia, cada círculo tiene tareas propias. Sus integrantes buscan una decisión a la que nadie tenga objeciones fundadas.
 
-- La asamblea general o círculo de base reúne a todos los miembros de pleno derecho. Aprueba los estatutos y fija los objetivos comunes. Cada Seguidor y cada Practicante tiene un voto. Los invitados y los Simpatizantes pueden intervenir en las reuniones abiertas. Debatir en la Asamblea de la Razón por sí solo no modifica los estatutos.
+- La asamblea general o círculo de base reúne a todos los miembros de pleno derecho. Aprueba los estatutos y fija los objetivos comunes. Cada Seguidor y cada Practicante con derecho a voto dispone de un voto. La categoría no otorga poder. El derecho a voto puede suspenderse temporalmente tras examinar el caso (módulo 2, apartado 8). Todos conservan el derecho a ser escuchados, defenderse y recurrir la decisión. Los invitados y los Simpatizantes pueden intervenir en las reuniones abiertas. Debatir en la Asamblea de la Razón por sí solo no modifica los estatutos.
 - Los círculos operativos se encargan de proyectos concretos, como el huerto o el taller.
 - El círculo de mentores apoya a los miembros y cuida la calidad de las prácticas.
 - El círculo de coordinadores organiza el trabajo entre los grupos.
@@ -46,7 +46,7 @@ En la sociocracia, cada círculo tiene tareas propias. Sus integrantes buscan un
 2. Da a todos la oportunidad de hacer preguntas para aclarar dudas.
 3. Escucha las objeciones. «No me gusta ese color» expresa una preferencia. «Esa pintura no resiste la intemperie» señala un riesgo para el objetivo común.
 4. Modifica la propuesta para resolver el problema.
-5. Vuelve a preguntar a cada integrante. Si nadie tiene objeciones fundadas, la propuesta queda aprobada.
+5. Vuelve a preguntar a cada integrante. Si nadie tiene objeciones fundadas, la propuesta queda aprobada. Para asignarle una tarea a alguien, necesitas su consentimiento expreso.
 
 Para elegir a alguien sin que nadie presente su propia candidatura, define primero las funciones del cargo. Luego cada participante propone a otra persona y explica sus motivos. Por ejemplo, «Irina es quien mejor lleva las cuentas». Tras discutir los motivos, comprueba que tanto el círculo como Irina estén de acuerdo.
 
@@ -72,7 +72,7 @@ En las elecciones, la ciudadanía elige a sus representantes. El sorteo abre la 
 
 1. **Sorteo.** Para que la muestra refleje la diversidad de la población, se agrupa a los residentes por sexo, edad, región y nivel educativo. En cada grupo se elige por sorteo a quienes recibirán una invitación. La participación es voluntaria. Se compensa el tiempo dedicado y se cubren los gastos.
 2. **Formación.** Especialistas y partes interesadas aportan información que recoge distintas perspectivas.
-3. **Deliberación.** Con ayuda de facilitadores profesionales, los participantes debaten en grupos pequeños y buscan una posición común.
+3. **Deliberación.** Con ayuda de facilitadores profesionales, los participantes buscan puntos de acuerdo en grupos pequeños. El informe recoge también las objeciones de la minoría.
 4. **Votación.** Se exige una mayoría cualificada para aprobar las recomendaciones, por lo general de dos tercios o más.
 5. **Respuesta pública.** El parlamento o el gobierno debe examinar las recomendaciones y explicar públicamente cuáles acepta, cuáles rechaza y por qué.
 
@@ -86,7 +86,7 @@ A los poderes legislativo, ejecutivo y judicial, la Espiral propone añadir un c
 
 ### 4.1. ¿Qué intereses representa el Consejo?
 
-Cerrar una línea de ferrocarril deficitaria puede suponer un ahorro este año. El Consejo tendría que estudiar cómo se viviría en la zona dentro de medio siglo si fuera imposible reabrir la línea.
+Cerrar una línea de ferrocarril deficitaria puede suponer un ahorro este año. El Consejo tendría que estudiar cómo se viviría en la zona dentro de medio siglo, dentro de cien años y más allá si fuera imposible reabrir la línea.
 
 ### 4.2. Composición y elección
 
@@ -99,7 +99,7 @@ Cerrar una línea de ferrocarril deficitaria puede suponer un ahorro este año. 
 
 1. **Veto.** El Consejo puede bloquear un proyecto de ley que amenace la supervivencia de la humanidad, vulnere alguna de las tres prohibiciones o cause daños irreversibles a las generaciones futuras. Para levantar el veto, el parlamento necesita dos tercios de los votos y debe justificar su decisión públicamente. Las prohibiciones constitucionales siguen vigentes sea cual sea el resultado.
 2. **Seguimiento e informes.** El Consejo publica un informe anual, *El estado del futuro*, en el que evalúa los efectos de las políticas públicas a 50, 100 y 500 años.
-3. **Acceso a la información.** El gobierno y el parlamento deben facilitar al Consejo toda la información que solicite para su evaluación ética.
+3. **Acceso a la información.** Cuando el Consejo lo solicite, el gobierno y el parlamento deben facilitarle la información necesaria para la evaluación ética respetando las normas de protección de datos del módulo 6.
 4. **Audiencias públicas.** Puede convocarlas para tratar asuntos como la edición genética, la inteligencia artificial fuerte, la colonización del espacio y la política nuclear.
 
 ### 4.4. Garantías de independencia
@@ -126,7 +126,7 @@ Así podrían distribuirse las competencias.
 
 ## 6. La Espiral y los partidos políticos
 
-La Espiral no presenta candidaturas, no participa en campañas electorales ni respalda a ningún partido. Las comunidades pueden colaborar en proyectos concretos con grupos que compartan las tres prohibiciones y los cuatro principios.
+La Espiral no presenta candidaturas, no participa en campañas electorales ni respalda a ningún partido. Para colaborar en un proyecto se puede acordar un objetivo y respetar las tres prohibiciones sin compartir la doctrina de la Espiral.
 
 Como integrante de la Espiral, puedes afiliarte a un partido y presentarte a un cargo público si cumples estas condiciones.
 
@@ -151,8 +151,8 @@ Mientras las partes estén dispuestas a negociar, la comunidad puede ofrecerles 
 Agotadas las vías de acuerdo, la comunidad sigue este procedimiento.
 
 1. **Aviso.** El grupo que desea separarse lo comunica formalmente al consejo de la comunidad.
-2. **Reparto.** Las partes negocian cómo distribuir los fondos, los bienes y los archivos comunes en proporción al número de miembros y a las aportaciones de cada grupo. Si no hay acuerdo, recurren a un árbitro externo.
-3. **Protección de los derechos.** Todos conservan el acceso a los recursos comunes hasta que termine el reparto. Nadie puede ser expulsado por la división. Cada persona elige libremente.
+2. **Reparto.** Las partes reparten los fondos y bienes en proporción al número de miembros y a sus aportaciones. Acuerdan por separado el acceso a los archivos respetando la protección de datos (módulo 6). Si no hay acuerdo, recurren a un árbitro externo.
+3. **Protección de los derechos.** Hasta que termine el reparto todos conservan el acceso a los recursos comunes, con las medidas de seguridad del módulo 5. Cada persona elige libremente. La división no justifica expulsar a nadie.
 4. **Firma.** Los representantes de las partes firman el acuerdo. Si intervino un árbitro, también lo firma.
 5. **Nuevas comunidades.** Se forman dos o más comunidades independientes. Cada una puede seguir llamándose comunidad de la Espiral si respeta el Canon.
 
@@ -206,7 +206,7 @@ Una reunión puede alargarse si se discuten a la vez los estatutos y el color de
 
 ### 2. ¿Quién controla al Consejo del Futuro?
 
-La ciudadanía no lo elige directamente. El parlamento elige a sus miembros con la aprobación de una asamblea ciudadana. La publicación de sus dictámenes permite cuestionar sus argumentos. Levantar un veto y destituir a un integrante son procedimientos distintos (apartados 4.3 y 4.4).
+La ciudadanía no elige directamente al Consejo. El parlamento elige a sus miembros con la aprobación de una asamblea ciudadana. El Consejo publica sus razones. La ciudadanía puede impugnar las decisiones del Consejo y de la mayoría y obtener una revisión independiente. Para levantar un veto y destituir a un integrante del Consejo se siguen procedimientos distintos (apartados 4.3 y 4.4).
 
 ### 3. ¿Cómo evitar que los populistas se adueñen de las asambleas ciudadanas?
 

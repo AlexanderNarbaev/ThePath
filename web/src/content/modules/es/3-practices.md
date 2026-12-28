@@ -8,7 +8,7 @@ version: "1.1"
 
 Elige una práctica que puedas probar hoy en un minuto. Si estás leyendo esto por la noche, empieza con la reflexión antes de dormir. Mañana tendrás ocasión de probar la intención de la mañana.
 
-Todas las prácticas son voluntarias. Puedes hacer los primeros ejercicios sin ingresar en una comunidad. Quien asume los compromisos de Practicante sigue un calendario propio (parte 9).
+Son tres minutos al día, uno por ejercicio. Puedes probarlos sin ingresar en la comunidad ni comprometerte a seguir. Puedes parar cuando quieras. Quien asume voluntariamente los compromisos de Practicante sigue otro horario (parte 9).
 
 ### Módulos relacionados
 
@@ -60,7 +60,7 @@ Este programa dura una hora. Si dispones de dos, reserva el tiempo adicional par
 1. **Apertura (5 min).** Quien dirige la reunión enciende una vela o propone un minuto de silencio. Puede decir «Nos reunimos para aprender y hacer el bien juntos».
 2. **Noticias científicas (15 min).** Alguien presenta un descubrimiento científico del que se haya hablado esa semana.
 3. **Dilema ético (20 min).** El grupo comenta una situación cotidiana. Por ejemplo, «Un amigo me pide dinero prestado para apostar. ¿Se lo presto?».
-4. **Planes y proyectos (15 min).** Cada participante cuenta algo útil que hizo durante la semana y sus planes para la siguiente.
+4. **Planes y proyectos (15 min).** Quien quiera puede contar algo útil que hizo esta semana y sus planes para la siguiente.
 5. **Cierre (5 min).** Hay tiempo para una reflexión y buenos deseos. Una despedida posible es «Crecemos juntos. Hasta la próxima».
 
 **Variantes**
@@ -88,7 +88,7 @@ Aquí «apofático» significa «por medio de la negación». Prueba a dejar de 
 El objetivo es ejercitar la concentración durante un periodo prolongado.
 
 - Elige una sola actividad. Puedes leer, dibujar, hacer una labor manual, limpiar o salir a caminar sin teléfono.
-- Aparta los dispositivos que te distraigan.
+- Aparta los dispositivos que te distraigan. Ten a mano los que necesites para comunicarte, cuidar tu salud o atender una urgencia.
 - Dedica una hora a esa actividad sin pasar a otra.
 
 **Variantes**
@@ -113,9 +113,9 @@ Por la noche, escribe un par de líneas. ¿Cuándo sentiste más ganas de consul
 El ejercicio invita a cultivar la curiosidad y la humildad intelectual.
 
 1. El grupo se sienta en círculo.
-2. Por turnos, cada persona completa la frase «Algo que no sé es…».
+2. Por turnos, cada persona completa la frase «Algo que no sé es…». Puedes pasar el turno.
 3. Los demás escuchan y se reservan los consejos y las soluciones.
-4. Si el grupo lo desea, puede premiar la mejor pregunta con una insignia simbólica.
+4. Si todo el grupo está de acuerdo, pueden premiar la mejor pregunta con una insignia simbólica. No da ningún privilegio.
 
 **Variante individual**
 
@@ -123,7 +123,7 @@ El ejercicio invita a cultivar la curiosidad y la humildad intelectual.
 
 ### 3.3. Ritual cívico (encuentro mensual abierto)
 
-Invita a cualquier persona que comparta los axiomas y las prohibiciones de la Espiral, sin importar si pertenece a la comunidad, su ciudadanía, su oficio o sus creencias.
+Invita a todas las personas a quienes afecte el asunto. Los invitados pueden cuestionar los axiomas y las prohibiciones de la Espiral. Puedes participar sin importar si perteneces a la comunidad, tu ciudadanía, tu profesión o tus creencias.
 
 Reserva entre 75 y 95 minutos para el encuentro.
 
@@ -145,11 +145,11 @@ En la noche del solsticio de invierno, la más larga del año, la comunidad repr
 
 2. **Lectura dramatizada del mito (30 a 40 min).** Dos lectores se reparten las voces. La de la Entropía es lenta y seductora. La del Nodo, suave y firme. La escena culmina con la elección del Primer Nodo.
 
-3. **Encendido de las velas (15 min).** Cada participante se acerca a la vela común, enciende la suya y dice «Elijo la espiral ascendente».
+3. **Encendido de las velas (15 min).** Quien lo desea se acerca a la vela común, enciende la suya y dice «Elijo la espiral ascendente».
 
 4. **Silencio apofático (15 min).** El grupo permanece en silencio, dejando pasar las imágenes mentales, a la luz de las velas.
 
-5. **Renovación del compromiso (5 min).** Quienes lo desean recitan juntos las Palabras de elección del módulo 0.
+5. **Renovación del compromiso (5 min).** Quienes lo desean recitan juntos las Palabras de elección del módulo 0. También se invita a comer a quienes no han participado en el rito.
 
 6. **Himno (5 a 10 min).** Música instrumental, por ejemplo de Arvo Pärt o Ludovico Einaudi, o canto coral sin letra.
 
@@ -185,12 +185,12 @@ El símbolo es una cinta blanca.
 
 El distintivo del Seguidor es una espiral de plata o madera.
 
-Se puede celebrar el paso a la edad adulta sin ingresar en la comunidad. Si la persona joven ha decidido por sí misma convertirse en Seguidor, el ingreso sencillo dura dos horas.
+Se puede celebrar el paso a la edad adulta sin ingresar en la comunidad. Si la persona joven ha decidido por sí misma convertirse en Seguidor, el ingreso sencillo dura dos horas. Los pasos 4 y 5 son solo para quienes ingresan.
 
-1. Escucha el mito del Primer Nodo.
+1. Si quieres, escucha el mito del Primer Nodo.
 2. En silencio, escribe lo que quieres dejar atrás, por ejemplo la pereza, la dependencia o el miedo.
 3. Si quieres, rompe la nota o disuélvela en agua.
-4. Pronuncia en voz alta las Palabras de elección.
+4. Al ingresar, expresa las Palabras de elección por tu propia voluntad, en voz alta o por otro medio que te resulte accesible.
 5. Recibe la espiral.
 
 ### 5.3. Matrimonio o unión de pareja
@@ -210,7 +210,7 @@ Si se separan, respeta la decisión de la pareja y ofrece ayuda para cuidar a lo
 El símbolo es una vela blanca que se apaga al final.
 
 - La comunidad se reúne y enciende la vela.
-- Quien dirige la despedida dice «[Nombre] fue un Nodo consciente. Su conciencia ya no está aquí. Quedan sus huellas en nosotros, en sus obras y en nuestra memoria. Seguiremos adelante».
+- Quien dirige la despedida puede decir «[Nombre] fue un Nodo consciente. Te vamos a extrañar. Has dejado huella en nosotros, en nuestras obras y en nuestra memoria. Seguiremos adelante».
 - Sus seres queridos cuentan qué les enseñó, qué creó o a quién ayudó.
 - Se guarda un minuto de silencio apofático.
 - Se apaga la vela.
@@ -227,7 +227,7 @@ Al tomar posesión del cargo, antes o después del juramento oficial, busca un l
 1. Enciende una vela.
 2. Di en voz alta o para ti estas palabras.
 
-   > *«Acepto este cargo para servir a las personas. No torturaré ni esclavizaré. La fuerza letal solo se admite ante una amenaza directa, inminente y demostrada contra la vida. Su uso exige una revisión pública posterior. Rechazaré toda orden que infrinja cualquiera de estas prohibiciones. Esta es mi elección».*
+   > *«Acepto este cargo para servir a las personas. No torturaré ni esclavizaré. No mataré intencionadamente salvo para proteger mi vida o la de otra persona ante una amenaza directa, inminente y demostrada. Todo uso de fuerza letal exige una revisión pública posterior. Rechazaré toda orden que infrinja cualquiera de estas prohibiciones. Esta es mi elección».*
 
 3. Apaga la vela.
 
@@ -245,7 +245,7 @@ Si alguien incumple una promesa o estropea un objeto ajeno, las partes pueden ac
 
 ### 7.1. Círculos de apoyo por separado
 
-Una persona con formación para facilitar círculos ofrece a cada parte la posibilidad de hablar por separado con personas de confianza. Quien sufrió el daño puede explicar qué ayuda necesita sin encontrarse con quien se lo causó. En el otro círculo, la persona responsable considera si está dispuesta a reconocer el daño y qué puede hacer al respecto.
+Para facilitar un Círculo por tu cuenta necesitas la autorización prevista en la sección 15 del módulo 5. Una persona con formación para facilitar círculos ofrece a cada parte la posibilidad de hablar por separado con personas de confianza. Quien sufrió el daño puede explicar qué ayuda necesita sin encontrarse con quien se lo causó. En el otro círculo, la persona responsable considera si está dispuesta a reconocer el daño y qué puede hacer al respecto.
 
 ### 7.2. La reunión conjunta
 
@@ -256,7 +256,7 @@ Quien facilita el encuentro comprueba por separado que ambas partes consienten. 
 3. Escucha las preguntas y ayuda a las partes a concretar quién hará qué y para cuándo.
 4. Si llegan a un acuerdo, ponlo por escrito, léelo en voz alta y propón que lo firmen. Acuerda revisar el resultado en un plazo de una a cuatro semanas.
 
-La sección 5 del módulo 5 detalla el procedimiento. Si se infringió alguna prohibición, sigue las secciones 8 y 9 del mismo módulo. Perdonar es una decisión personal de quien sufrió el daño.
+La sección 5 del módulo 5 detalla el procedimiento. Si alguien infringe una prohibición o intenta hacerlo, protege a las personas de inmediato y sigue las secciones 8 y 9 del mismo módulo. No esperes a una reunión ni a una votación. Perdonar es una decisión personal de quien sufrió el daño.
 
 ## Parte 8. El cuidado de la tierra y del entorno
 
@@ -275,7 +275,7 @@ Elige un lugar al que puedas regresar en otra estación. Así podrás ver cómo 
 
 ### 8.2. Tiempo al aire libre (una hora a la semana)
 
-- Sal al bosque, al parque o al campo. Apaga el teléfono.
+- Sal al bosque, al parque o al campo. Silencia los avisos innecesarios y conserva una forma de comunicarte en caso de urgencia.
 - Mira a tu alrededor, escucha y respira. Si te apetece trabajar con las manos, cava, riega o recoge piedras.
 - Por la noche, anota una observación en tu diario.
 
@@ -285,7 +285,7 @@ Acuerda con el grupo una fecha antes de despedirte. Si el grupo plantó árboles
 
 ## Parte 9. Prácticas de quienes asumen el grado de Practicante
 
-Al ingresar como Practicante se asumen voluntariamente cuatro compromisos. Ninguno da poder sobre otras personas.
+Al ingresar como Practicante se asumen voluntariamente cuatro compromisos. Ninguno da poder sobre otras personas. Acuerda de antemano cómo facilitar el acceso al lugar, la interpretación y el cuidado de los niños durante esas 48 horas.
 
 ### 9.1. Los compromisos del Practicante
 
@@ -300,7 +300,7 @@ Cualquiera puede dedicar un día al retiro anual ordinario o probar una pausa br
 
 ### 9.2. Pausa digital de 72 horas
 
-Elige tres días al mes en los que puedas prescindir incluso de las redes sociales que usas para trabajar. Conserva el acceso a las comunicaciones de emergencia y a los servicios necesarios para tu salud. Si te resulta imposible reservar tres días seguidos, consulta la pregunta 5 al final del módulo.
+Elige tres días al mes en los que puedas prescindir incluso de las redes sociales que usas para trabajar. Conserva el acceso a las comunicaciones de emergencia y a los servicios necesarios para tu salud. Si te resulta imposible reservar tres días seguidos, consulta la pregunta 5 al final del módulo. Conserva también las herramientas que necesitas para comunicarte o cuidar a tus seres queridos.
 
 Lleva un diario y, al terminar, resume tus observaciones en una página. Tú decides si quieres compartirla.
 
@@ -312,7 +312,7 @@ Puedes proponer a tu comunidad las siguientes medidas.
 2. **Descanso.** Reservar un mes al año, por ejemplo agosto, sin reuniones ni proyectos obligatorios.
 3. **Responsabilidad compartida.** Formar equipos para los proyectos grandes y turnarse en la coordinación.
 4. **Carga de trabajo.** Ofrecer cada mes una encuesta anónima a los mentores. Si muchos se sienten sobrecargados, revisar los horarios y ofrecer un relevo a quien lo desee.
-5. **Círculo de apoyo.** Contar con dos o tres personas que puedan sustituir a cada mentor en una crisis.
+5. **Círculo de apoyo.** Contar con dos o tres personas que puedan sustituir a cada mentor en una crisis. Para cubrir una tarea especializada se necesita la misma formación.
 
 Presta atención a posibles señales de agotamiento.
 
@@ -335,7 +335,7 @@ Sí. Puedes expresar la intención de la mañana después de rezar o hacer coinc
 
 ### 3. ¿Qué hago si dejo pasar un día, una semana o un mes?
 
-Tras faltar un día, empieza la mañana siguiente con la intención. Después de una pausa larga, elige un solo minuto. Si se te olvida con frecuencia, asocia la práctica a algo que ya hagas a diario. No hace falta recuperar los días perdidos.
+Tras faltar un día, empieza la mañana siguiente con la intención. Después de una pausa larga, elige un solo minuto. Si se te olvida con frecuencia, asocia la práctica a algo que ya hagas a diario. No hace falta recuperar los días perdidos. Nadie puede sancionarte por saltarte una práctica ni por no contarlo.
 
 ### 4. ¿Cómo explico las prácticas a mi familia si no comparte los principios de la Espiral?
 

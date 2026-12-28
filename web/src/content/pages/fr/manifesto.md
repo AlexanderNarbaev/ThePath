@@ -10,7 +10,7 @@ Nous sommes prêts à répondre d’une décision si nous pouvons dire qui elle 
 
 ## Ce qui nous unit
 
-Nos actes ont des conséquences. L’avenir reste ouvert. C’est par ces deux idées que commence le [Canon](/fr/modules/0-canon/). Il appelle chaque être humain un « nœud conscient ». Chacun a son propre regard sur ce qui se passe et sa part de responsabilité.
+Nos actes ont des conséquences. L’avenir reste ouvert. C’est par ces deux idées que commence le [Canon](/fr/modules/0-canon/). Il appelle chaque être humain un « nœud conscient ». Chacun a son propre regard sur ce qui se passe et sa part de responsabilité. Ce qui compte pour agir ensemble, c’est que nos choix influent sur l’avenir. Nous pouvons avoir des idées différentes sur le destin et répondre ensemble de nos actes.
 
 Le mythe de la Spirale donne à notre époque le nom de Grande Épreuve. Que devient notre attention si quelqu’un gagne de l’argent à chaque minute de plus que nous passons devant un écran ? Qui répondra d’un refus d’aide si un fonctionnaire invoque la décision d’un logiciel ? On peut en discuter quelles que soient ses convictions. Pour participer, il suffit d’avoir envie d’y voir plus clair ensemble.
 

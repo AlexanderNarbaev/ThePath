@@ -146,7 +146,7 @@ Avant de lancer un projet entre cultures ou États, vérifiez ces points.
 
 ## Section 8. Un accord possible pour la carte de la rivière
 
-La carte publique indique les tronçons de rivière à protéger, sans coordonnées précises. La deuxième carte est conservée dans les conditions convenues par les propriétaires des données. Toute personne chargée d’une vérification peut demander à la consulter pour une tâche précise. Les relevés dont la transmission n’a pas été autorisée par la personne qui les a fournis ne figurent sur aucune des deux cartes.
+La carte publique indique les tronçons de rivière à protéger, sans coordonnées précises. La deuxième carte est conservée dans les conditions convenues par les propriétaires des données. Toute personne chargée d’une vérification peut demander à la consulter pour une tâche précise. Les relevés dont la transmission n’a pas été autorisée par la personne qui les a fournis ne figurent sur aucune des deux cartes. Si un pêcheur donne son accord et que sa famille s’y oppose, omettez le lieu de pêche sur les deux cartes tant que vous ignorez qui peut en autoriser la divulgation. En cas de pollution de la rivière, avertissez les habitants sans attendre.
 
 ## Questions fréquemment posées (FAQ)
 
@@ -160,7 +160,7 @@ La Spirale propose un critère pratique. Peut-on contredire un représentant de 
 
 ### 3. « Que faire des pratiques culturelles qui enfreignent les interdits de la Spirale ? »
 
-La tradition ne justifie ni la torture, ni le meurtre, ni l’asservissement. Il faut d’abord protéger la personne en danger, sans attendre un accord général. Les personnes directement concernées doivent participer à la discussion sur les changements si elles le souhaitent et peuvent s’exprimer en toute sécurité.
+La tradition ne justifie aucune violation des interdits. La torture et la réduction en esclavage sont interdites sans exception. On ne peut tuer intentionnellement que pour protéger sa propre vie ou celle d’autrui face à une menace directe, imminente et avérée. Tout recours à la force létale doit ensuite faire l’objet d’un examen public. Protégez la personne en danger sans attendre un accord général. Donnez la parole aux personnes concernées pour discuter des changements si elles le souhaitent et peuvent le faire sans risque.
 
 ### 4. « Un Conseil des civilisations auprès de l’ONU, n’est-ce pas une utopie ? »
 

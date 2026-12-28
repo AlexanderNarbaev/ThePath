@@ -37,7 +37,7 @@ Observe se o aluno distingue fatos de suposições, percebe as consequências pa
 São dois encontros por semana, de 2 a 3 horas cada, num total de 16 a 24 horas. Na maior parte do tempo, os participantes encenam situações e exercitam a condução das aulas. Os módulos do curso têm numeração própria, diferente da numeração dos módulos da Espiral.
 
 ### Módulo 1. Filosofia e ética da Espiral (semana 1)
-Estudo aprofundado dos axiomas, das proibições, dos princípios e da relação com o Estado no módulo 0. Análise de casos.
+Estudo aprofundado dos axiomas, das proibições, dos princípios e da relação com o Estado no módulo 0. Análise de casos. Um aluno acredita na predestinação e ainda assim decide quando semear. O que mudaria se ele semeasse uma semana depois? É possível avaliar como ele considera as consequências da escolha sem exigir que renuncie às suas convicções.
 
 ### Módulo 2. Facilitação do diálogo e escuta ativa (semana 1)
 Princípios da comunicação não violenta (Rosenberg). Encenação de uma “Conversa difícil”.
@@ -91,7 +91,7 @@ Mesmo quando o comando propõe o encontro, qualquer profissional pode recusar. O
 ## Seção 4. Programas para crianças e adolescentes
 
 ### 4.1. De 5 a 8 anos (contos, desenhos para colorir e regras simples)
-Conte a história do Primeiro Nó. Um ouriço numa toca quentinha ouve o sono chamar. “Durma, dissolva-se, nada vai doer.” Ele escolhe sair, pequeno e cheio de espinhos, mas ainda ele mesmo. Pergunte às crianças quando o ouriço sentiu medo e o que o ajudou a se decidir. Convide cada uma a desenhar sua própria espiral e escolher uma regra para a semana, como “Peço licença antes de pegar algo que é de outra pessoa”. Reserve no máximo 30 minutos para o encontro.
+Conte a história do Primeiro Nó. Um ouriço numa toca quentinha ouve o sono chamar. “Durma, dissolva-se, nada vai doer.” Ele escolhe sair, pequeno e cheio de espinhos, mas ainda ele mesmo. Pergunte às crianças quando o ouriço sentiu medo e o que o ajudou a se decidir. Convide cada uma a desenhar sua própria espiral e escolher uma regra para a semana, como “Peço licença antes de pegar algo que é de outra pessoa”. Reserve no máximo 30 minutos para o encontro. Se as crianças acharem que o ouriço precisa dormir, deixem a história terminar assim.
 
 ### 4.2. De 9 a 12 anos (quadrinhos, histórias de heróis e primeiros dilemas éticos)
 As crianças desenham uma história em quadrinhos sobre o Primeiro Nó e as Forças da Degradação ou contam histórias sobre mediadores escolares. Para a brincadeira, proponha um dilema. Você encontrou uma carteira e não há ninguém por perto. O que vai fazer e por quê? Ouça respostas diferentes. Depois, vocês podem simular um breve Círculo sobre uma briga fictícia. Um adulto cuida para que as regras sejam respeitadas e interrompe a brincadeira se alguém se sentir desconfortável.
@@ -136,7 +136,7 @@ A participação é voluntária. O curso é laico e pode ser oferecido em um gru
 
 ### 4.4. O rito de passagem para a vida adulta como ato cívico voluntário
 
-Entre os 16 e os 18 anos, o adolescente pode participar do rito de passagem para a vida adulta (módulo 3). A família e a comunidade respeitam a decisão dele de participar ou de recusar.
+Entre os 16 e os 18 anos, o adolescente pode participar do rito de passagem para a vida adulta (módulo 3). A família e a comunidade respeitam a decisão dele de participar ou de recusar. A celebração por si só não torna o adolescente membro da comunidade.
 
 ## Seção 5. Avaliação e certificação sem doutrinação
 
@@ -152,15 +152,15 @@ Entre os 16 e os 18 anos, o adolescente pode participar do rito de passagem para
 - **Portfólio.** Os alunos escolhem quais trabalhos incluir. As histórias de outras pessoas e os registros do Círculo permanecem confidenciais.
 - **Autoavaliação.** O próprio aluno avalia seu progresso.
 - **Comentários dos colegas.** Apenas observações construtivas, sem notas.
-- **Avaliação pela demonstração de habilidades.** Conduzir um seminário, um Círculo de Reconciliação ou uma consulta ética.
+- **Avaliação pela demonstração de habilidades.** Conduzir um seminário, um Círculo de Reconciliação ou uma consulta ética. Na avaliação, encenem casos fictícios.
 
 ### 5.3. Certificação de Mentor
 
-O certificado básico comprova a formação para dar aulas a crianças e adultos na comunidade. Para conduzir Círculos de Reconciliação por conta própria, há um procedimento separado (módulo 5, seção 15). Ele exige pelo menos oito horas de formação, observação de dois Círculos, condução de um terceiro em parceria com um colega e decisão do conselho da comunidade.
+O Praticante pode ensinar os exercícios a quem está começando. A espiral de ouro não substitui a formação necessária para trabalhar com crianças, pessoas em crise ou partes em conflito. O certificado básico comprova a formação para dar aulas a crianças e adultos na comunidade. Para conduzir Círculos de Reconciliação por conta própria, há um procedimento separado (módulo 5, seção 15). Ele exige pelo menos oito horas de formação, observação de dois Círculos, condução de um terceiro em parceria com um colega e decisão do conselho da comunidade.
 
 A especialização para o serviço público comprova a formação para consultas éticas. A própria instituição decide quem está autorizado a atuar nela.
 
-Os certificados valem por dois anos. Depois, é preciso comprovar novamente a qualificação. Eles não dão o direito de dar ordens ou excluir participantes.
+Os certificados valem por dois anos. Depois, é preciso comprovar novamente a qualificação. Eles não dão o direito de dar ordens ou excluir participantes. Se alguém usa um dispositivo para se comunicar, dê tempo para a resposta. Verifique se todos sabem reconhecer o perigo e interromper a sessão.
 
 ## Seção 6. Lista de verificação para um programa de educação comunitária
 
@@ -221,6 +221,6 @@ Observe o que acontece depois de uma recusa. Se o aluno deixar de ser convidado 
 
 ### 4. "Os mentores devem ser certificados, e isso não criará uma hierarquia?"
 
-Pergunte a quem se pode apresentar uma queixa contra o próprio mentor. Na comunidade, o círculo de mentores responde pelo trabalho dele. As queixas sobre a condução de um Círculo de Reconciliação seguem as regras do módulo 5.
+O círculo de mentores responde pelo trabalho de seus integrantes. Indiquem aos alunos uma pessoa independente a quem possam recorrer diretamente, sobretudo se todo o círculo depender do mentor. Ninguém analisa uma queixa sobre a própria conduta. Quem apresenta uma queixa não pode perder por isso o acesso às aulas ou à ajuda. As queixas sobre a condução de um Círculo de Reconciliação seguem as regras do módulo 5.
 
 *Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*
