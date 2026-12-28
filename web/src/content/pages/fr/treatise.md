@@ -40,7 +40,7 @@ Le garçon cesse de compter ses points réussis et remarque combien sa grand-mè
 
 ## 2. D’où vient le devoir ?
 
-La section 1 du [Canon](/fr/modules/0-canon/) présente deux affirmations côte à côte. Nos actes ont des conséquences. L’avenir n’est pas déterminé d’avance. On peut croire à la prédestination tout en pensant que la récolte dépend de notre décision de semer ou non. Nous pouvons aller aux champs ensemble et continuer à débattre du second axiome.
+La section 1 du [Canon](/fr/modules/0-canon/) présente deux affirmations côte à côte. Nos actes ont des conséquences. Nous pouvons contribuer à façonner l’avenir. On peut croire à la prédestination tout en pensant que la récolte dépend de notre décision de semer ou non. Nous pouvons aller aux champs ensemble et continuer à débattre du destin.
 
 Ces deux idées ne suffisent pas à m’imposer le devoir de protéger la vie d’autrui. Un tyran habile sait lui aussi prévoir les conséquences de ses actes. C’est ici que nous faisons un choix moral. **La douleur d’autrui compte pour la personne qui la ressent. Le seul fait que ce ne soit pas moi qui souffre ne me donne aucune raison d’en faire peu de cas.**
 
@@ -82,12 +82,12 @@ Les [trois interdits](/fr/modules/2-ethics/) s’imposent au vainqueur comme à 
 
 **Supposons qu’en torturant quelqu’un, on sauve à coup sûr une ville.** Acceptons sans réserve l’hypothèse de cette expérience de pensée. Refuser la torture a alors un prix terrible. Nous refusons malgré tout de donner à un être humain le droit d’en torturer un autre. C’est ici que nous traçons la limite. Quiconque cherche en toute circonstance à maximiser l’utilité totale peut être en désaccord avec nous. Dans une ville bien réelle, une autre question se pose. Qui aura le pouvoir d’ériger une conjecture en certitude, et comment le prisonnier pourra-t-il contester cette affirmation ?
 
-À la fin du texte fondateur du Canon, une réponse aux questions fréquentes présente [l’argument selon lequel les trois interdits suffisent à eux seuls](/fr/modules/0-canon/#canon-limits). Prenons une promesse. J’ai dit à ma voisine que je passerais à sept heures arroser ses fleurs. J’ai changé d’avis sans la prévenir. Je n’ai tué personne. Je n’ai ni torturé ni réduit qui que ce soit en esclavage. Les fleurs ont survécu à la chaleur. Pourquoi lui dois-je des excuses ? Je lui ai donné des raisons de compter sur moi. Dire que la tromperie tue la confiance exprime ce que peut ressentir une personne trompée. Cette métaphore ne suffit pas à déduire de l’interdiction de tuer le devoir de tenir parole.
+Les [trois interdits du Canon](/fr/modules/0-canon/#canon-limits) couvrent-ils tout ce que nous nous devons les uns aux autres ? Prenons une promesse. J’ai dit à ma voisine que je passerais à sept heures arroser ses fleurs. J’ai changé d’avis sans la prévenir. Je n’ai tué personne. Je n’ai ni torturé ni réduit qui que ce soit en esclavage. Les fleurs ont survécu à la chaleur. Pourquoi lui dois-je des excuses ? Je lui ai donné des raisons de compter sur moi. « Tuer la confiance » exprime ce que peut ressentir une personne trompée. Cette métaphore ne suffit pas à déduire de l’interdiction de tuer le devoir de tenir parole.
 
 <details class="objection" id="objection-4">
 <summary>Et si les oppresseurs coopéraient à merveille ?</summary>
 
-Des trafiquants d’êtres humains peuvent se faire confiance pendant des années, tenir parole et se partager les bénéfices. La section 2 du texte fondateur affirme que la transgression des interdits rend impossible toute coopération durable. Mais qui coopère avec qui ?
+Des trafiquants d’êtres humains peuvent se faire confiance pendant des années, tenir parole et se partager les bénéfices. Si l’on justifie les interdits par les seuls avantages d’une coopération durable, il faut se demander qui coopère avec qui.
 
 Si nous parlons de l’entreprise des trafiquants, voilà un contre-exemple. Si nous parlons de la libre coopération de toutes les personnes concernées, nous avons déjà reconnu à la personne captive le droit de décider si elle veut participer ou non. Nous défendons ce droit même s’il faut pour cela mettre fin à un ordre stable. Les seuls avantages de la coopération ne suffisent pas à le fonder.
 
@@ -265,11 +265,11 @@ Demandons aux personnes qui ne viennent plus si elles veulent bien nous dire pou
 Pour vérifier honnêtement une idée, il faut se poser une question gênante. Si les gens satisfaits vantent nos rencontres et que nous décrétons que les mécontents « ne sont pas encore prêts », quelle réponse pourrait nous faire changer d’avis ? S’il n’en existe aucune, nous mettons notre propre position à l’abri de toute vérification.
 
 <details class="objection" id="objection-15">
-<summary>Comment contester un Canon immuable ?</summary>
+<summary>Peut-on contester le Canon lui-même ?</summary>
 
-Si l’on peut remettre en question chaque règle, pourquoi déclarer le noyau immuable ? Et si on ne peut pas le faire, où est la différence avec un dogme ? Le mot « axiome » ne prouve rien à lui seul.
+Si renoncer à un interdit change la nature même de la Spirale, peut-on vraiment débattre de cet interdit ? En quoi se distingue-t-il alors d’un dogme ? Le mot « axiome » ne prouve rien à lui seul.
 
-Reprenons le raisonnement du chapitre 4. L’entente entre trafiquants d’êtres humains réfute l’un des arguments avancés pour justifier l’interdiction de l’esclavage. Nous renonçons à cet argument. L’engagement de ne réduire personne en esclavage demeure. Si nous allions jusqu’à interdire la critique de nos arguments, on aurait affaire à un dogme. La règle elle-même peut être contestée. Si un jour nous y renonçons, il faudra reconnaître honnêtement que nous avons fondé une autre communauté. L’immuabilité délimite la Spirale. Elle ne garantit pas la vérité de ses convictions.
+Reprenons le raisonnement du quatrième chapitre. L’entente entre trafiquants d’êtres humains réfute l’un des arguments avancés pour justifier l’interdiction de l’esclavage. Nous renonçons à cet argument. L’engagement de ne réduire personne en esclavage demeure. Si nous allions jusqu’à interdire la critique de nos arguments, on aurait affaire à un dogme. La règle elle-même peut être contestée. Si un jour nous y renonçons, il faudra reconnaître honnêtement que nous avons fondé une autre communauté. La fidélité à cet interdit délimite les contours de la Spirale. Elle ne garantit pas la vérité de ses convictions.
 
 </details>
 

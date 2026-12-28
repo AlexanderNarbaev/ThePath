@@ -40,7 +40,7 @@ O neto para de contar os pontos que acertou e percebe como a avó está cansada.
 
 ## 2. De onde vem o dever?
 
-A seção 1 do [Cânone](/pt/modules/0-canon/) reúne duas afirmações. Nossos atos têm consequências. O futuro não está predeterminado. Quem acredita na predestinação também pode pensar que a colheita depende de plantar a semente. Podemos trabalhar juntos no campo e continuar discordando sobre o segundo axioma.
+A seção 1 do [Cânone](/pt/modules/0-canon/) reúne duas afirmações. Nossos atos têm consequências. Podemos contribuir para moldar o futuro. Quem acredita na predestinação também pode pensar que a colheita depende de sua decisão de semear ou não. Podemos trabalhar juntos no campo e continuar discordando sobre o destino.
 
 Dessas premissas, por si sós, não se conclui que tenho o dever de proteger a vida de outra pessoa. Um tirano astuto também sabe prever consequências. Aqui fazemos uma escolha moral. **A dor importa para quem a sente. Não tenho motivo para desconsiderá-la só porque é outra pessoa que a sente.**
 
@@ -82,12 +82,12 @@ As [três proibições](/pt/modules/2-ethics/) valem tanto para quem venceu quan
 
 **Suponhamos que a tortura salve uma cidade com toda a certeza.** Vamos aceitar a hipótese por inteiro. Nesse caso, a recusa tem um preço terrível. Ainda assim, não reconhecemos a ninguém o direito de torturar outra pessoa. Esse é um limite da nossa ética. Quem defende de forma coerente que se deve buscar o maior benefício total pode discordar de nós. Numa cidade de verdade há ainda outra questão. Quem receberá o poder de declarar que uma suposição é uma certeza? Como a pessoa mantida em cativeiro poderá contestar quem tem esse poder?
 
-Nas respostas às perguntas frequentes ao fim do núcleo do Cânone, encontramos [o argumento de que as três proibições bastam por si sós](/pt/modules/0-canon/#canon-limits). Vejamos o caso de uma promessa. Disse à minha vizinha que passaria às sete para regar as flores dela. Mudei de ideia e não avisei. Não matei ninguém, não torturei ninguém nem escravizei ninguém. As flores sobreviveram ao calor. Por que devo desculpas a ela? Fui eu que lhe dei motivos para contar comigo. Dizer que o engano mata a confiança expressa o que sente quem foi enganado. Essa metáfora não basta para deduzir da proibição de matar o dever de cumprir a palavra.
+As [três proibições do Cânone](/pt/modules/0-canon/#canon-limits) abrangem tudo o que devemos uns aos outros? Vejamos o caso de uma promessa. Disse à minha vizinha que passaria às sete para regar as flores dela. Mudei de ideia e não avisei. Não matei, torturei nem escravizei ninguém. As flores sobreviveram ao calor. Por que devo desculpas a ela? Fui eu que lhe dei motivos para contar comigo. A expressão “matar a confiança” traduz o que sente quem foi enganado. Essa metáfora não basta para deduzir da proibição de matar o dever de cumprir a palavra.
 
 <details class="objection" id="objection-4">
 <summary>E se os opressores cooperarem muito bem entre si?</summary>
 
-Traficantes de pessoas podem confiar uns nos outros por anos, cumprir a palavra e dividir os lucros. A seção 2 do texto central afirma que violar as proibições inviabiliza a cooperação duradoura. Estamos falando da cooperação de quem?
+Traficantes de pessoas podem confiar uns nos outros por anos, cumprir a palavra e dividir os lucros. Se a única justificativa das proibições for o benefício da cooperação duradoura, teremos de perguntar quem coopera com quem.
 
 Se falamos do negócio dos traficantes, aí está um contraexemplo. Se falamos da cooperação livre de todas as pessoas afetadas, já reconhecemos que quem está em cativeiro tem o direito de decidir se quer participar. Defendemos esse direito mesmo que para isso seja preciso derrubar uma ordem estável. As vantagens da cooperação, por si sós, não bastam para fundamentar esse direito.
 
@@ -265,11 +265,11 @@ Vamos perguntar a quem deixou de vir se gostaria de contar o motivo. Descobrimos
 Uma avaliação honesta começa com uma pergunta incômoda. Se quem gosta dos encontros só nos elogia e nós dizemos que os insatisfeitos “ainda não estão preparados”, que resposta nos faria mudar de ideia? Se não existe resposta possível, estamos protegendo nossa posição de qualquer questionamento.
 
 <details class="objection" id="objection-15">
-<summary>Como discutir um Cânone imutável?</summary>
+<summary>Podemos questionar o próprio Cânone?</summary>
 
-Se podemos questionar qualquer regra, por que declarar o núcleo imutável? Se não podemos, em que ele difere de um dogma? Chamar algo de axioma não prova nada.
+Se abandonar uma proibição muda a própria natureza da Espiral, é possível discutir essa proibição a sério? Nesse caso, em que ela difere de um dogma? Chamar algo de axioma não prova nada.
 
-Voltemos ao argumento do capítulo 4. A aliança entre traficantes de pessoas refuta uma das justificativas para a proibição de escravizar. Abandonamos essa justificativa. O compromisso de não escravizar ninguém continua valendo. Proibir até mesmo a crítica às justificativas seria dogmatismo. A própria norma também pode ser contestada. Se algum dia a abandonarmos, teremos de admitir com franqueza que fundamos outra comunidade. A imutabilidade delimita a Espiral. Não garante a verdade de suas ideias.
+Voltemos ao argumento do quarto capítulo. A aliança entre traficantes de pessoas refuta uma das justificativas para a proibição de escravizar. Abandonamos essa justificativa. O compromisso de não escravizar ninguém continua valendo. Proibir até mesmo a crítica às justificativas seria dogmatismo. A própria norma também pode ser contestada. Se algum dia a abandonarmos, teremos de admitir com franqueza que fundamos outra comunidade. A fidelidade a essa proibição define os limites da Espiral. Não garante a verdade de suas ideias.
 
 </details>
 

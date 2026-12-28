@@ -50,7 +50,7 @@ Notice what went well. If it's hard to find the words, recall the best moment of
 
 ## Part 2. Weekly Practices (for those who wish)
 
-Choose what you have time for. A Gathering of Reason can also take place monthly, as in the weekly rhythm described in the Canon.
+Choose what you have time for. A Gathering of Reason can also take place monthly, as suggested in [section 6 of the Canon](/en/modules/0-canon/#canon-practice).
 
 ### 2.1 Gathering of Reason (1–2 hours)
 

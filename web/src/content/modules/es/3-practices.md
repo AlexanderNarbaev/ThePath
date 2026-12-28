@@ -51,7 +51,7 @@ Reconoce lo que te salió bien. Si te cuesta encontrar las palabras, recuerda el
 
 ## Parte 2. Prácticas semanales opcionales
 
-Elige lo que te permita el tiempo disponible. También puedes participar en una Asamblea de la Razón una vez al mes, como propone el Canon en sus notas sobre el ritmo semanal.
+Elige lo que te permita el tiempo disponible. También puedes participar en una Asamblea de la Razón una vez al mes, como propone [el apartado 6 del Canon](/es/modules/0-canon/#canon-practice).
 
 ### 2.1. Asamblea de la Razón (una o dos horas)
 

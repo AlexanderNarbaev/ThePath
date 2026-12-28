@@ -40,7 +40,7 @@ The boy stops counting the stitches he got right and notices how tired his grand
 
 ## 2. Where does duty come from?
 
-Section 1 of the [Canon](/en/modules/0-canon/) puts two claims side by side. Our actions have consequences. The future is not predetermined. Someone who believes in predestination may still think the harvest depends on whether they sow the seed. We can go out into the field together while disagreeing about the second axiom.
+Section 1 of the [Canon](/en/modules/0-canon/) puts two claims side by side. Our actions have consequences. We can help shape the future. Someone who believes in predestination may still think the harvest depends on whether they sow the seed. We can go out into the field together while continuing to disagree about fate.
 
 These premises alone do not oblige me to protect anyone else’s life. A cunning tyrant can foresee consequences too. Here we make a moral choice. **Someone else’s pain matters to the person who feels it. The mere fact that it is theirs gives me no reason to discount it.**
 
@@ -82,12 +82,12 @@ The [three prohibitions](/en/modules/2-ethics/) bind the victor and the majority
 
 **Suppose torture is certain to save a city.** Let’s accept the premise of the thought experiment in full. Refusing to torture would carry a terrible price. Even so, we would give no one the right to torture another person. This is a boundary of our ethics. Someone committed to maximising total welfare may disagree. In a real city there is a further question. Who gets the power to declare a guess a certainty, and how can a prisoner challenge them?
 
-The answers to common questions at the end of the Canon’s core include [an argument that the three prohibitions suffice](/en/modules/0-canon/#canon-limits). Try it with a promise. I told my neighbour I would come at seven to water her flowers. I changed my mind and didn’t let her know. I didn’t kill, torture or enslave anyone. The flowers survived the heat. Why do I owe her an apology? I gave her reason to count on me. To say that deceit kills trust captures something of how it feels to be let down. But we cannot use that metaphor to derive the duty to keep a promise from the prohibition on killing.
+Do [the Canon’s three prohibitions](/en/modules/0-canon/#canon-limits) cover everything we owe one another? Try it with a promise. I told my neighbour I would come at seven to water her flowers. I changed my mind and didn’t let her know. I didn’t kill, torture or enslave anyone. The flowers survived the heat. Why do I owe her an apology? I gave her reason to count on me. To say that deceit kills trust captures something of how it feels to be let down. But we cannot use that metaphor to derive the duty to keep a promise from the prohibition on killing.
 
 <details class="objection" id="objection-4">
 <summary>What if oppressors cooperate very well?</summary>
 
-Human traffickers can trust each other for years, keep their word and split the profits. Section 2 of the core says that violating the prohibitions makes lasting cooperation impossible. Whose cooperation do we mean?
+Human traffickers can trust each other for years, keep their word and split the profits. If we justify the prohibitions solely by the benefits of lasting cooperation, we have to ask whose cooperation we mean.
 
 If we mean the traffickers’ own enterprise, we have a counterexample. If we mean the free cooperation of everyone affected, we have already recognised the captive’s right to decide whether to take part. We defend that right even at the cost of bringing down a stable order. The benefits of cooperation alone cannot establish it.
 
@@ -265,11 +265,11 @@ We ask those who stopped coming if they would like to tell us why. It turns out 
 An honest test starts with an awkward question. If the people who like our meetings praise them and we dismiss the dissatisfied as “not ready yet”, what answer would change our minds? If there is none, we are shielding our own position from scrutiny.
 
 <details class="objection" id="objection-15">
-<summary>How can we challenge an immutable Canon?</summary>
+<summary>Can we question the Canon itself?</summary>
 
-If we can question any rule, why declare the core immutable? If we can’t, how is that different from dogma? Calling something an axiom proves nothing.
+If dropping a prohibition would change the Spiral itself, can we seriously debate that prohibition? What distinguishes it from dogma? Calling something an axiom proves nothing.
 
-Take the argument in Chapter 4. An alliance of traffickers refutes one justification for the ban on enslavement. We give up that argument. The pledge never to enslave stands. If even our reasons were above criticism, that would be dogma. We can challenge the rule itself too. If we ever abandon it, we must admit that we have founded a different community. Immutability defines the boundaries of the Spiral. It cannot guarantee the truth of its beliefs.
+Take the argument in Chapter 4. An alliance of traffickers refutes one justification for the ban on enslavement. We give up that argument. The pledge never to enslave stands. If even our reasons were above criticism, that would be dogma. We can challenge the rule itself too. If we ever abandon it, we must admit that we have founded a different community. Our commitment to the prohibition defines the boundaries of the Spiral. It does not guarantee that our views are true.
 
 </details>
 

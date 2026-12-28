@@ -50,7 +50,7 @@ Achte darauf, was dir gelungen ist. Findest du nur schwer Worte, denk an den sch
 
 ## Teil 2. Wöchentliche Übungen (nach Wunsch)
 
-Wählt aus, wofür ihr Zeit habt. Die Versammlung der Vernunft kann auch einmal im Monat stattfinden, wie im Wochenplan des Kanons vorgesehen.
+Wählt aus, wofür ihr Zeit habt. Die Versammlung der Vernunft kann auch einmal im Monat stattfinden, wie in [Abschnitt 6 des Kanons](/de/modules/0-canon/#canon-practice) vorgeschlagen.
 
 ### 2.1 Versammlung der Vernunft (1–2 Stunden)
 

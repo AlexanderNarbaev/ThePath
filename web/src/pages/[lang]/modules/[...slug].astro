@@ -35,6 +35,14 @@ interface Props {
 const { entry } = Astro.props;
 const { lang, title, subtitle, module_number, version } = entry.data;
 const { Content, headings } = await render(entry);
+// У Канона адрес задаёт метка перед заголовком. Сам заголовок можно переводить свободно.
+if (module_number === 0) {
+  const anchors = Array.from((entry.body ?? '').matchAll(/^<span id="(canon-[a-z]+)".*\n\n##+ /gm), m => m[1]);
+  if (anchors.length !== headings.length || new Set(anchors).size !== headings.length) {
+    throw new Error(`Проверьте адреса разделов Канона (${lang})`);
+  }
+  headings.forEach((heading, i) => { heading.slug = anchors[i]; });
+}
 ---
 
 <ModuleLayout lang={lang} title={title} subtitle={subtitle} moduleNumber={module_number} version={version} headings={headings}>

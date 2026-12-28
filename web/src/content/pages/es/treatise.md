@@ -40,7 +40,7 @@ El nieto deja de contar las puntadas que le salen bien y se da cuenta de lo cans
 
 ## 2. ¿De dónde nace el deber?
 
-El apartado 1 del [Canon](/es/modules/0-canon/) reúne dos afirmaciones. Nuestros actos tienen consecuencias. El futuro no está predeterminado. Quien cree en la predestinación también puede pensar que la cosecha depende de si siembra o no el grano. Podemos ir juntos al campo y seguir discrepando sobre el segundo axioma.
+El apartado 1 del [Canon](/es/modules/0-canon/) reúne dos afirmaciones. Nuestros actos tienen consecuencias. Podemos contribuir a dar forma al futuro. Quien cree en la predestinación también puede pensar que la cosecha depende de si siembra o no el grano. Podemos ir juntos al campo y seguir discrepando sobre el destino.
 
 De esas premisas por sí solas no se deduce que yo tenga el deber de proteger la vida ajena. Un tirano astuto también prevé las consecuencias. Aquí tomamos una decisión moral. **El dolor ajeno importa a quien lo siente. El mero hecho de que sea de otro no me da motivos para descartarlo.**
 
@@ -82,12 +82,12 @@ En las Analectas (13.18), un padre ha robado una oveja. Confucio ve rectitud en 
 
 **Supongamos que la tortura salvará con toda certeza una ciudad.** Aceptemos por entero la premisa de este experimento mental. En ese caso, renunciar a la tortura tendría un precio terrible. Aun así, no estamos dispuestos a concederle a nadie el derecho a torturar a otra persona. Aquí se sitúa un límite de nuestra ética. Quien defienda maximizar el bienestar total puede discrepar. En una ciudad real queda otra pregunta. ¿Quién tendrá el poder de presentar una conjetura como una certeza y cómo podrá el prisionero contradecirlo?
 
-Entre las preguntas frecuentes al final del núcleo del Canon figura [el argumento de que las tres prohibiciones bastan](/es/modules/0-canon/#canon-limits). Probemos con una promesa. Le dije a mi vecina que iría a las siete a regar sus flores. Cambié de idea y no le avisé. No maté, torturé ni esclavicé a nadie. Las flores sobrevivieron al calor. ¿Por qué le debo una disculpa? Yo le di motivos para contar conmigo. Decir que el engaño mata la confianza expresa lo que puede sentir quien sufre una decepción. Esa metáfora no basta para deducir de la prohibición de matar el deber de cumplir la palabra.
+¿Abarcan [las tres prohibiciones del Canon](/es/modules/0-canon/#canon-limits) todo lo que nos debemos unos a otros? Probemos con una promesa. Le dije a mi vecina que iría a las siete a regar sus flores. Cambié de idea y no le avisé. No maté, torturé ni esclavicé a nadie. Las flores sobrevivieron al calor. ¿Por qué le debo una disculpa? Yo le di motivos para contar conmigo. Decir que el engaño mata la confianza expresa lo que puede sentir quien sufre una decepción. Esa metáfora no basta para deducir de la prohibición de matar el deber de cumplir la palabra.
 
 <details class="objection" id="objection-4">
 <summary>¿Y si los opresores cooperan muy bien?</summary>
 
-Los traficantes de personas pueden confiar unos en otros durante años, cumplir su palabra y repartirse los beneficios. El apartado 2 del núcleo sostiene que infringir las prohibiciones imposibilita la cooperación duradera. ¿Quién coopera con quién?
+Los traficantes de personas pueden confiar unos en otros durante años, cumplir su palabra y repartirse los beneficios. Si justificamos las prohibiciones solo por las ventajas de una cooperación duradera, tendremos que preguntarnos quién coopera con quién.
 
 Si hablamos del negocio de los traficantes, tenemos un contraejemplo. Si hablamos de la libre cooperación de todas las personas afectadas, ya hemos reconocido a la persona cautiva el derecho a decidir si participa. Defenderemos ese derecho aunque se derrumbe un orden estable. No basta con señalar las ventajas de cooperar para fundamentarlo.
 
@@ -265,11 +265,11 @@ Preguntemos a quienes dejaron de venir si quieren contarnos por qué. Resulta qu
 Para poner a prueba una idea con honestidad hace falta una pregunta incómoda. Si quienes disfrutan de las reuniones las elogian y descartamos la opinión de quienes no están a gusto porque «todavía no están preparados», ¿qué respuesta nos haría cambiar de opinión? Si no hay ninguna, estamos evitando que nuestra postura se someta a examen.
 
 <details class="objection" id="objection-15">
-<summary>¿Cómo se discute un Canon inmutable?</summary>
+<summary>¿Se puede cuestionar el propio Canon?</summary>
 
-Si podemos cuestionar cualquier regla, ¿por qué declarar inmutable el núcleo? Si no podemos, ¿en qué se distingue de un dogma? Llamar axioma a algo no demuestra nada.
+Si renunciar a una prohibición cambiara la propia Espiral, ¿podríamos debatir en serio esa prohibición? ¿En qué se distinguiría entonces de un dogma? Llamar axioma a algo no demuestra nada.
 
-Volvamos al argumento del capítulo 4. La alianza de los traficantes refuta una justificación de la prohibición de esclavizar. Renunciamos a ese argumento. El compromiso de no esclavizar sigue vigente. Si ni siquiera se pudiera cuestionar la explicación, caeríamos en el dogmatismo. También cabe discutir la propia norma. Si algún día la abandonamos, tendremos que reconocer que hemos fundado otra comunidad. La inmutabilidad delimita la Espiral. No garantiza la verdad de sus ideas.
+Volvamos al argumento del capítulo 4. La alianza de los traficantes refuta una justificación de la prohibición de esclavizar. Renunciamos a ese argumento. El compromiso de no esclavizar sigue vigente. Si ni siquiera se pudiera cuestionar la explicación, caeríamos en el dogmatismo. También cabe discutir la propia norma. Si algún día la abandonamos, tendremos que reconocer que hemos fundado otra comunidad. El compromiso de respetar la prohibición marca los límites de la Espiral. No garantiza la verdad de sus ideas.
 
 </details>
 

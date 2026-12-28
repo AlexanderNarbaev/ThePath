@@ -50,7 +50,7 @@ Observe o que correu bem. Se for difícil encontrar as palavras, lembre-se do me
 
 ## Parte 2. Práticas semanais (para quem quiser)
 
-Escolha o que couber no tempo que tem. A Reunião da Razão também pode ocorrer uma vez por mês, como prevê o ciclo semanal do Cânone.
+Escolha o que couber no tempo que tem. A Reunião da Razão também pode ocorrer uma vez por mês, como sugere [a seção 6 do Cânone](/pt/modules/0-canon/#canon-practice).
 
 ### 2.1 Reunião da Razão (1–2 horas)
 
