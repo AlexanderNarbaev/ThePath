@@ -21,7 +21,7 @@ export async function getStaticPaths() {
 const { lang, slug } = Astro.params as { lang: Lang; slug: string };
 const { entry: doc } = Astro.props as { entry: any };
 
-if (!doc) return Astro.redirect(`${BASE_PATH}/${lang}`);
+if (!doc) return Astro.redirect(`${BASE_PATH}/${lang}/`);
 
 const { Content, headings } = await render(doc);
 

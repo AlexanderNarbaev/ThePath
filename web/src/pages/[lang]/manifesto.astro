@@ -12,7 +12,7 @@ export async function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const allPages = await getCollection('pages');
 const page = allPages.find((e) => e.id.includes('manifesto') && e.data?.lang === lang);
-if (!page) return Astro.redirect(`${BASE_PATH}/${lang}`);
+if (!page) return Astro.redirect(`${BASE_PATH}/${lang}/`);
 const { Content } = await render(page);
 ---
 
@@ -27,8 +27,8 @@ const { Content } = await render(page);
     <div class="manifesto-cta">
       <h2>{t('manifesto.next_title', lang)}</h2>
       <div class="manifesto-cta-links">
-        <a href={`${BASE_PATH}/${lang}/paths/quickstart`} class="btn-primary">{t('paths.quick_title', lang)}</a>
-        <a href={`${BASE_PATH}/${lang}/map`} class="btn-secondary">{t('map.view_all', lang)}</a>
+        <a href={`${BASE_PATH}/${lang}/paths/quickstart/`} class="btn-primary">{t('paths.quick_title', lang)}</a>
+        <a href={`${BASE_PATH}/${lang}/map/`} class="btn-secondary">{t('map.view_all', lang)}</a>
       </div>
     </div>
   </div>

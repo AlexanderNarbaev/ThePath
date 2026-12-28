@@ -16,7 +16,7 @@ const base = BASE_PATH;
   <nav class="module-nav">
     <div class="module-nav-prev">
       {prev ? (
-        <a href={`${base}/${lang}/modules/${prev.slug}`}>
+        <a href={`${base}/${lang}/modules/${prev.slug}/`}>
           <span class="nav-arrow">&larr;</span>
            <span class="nav-label">{t('module.prev', lang)}</span>
           <span class="nav-title">{prev.title[lang]}</span>
@@ -25,7 +25,7 @@ const base = BASE_PATH;
     </div>
     <div class="module-nav-next">
       {next ? (
-        <a href={`${base}/${lang}/modules/${next.slug}`}>
+        <a href={`${base}/${lang}/modules/${next.slug}/`}>
            <span class="nav-label">{t('module.next', lang)}</span>
           <span class="nav-title">{next.title[lang]}</span>
           <span class="nav-arrow">&rarr;</span>

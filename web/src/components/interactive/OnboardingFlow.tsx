@@ -9,11 +9,11 @@ interface Step { id: string; href: string; }
 export default function OnboardingFlow({ lang }: Props) {
   const base = `${BASE_PATH}/${lang}`;
   const steps: Step[] = [
-    { id: 'step1', href: `${base}/modules/0-canon` },
-    { id: 'step2', href: `${base}/manifesto` },
+    { id: 'step1', href: `${base}/modules/0-canon/` },
+    { id: 'step2', href: `${base}/manifesto/` },
     { id: 'step3', href: `${base}/#practices` },
-    { id: 'step4', href: `${base}/simulator` },
-    { id: 'step5', href: `${base}/map` },
+    { id: 'step4', href: `${base}/simulator/` },
+    { id: 'step5', href: `${base}/map/` },
   ];
 
   const [done, setDone] = useState<Record<string, boolean>>({});

@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const allPages = await getCollection('pages');
 const page = allPages.find((e) => e.id.includes('map') && e.data?.lang === lang);
-if (!page) return Astro.redirect(`${BASE_PATH}/${lang}`);
+if (!page) return Astro.redirect(`${BASE_PATH}/${lang}/`);
 const { Content } = await render(page);
 const base = BASE_PATH;
 
@@ -24,7 +24,7 @@ const moduleCards = modules.map((m) => ({
   icon: m.number < 15 ? `M${m.number}` : '§',
   title: m.title[lang],
   description: m.subtitle[lang],
-  href: `${base}/${lang}/modules/${m.slug}`,
+  href: `${base}/${lang}/modules/${m.slug}/`,
 }));
 ---
 
@@ -64,16 +64,16 @@ const moduleCards = modules.map((m) => ({
             <p class="path-meta">{p.time[lang]} &middot; {p.audience[lang]}</p>
             <p>{p.description[lang]}</p>
             <div class="path-modules"><span class="label">{t('paths.required', lang)}:</span>
-              {p.id === 'quickstart' && <a href={`${base}/${lang}/manifesto`} class="module-chip">{t('nav.manifesto', lang)}</a>}
-              {requiredModules.map((m) => m ? <a href={`${base}/${lang}/modules/${m.slug}`} class="module-chip">{m.title[lang]}</a> : null)}
+              {p.id === 'quickstart' && <a href={`${base}/${lang}/manifesto/`} class="module-chip">{t('nav.manifesto', lang)}</a>}
+              {requiredModules.map((m) => m ? <a href={`${base}/${lang}/modules/${m.slug}/`} class="module-chip">{m.title[lang]}</a> : null)}
             </div>
             {p.optional && optionalMods.length > 0 && (<div class="path-modules"><span class="label">{t('paths.optional', lang)}:</span>
-              {optionalMods.map((m) => m ? <a href={`${base}/${lang}/modules/${m.slug}`} class="module-chip chip-opt">{m.title[lang]}</a> : null)}
+              {optionalMods.map((m) => m ? <a href={`${base}/${lang}/modules/${m.slug}/`} class="module-chip chip-opt">{m.title[lang]}</a> : null)}
             </div>)}
             {p.recommended && recomMods.length > 0 && (<div class="path-modules"><span class="label">{t('paths.recommended', lang)}:</span>
-              {recomMods.map((m) => m ? <a href={`${base}/${lang}/modules/${m.slug}`} class="module-chip chip-rec">{m.title[lang]}</a> : null)}
+              {recomMods.map((m) => m ? <a href={`${base}/${lang}/modules/${m.slug}/`} class="module-chip chip-rec">{m.title[lang]}</a> : null)}
             </div>)}
-            <a href={`${base}/${lang}/paths/${p.id}`} class="path-start-link">{t('paths.start', lang)} &rarr;</a>
+            <a href={`${base}/${lang}/paths/${p.id}/`} class="path-start-link">{t('paths.start', lang)} &rarr;</a>
           </div>
         );
       })}

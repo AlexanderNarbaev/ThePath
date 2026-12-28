@@ -37,10 +37,10 @@ const titles = Object.fromEntries(LOCALES.map((lang) => [lang, t('404.title', la
           <SearchModal lang={lang} client:visible />
           <div class="suggestions">
             <a href={`${BASE_PATH}/${lang}/`} class="sugg-link">{t('nav.home', lang)}</a>
-            <a href={`${BASE_PATH}/${lang}/map`} class="sugg-link">{t('nav.map', lang)}</a>
-            <a href={`${BASE_PATH}/${lang}/manifesto`} class="sugg-link">{t('nav.manifesto', lang)}</a>
-            <a href={`${BASE_PATH}/${lang}/glossary`} class="sugg-link">{t('404.glossary', lang)}</a>
-            <a href={`${BASE_PATH}/${lang}/modules/0-canon`} class="sugg-link">{t('404.canon', lang)}</a>
+            <a href={`${BASE_PATH}/${lang}/map/`} class="sugg-link">{t('nav.map', lang)}</a>
+            <a href={`${BASE_PATH}/${lang}/manifesto/`} class="sugg-link">{t('nav.manifesto', lang)}</a>
+            <a href={`${BASE_PATH}/${lang}/glossary/`} class="sugg-link">{t('404.glossary', lang)}</a>
+            <a href={`${BASE_PATH}/${lang}/modules/0-canon/`} class="sugg-link">{t('404.canon', lang)}</a>
           </div>
           <LanguageSwitch lang={lang} currentPath="/" />
         </section>

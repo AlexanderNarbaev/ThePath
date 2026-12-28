@@ -94,8 +94,10 @@ for path, page in pages.items():
         if not target.startswith(BASE + "/"):
             errors.append(f"{path} → {href} (BASE_PATH)")
             continue
-        if target.rstrip("/") + "/" in pages:
-            target = target.rstrip("/") + "/"
+        # На GitVerse переход к каталогу без / ведёт через http://.
+        if not target.endswith("/") and target + "/" in pages:
+            errors.append(f"{path} → {href} (нет завершающего /)")
+            continue
         if target not in pages and not (ROOT / target[len(BASE) + 1:]).is_file():
             errors.append(f"{path} → {href}")
         elif link.fragment and target in pages and unquote(link.fragment) not in pages[target].ids:

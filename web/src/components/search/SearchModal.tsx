@@ -102,7 +102,7 @@ export default function SearchModal({ lang }: Props) {
                 <p class="search-empty">{t(index === null ? 'search.loading' : 'search.empty', lang)}</p>
               )}
               {results.map((r) => (
-                <a key={r.slug} href={`${BASE_PATH}/${lang}/modules/${r.slug}`} class="search-result" onClick={() => setOpen(false)}>
+                <a key={r.slug} href={`${BASE_PATH}/${lang}/modules/${r.slug}/`} class="search-result" onClick={() => setOpen(false)}>
                   <span class="search-result-num">{r.num < 15 ? r.num : '§'}</span>
                   <span class="search-result-body">
                     <span>{r.title}</span>
