@@ -149,7 +149,7 @@ Die Spirale schlägt für KI in Verwaltung, Medizin, Bildung, Finanzwesen und Ve
 | 6 | Wurden die Trainingsdaten mit informierter Einwilligung erhoben? | Pflicht |
 | 7 | Erfasst das System nur die notwendigen personenbezogenen Daten? | Pflicht |
 | 8 | Kann man den Einsatz von KI ablehnen und sich an einen Mitarbeiter wenden? | Pflicht bei staatlichen Dienstleistungen |
-| 9 | Sind die gesellschaftlichen Folgen nach 10 Jahren und für mindestens 100 Jahre abgeschätzt? Ist klar, was sich noch nicht vorhersagen lässt? | Empfohlen |
+| 9 | Sind die gesellschaftlichen Folgen nach 10 Jahren und für mindestens 100 Jahre abgeschätzt? Ist klar, was sich noch nicht vorhersagen lässt? Worauf stützt sich die Einschätzung, falls keine dauerhaften Folgen erwartet werden? | Pflicht |
 | 10 | Können unabhängige Fachleute die Algorithmen unter Wahrung der Vertraulichkeit prüfen? | Pflicht bei Auswirkungen auf Rechte und Freiheiten |
 
 Vor dem Einsatz muss jede zutreffende Pflichtfrage nachweislich mit „Ja“ beantwortet sein. Lautet eine Antwort „Nein“ oder fehlen Daten, benennt die Kommission, was vor einer erneuten Beratung zu korrigieren oder zu prüfen ist.

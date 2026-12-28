@@ -149,7 +149,7 @@ A Espiral propõe uma avaliação ética independente da IA na administração p
 | 6 | Os dados de treinamento foram coletados com consentimento informado? | Obrigatório |
 | 7 | O sistema recolhe apenas os dados pessoais necessários? | Obrigatório |
 | 8 | É possível recusar o uso da IA e falar com um funcionário? | Obrigatório para serviços públicos |
-| 9 | Foram avaliados os efeitos sociais em 10 anos e em um horizonte de pelo menos 100 anos? Está claro o que ainda não se pode prever? | Recomendado |
+| 9 | Foram avaliados os efeitos sociais em 10 anos e em um horizonte de pelo menos 100 anos? Está claro o que ainda não se pode prever? Se não se esperam efeitos duradouros, em que se baseia essa conclusão? | Obrigatório |
 | 10 | Os algoritmos podem ser auditados por especialistas independentes sob salvaguardas de confidencialidade? | Obrigatório quando estão em jogo direitos e liberdades |
 
 Para colocar o sistema em uso, é preciso comprovar a resposta “sim” a cada item obrigatório aplicável. Se a resposta for negativa ou faltarem dados, a comissão indica o que corrigir ou verificar antes de uma nova avaliação.

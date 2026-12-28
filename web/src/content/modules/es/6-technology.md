@@ -149,7 +149,7 @@ Para el uso de IA en la administración pública, la salud, la educación, las f
 | 6 | ¿Se recogieron los datos de entrenamiento con consentimiento informado? | Obligatorio |
 | 7 | ¿Recoge el sistema únicamente los datos personales necesarios? | Obligatorio |
 | 8 | ¿Puede una persona rechazar el uso de IA y hablar con alguien del equipo? | Obligatorio en los servicios públicos |
-| 9 | ¿Se han evaluado los efectos sociales a 10 años y a un plazo de al menos 100 años? ¿Se indica qué no se puede prever aún? | Recomendado |
+| 9 | ¿Se han evaluado los efectos sociales a 10 años y a un plazo de al menos 100 años? ¿Se indica qué no se puede prever aún? Si no se prevén efectos duraderos, ¿en qué se basa esa conclusión? | Obligatorio |
 | 10 | ¿Pueden especialistas independientes auditar los algoritmos con garantías de confidencialidad? | Obligatorio cuando se afectan derechos y libertades |
 
 Cada requisito obligatorio aplicable exige un «sí» respaldado por pruebas. Si la respuesta es negativa o faltan datos, la comisión indica qué corregir o verificar antes de volver a evaluar el sistema.

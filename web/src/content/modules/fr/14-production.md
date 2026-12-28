@@ -221,6 +221,8 @@ STATUTS DE L’ATELIER COMMUNAUTAIRE « NOM »
 
 Cet exemple suppose que la communauté utilise toute la production, que le tarif reste constant et qu’il n’y a pas de frais supplémentaires. En divisant 15 000 $ par 1 500 $ d’économies annuelles, on obtient 10 ans.
 
+L’installation peut être amortie en dix ans. Qui paiera le démontage ? Où iront les panneaux usagés ? En évaluant les conséquences sur au moins 100 ans, précisez ce qui pourrait rester sur le terrain après plusieurs renouvellements des équipements. Convenez avec le fournisseur, dès la négociation du contrat, de la personne qui reprendra les panneaux pour les recycler.
+
 Si la communauté n’utilise que 80 % de la production et ne reçoit rien pour le surplus, elle économise 1 200 $ par an. Il faut alors 12,5 ans pour récupérer la mise. Pour votre projet, tenez aussi compte de l’entretien, du remplacement du matériel, des intérêts du prêt et de l’évolution de la production au fil du temps.
 
 ### 8.3. Exemple fictif du Repair Café « Matin de mai »

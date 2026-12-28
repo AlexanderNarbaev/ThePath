@@ -149,7 +149,7 @@ Pour les systèmes d’IA utilisés dans l’administration, la santé, l’édu
 | 6 | Données. Le système a-t-il été entraîné sur des données recueillies avec le consentement éclairé des personnes concernées ? | Obligatoire |
 | 7 | Le système ne collecte-t-il que les données personnelles nécessaires ? | Obligatoire |
 | 8 | Peut-on refuser le recours à l’IA et s’adresser à un membre du personnel ? | Obligatoire pour les services publics |
-| 9 | A-t-on évalué les effets sur la société à 10 ans et sur au moins 100 ans, en précisant ce qui reste imprévisible ? | Recommandé |
+| 9 | A-t-on évalué les effets sur la société à 10 ans et sur au moins 100 ans, en précisant ce qui reste imprévisible ? Si aucun effet durable n’est prévu, sur quoi repose cette conclusion ? | Obligatoire |
 | 10 | Des experts indépendants peuvent-ils auditer les algorithmes sous des garanties de confidentialité ? | Obligatoire lorsque les droits et libertés sont en jeu |
 
 La mise en service exige un « oui » étayé pour chaque critère obligatoire applicable. En cas de réponse négative ou de données insuffisantes, la commission précise ce qui doit être corrigé ou vérifié avant le prochain examen.
