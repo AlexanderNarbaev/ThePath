@@ -3,14 +3,14 @@ lang: es
 module_number: 12
 title: "Biblioteca de la Espiral"
 subtitle: "Bibliografía comentada"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Por dónde empezar
 
-¿Quién debería gestionar el taller de la comunidad? Para preparar esa conversación, abre *El gobierno de los bienes comunes*, de Elinor Ostrom. Si el debate gira en torno a lo que una mayoría puede decidir por todos, prueba con Tocqueville. Encontrarás a ambos en la sección 2.
+En el taller hay una sola máquina para todos. La mayoría vota cerrar a las seis. Dos socios trabajan hasta las siete. ¿Qué comparten ahora en igualdad de condiciones? Lee a Ostrom sobre los bienes comunes junto a Tocqueville sobre el poder de la mayoría (apartado 2). Compara sus argumentos con [los límites de la mayoría](/es/modules/0-canon/#canon-majority) en el Canon.
 
-Los autores de esta biblioteca discrepan entre sí y también con la Espiral. Los números al final de cada entrada indican en qué módulos puedes encontrar temas para debatir. La sección 20 propone tres rutas de lectura.
+Los autores discrepan entre sí y con la Espiral. Los números tras cada reseña remiten a módulos. El apartado 20 propone tres recorridos.
 
 **Cómo poner a prueba un argumento convincente**
 
@@ -50,7 +50,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 - **Jürgen Habermas. Facticidad y validez.** Su teoría discursiva del derecho y la democracia ofrece argumentos a favor de las asambleas ciudadanas y la democracia deliberativa. *Módulos 8 y 11.*
 
-- **Elinor Ostrom. El gobierno de los bienes comunes.** Cómo se organizan las comunidades para gestionar recursos compartidos sin privatizarlos ni ceder su control al Estado. *Módulos 7 y 8.*
+- **Elinor Ostrom. El gobierno de los bienes comunes.** ¿Cómo acuerdan las reglas de acceso quienes comparten un recurso? ¿Quién se queda con la llave del taller? *Módulos 7 y 8.*
 
 - **Gabriel Almond y Sidney Verba. La cultura cívica.** Estudio de las actitudes políticas y los valores que favorecen la estabilidad de una democracia. *Módulos 8 y 10.*
 
@@ -118,7 +118,7 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 ## 8. Cooperación, sociocracia y autogobierno
 
-- **Robert Axelrod. La evolución de la cooperación.** Un estudio clásico de teoría de juegos sobre cómo surge la cooperación cuando se repite el dilema del prisionero. *Módulo 8.*
+- **Robert Axelrod. La evolución de la cooperación.** ¿Cómo surge la cooperación al repetirse el dilema del prisionero? Examina el [contraejemplo del capítulo 4](/es/treatise/#objection-4). ¿A quién perjudica la cooperación entre opresores? *Módulo 8.*
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making.** Cómo alcanza un grupo el consentimiento una vez resueltas las objeciones razonadas. *Módulo 8.*
 
@@ -250,13 +250,13 @@ Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la
 
 ## 20. Tres rutas de lectura
 
-**Lo esencial en un mes.** Dedica una semana a cada libro. Empieza con la *Ética a Nicómaco* de Aristóteles y sigue con *El hombre en busca de sentido* de Frankl. Reserva las últimas dos semanas para *El gobierno de los bienes comunes* de Ostrom y *La evolución de la cooperación* de Axelrod.
+**Cuatro semanas sobre cooperación.** Un libro por semana. Lee la *Ética a Nicómaco* de Aristóteles y *El hombre en busca de sentido* de Frankl con una pregunta. ¿Qué sigue dependiendo de mí en circunstancias difíciles? Vuelve al taller con *El gobierno de los bienes comunes* de Ostrom y *La evolución de la cooperación* de Axelrod. ¿Qué se arreglaría intercambiando turnos y qué quedaría sin resolver?
 
-**Para mentores.** Lee a Rosenberg sobre la comunicación, a Zehr sobre la justicia restaurativa y a van der Kolk sobre el trauma. Termina con *Pedagogía del oprimido* de Freire. Después de cada libro, lleva un caso ficticio a la Asamblea de la Razón para debatirlo.
+**Para mentores.** Lee a Rosenberg sobre la comunicación, a Zehr sobre la justicia restaurativa y a van der Kolk sobre el trauma. Termina con *Pedagogía del oprimido* de Freire. Después de cada libro, lleva un caso ficticio a la Asamblea de la Razón para debatirlo. Prueben con [el caso de la nota privada](/es/modules/10-education/). ¿Quién decide si el alumno se reúne con el profesor?
 
-**Para quienes trabajan en el servicio público.** Empieza por Walzer y los límites al uso de la fuerza. Sigue con Rawls y su teoría de la justicia. Después compara el análisis de los abusos de poder de Arendt con el estudio del autogobierno de Ostrom.
+**Para quienes trabajan en el servicio público.** Empieza por Walzer y los límites al uso de la fuerza. Sigue con Rawls y su teoría de la justicia. Después compara el análisis de los abusos de poder de Arendt con el estudio del autogobierno de Ostrom. ¿Quién puede detener la ejecución de una orden? Compara tu respuesta con [el apartado 8 del Canon](/es/modules/0-canon/#canon-state).
 
-Lleva a la reunión una idea con la que discrepes y anota la página donde los demás puedan encontrarla.
+Lleva una página con la que discrepes. Pide que otra persona defienda al autor. Intercambien los papeles y anoten qué le pediría ahora cada uno a la regla sobre la llave.
 
 ## Preguntas frecuentes
 
@@ -271,5 +271,3 @@ Elige una pregunta que te plantees en tu vida diaria. Si quieres debatir las con
 ### 3. ¿Hay autores de tradiciones no occidentales?
 
 Las secciones 12 a 16 reúnen saberes indígenas y autores de África, Asia, Rusia y América Latina. Prueba a leer a Sen junto con Tutu. ¿Cómo entiende cada uno la justicia cuando ya se ha causado un daño?
-
-*Este documento forma parte de la Espiral de la Conciencia. Cuando lo compartas, incluye un enlace al conjunto completo de módulos.*

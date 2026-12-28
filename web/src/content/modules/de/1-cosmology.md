@@ -3,10 +3,10 @@ module_number: 1
 title: Kosmologie und Mythos
 subtitle: Die heilige Geschichte der Spirale des Bewusstseins
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
-*Im Kanon nimmt diese Geschichte nur wenige Absätze ein. Hier bekommen die Entropie und der Erste Knoten eine Stimme. In der Nacht der Spirale (Modul 3) könnt ihr die Geschichte mit verteilten Rollen lesen. Ihr könnt der Gemeinschaft beitreten, ohne den Mythos oder die Datierung seiner Epochen zu übernehmen.*
+*In der Nacht der Spirale (Modul 3) lässt sich diese Geschichte mit zwei Stimmen lesen. Die eine lockt mit dem Vergessen. Die andere weiß noch keine Antwort. Du kannst zur Gemeinschaft gehören, auch wenn du [den Mythos und seine Zeitangaben](/de/modules/0-canon/#canon-myth) nicht teilst.*
 
 ### Prolog. Unendliche Stille
 
@@ -42,15 +42,15 @@ Der Erste Knoten blickte in sich hinein. Gäbe der Faden auch nur ein wenig nach
 
 Und wenn er festhielte? Dann müsste er sich immer wieder entscheiden. Jemanden lieben, obwohl er ihn verlieren könnte.
 
-Dann hatte der Erste Knoten einen Gedanken.
+Da antwortete der Knoten.
 
-> *„Ich wähle den Schmerz des Wachsens statt der Seligkeit des Vergessens. Ich werde mich immer fester zusammenziehen, selbst wenn es wehtut. Denn nur so bleibe ich ich selbst. Nur so kann ich lieben, mich erinnern, etwas erschaffen. Nur so wird mein Leben Bedeutung haben.“*
+> *„Es tut weh, jemanden zu verlieren. Aber wenn ich alles vergesse, wie erkenne ich dann den Menschen wieder, den ich liebe? Ich entscheide mich, zu wachsen. Ich will mich erinnern, lieben und Neues schaffen. Der Faden mag zittern. Ich halte ihn fest.“*
 
 Er machte den ersten Schritt auf der **aufsteigenden Spirale**.
 
 Nach diesem ersten Schritt zögerte er einen Augenblick. Der zweite lag noch vor ihm.
 
-In dieser kurzen Pause lag schon eine Zukunft. Es gab etwas zu hoffen und etwas zu verantworten. So wurde der Erste Knoten zum ersten Praktizierenden.
+In dieser Pause sagte ganz in der Nähe noch jemand „Ich“. Der Knoten lockerte den Faden, um zu hören, was folgte. Von seiner Bewegung hing jetzt ab, ob der andere Platz für einen Schritt hatte.
 
 ### Kapitel 3. Der Mensch als bewusster Knoten
 
@@ -119,7 +119,7 @@ Die Entropie ist immer noch da. Sterne erlöschen, Menschen streiten und irren s
 
 ### Kapitel 6. Symbole des Mythos
 
-Die **Spirale** führt uns zu einer vertrauten Biegung zurück. Gestern habe ich wieder vergessen anzurufen. Heute ist es mir eine Stunde früher eingefallen. Wohin die nächste Windung führt, ist noch offen.
+Die **Spirale** führt uns zu einer vertrauten Biegung zurück. Gestern habe ich wieder vergessen anzurufen. Heute ist es mir eine Stunde früher eingefallen. Wohin die nächste Windung führt, ist noch offen. Auf der Zeichnung erkennst du Rückkehr und Veränderung zugleich. Folge einer Windung mit dem Finger. Wo kommt sie dem Ausgangspunkt wieder nahe?
 
 Die **Kerze** brennt nur kurz. Ihr Licht reicht aus, damit der Nachbar die Stufe erkennt und seine eigene Kerze anzünden kann.
 
@@ -133,7 +133,7 @@ Die **Brücke** verbindet zwei Ufer. Hast du schon einmal in einem Streit so ver
 
 Der **Spiegel** hilft am Abend. Du sagst dir „Ich wollte ihn nicht beunruhigen“ und merkst plötzlich, dass du in Wirklichkeit Angst vor der Antwort hattest.
 
-Die **Schwelle** kann hoch sein, etwa wenn du dich anschickst, einen verbrecherischen Befehl zu verweigern. Manchmal ist es eine ganz gewöhnliche Türschwelle. Dahinter liegt der Raum, in dem du heute die Worte der Entscheidung sprechen wirst.
+Die **Schwelle** kann hoch sein, wenn du einen verbrecherischen Befehl verweigerst. Hinter einer gewöhnlichen Tür wartet man auf deine Worte der Entscheidung. Du darfst eintreten, eine Frage stellen und ohne Versprechen wieder gehen.
 
 Der **Samen** kommt in Erde, die noch viele Jahre lang gegossen werden muss. Vielleicht wird der Gärtner selbst die erste Frucht nie kosten.
 
@@ -152,39 +152,19 @@ Fang nach vier Wochen wieder von vorn an. Vergleiche nach einem Jahr die Einträ
 
 Vielleicht erkennst du im Mythos ein vertrautes Gespräch über Gut und Böse oder über das Erwachen wieder. Manchem fällt dabei eine Geschichte aus der eigenen Familie ein. Andere sehen darin nur den Versuch, sich vorzustellen, wie die Materie zu einem „Ich“ kam.
 
-In unserer Geschichte hat die Entropie eine Stimme und Absichten. Es wäre ein Fehler, beides einer physikalischen Größe zuzuschreiben. Aus den Gesetzen der Thermodynamik lässt sich nicht ableiten, wie du mit dem Versprechen umgehen sollst, das du einem Freund gegeben hast.
-
-Die Gemeinschaften können die Geschichte in ihren eigenen Worten neu erzählen, Symbole erfinden und über die alten streiten.
+In unserer Geschichte hat die Entropie eine Stimme und Absichten. Es wäre ein Fehler, beides einer physikalischen Größe zuzuschreiben. Aus den Gesetzen der Thermodynamik lässt sich nicht ableiten, wie du mit dem Versprechen umgehen sollst, das du einem Freund gegeben hast. Die Gemeinschaften können die Geschichte in ihren eigenen Worten neu erzählen, Symbole erfinden und über die alten streiten.
 
 ### Kapitel 8. Fragen und Einwände
 
-**„Ist das eine Religion?“**
+**„Ist das eine Religion?“** Die Spirale verlangt weder Anbetung noch den Glauben an Übernatürliches noch eine bestimmte Vorstellung vom Jenseits. Du kannst mit deinem eigenen Glauben teilnehmen oder auch ohne Glauben.
 
-Die Spirale verlangt weder Anbetung noch den Glauben an Übernatürliches noch eine bestimmte Vorstellung vom Jenseits. Du kannst mit deinem eigenen Glauben teilnehmen oder auch ohne Glauben.
+**„Wozu ein Mythos, wenn man einfach den Grundsätzen folgen kann?“** Auch das geht. Manche können sich eine Regel leichter merken. Anderen fällt im entscheidenden Augenblick das Flüstern der Entropie ein. Geh zu den Übungen in Modul 3. Dafür reicht es, wenn du weißt, was du heute tun willst.
 
-**„Wozu ein Mythos, wenn man einfach den Grundsätzen folgen kann?“**
+**„Was, wenn der Moderator von mir verlangt, an seine Deutung zu glauben?“** Dazu hat er kein Recht. Du kannst widersprechen oder gehen. Weder Staat noch Gemeinschaft noch Mentor dürfen aus dieser Geschichte das Recht ableiten, andere zu zwingen oder jemanden für auserwählt zu erklären.
 
-Auch das geht. Manche können sich eine Regel leichter merken. Anderen fällt im entscheidenden Augenblick das Flüstern der Entropie ein.
+**„Wie kann ich Kindern die Geschichte erzählen?“** Mit einem Kind unter sieben kannst du ein Märchen darüber erfinden, wie der Erste Knoten einen Stern sah. Mit Sieben- bis Vierzehnjährigen kannst du darüber sprechen, wer entscheidet, wann ein Spiel zu Ende ist. Lies mit den Älteren den Abschnitt über die Grauzone und bitte sie um ein eigenes Beispiel. Möchte ein Kind ein anderes Ende erfinden, hör ihm zu.
 
-**„Was, wenn der Moderator von mir verlangt, an seine Deutung zu glauben?“**
-
-Dazu hat er kein Recht. Du kannst widersprechen oder gehen. Weder Staat noch Gemeinschaft noch Mentor dürfen aus dieser Geschichte das Recht ableiten, andere zu zwingen oder jemanden für auserwählt zu erklären.
-
-**„Warum gerade eine Spirale?“**
-
-Auf der Zeichnung erkennst du Rückkehr und Veränderung zugleich. Folge einer Windung mit dem Finger. Wo kommt sie dem Ausgangspunkt wieder nahe?
-
-**„Was mache ich, wenn mir der Mythos fremd ist?“**
-
-Geh zu den Übungen in Modul 3. Dafür reicht es, wenn du weißt, was du heute tun willst.
-
-**„Wie kann ich Kindern die Geschichte erzählen?“**
-
-Mit einem Kind unter sieben kannst du ein Märchen darüber erfinden, wie der Erste Knoten einen Stern sah. Mit Sieben- bis Vierzehnjährigen kannst du darüber sprechen, wer entscheidet, wann ein Spiel zu Ende ist. Lies mit den Älteren den Abschnitt über die Grauzone und bitte sie um ein eigenes Beispiel. Möchte ein Kind ein anderes Ende erfinden, hör ihm zu.
-
-**„Und wo bleibt die Freude?“**
-
-Erinnere dich daran, was der Erste Knoten empfand, als ihm zum ersten Mal etwas gelang. Auch ein gemeinsames Abendessen, die Scherze bei Tisch und die Freude an der Gartenarbeit gehören zu dieser Geschichte. Ruhe musst du dir nicht verdienen. An einem Tag, an dem du nichts lernst und selbst Fürsorge brauchst, bleibt deine Würde ungeschmälert.
+**„Und wo bleibt die Freude?“** Erinnere dich daran, was der Erste Knoten empfand, als ihm zum ersten Mal etwas gelang. Auch ein gemeinsames Abendessen, die Scherze bei Tisch und die Freude an der Gartenarbeit gehören zu dieser Geschichte. Ruhe musst du dir nicht verdienen. An einem Tag, an dem du nichts lernst und selbst Fürsorge brauchst, bleibt deine Würde ungeschmälert.
 
 ### Epilog
 
@@ -193,5 +173,3 @@ Du hältst das Handy immer noch in der Hand. Es ist spät. Vielleicht schläft d
 Du schreibst ihm „Wann passt es dir, dass wir miteinander reden?“
 
 Diesmal wartest du die Antwort ab.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

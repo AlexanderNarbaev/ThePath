@@ -3,20 +3,12 @@ lang: fr
 module_number: 11
 title: Synthèse globale
 subtitle: Dialogue des civilisations, Ubuntu et sobornost
-version: '1.1'
+version: "3.0"
 ---
 
 ## Une rivière, deux cartes
 
 Imaginez que les habitants de deux pays dressent ensemble la carte des frayères d’une rivière frontalière. Les chercheurs souhaitent publier les données pour que leurs collègues puissent vérifier leurs conclusions. Les pêcheurs craignent que les coordonnées précises n’attirent des braconniers. Les deux parties ont besoin de la carte. Le désaccord surgit au moment de décider qui pourra la voir.
-
-### Modules connexes
-
-- Le module 0 (Canon) fixe les limites éthiques que les participants de la Spirale s’engagent à respecter.
-- Module 5 (Conflits) — les cercles de réconciliation comme modèle de dialogue.
-- Module 6 (Technologies et éthique) — colonialisme numérique et souveraineté des données.
-- Module 8 (Politique) — subsidiarité, assemblées citoyennes, État éthique.
-- Module 13 (Projet de civilisation) — relations internationales et Conseil de l’avenir.
 
 ## Section 1. De l’universalisme et de l’isolement au dialogue des civilisations
 
@@ -35,9 +27,7 @@ Une partie peut décider d’avance que ses règles valent pour tout le monde. �
 
 ### 2.1. Ubuntu
 
-On traduit souvent l’expression zouloue « Umuntu ngumuntu ngabantu » par « C’est à travers les autres que l’on devient humain ». Dans la tradition sud-africaine de l’Ubuntu, la Spirale se reconnaît dans cette idée simple. Quand j’humilie quelqu’un, j’amenuise ma propre humanité.
-
-En négociation, cela invite à se demander qui paiera le prix de la décision. Dans un débat sur des sanctions, par exemple, écoutons les personnes dont l’approvisionnement en médicaments risque d’être interrompu.
+On traduit souvent l’expression zouloue « Umuntu ngumuntu ngabantu » par « C’est à travers les autres que l’on devient humain ». Dans la tradition sud-africaine de l’Ubuntu, la Spirale se reconnaît dans cette idée simple. Quand j’humilie quelqu’un, j’amenuise ma propre humanité. En négociation, cela invite à se demander qui paiera le prix de la décision. Dans un débat sur des sanctions, par exemple, écoutons les personnes dont l’approvisionnement en médicaments risque d’être interrompu.
 
 ### 2.2. Sobornost
 
@@ -51,13 +41,11 @@ Le représentant des pêcheurs est prêt à signer l’accord. Une famille s’y
 
 ### 3.1. La vision à deux yeux (Two-Eyed Seeing)
 
-Albert Marshall, aîné du peuple mi’kmaq, expliquait le principe de l’*Etuaptmumk* (Two-Eyed Seeing) par l’image des deux yeux. L’un voit les forces des savoirs autochtones. L’autre s’appuie sur les forces des modes de connaissance occidentaux. Ensemble, ils peuvent servir le bien commun.
-
-Voici comment appliquer cette idée à la rivière. Les chercheurs montrent où et quand ils ont prélevé des échantillons. Les pêcheurs indiquent comment le lit de la rivière a changé au fil des ans. Si les informations divergent, vérifiez qu’elles portent sur la même saison et le même bras de la rivière.
+Albert Marshall, aîné du peuple mi’kmaq, expliquait le principe de l’*Etuaptmumk* (Two-Eyed Seeing) par l’image des deux yeux. L’un voit les forces des savoirs autochtones. L’autre s’appuie sur les forces des modes de connaissance occidentaux. Ensemble, ils peuvent servir le bien commun. Voici comment appliquer cette idée à la rivière. Les chercheurs montrent où et quand ils ont prélevé des échantillons. Les pêcheurs indiquent comment le lit de la rivière a changé au fil des ans. Si les informations divergent, vérifiez qu’elles portent sur la même saison et le même bras de la rivière.
 
 ### 3.2. Le tressage des savoirs (Braiding) entre États
 
-Tresser les savoirs, c’est décider ensemble comment confronter les sources et quelles conclusions on peut tirer de chacune.
+Décidez ensemble de ce que chaque source permet de conclure. Le récit d’un pêcheur peut guider le prochain prélèvement. Le résultat ne donne à lui seul aucun droit de publier l’emplacement du lieu de pêche.
 
 | Étape | Actions |
 |-------|---------|
@@ -72,7 +60,7 @@ Tresser les savoirs, c’est décider ensemble comment confronter les sources et
 ### 3.3. Pratiques interdites
 
 - Extraction de connaissances sans consentement et sans juste rémunération.
-- Publier des résultats sans en reconnaître les coauteurs.
+- S’attribuer seul un travail collectif ou nommer un coauteur sans son accord.
 - Imposer la méthode d’une partie comme la seule qui soit scientifique.
 
 ## Section 4. Un Conseil des civilisations auprès de l’ONU, une proposition de la Spirale
@@ -81,7 +69,7 @@ Plusieurs peuples d’un même pays peuvent avoir des vues différentes sur la r
 
 ### 4.1. Statut et composition
 
-- **Statut.** Organe consultatif auprès de l’Assemblée générale, le Conseil pourrait procéder à des évaluations éthiques et publier ses rapports. Il n’aurait aucun droit de veto sur les résolutions du Conseil de sécurité.
+- **Statut.** Le Conseil pourrait soumettre à l’Assemblée générale un avis éthique sur les projets et le publier avec les objections de la minorité.
 - **Composition.** Les participants définiraient ensemble la représentation des régions, des traditions culturelles et religieuses et des peuples autochtones. Une seule personne ne peut parler au nom de tous les peuples d’un continent.
 - **Critères de représentation.** Des réseaux d’universités, d’instituts culturels et de responsables spirituels reconnus de chaque région proposeraient les délégués. Les fonctionnaires de l’État ne pourraient pas exercer ce mandat.
 
@@ -94,14 +82,16 @@ Plusieurs peuples d’un même pays peuvent avoir des vues différentes sur la r
 
 ### 4.3. Limites
 
-Le Conseil formule des recommandations et publie ses conclusions. Il ne peut ni autoriser le recours à la force, ni opposer un veto aux décisions du Conseil de sécurité, ni contraindre les parties à un accord.
+Même unanime, le Conseil ne pourrait ni autoriser le recours à la force, ni opposer son veto à une décision du Conseil de sécurité, ni imposer un accord aux parties.
 
 ## Section 5. Protocoles de synthèse des savoirs entre États
 
 Ces protocoles peuvent être utilisés lors de la conclusion d’accords bilatéraux et multilatéraux dans les domaines de la science, de l’écologie, de la technologie et de la culture.
 
 ### Protocole 1. Reconnaître les injustices historiques avant de commencer
+
 Avant tout projet, les parties reconnaissent publiquement trois éléments.
+
 - Les faits de colonialisme, de génocide, d’esclavage et de répression culturelle qui ont marqué leurs relations.
 - Les inégalités actuelles de moyens et de pouvoir.
 - Leur devoir de ne pas profiter d’une position dominante pour imposer des décisions.
@@ -112,14 +102,17 @@ Avant tout projet, les parties reconnaissent publiquement trois éléments.
 - Discutez de ce qui peut être vérifié et de ce qui reste inconnu. L’égalité du droit de parole ne garantit pas une égale exactitude des informations.
 
 ### Protocole 3. Tresser les résultats
+
 - Les résultats sont publiés dans les langues de toutes les parties.
 - Les participants peuvent partager leurs découvertes par le biais d’articles, de rapports oraux, de cartes, de cérémonies ou de journaux vidéo.
-- Les participants sont coauteurs des travaux et partagent les droits de propriété intellectuelle.
+- Consignez la qualité de coauteur et les droits de propriété intellectuelle partagés. Demandez qui souhaite signer de son nom et qui préfère que seule sa communauté soit citée.
 
 ### Protocole 4. Droit de quitter le projet et de retirer ses données
+
 Avant la collecte, convenez de la manière de quitter le projet et de retirer son autorisation pour les utilisations futures des documents. Précisez qui effacera les copies de travail et qui cette personne préviendra. Une carte publiée peut déjà avoir été copiée. Personne ne peut donc promettre le retrait de tous les exemplaires.
 
 ### Protocole 5. Réfléchir régulièrement aux rapports de pouvoir
+
 Tous les 6 à 12 mois, les participants discutent ouvertement de deux questions. Le projet reproduit-il les anciennes hiérarchies ? Les voix des moins influents sont-elles étouffées ?
 
 ## Section 6. Organiser une réunion
@@ -146,13 +139,15 @@ Avant de lancer un projet entre cultures ou États, vérifiez ces points.
 
 ## Section 8. Un accord possible pour la carte de la rivière
 
-La carte publique indique les tronçons de rivière à protéger, sans coordonnées précises. La deuxième carte est conservée dans les conditions convenues par les propriétaires des données. Toute personne chargée d’une vérification peut demander à la consulter pour une tâche précise. Les relevés dont la transmission n’a pas été autorisée par la personne qui les a fournis ne figurent sur aucune des deux cartes. Si un pêcheur donne son accord et que sa famille s’y oppose, omettez le lieu de pêche sur les deux cartes tant que vous ignorez qui peut en autoriser la divulgation. En cas de pollution de la rivière, avertissez les habitants sans attendre.
+**Carte publique.** Indiquez les tronçons à protéger. Retirez les coordonnées et vérifiez qu’aucune légende de photo ne révèle le lieu de pêche.
+
+**Carte de vérification.** Les détenteurs des données fixent les conditions de conservation. La personne chargée de la vérification demande un accès pour une tâche précise. Sans accord de transmission, une observation ne figure sur aucune carte. Si le pêcheur accepte et que sa famille s’y oppose, omettez le lieu sur les deux cartes tant qu’on ignore qui peut donner son accord. Signalez sans délai toute pollution sans révéler le lieu de pêche.
 
 ## Questions fréquemment posées (FAQ)
 
 ### 1. « La Spirale ne cherche-t-elle pas à imposer des valeurs occidentales à d’autres cultures ? »
 
-Le risque existe si les organisateurs exigent d’emblée que tous adoptent le vocabulaire et les conclusions de la Spirale. On peut s’entendre pour protéger la rivière sans partager la même conception de la conscience. Les trois interdits restent obligatoires pour les Adeptes de la Spirale.
+Prenez la carte. La famille de pêcheurs a-t-elle pu modifier les conditions de publication ou lui a-t-on simplement traduit une décision déjà prise ? On peut protéger la rivière sans partager la conception de la conscience que défend la Spirale. Ses membres restent tenus de respecter les trois interdits.
 
 ### 2. « Comment concilier l’Ubuntu et la sobornost avec la liberté individuelle ? »
 
@@ -160,10 +155,8 @@ La Spirale propose un critère pratique. Peut-on contredire un représentant de 
 
 ### 3. « Que faire des pratiques culturelles qui enfreignent les interdits de la Spirale ? »
 
-La tradition ne justifie aucune violation des interdits. La torture et la réduction en esclavage sont interdites sans exception. On ne peut tuer intentionnellement que pour protéger sa propre vie ou celle d’autrui face à une menace directe, imminente et avérée. Tout recours à la force létale doit ensuite faire l’objet d’un examen public. Protégez la personne en danger sans attendre un accord général. Donnez la parole aux personnes concernées pour discuter des changements si elles le souhaitent et peuvent le faire sans risque.
+[La tradition ne justifie aucune violation des interdits](/fr/modules/0-canon/#canon-limits). La torture et la réduction en esclavage sont interdites sans exception. On ne peut tuer intentionnellement que pour protéger sa propre vie ou celle d’autrui face à une menace directe, imminente et avérée. Tout recours à la force létale doit ensuite faire l’objet d’un examen public. Protégez la personne en danger sans attendre un accord général. Donnez la parole aux personnes concernées pour discuter des changements si elles le souhaitent et peuvent le faire sans risque.
 
 ### 4. « Un Conseil des civilisations auprès de l’ONU, n’est-ce pas une utopie ? »
 
 L’ONU a déjà l’expérience des organes consultatifs. Son Instance permanente sur les questions autochtones conseille le Conseil économique et social. Pour le Conseil proposé ici, une question reste ouverte. Comment choisir et révoquer les représentants en cas de désaccord au sein d’une même tradition ?
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

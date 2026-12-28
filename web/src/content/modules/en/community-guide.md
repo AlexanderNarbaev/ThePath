@@ -5,6 +5,7 @@ subtitle: "From First Gathering to Sustainable Network — A Practical Guide"
 lang: en
 audience: "Mentors, coordinators, everyone"
 path: mentor
+version: "3.0"
 ---
 
 ## Getting started
@@ -35,9 +36,9 @@ For a short trial, pick one task and agree on how anyone can opt out. Open the [
 
 ## A two-hour first meeting
 
-The introductory meeting and the ceremony for joining as a Follower each take two hours. They are separate occasions. Guests may listen, skip the exercises and leave. To become a Follower, a person learns about rights and duties, asks questions and freely expresses the Words of Choice in a way accessible to them. Allow time for doubts. Silence, helping out or receiving help never makes someone a member.
+End by asking whether people want to meet again. A guest is free to listen and leave. Silence, helping make tea or accepting a cup never counts as consent to join.
 
-Before you leave, decide whether to meet again. Nobody has to join. A Sympathizer accepts the two axioms in their practical sense and the three prohibitions. The three minutes of daily practice are optional. Becoming a Practitioner is a separate, voluntary choice involving a 48-hour in-depth ceremony and the four commitments in Section 5 of the Canon (Module 0).
+The introduction and the simple ceremony to join as a Follower are separate two-hour meetings. Discuss [rights and commitments](/en/modules/0-canon/#canon-join) before anyone joins. Leave time for questions and room to decline. People express the Words of Choice freely, in whatever way they can. Only a Practitioner opts for the 48-hour initiation and four additional commitments.
 
 ### Agenda Template
 
@@ -69,7 +70,7 @@ If you run out of time, jot down an open question for next time.
 
 Anyone who wants to can try three exercises from Module 3 together.
 - **Morning Intention** (adapted: "What intention do I bring to this community?")
-- **Digital Shield** (adapted: a minute of silence without phones)
+- Digital Shield. Put your phone aside for a minute if you can. Stay reachable in an emergency.
 - **Evening Reflection** (adapted: "What am I taking away from this meeting?")
 
 Use the remaining seven minutes to hear from anyone who wants to share impressions.
@@ -106,11 +107,15 @@ These time limits apply to meeting roles. Anyone can try a role or turn it down.
 
 ### Reaching agreement
 
-Write down the proposal, take questions and hear objections. Suppose you plan to meet on Wednesdays but the person with the key works late on Wednesdays. Consider another day, or find someone else who can also hold a key. Ask again what obstacles remain. When there are no reasoned objections, the proposal passes.
+For routine matters within your authority, try the [procedure in Module 8](/en/modules/8-politics/). The hall is free on Wednesdays but the keyholder works late. Find a second keyholder or switch days. Ask if any reasoned objections remain. If none do, record the agreement. An absent person’s silence does not commit them to unlocking the hall.
 
 ### When you need an assembly and a council
 
-In an established community the general assembly formalizes the admission of new members. Where there is no assembly yet, the first people joining hold a founding assembly themselves. The general assembly approves the budget, elects the council and can recall its members. It usually meets monthly. One third of members can request an extraordinary meeting. Changing the charter requires a quorum of two thirds of the membership. Each Follower and Practitioner has one vote unless their voting rights have been suspended under Module 2. Everyone retains the right to object, be heard, present a defense and appeal. You can discuss the rules at an open meeting without wearing a symbol. Mentors have no veto.
+In an established community the general assembly formalizes the admission of new members. Where there is no assembly yet, the first people joining hold a founding assembly themselves.
+
+The general assembly approves the budget, elects the council and can recall its members. It usually meets monthly. One third of members can request an extraordinary meeting. Changing the charter requires a quorum of two thirds of the membership.
+
+[Each Follower and Practitioner has one vote unless their voting rights have been suspended under Module 2.](/en/modules/0-canon/#canon-voice) Everyone retains the right to object, be heard, present a defense and appeal. You can discuss the rules at an open meeting without wearing a symbol. Mentors have no veto.
 
 The council has three to five members. Each serves for one to two years, with no consecutive terms. The council handles business between meetings within the approved budget (Module 8, Section 9). Expulsion and appeals follow the separate procedure in Module 5, Section 8.
 
@@ -164,7 +169,7 @@ Each community makes its own decisions. If communities disagree, invite an indep
 | **Coworking / café** | 5–15 | Convenient, coffee, projector | Noise, someone else's space |
 | Online (Zoom, Jitsi) | Any | People can join from anywhere. Recording is possible with everyone’s consent. | Screen fatigue, poor connections |
 
-Consider meeting at home first. It is inexpensive, informal and simple to arrange. Once you run out of room, you could rent a hall and split the cost.
+Before inviting people, walk from the bus stop to the table. Who can’t climb the stairs or afford a share of the rent? Change venues or offer a way to participate from home. Hosts, too, can say they can’t have guests today.
 
 ### Shared Resources
 
@@ -193,7 +198,7 @@ For the first six months, a chat, calendar and notes may be all you need.
 | **Active member burnout** | "I'm carrying everything," resentment, departure | Rotate roles and plan time off and cover in advance, without blaming anyone for needing a break |
 | **Disagreements about direction** | Arguments about "where we're going" | Gathering of Reason with facilitation, consent |
 | Personal conflict | Two people can no longer share a room | Speak to them separately and check if meeting is safe (Module 5) |
-| **"Eternal guest"** | Someone attends but doesn't engage | Don't push. Participation is voluntary. Accept it. |
+| Listening only | A guest comes to listen | Respect that choice. Offer a task if asked |
 | **Attendance drop** | Was 10, now 3 | Normal. Don't panic. Ask those who left "why?" without reproach. |
 | **Dominance** | One voice is always loudest | Let everyone finish speaking. Arrange independent review of complaints about the facilitator and protect anyone who speaks up from pressure |
 | Disappointment | “I thought it would be different” | Talk openly about the gap between expectations and what actually happened. |
@@ -234,7 +239,7 @@ Ask neighbors what would help. Pick one project and set a date.
 | **Cleanup** | Clean a park, yard, riverbank | Gloves, bags, 2 hours |
 | **Repair Café** | Free repair of neighbors' belongings | Tools, skills |
 | **Skill-sharing** | Free mini-lessons: languages, programming, crafts | Members' knowledge |
-| **Childcare co-op** | Shared childcare, babysitting exchange | Trust, scheduling |
+| Shared childcare | Parents agree who takes over care and when | [Specific training](/en/modules/10-education/), consent and a schedule |
 | **Support for older neighbors** | Groceries, medicine, conversation for lonely neighbors | Coordination, transport |
 
 ### What to ask a local lawyer
@@ -266,4 +271,4 @@ Go back to the notes from your first meeting. Which plans still appeal? If other
 
 ## A note for newcomers
 
-At an open meeting, you can listen, ask awkward questions or leave without explanation. The community requires no religious belief, obedience to mentors or political support. The Spiral doesn't field candidates. Section 5 of the Canon explains how to join and what rights members have.
+You can say “I’m just here to listen today” or “I’m leaving.” No explanation is needed. You can still seek help or file a complaint after you leave. No one may demand faith, obedience to a mentor or political support. The Spiral does not nominate candidates.

@@ -3,26 +3,18 @@ module_number: 7
 title: Économie
 subtitle: Secteur coopératif et fonds souverains à long terme
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
 ## Comment gérer l’argent commun
 
 Après une inondation, une famille demande un prêt sans intérêt pour réparer son logement. L’atelier demande de l’argent pour une nouvelle machine. À l’assemblée, on découvre que les deux dépenses devaient être couvertes par la même réserve.
 
-Ce désaccord est plus facile à régler avant la collecte. Notez à quoi les gens contribuent, qui peut autoriser une dépense et où consulter le compte rendu. Les contributions au fonds commun sont volontaires. Le droit de participer aux décisions ne dépend pas de la somme versée.
-
-### Modules connexes
-
-- Module 0 (Canon) — axiomes, interdits, principes.
-- Module 4 (Résilience) — plans de crise, stocks de réserve.
-- Module 8 (Politique) — sociocratie, assemblées citoyennes, prise de décision.
-- Module 11 (Synthèse globale) — Ubuntu, vision à deux yeux (Two-Eyed Seeing), économie du bien commun.
-- Module 13 (Projet de civilisation) — économie à l’échelle de l’État.
+Avant la collecte, distinguez [réserves d’urgence](/fr/modules/4-resilience/), prêts et subventions. La famille doit savoir qui peut accorder le prêt, et l’atelier, qui statue sur sa demande et où consulter les comptes. Les contributions sont libres. Elles n’achètent pas de [voix supplémentaire](/fr/modules/0-canon/#canon-voice).
 
 ## Section 1. Comment coexistent trois secteurs de l’économie
 
-Dans le modèle de la Spirale, ces trois formes d’activité économique peuvent coexister dans une même rue.
+Une rue peut abriter une bibliothèque, une boulangerie coopérative et un commerce privé. Que partage-t-on et qui décide dans chaque cas ? Ubuntu et Two-Eyed Seeing offrent différents regards sur [le bien commun](/fr/modules/11-synthesis/).
 
 | Secteur | Ce qu’il comprend | Forme de propriété | Exemples |
 |--------|------------------|-------------------|----------|
@@ -36,9 +28,9 @@ La Spirale soutient l’initiative privée et le profit à condition que l’ent
 
 ### 2.1. Pourquoi les coopératives ?
 
-Dans la coopérative de travailleurs proposée, les travailleurs gèrent eux-mêmes l’entreprise.
+Qu’est-ce qui change pour un salarié qui acquiert une part ?
 
-- Les travailleurs sont copropriétaires de l’entreprise et détiennent des parts sociales.
+- Dans ce modèle, les travailleurs sont copropriétaires et dirigent ensemble l’entreprise.
 - Le profit est distribué en fonction du travail et de la participation, et non uniquement en fonction du capital.
 - La gestion est démocratique. À l’assemblée générale, chaque personne dispose d’une voix, quel que soit le montant de sa part.
 - L’entreprise ne peut être vendue à des investisseurs extérieurs sans le consentement des travailleurs.
@@ -61,7 +53,7 @@ Les taux et les durées du tableau sont donnés à titre d’exemple.
 | **Exonération de l’impôt sur les biens** | Pour les coopératives de production pendant les 3 à 5 premières années d’activité. |
 | **Enregistrement et déclaration simplifiés** | Réduire le fardeau bureaucratique des petites coopératives. |
 | **Subventions et prêts sans intérêt** | Pour le démarrage et le développement, par l’intermédiaire de fonds de l’État ou de la société civile. |
-| **Avantage dans les marchés publics** | Toutes choses étant égales par ailleurs, priorité pour les biens et services des coopératives. |
+| **Avantage dans les marchés publics** | À offres égales, une coopérative peut avoir la priorité. Rémunération équitable et participation à la gestion sont vérifiées [selon les mêmes critères](/fr/modules/14-production/) chez tous les fournisseurs. |
 
 Avant d’adopter une mesure d’incitation, estimez son coût pour le budget public et vérifiez si les petites entreprises peuvent remplir les conditions.
 
@@ -93,17 +85,13 @@ La communauté met de côté un budget distinct pour ses réserves d’eau, de n
 
 ## Section 4. Le budget participatif à tous les niveaux
 
-Avec un budget participatif, les habitants décident eux-mêmes de l’usage d’une partie du budget commun. La Spirale propose comme ordre de grandeur 10 à 20 % du budget de la communauté, de la commune ou de l’État. Ici, la question est de savoir qui décide. Le module 13 porte sur la part consacrée aux projets à long terme. Si les habitants choisissent de restaurer une rivière, la même dépense peut relever des deux catégories. On ne peut donc pas simplement additionner les pourcentages.
+Les habitants peuvent répartir une part du budget de la communauté, de la commune ou de l’État. La Spirale suggère 10 à 20 %. Ici, la question est de savoir qui décide. Le [module 13](/fr/modules/13-platform/) traite de la part à investir dans l’avenir. Si les habitants choisissent de restaurer une rivière, la dépense entre dans les deux catégories. On ne la compte qu’une fois.
 
-Un processus national pourrait fonctionner comme suit.
-
-1. Les législateurs fixent la part du budget que les résidents contrôleront.
+1. Dans la procédure nationale proposée, le législateur fixe la part dont disposent les habitants.
 2. Les résidents soumettent leurs propositions en ligne ou en personne.
-3. Des spécialistes vérifient la faisabilité de chaque projet.
+3. Les spécialistes vérifient la faisabilité. Avant le vote, les coûts estimés et les arguments pour et contre chaque projet sont publiés.
 4. Les résidents choisissent les projets par vote secret, sur papier ou par voie électronique.
-5. Les assemblées citoyennes contrôlent la mise en œuvre.
-
-Avant le vote, publiez les devis et les arguments pour et contre chaque projet. Ensuite, indiquez comment contester la décision et rendez compte des dépenses réelles et des délais. Si le parc promis n’ouvre jamais, les habitants méritent une explication.
+5. Les [assemblées citoyennes](/fr/modules/8-politics/) suivent la réalisation des projets. Les habitants sont informés des dépenses, des délais et des recours possibles. Si le parc promis n’ouvre jamais, il faut expliquer pourquoi.
 
 ## Section 5. Passage à une semaine de travail de 30 heures
 
@@ -169,7 +157,7 @@ Plusieurs coopératives peuvent se partager une grosse commande. Convenez d’av
 
 ### 3. « Les fonds souverains ne ressemblent-ils pas trop au capitalisme d’État ? »
 
-Le risque de contrôle politique subsiste. Vérifiez qui nomme les administrateurs, si le gouvernement peut prélever sur le capital et où est publié l’audit indépendant. La section 3.1 propose des garde-fous.
+Testez les garanties de la section 3.1 sur un paiement contesté. Qui a nommé les administrateurs ? L’État pouvait-il prélever du capital ? Où l’auditeur indépendant a-t-il retracé le paiement ?
 
 ### 4. « Qu’en est-il des crypto-monnaies et de la finance décentralisée ? »
 
@@ -178,5 +166,3 @@ Pour un fonds commun, le consentement des membres et l’obligation de rendre de
 ### 5. « Comment convaincre l’État d’instaurer un budget participatif ? »
 
 À Porto Alegre, au Brésil, l’expérience a commencé en 1989 avec le budget municipal. Proposez à votre municipalité de commencer par une petite part, par exemple 5 %. Expliquez comment présenter un projet sans Internet. Au bout d’un an, comparez la participation par quartier et montrez quels projets retenus ont été menés à terme.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

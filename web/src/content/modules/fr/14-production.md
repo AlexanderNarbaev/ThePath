@@ -3,14 +3,14 @@ lang: fr
 module_number: 14
 title: Production et économie régénératrice
 subtitle: Ateliers communautaires et Repair Café
-version: '1.1'
+version: "3.0"
 ---
 
 ## Par où commencer dans la communauté
 
 Pour percer un seul trou dans un mur, on peut acheter une perceuse, emprunter celle d’un voisin ou en prendre une à l’atelier commun. Cette dernière solution fonctionne tant que quelqu’un sait qui détient la perceuse, qui sait s’en servir et où trouver l’argent pour la réparer.
 
-Commencez par une difficulté que les voisins cherchent déjà à résoudre. Pour un atelier, dressez la liste des outils nécessaires. Pour un jardin, renseignez-vous sur le propriétaire du terrain. Pour une coopérative énergétique, demandez aux participants d’apporter leurs factures d’électricité après avoir masqué leurs données personnelles.
+Demandez aux voisins ce qui leur manque. Un atelier a besoin d’une liste d’outils, un jardin d’un accord avec le propriétaire du terrain. Pour une coopérative énergétique, proposez aux volontaires de comparer leur consommation sur des factures dont ils auront masqué les données personnelles.
 
 ## Section 1. Principes d’une économie régénératrice
 
@@ -32,16 +32,11 @@ Commencez par une difficulté que les voisins cherchent déjà à résoudre. Pou
 
 ### 1.3. Les quatre principes de la Spirale en pratique
 
-- **Développe tes capacités.** Apprends un métier manuel, le jardinage ou la réparation.
-- **Crée et aide les autres.** Fabrique des objets utiles et partage ton savoir-faire.
-- **Pense à l’avenir lointain.** N’épuise pas les ressources. Laisse la planète en meilleur état que tu ne l’as trouvée.
-- **Préserve et multiplie la conscience.** Prête attention à ce que tu consommes et au devenir de tes déchets.
+Appliquez les [quatre principes](/fr/modules/0-canon/#canon-growth) à une perceuse. Qui apprendra à s’en servir ? Qui montrera au voisin comment changer le foret ? Où trouver des pièces dans dix ans ? Avant d’en acheter une nouvelle, demandez ce qui a empêché de réparer l’ancienne.
 
 ## Section 2. Production locale et ateliers communautaires
 
 ### 2.1. Un atelier communautaire
-
-Dans un atelier partagé, on peut emprunter des outils et apprendre à s’en servir.
 
 1. Trouvez un local adapté et vérifiez quels travaux y sont autorisés et peuvent se faire en sécurité.
 2. Demandez qui est prêt à prêter des outils quelque temps.
@@ -67,9 +62,8 @@ Une fois par mois, les habitants apportent des objets et les réparent avec des 
 
 ### 2.3. Microentreprises coopératives
 
-Une coopérative est une entreprise dont les travailleurs sont copropriétaires et participent à la gestion. Il peut s’agir d’une boulangerie, d’un atelier de menuiserie, de couture ou de recyclage du plastique.
+Une boulangerie, une menuiserie, un atelier de couture ou une usine de recyclage du plastique peuvent fonctionner en coopérative. Les travailleurs sont copropriétaires et [décident ensemble](/fr/modules/7-economy/). Chacun dispose d’une voix, quel que soit son apport.
 
-**Étapes du lancement**
 1. Établir un plan d’affaires (marché, concurrence, prix).
 2. Réunir le capital de départ grâce à un prêt sans intérêt du fonds commun ou au financement participatif.
 3. Former les participants au moyen de cours et d’ateliers.
@@ -83,6 +77,7 @@ Une coopérative est une entreprise dont les travailleurs sont copropriétaires 
 Renseignez-vous auprès de la commune sur les conditions de location. Pour une parcelle privée, convenez avec le propriétaire de la durée d’utilisation, de l’accès à l’eau et du sort des plantations à la fin du contrat.
 
 **Quelques principes de permaculture en bref**
+
 - **Polyculture.** Choisissez plusieurs cultures en fonction de leurs besoins en eau et en lumière.
 - **Paillage.** Couvrir le sol d’herbe ou de paille retient l’humidité et freine les mauvaises herbes.
 - **Compostage.** La matière organique se transforme en engrais.
@@ -147,9 +142,8 @@ Si une crue isole un village de ses fournisseurs, l’atelier ne pourra réparer
 
 ### 5.3. Certification volontaire des produits « compatibles avec la Spirale »
 
-**L’idée.** Les biens et les services conformes aux principes de l’économie régénératrice et aux normes éthiques de la Spirale pourraient porter un label facultatif.
+Des auditeurs indépendants évaluent biens et services selon six critères. Notez les éléments qui justifient chaque appréciation.
 
-**Projet de critères de certification**
 1. **Production.** Dans toute entreprise, y compris une coopérative, les auditeurs vérifient que les travailleurs reçoivent une rémunération équitable et participent à la gestion.
 2. **Matériaux.** Les matières sont recyclées ou renouvelables. Les substances toxiques sont exclues ou réduites au minimum.
 3. **Durabilité.** Le produit est conçu pour durer et peut être réparé.
@@ -157,7 +151,7 @@ Si une crue isole un village de ses fournisseurs, l’atelier ne pourra réparer
 5. **Transparence :** Le producteur publie des informations sur la chaîne d’approvisionnement et l’impact environnemental.
 6. **Interdits.** La production respecte les trois interdits. Elle exclut le travail forcé et la fabrication d’instruments de torture ou d’asservissement. Le label exige en outre l’absence d’essais cruels sur les animaux.
 
-Dans ce projet, des auditeurs indépendants attribuent le label. Les acheteurs publics tiennent compte des qualités vérifiées du produit, que l’on peut aussi établir sans le label. Son absence ne suffit pas à fermer l’accès au marché.
+Après vérification, l’auditeur peut attribuer le label. Pour les marchés publics, les mêmes qualités peuvent être établies autrement. L’absence du label ne suffit pas à fermer l’accès au marché.
 
 ## Section 6. Formation et transmission des savoir-faire
 
@@ -175,6 +169,8 @@ Dans ce projet, des auditeurs indépendants attribuent le label. Les acheteurs p
 « Tu m’apprends l’anglais, je t’apprends la menuiserie. » Pour mettre en relation les participants, tenez un simple tableau à trois colonnes. Pour chacun, notez son nom, ce qu’il sait faire et ce qu’il souhaite apprendre. Demandez à chaque personne son accord avant de l’inscrire.
 
 ### 6.3. Cours pour enfants
+
+Travailler avec des enfants exige une [formation spécifique](/fr/modules/0-canon/#canon-voice). La maîtrise des outils ou le statut de Pratiquant ne suffit pas.
 
 - Règles de base pour manier les outils en sécurité (adolescents).
 - Fabrication de petits objets en bois.
@@ -202,7 +198,7 @@ STATUTS DE L’ATELIER COMMUNAUTAIRE « NOM »
 
 1. Objectif. Prêter des outils aux membres pour réparer ou créer des objets.
 2. Gestion. Un coordinateur est élu pour 1 an.
-3. Droits des membres. Emprunter un outil pendant 7 jours au maximum après inscription au registre.
+3. Chaque membre peut emprunter un outil pour 7 jours au maximum. Avec son accord, on inscrit son nom et la date de retour au registre.
 4. Obligations. Rendre l’outil propre et signaler toute panne ou casse.
 5. Financement. Contributions volontaires (montant suggéré de 1 $ par utilisation) et financement participatif.
 6. L’assemblée fixe le montant du dépôt de garantie pour les outils coûteux et les conditions de sa restitution. Le coordinateur applique les règles convenues.
@@ -219,11 +215,9 @@ STATUTS DE L’ATELIER COMMUNAUTAIRE « NOM »
 | Économies si toute la production remplace les achats à 0,15 $ par kWh | 1 500 $ par an |
 | Délai de retour sur investissement simple | 10 ans |
 
-Cet exemple suppose que la communauté utilise toute la production, que le tarif reste constant et qu’il n’y a pas de frais supplémentaires. En divisant 15 000 $ par 1 500 $ d’économies annuelles, on obtient 10 ans.
+Comparons deux cas à tarif constant, sans frais supplémentaires. Si la communauté consomme toute la production, 15 000 dollars divisés par 1 500 dollars d’économie annuelle donnent 10 ans. Avec 80 % de consommation et sans rémunération du surplus, l’économie passe à 1 200 dollars par an et le délai à 12,5 ans.
 
-L’installation peut être amortie en dix ans. Qui paiera le démontage ? Où iront les panneaux usagés ? En évaluant les conséquences sur au moins 100 ans, précisez ce qui pourrait rester sur le terrain après plusieurs renouvellements des équipements. Convenez avec le fournisseur, dès la négociation du contrat, de la personne qui reprendra les panneaux pour les recycler.
-
-Si la communauté n’utilise que 80 % de la production et ne reçoit rien pour le surplus, elle économise 1 200 $ par an. Il faut alors 12,5 ans pour récupérer la mise. Pour votre projet, tenez aussi compte de l’entretien, du remplacement du matériel, des intérêts du prêt et de l’évolution de la production au fil du temps.
+Tenez compte de l’entretien, des remplacements, des intérêts et des variations de production. Qui paiera le démontage ? [Projetez-vous](/fr/modules/0-canon/#canon-future) sur au moins 100 ans. Que restera-t-il sur le terrain après plusieurs remplacements ? Convenez au préalable avec le fournisseur de la reprise des panneaux pour recyclage.
 
 ### 8.3. Exemple fictif du Repair Café « Matin de mai »
 
@@ -247,6 +241,4 @@ Demandez l’avis de l’auditeur sur chaque critère de la section 5.3. Si un f
 
 ### 4. « Comment fonctionne une coopérative énergétique en pratique ? »
 
-Commencez par un toit. Comparez les heures de production des panneaux et les heures de consommation du bâtiment. Renseignez-vous sur le coût du raccordement et faites le calcul sans vente des excédents. Avant de recueillir l’argent des parts sociales, montrez aux participants qui paiera les réparations et comment récupérer leur mise en quittant la coopérative.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*
+Commencez par un toit et les deux calculs de la section 8.2. Avant la collecte, convenez du financement des réparations et du remboursement des parts en cas de départ. Les membres restants pourront-ils payer l’entretien ?

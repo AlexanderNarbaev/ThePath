@@ -3,13 +3,14 @@ lang: es
 module_number: 99
 title: "Fundamentos científicos y filosóficos"
 subtitle: "Qué podemos comprobar y dónde empieza la decisión ética"
+version: "3.0"
 ---
 
 ## Qué podemos comprobar
 
 Si desactivas las notificaciones, ¿puedes terminar un capítulo sin perder el hilo? Puedes probarlo. Pero si un amigo espera tu llamada, te toca decidir si quieres dedicar la noche a leer.
 
-El Canon parte de dos axiomas. Nuestros actos tienen consecuencias reales. El futuro está abierto y depende de nuestras decisiones. El segundo axioma no se deduce del primero. En la práctica, aceptar el segundo significa comprometerse a tener en cuenta lo que cambiará con nuestra elección. Podemos discrepar sobre la predestinación y decidir juntos cuándo sembrar. Nadie tiene que renunciar a su fe ni a sus convicciones filosóficas. Preservar y ampliar la conciencia es uno de los cuatro principios de la Espiral. La experiencia nos permite valorar si un ejercicio nos ayuda a vivir de acuerdo con esa elección. Si nos lo impide, conviene revisarlo.
+[Los dos axiomas del Canon](/es/modules/0-canon/#canon-choice) invitan a preguntar qué cambia con nuestras decisiones, aunque discrepemos sobre la predestinación. Observar cómo funciona la atención no basta para deducir el deber de cuidarla. Si aceptas ese principio, puedes probar un ejercicio y dejarlo si te estorba.
 
 ## 1. La segunda ley de la termodinámica y la neguentropía
 
@@ -31,7 +32,7 @@ Prueba una de las prácticas del Escudo digital durante varias tardes.
 
 También hay que leer con cuidado los estudios sobre las prácticas de atención. En 2011, Britta Hölzel, Sara Lazar y sus colegas observaron un aumento de la concentración de materia gris en el hipocampo izquierdo tras un curso de ocho semanas de atención plena. En 2022, Tammi Kral y sus colaboradores reunieron datos de dos ensayos aleatorizados con 218 participantes. No encontraron diferencias estadísticamente significativas en los cambios estructurales del cerebro entre quienes hicieron el curso y los grupos de control.
 
-Estos resultados no dan fundamento suficiente para prometer cambios concretos en la estructura cerebral al cabo de ocho semanas. Si quieres saber si te resulta más fácil leer, observa qué pasa cuando lees.
+Hay tres preguntas. ¿Me resultó más fácil leer? ¿Fue por el ejercicio? ¿Cambió la estructura de mi cerebro? Las notas de una noche ayudan con la primera. Para la segunda, compara varias noches parecidas con ajustes distintos. La tercera exige otras mediciones. No hay base para prometer un cambio concreto en ocho semanas.
 
 ## 3. Ética evolutiva y cooperación
 
@@ -45,7 +46,7 @@ En una sola ronda del dilema del prisionero, a cada jugador le conviene traicion
 
 La estrategia *Tit for Tat* ganó los torneos que Robert Axelrod describe en *La evolución de la cooperación* (1984). El jugador empieza cooperando y en cada ronda posterior repite la jugada anterior del otro. El resultado depende de las reglas y de quién más participe. Un solo error puede dejar a dos jugadores que usen esta estrategia intercambiando represalias durante muchas rondas.
 
-Un jugador puede contar con que su compañero le perdone una traición. Una persona amenazada puede obedecer. Hasta los traficantes de personas pueden cooperar durante años. Observar cómo actúa la gente no basta para saber qué tiene derecho a hacer. Las prohibiciones del apartado 2 del Canon expresan una elección ética. La tortura y la esclavización están prohibidas sin excepción. Solo se permite matar intencionadamente para defender la vida propia o ajena ante una amenaza directa, inminente y comprobada. Todo uso de fuerza letal exige una revisión pública posterior.
+La matriz de pagos puede recoger las ganancias de dos traficantes de personas. ¿Dónde entra la negativa de la víctima? Si no tiene turno, la ventaja mutua de los traficantes nada dice del consentimiento. [Una objeción del tratado](/es/treatise/#objection-4) muestra el límite del modelo. [Las tres prohibiciones](/es/modules/0-canon/#canon-limits) expresan nuestra elección ética.
 
 ## 4. Pensamiento sistémico y decisiones a largo plazo
 
@@ -73,5 +74,3 @@ Nick Bostrom y Toby Ord han escrito sobre los riesgos para el futuro de la human
 **Immanuel Kant.** Una formulación del imperativo categórico exige tratar a las personas como fines en sí mismos y prohíbe usarlas únicamente como medios. Compárala con la tercera prohibición del Canon. Mentir a un voluntario sobre el destino de una colecta supone utilizarlo aunque pueda irse cuando quiera.
 
 **Confucio.** En las *Analectas* (13.23), Confucio distingue la armonía de la uniformidad. En un círculo de reconciliación, dos personas pueden acordar cómo reparar el daño y seguir recordando de modo distinto el día de la discusión.
-
-*Este documento forma parte de la Espiral de la Conciencia. Cuando lo compartas, incluye un enlace al conjunto completo de módulos.*

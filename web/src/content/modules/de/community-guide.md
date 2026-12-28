@@ -5,6 +5,7 @@ subtitle: Vom ersten Treffen zum tragfähigen Netzwerk – ein praktischer Leitf
 lang: de
 audience: Mentoren, Koordinatoren, alle
 path: mentor
+version: "3.0"
 ---
 
 ## Erste Schritte
@@ -35,9 +36,9 @@ Wählt für einen kurzen Versuch eine Aufgabe und klärt vorab, wie jeder ablehn
 
 ## Zwei Stunden für das erste Treffen
 
-Das Kennenlernen und die einfache Aufnahme dauern jeweils zwei Stunden. Es sind zwei getrennte Treffen. Gäste können allen zuhören, Übungen ablehnen und gehen. Wer Anhänger werden möchte, lernt bei einem eigenen Termin Rechte und Pflichten kennen, stellt Fragen und bekundet die Worte der Entscheidung freiwillig auf eine für ihn zugängliche Weise. Gebt der Person Zeit, wenn sie Zweifel hat. Weder Schweigen noch Mitarbeit noch die Annahme von Hilfe machen jemanden zum Mitglied.
+Fragt zum Schluss, ob ihr euch wiedersehen wollt. Gäste dürfen einfach zuhören und gehen. Wer schweigt, Tee kocht oder eine Tasse annimmt, erklärt damit keinen Beitritt.
 
-Entscheidet am Ende des Treffens, ob ihr euch wiedersehen wollt. Niemand muss beitreten. Ein Sympathisant erkennt die beiden Axiome in ihrem praktischen Sinn und die drei Verbote an. Die drei Minuten täglicher Übung sind freiwillig. Wer sich aus eigenem Willen für die Stufe des Praktizierenden entscheidet, durchläuft die vertiefte Aufnahme von 48 Stunden und übernimmt die vier Verpflichtungen aus Abschnitt 5 des Kanons (Modul 0).
+Das Kennenlernen und die einfache Aufnahme als Anhänger sind zwei getrennte Treffen von je zwei Stunden. Besprecht vor dem Beitritt [Rechte und Pflichten](/de/modules/0-canon/#canon-join). Lasst Zeit für Fragen und Raum für ein Nein. Jeder äußert die Worte der Entscheidung freiwillig und auf eine ihm mögliche Weise. Nur Praktizierende entscheiden sich für die vertiefte Aufnahme von 48 Stunden und vier zusätzliche Verpflichtungen.
 
 ### Vorlage für die Tagesordnung
 
@@ -68,7 +69,7 @@ Reicht die Zeit nicht für eine Antwort, notiert die offene Frage für das näch
 
 Wer möchte, probiert mit den anderen drei Übungen aus Modul 3 in angepasster Form aus.
 - Morgendlicher Vorsatz. „Mit welchem Vorsatz komme ich in diese Gemeinschaft?“
-- Digitaler Schild. Eine Minute Stille ohne Handys.
+- Digitaler Schild. Legt, wenn möglich, das Handy für eine Minute beiseite. Bleibt für Notfälle erreichbar.
 - Rückblick am Abend. „Was nehme ich von diesem Treffen mit?“
 
 In den übrigen sieben Minuten kann jeder, der möchte, von seinen Eindrücken erzählen.
@@ -105,11 +106,15 @@ Die Zeitangaben gelten für die Aufgaben rund um die Treffen. Jeder darf eine Ro
 
 ### Einigung erzielen
 
-Schreibt den Vorschlag auf, lasst alle Fragen stellen und hört euch die Einwände an. Angenommen, ihr wollt euch mittwochs treffen, aber die Person, die den Raum aufschließt, arbeitet mittwochs bis spät abends. Besprecht einen anderen Tag oder findet eine zweite Person mit Schlüssel. Fragt erneut, welche Hindernisse noch bestehen. Gibt es keine begründeten Einwände mehr, ist die Entscheidung getroffen.
+Probiert bei Alltagsfragen, die ihr selbst entscheiden dürft, das [Verfahren aus Modul 8](/de/modules/8-politics/). Mittwochs ist der Saal frei, aber die Person mit dem Schlüssel arbeitet lange. Findet eine zweite Person mit Schlüssel oder wechselt den Tag. Fragt nach begründeten Einwänden. Bleiben keine offen, haltet die Vereinbarung fest. Wer fehlt, hat durch sein Schweigen keinen Schließdienst übernommen.
 
 ### Wann brauchen wir eine Mitgliederversammlung und einen Rat?
 
-In einer bestehenden Gemeinschaft vollzieht die Mitgliederversammlung die Aufnahme neuer Mitglieder. Gibt es noch keine Mitgliederversammlung, halten die ersten Beitretenden selbst eine Gründungsversammlung ab. Die Mitgliederversammlung beschließt den Haushalt, wählt den Rat und kann seine Mitglieder abberufen. Sie tritt gewöhnlich einmal im Monat zusammen. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung verlangen. Für eine Satzungsänderung müssen mindestens zwei Drittel der Mitglieder anwesend sein. Jeder Anhänger und jeder Praktizierende hat eine Stimme, sofern das Stimmrecht nicht nach den Regeln von Modul 2 ausgesetzt ist. Alle behalten das Recht, Einwände zu erheben, gehört zu werden, sich zu verteidigen und die Entscheidung anzufechten. Bei offenen Treffen können auch Menschen ohne Abzeichen die Regeln diskutieren. Mentoren haben kein Vetorecht.
+In einer bestehenden Gemeinschaft vollzieht die Mitgliederversammlung die Aufnahme neuer Mitglieder. Gibt es noch keine Mitgliederversammlung, halten die ersten Beitretenden selbst eine Gründungsversammlung ab.
+
+Die Mitgliederversammlung beschließt den Haushalt, wählt den Rat und kann seine Mitglieder abberufen. Sie tritt gewöhnlich einmal im Monat zusammen. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung verlangen. Für eine Satzungsänderung müssen mindestens zwei Drittel der Mitglieder anwesend sein.
+
+[Jeder Anhänger und jeder Praktizierende hat eine Stimme, sofern das Stimmrecht nicht nach den Regeln von Modul 2 ausgesetzt ist.](/de/modules/0-canon/#canon-voice) Alle behalten das Recht, Einwände zu erheben, gehört zu werden, sich zu verteidigen und die Entscheidung anzufechten. Bei offenen Treffen können auch Menschen ohne Abzeichen die Regeln diskutieren. Mentoren haben kein Vetorecht.
 
 Der Rat hat 3–5 Mitglieder. Die Amtszeit beträgt 1–2 Jahre. Zwei Amtszeiten in Folge sind ausgeschlossen. Zwischen den Versammlungen führt der Rat die Geschäfte im Rahmen des genehmigten Haushalts (Modul 8, Abschnitt 9). Für Ausschluss und Anfechtung gilt das gesonderte Verfahren aus Modul 5, Abschnitt 8.
 
@@ -163,7 +168,7 @@ Jede Gemeinschaft entscheidet selbst. Bei Streit zwischen Gemeinschaften ladet e
 | **Coworking-Space oder Café** | 5–15 | Praktisch, Kaffee, Projektor | Lärm, fremde Räume |
 | **Online (Zoom, Jitsi)** | Beliebig | Ortsunabhängig, Aufzeichnung mit Zustimmung möglich | Ermüdung am Bildschirm, schlechte Verbindung |
 
-Wir empfehlen zu Beginn Treffen zu Hause. Sie sind günstig, persönlich und unkompliziert. Wird der Platz knapp, mietet gemeinsam einen Saal und teilt die Kosten.
+Geht vor der Einladung den Weg von der Haltestelle bis zum Tisch ab. Wer kommt die Treppe nicht hinauf? Wer kann sich den Mietanteil nicht leisten? Wechselt den Ort oder ermöglicht die Teilnahme von zu Hause. Auch Gastgeber dürfen sagen, dass sie heute keine Gäste empfangen können.
 
 ### Gemeinsam genutzte Ressourcen
 
@@ -192,7 +197,7 @@ Für die ersten sechs Monate genügen ein Chat, ein Kalender und gemeinsame Noti
 | **Burnout bei besonders Aktiven** | „Alles bleibt an mir hängen“, Verbitterung, Rückzug | Wechselt die Rollen und plant rechtzeitig Pausen und Vertretungen, ohne jemandem Vorwürfe zu machen |
 | **Uneinigkeit über den Kurs** | „Wohin wollen wir eigentlich?“ | Eine moderierte Versammlung der Vernunft abhalten und im Konsent entscheiden |
 | **Persönlicher Konflikt** | Zwei Menschen ertragen es nicht mehr, im selben Raum zu sein | Mit jedem einzeln sprechen und prüfen, ob ein Treffen sicher ist (Modul 5) |
-| **„Dauergast“** | Jemand kommt, beteiligt sich aber nicht | Das stehen lassen und keinen Druck ausüben. Die Teilnahme ist freiwillig |
+| Dabeisein ohne Aufgabe | Ein Gast möchte zuhören | Respektiert das. Bietet eine Aufgabe an, wenn der Gast danach fragt |
 | **Weniger Teilnehmer** | Erst kamen 10, jetzt 3 | Das kann passieren. Ruhig und ohne Vorwurf bei den Ferngebliebenen nachfragen, warum sie nicht mehr kommen |
 | **Dominanz** | Eine Stimme ist immer am lautesten | Lasst alle ausreden. Sorgt für eine unabhängige Prüfung von Beschwerden über die Sitzungsleitung und schützt die Person, die sich beschwert, vor Druck |
 | **Enttäuschung** | „Ich hatte mir das anders vorgestellt“ | Offen darüber sprechen, wo die Erwartungen und die Wirklichkeit auseinandergehen |
@@ -233,7 +238,7 @@ Fragt die Nachbarn, was sie gebrauchen können. Wählt eine Aufgabe und vereinba
 | **Aufräumaktion** | Park, Hof oder Flussufer aufräumen | Handschuhe, Müllsäcke, 2 Stunden |
 | **Repair Café** | Dinge der Nachbarn kostenlos reparieren | Werkzeuge, handwerkliches Können |
 | **Wissen austauschen** | Kostenlose Kurzstunden in Sprachen, Programmieren oder Handarbeit | Wissen der Teilnehmer |
-| **Kinderbetreuung** | Gemeinsam Kinder betreuen, beim Babysitten abwechseln | Vertrauen, Zeitplan |
+| Kinderbetreuung | Eltern vereinbaren, wer wann die Betreuung übernimmt | [Gesonderte Schulung](/de/modules/10-education/), Einwilligung und Zeitplan |
 | **Hilfe für Ältere** | Lebensmittel und Medikamente bringen, mit einsamen Nachbarn sprechen | Absprachen, Transport |
 
 ### Was ihr mit einem Anwalt vor Ort klären solltet
@@ -265,4 +270,4 @@ Lest die Notizen vom ersten Treffen noch einmal. Was von dem, was ihr euch vorge
 
 ## Was du beim Einstieg wissen solltest
 
-Bei einem offenen Treffen darfst du zuhören, unbequeme Fragen stellen und ohne Erklärung gehen. Die Gemeinschaft verlangt weder Glauben noch Gehorsam gegenüber einem Mentor noch politische Unterstützung. Die Spirale stellt keine Kandidaten auf. Abschnitt 5 des Kanons erläutert die Aufnahmebedingungen und die Rechte der Teilnehmer.
+Du darfst sagen „Heute höre ich nur zu“ oder „Ich gehe“. Du schuldest niemandem eine Erklärung. Auch nach dem Austritt kannst du Hilfe suchen oder dich beschweren. Niemand darf Glauben, Gehorsam gegenüber einem Mentor oder politische Unterstützung verlangen. Die Spirale stellt keine Kandidaten auf.

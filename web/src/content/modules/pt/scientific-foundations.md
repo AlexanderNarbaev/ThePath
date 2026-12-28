@@ -3,13 +3,14 @@ module_number: 99
 title: Fundamentos científicos e filosóficos
 subtitle: O que podemos testar e onde começa a escolha ética
 lang: pt
+version: "3.0"
 ---
 
 ## O que podemos testar
 
 Se desligar as notificações, você consegue terminar de ler um capítulo sem se distrair? Faça a experiência. Já a decisão de passar a noite lendo quando um amigo espera uma ligação sua cabe a você.
 
-O Cânone parte de dois axiomas. Nossas ações têm consequências reais. O futuro está em aberto e depende das nossas escolhas. O segundo axioma não decorre do primeiro. Na prática, aceitá-lo significa assumir o compromisso de considerar o que nossas escolhas vão mudar. Podemos discordar sobre a predestinação e decidir juntos quando semear. Para isso, ninguém precisa renunciar à sua fé ou às suas convicções filosóficas. Preservar e ampliar a consciência é um dos quatro princípios da Espiral. A experiência mostra se um exercício ajuda a viver de acordo com essa escolha. Se atrapalha, vale a pena revê-lo.
+[Os dois axiomas do Cânone](/pt/modules/0-canon/#canon-choice) nos convidam a perguntar o que nossas escolhas mudam, mesmo que discordemos sobre a predestinação. Observar a atenção não basta para deduzir o dever de protegê-la. Se você aceita esse princípio, pode testar se o exercício ajuda e deixá-lo de lado se atrapalhar.
 
 ## 1. A segunda lei da termodinâmica e a negentropia
 
@@ -31,7 +32,7 @@ Em algumas noites, dá para testar uma das técnicas do Escudo Digital.
 
 Vale ter o mesmo cuidado ao ler pesquisas sobre práticas de atenção. Em 2011, Britta Hölzel, Sara Lazar e colegas relataram um aumento na concentração de substância cinzenta no hipocampo esquerdo após um curso de atenção plena de oito semanas. Em 2022, Tammi Kral e colegas reuniram dados de dois estudos randomizados com 218 participantes. Após um curso desse tipo, não encontraram diferenças estatisticamente significativas entre quem fez o curso e os grupos de controle quanto às mudanças na estrutura cerebral.
 
-Não há base para prometer que o cérebro vai mudar de uma determinada maneira em oito semanas. Para saber se ficou mais fácil ler, observe como você lê.
+São três perguntas. Ficou mais fácil ler? Foi por causa do exercício? A estrutura do meu cérebro mudou? As anotações de uma noite ajudam com a primeira. Para a segunda, compare noites parecidas com configurações diferentes. A terceira exige outras medições. Não há base para prometer uma mudança específica em oito semanas.
 
 ## 3. Ética evolutiva e cooperação
 
@@ -45,7 +46,7 @@ Em uma única rodada do dilema do prisioneiro, é mais vantajoso para cada jogad
 
 Nos torneios descritos por Robert Axelrod no livro “A evolução da cooperação” (1984), venceu a estratégia Tit for Tat. O jogador coopera na primeira rodada e depois repete a jogada anterior do parceiro. O resultado depende das regras do jogo e de quem participa. Se um deles errar sem querer, dois jogadores que usam essa estratégia podem passar muito tempo revidando um ao outro.
 
-Um jogador pode contar com o perdão do parceiro depois de traí-lo. Uma pessoa ameaçada de violência pode se submeter. Até traficantes de pessoas podem cooperar entre si por anos. Só observar o que as pessoas fazem não basta para saber o que têm o direito de fazer. As proibições da seção 2 do Cânone expressam uma escolha ética. A tortura e a escravização são proibidas sem exceção. Só se admite matar intencionalmente para defender a própria vida ou a de outra pessoa de uma ameaça direta, iminente e comprovada. Todo uso de força letal exige uma análise pública posterior.
+A matriz de ganhos pode incluir o lucro de dois traficantes de pessoas. Onde entra a recusa da vítima? Se ela não pode fazer uma jogada, a vantagem mútua deles nada diz sobre seu consentimento. [Uma objeção no tratado](/pt/treatise/#objection-4) mostra o limite do modelo. [As três proibições](/pt/modules/0-canon/#canon-limits) expressam nossa escolha ética.
 
 ## 4. Pensamento sistêmico e planejamento de longo prazo
 
@@ -73,5 +74,3 @@ Nick Bostrom e Toby Ord escrevem sobre os riscos para o futuro da humanidade. Or
 **Immanuel Kant.** Uma das formulações do imperativo categórico exige que vejamos em cada pessoa um fim em si mesmo e proíbe tratá-la apenas como um meio. Compare essa ideia com a terceira proibição do Cânone. Se você mente sobre o destino do dinheiro a quem ajuda na arrecadação, já está usando essa pessoa, mesmo que ela possa sair a qualquer momento.
 
 **Confúcio.** Nos Analectos (13.23), Confúcio distingue a harmonia da uniformidade. Em um Círculo de Reconciliação, duas pessoas podem chegar a um acordo sobre como reparar o dano e continuar com lembranças diferentes do dia da discussão.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

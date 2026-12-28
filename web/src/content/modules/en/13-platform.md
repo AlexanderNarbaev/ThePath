@@ -3,25 +3,14 @@ lang: en
 module_number: 13
 title: "Civilizational Platform"
 subtitle: "Model of the Ethical State"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Limits on government power
 
-Suppose parliament overrides a veto by the Council of the Future with a two-thirds vote. Could it bring back the death penalty that way? Under the Spiral's model the law would still be unconstitutional. A vote can challenge the Council's findings. It cannot set aside the first prohibition.
+Parliament overrides a veto by the Council of the Future with a two-thirds vote and gives its reasons in public. Could it restore the death penalty this way? No. Parliament can challenge the Council’s judgment. [Even a majority](/en/modules/0-canon/#canon-majority) cannot repeal a constitutional prohibition.
 
 The Ethical State is a proposal for organizing government. The articles, time limits and safeguards below describe that proposal. The laws of any particular country may differ considerably.
-
-### Related modules
-
-- Module 0 (The Canon) - axioms, prohibitions, principles, section "The Spiral and the State."
-- Module 2 (Ethics) - the ethics of power and force, the dirty hands dilemma, disputed questions.
-- Module 4 (Resilience) - antifragility, the community under a repressive state.
-- Module 5 (Conflicts) - Reconciliation Circles, interaction with the state judicial system.
-- Module 6 (Technology) - AI in the military sphere, digital sovereignty.
-- Module 7 (Economics) - long-term sovereign funds, cooperative sector, the 30-hour work week.
-- Module 8 (Politics) - sociocracy, citizens' assemblies, the fourth ethical branch of power, procedure in case of schism.
-- Module 11 (Global Synthesis) - Council of Civilizations at the UN, protocols for inter-state dialogue.
 
 ## Section 1. The Ethical State
 
@@ -37,7 +26,7 @@ In this model the state makes five commitments.
 
 ### 2.1. Three prohibitions in the constitution
 
-Even a referendum cannot change these provisions. Repealing any of them would end the Ethical State as defined here.
+Repealing these prohibitions, even by referendum, would end the Ethical State.
 
 1. **Prohibition on intentional killing.** “No one may intentionally take a life except to defend their own life or another person’s against a direct, imminent and proven threat. After each use of lethal force, an independent public review must establish whether such a threat existed. The death penalty is prohibited. The state neither carries out nor commissions extrajudicial killings.”
 2. **Torture.** "Torture and inhuman or degrading treatment are prohibited in all circumstances, including war and emergencies. A statement obtained by torture is inadmissible as evidence except against a person accused of torture to establish that the statement was made."
@@ -49,42 +38,40 @@ The proposal treats an official's breach of any of these prohibitions as a grave
 
 The government must explain how it considered each principle and why it chose a particular measure. Even those who reject the Spiral must be able to scrutinize its reasons. The state may neither impose the teaching nor punish people for declining to follow these guidelines.
 
-- **Develop yourself:** the state guarantees access to education, healthcare, and cultural development.
-- **Create and help:** legislation encourages volunteering, cooperatives, social entrepreneurship.
-- **Think long term.** Every law and every budget must take the interests of future generations into account.
-- **Preserve and multiply consciousness:** the state protects citizens from manipulative digital technologies, encourages digital hygiene, and limits the destructive impact of algorithms.
+- **[Develop yourself](/en/modules/0-canon/#canon-develop).** The state guarantees access to education, healthcare, and cultural development.
+- **[Create and help](/en/modules/0-canon/#canon-help).** Legislation encourages volunteering, cooperatives, social entrepreneurship.
+- **[Think about the distant future](/en/modules/0-canon/#canon-future).** Every law and every budget must take the interests of future generations into account.
+- **[Preserve and multiply consciousness](/en/modules/0-canon/#canon-awareness).** The state protects citizens from manipulative digital technologies, encourages digital hygiene, and limits the destructive impact of algorithms.
 
 ## Section 3. The Council of the Future as a fourth branch of government
 
-The constitution establishes a permanent Council and limits its powers. Module 8, Section 4 describes how it works.
+The constitution makes the Council permanent. Three questions test [its powers](/en/modules/8-politics/) (Module 8, Section 4).
 
-- The Council has 21 experts. Each serves a single 12-year term. One third of the members rotate every four years.
-- Universities, academies and civic organizations nominate candidates. Parliament elects them with approval from a citizens' assembly.
-- The constitution reserves a share of the budget for the Council. Only an independent tribunal can remove a member before their term ends, and only for a proven violation of law.
-- The Council can veto a bill that breaches any of the three prohibitions, threatens human survival or irreversibly harms future generations. Parliament needs a two-thirds vote and a public explanation to override a veto. Citizens can challenge decisions by either the majority or the Council and obtain an independent review.
-- The annual *State of the Future* report assesses the effects of decisions over 50, 100 and 500 years. Topics include climate, AI, space exploration and genetic engineering.
+- **Who appoints members and who can remove them?** Universities, academies and civic organizations nominate candidates. Parliament elects them with approval from a citizens' assembly. The Council has 21 experts. Each serves a single 12-year term. One third of the members rotate every four years. The constitution reserves a share of the budget for the Council. Only an independent tribunal can remove a member before their term ends, and only for a proven violation of law.
+- **Who can challenge a decision?** The Council can veto a bill that breaches any of the three prohibitions, threatens human survival or irreversibly harms future generations. Parliament needs a two-thirds vote and a public explanation to override a veto. Citizens can challenge decisions by either the majority or the Council and obtain an independent review.
+- **What can we check a year later?** The annual *State of the Future* report assesses the effects of decisions over 50, 100 and 500 years. Topics include climate, AI, space exploration and genetic engineering.
 
 ## Section 4. Long-term planning as a constitutional duty
 
-The state safeguards the independence of the funds in Module 7. Their trustees manage the money. The plan schedules work for 50 years. Assessments look at least 100 years ahead.
+A 50-year plan schedules the work. The [impact assessment](/en/modules/0-canon/#canon-future) looks ahead at least 100 years. Which decisions can be revised, and which will bind our descendants?
 
 - The state must adopt a 50-year development strategy and update it every five years.
 - Under “Investments in the Future,” we propose spending at least 10% of the budget on long-term projects in climate, space, science and genetic conservation. Compare alternatives in public. What would each share achieve, and what would be cut today? Revise or reject the minimum if it cannot be justified to citizens. The share residents allocate themselves is a separate question (Module 7).
-- Independent funds support long-term work on climate, space and genetic conservation. The government cannot draw on them to pay current expenses.
+- The state safeguards the independence of the [climate, space and genetic conservation funds](/en/modules/7-economy/). Trustees manage the funds. The government cannot withdraw money for current expenses.
 - Every major public decision requires an assessment of its impact on future generations. The assessment covers environmental damage and all other forms of long-term harm.
 
 ## Section 5. Ethical limits on defense and security
 
 ### 5.1. Duties of the armed forces and police
 
-The three prohibitions apply to actions taken in the line of duty.
-
 **Functions of the Army:**
+
 - Defense of sovereignty and territorial integrity.
 - Participation in peacekeeping operations under the mandate of international organizations (the UN or an analogous legitimate body).
 - Assistance in emergency situations domestically and abroad.
 
 **Functions of the Police:**
+
 - Prevention and suppression of crimes.
 - Protection of the life and property of citizens.
 - Maintenance of public order.
@@ -96,7 +83,7 @@ The proposed state rejects aggressive war. It would consider military force only
 1. Self-defense in response to an armed attack.
 2. Prevention of genocide or mass killing under a UN Security Council mandate authorizing force.
 
-Even with a mandate, each use of lethal force requires separate scrutiny under the Canon. Was there a direct, imminent and proven threat to life? An independent public review must follow.
+A mandate addresses whether the operation is permissible. Each use of lethal force requires a separate independent review under the [conditions for defending life](/en/modules/0-canon/#canon-life) in Section 2.1. Publish the findings without information that would endanger anyone.
 
 ### 5.3. The ban on lethal autonomous weapons systems (LAWS)
 
@@ -114,7 +101,7 @@ The proposal protects those who refuse such orders from prosecution, disciplinar
 
 The state defends its borders and respects peoples' right to self-determination. Sovereignty cannot excuse breaches of the three prohibitions. Other countries can condemn abuses publicly and pursue lawful sanctions.
 
-At its borders, the state also has a duty to do the following.
+The state still has duties toward people when guarding its borders.
 
 - Ensure that citizens can live in dignity and that their rights are respected.
 - Keep people connected to the outside world and protect access to information.
@@ -140,7 +127,7 @@ The Spiral rejects violent seizures of power. The timelines are illustrative. Re
 - Spiral communities may not receive state funding that places them in dependence on the authorities.
 - Officials act within the limits of their office. Community membership confers no special powers.
 
-Communities remain free to criticize the authorities and end cooperation if the state systematically breaches the prohibitions. Using Spiral symbols to justify repression or aggression is unacceptable.
+A government that systematically violates the prohibitions loses its moral claim to obedience. Communities may criticize it and end cooperation. The Spiral defends [peaceful resistance](/en/modules/0-canon/#canon-state). Its symbols must never be used to justify repression or aggression.
 
 ## Frequently Asked Questions
 
@@ -159,5 +146,3 @@ Regions could organize schools and local government differently. Each would stil
 ### 4. What if politicians in office violate the prohibitions?
 
 Under the proposal, holding office offers no immunity. The Council of the Future can open hearings. An independent court decides guilt. Where these safeguards are missing, independent media and civic groups have a particular role. Public disclosure must take account of risks to survivors and witnesses.
-
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

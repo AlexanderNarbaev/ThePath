@@ -3,19 +3,12 @@ module_number: 5
 title: Resolução de conflitos
 subtitle: Círculos de Reconciliação, mediação e arbitragem
 lang: pt
-version: '1.1'
+version: "3.0"
 ---
 
 Um membro da comunidade pegou uma ferramenta de outra pessoa e a devolveu quebrada. A dona precisa terminar o trabalho até sexta-feira. Quem vai pagar o conserto? Onde conseguir outra ferramenta para esses três dias? Um Círculo de Reconciliação pode começar com essa conversa.
 
-Se alguém estiver em perigo, cuide primeiro da segurança das pessoas e peça ajuda. Não adie o chamado aos serviços de emergência para apurar o caso internamente.
-
-### Módulos relacionados
-
-- Módulo 0 (Cânone) — axiomas, proibições, princípios e a seção “A Espiral e o Estado”.
-- O Módulo 2 (Ética) estabelece a escala das consequências. O Módulo 3 (Práticas) aborda o planejamento de uma reunião.
-- Módulo 4 (Resiliência) — planos de crise, a comunidade sob um Estado repressivo.
-- Módulo 9 (Psicologia) — como lidar com o trauma e o esgotamento, sensibilidade cultural.
+Em caso de perigo imediato, proteja as pessoas e acione os serviços de emergência. Em caso de violação ou tentativa de violação de uma proibição, siga já a seção 9. A reunião pode esperar. [A proteção e a comunicação](/pt/modules/0-canon/#canon-report) são urgentes.
 
 ## Seção 1. A filosofia da justiça restaurativa
 
@@ -38,15 +31,9 @@ As regras para realizar um Círculo são públicas. As partes concordam antecipa
 
 ### 2.1. Casos apropriados
 
-Um Círculo pode ajudar a resolver disputas menores ou moderadas entre membros.
+O Círculo pode tratar de danos materiais, pequenos furtos, ofensas, fofocas, promessas não cumpridas, desacordos na equipe ou infrações do estatuto que não violem as proibições.
 
-- Comentários maliciosos, calúnias e fofocas.
-- Pequenos furtos ou danos materiais.
-- Compromissos quebrados.
-- Violações do estatuto da comunidade que não envolvam as três proibições absolutas.
-- Discordâncias nos grupos de trabalho.
-
-Mesmo em uma disputa sobre propriedade, primeiro verifique se ambas as partes são livres para recusar.
+[A calúnia é uma falta de nível 3](/pt/modules/2-ethics/). O Círculo pode ajudar a reparar o dano, mas não decide sobre a permanência na comunidade. Mesmo numa disputa por um objeto, verifique se ambas as partes podem recusar livremente o encontro.
 
 ### 2.2. Casos inapropriados (requerem outras medidas)
 
@@ -103,12 +90,12 @@ Antes do Círculo conjunto, o facilitador conversa em separado com cada parte po
 - Perguntar a quem sofreu o dano “O que poderia ajudar você agora?”
 - Perguntar a quem causou o dano “Você está disposto a reconhecer o dano e a repará-lo?”
 
-Realizem a reunião somente depois de obter o consentimento explícito das duas partes.
+Termine cada conversa perguntando “O que aconteceria se você recusasse o encontro?”. Só realize o Círculo com o consentimento livre e expresso de ambas as partes.
 
 ### 4.3. Espaço e Símbolos
 
 - **Local:** uma sala aconchegante, cadeiras em círculo (sem mesas, para evitar barreiras).
-- **Centro do círculo:** uma vela (símbolo de verdade e atenção) ou um objeto significativo.
+- Se todos quiserem, escolham um símbolo, como uma vela ou um objeto de valor afetivo.
 - **Objeto da palavra** (um bastão, uma pedra ou um brinquedo de pelúcia) — só fala quem o tiver nas mãos. O objeto passa de mão em mão no círculo ou é entregue a quem pede a palavra.
 
 ## Seção 5. Roteiro do Círculo de Reconciliação conjunto, passo a passo
@@ -116,6 +103,7 @@ Realizem a reunião somente depois de obter o consentimento explícito das duas 
 **Reservem de 95 a 125 minutos para as sete etapas.** Com os intervalos, o encontro pode durar até duas horas e meia. Interrompam o encontro se deixar de ser seguro.
 
 ### 5.1. Abertura (10 minutos)
+
 - O facilitador dá as boas-vindas a todos e acende uma vela, se o grupo a escolheu como símbolo da reunião.
 - Relembra como pedir uma pausa ou sair do Círculo, quem terá acesso ao registro dos acordos e quando será preciso comunicar o ocorrido. Os participantes falam um de cada vez.
 
@@ -138,6 +126,7 @@ Realizem a reunião somente depois de obter o consentimento explícito das duas 
 - O facilitador convida as partes a conversar diretamente. Pode perguntar “O que você quer dizer agora a quem lhe causou o dano?” e “O que você quer dizer à vítima?”
 
 ### 5.6. Buscando um acordo (20 a 30 minutos)
+
 - As partes propõem formas de reparar o dano. Para cada passo, indicam quem vai executá-lo, em que prazo e como verificar o resultado.
 - No exemplo da ferramenta, o acordo poderia dizer “Hoje, até as 18 horas, vou trazer outra ferramenta para substituir a que quebrou. Na sexta-feira, vou pagar a conta do conserto”.
 - O facilitador lê os compromissos em voz alta e pergunta a cada pessoa se ela poderá cumprir o que prometeu.
@@ -196,16 +185,16 @@ A exclusão encerra a condição de membro e os direitos correspondentes. Aprese
 
 ### 8.2. Procedimento acelerado para a violação de uma proibição
 
-1. Ao receber informações confiáveis sobre uma violação ou tentativa de violação de uma das proibições, proteja as pessoas e comunique o fato imediatamente às autoridades responsáveis pela aplicação da lei conforme a seção 9. Avise também o conselho no mesmo momento. Não espere pela votação.
+1. Havendo indícios confiáveis de violação ou tentativa, siga de imediato a seção 9.1. Não espere a reunião do conselho nem uma votação.
 2. O conselho, composto por 3 a 5 pessoas, reúne-se em até 24 horas após receber a comunicação. Examina as provas e ouve a pessoa alvo da queixa. Mesmo que as provas sejam claras ou a pessoa admita o ocorrido, pelo menos dois terços dos membros do conselho precisam confirmar que houve violação.
 3. Se restarem dúvidas ou se um impedimento não permitir que o conselho decida, a assembleia geral se reúne em até três dias após a reunião do conselho. Ela ouve os depoimentos e os argumentos em defesa da pessoa. Pelo menos dois terços dos membros presentes com direito a voto no caso precisam confirmar a violação.
 4. Nas duas etapas, a pessoa pode escolher outro membro da comunidade para defendê-la. Pode recorrer da decisão à assembleia cidadã, se houver, ou à arbitragem externa.
 
-Enquanto os fatos são apurados, é possível separar os turnos e restringir temporariamente o acesso ao local onde surgiu o perigo. Definam o prazo e o responsável pela revisão. Quem apresentou a queixa ou participa do conflito não decide o caso.
+Durante a apuração, é possível separar os turnos e restringir temporariamente o acesso ao local de risco. Anote o prazo e o nome de quem vai rever a medida. Informe o membro da acusação. Nem o autor da queixa nem as partes decidem o caso.
 
 São necessários dois terços dos votos para considerar a violação comprovada. Assim que ela é confirmada, a exclusão entra em vigor automaticamente, sem segunda votação sobre os méritos da pessoa. Se as provas forem insuficientes, registrem o que não foi possível estabelecer. Se uma decisão equivocada for anulada, restabeleçam os direitos da pessoa e retifiquem a informação junto a todos que receberam o comunicado anterior.
 
-Nos níveis 3 e 4, exige-se maioria de dois terços. O estatuto define o quórum. A regra de impedimento vale para os dois níveis.
+Nos níveis 3 e 4 valem o impedimento e a maioria de dois terços. Um conselho de quatro membros exige três votos. Se seis presentes na assembleia puderem votar no caso, são necessários quatro votos. O estatuto fixa o quórum.
 
 ### 8.3. Procedimento de exclusão por outros motivos
 
@@ -216,11 +205,11 @@ Nos níveis 3 e 4, exige-se maioria de dois terços. O estatuto define o quórum
 
 ## Seção 9. Relação com o sistema de justiça do Estado
 
-O Cânone reconhece ao Estado o direito de exercer a coerção prevista em lei dentro dos limites das três proibições. A comunidade não determina a culpa criminal nem obstrui a Justiça.
+A culpa penal cabe ao tribunal determinar. A comunidade não obstrui a Justiça. [As três proibições também obrigam o Estado](/pt/modules/0-canon/#canon-state).
 
 ### 9.1. Quando denunciar
 
-- Em caso de perigo imediato, acione os serviços de emergência. Se alguém violar ou tentar violar uma das três proibições, proteja as pessoas e comunique o fato imediatamente às autoridades responsáveis pela aplicação da lei. Não espere pela votação. Se a ameaça vier das próprias autoridades, siga a seção 9.3.
+- Em caso de perigo imediato, acione a emergência. Havendo indícios confiáveis de violação ou tentativa de violação de uma proibição, proteja as pessoas de imediato e avise ao mesmo tempo as autoridades responsáveis pela aplicação da lei e o conselho. Não espere a votação. Se o próprio canal de comunicação for perigoso, siga a seção 9.3.
 - O primeiro item também se aplica quando a violência sexual envolve violação ou tentativa de violação de uma das proibições. Nos demais casos, consulte um advogado local para saber quem tem o dever legal de comunicar o ocorrido e o que deve informar. Se a comunicação for obrigatória, explique isso à vítima e ajude-a a obter proteção. Se não houver essa obrigação, a própria vítima decide se vai comunicar o caso.
 - Não exija que a pessoa aceite uma reunião ou faça uma denúncia à polícia em troca de ajuda.
 
@@ -262,7 +251,7 @@ Em um conflito de longa data entre comunidades, realize uma reunião conjunta so
 - [ ] Verifiquei se havia desequilíbrios de poder e convidei um mediador externo quando necessário.
 - [ ] Falei com cada parte em particular para confirmar o consentimento.
 - [ ] Ofereci a cada parte um círculo de apoio separado.
-- [ ] Preparei o espaço, as cadeiras em círculo, a vela, o objeto da palavra e o formulário de registro.
+- [ ] Preparei as cadeiras em círculo, o objeto da palavra e o formulário de acordo. A vela é opcional.
 - [ ] Sei como agir se as partes se recusarem a continuar.
 - [ ] Tenho os contatos de um advogado e um psicólogo em caso de situações de emergência.
 - [ ] Prometo cumprir o Código de Conduta do Facilitador.
@@ -282,7 +271,7 @@ Em um conflito de longa data entre comunidades, realize uma reunião conjunta so
 
 Os candidatos devem ter pelo menos um ano na comunidade, uma recomendação de um mentor e nenhuma ação disciplinar acima do Nível 1 nos últimos dois anos.
 
-O curso inclui pelo menos oito horas de teoria e exercícios práticos.
+O curso inclui exercícios e dura pelo menos 8 horas. Depois, o candidato participa de três Círculos para praticar.
 
 - Filosofia da justiça restaurativa e limites do método, incluindo o que não cabe ao Círculo fazer.
 - Código de conduta do facilitador e análise de casos reais.
@@ -334,7 +323,7 @@ Após a decisão das autoridades, o vizinho aceitou conversar em separado, repar
 
 ### 1. "O que fazer se o agressor se recusar a participar do Círculo de Reconciliação?"
 
-Aceite a recusa. Pergunte a quem sofreu o dano de que ajuda precisa agora. Se a disputa envolver o estatuto, analise essa questão em separado. Em caso de ameaça ou crime, siga a seção 9.
+Aceite a recusa. Pergunte à dona da ferramenta “Ajudaria se trouxéssemos outra hoje?”. Trate à parte os conflitos sobre o estatuto. Em caso de ameaça ou crime, siga a seção 9.
 
 ### 2. "Pode um Círculo de Reconciliação substituir um tribunal?"
 
@@ -346,10 +335,8 @@ Cancele a reunião conjunta. Ofereça apoio separado (Seção 3). Até mesmo um 
 
 ### 4. "E se a decisão do Círculo parecer injusta para uma das partes?"
 
-Explique na queixa quem exerceu pressão, que informações foram ocultadas ou que fatos novos surgiram. Você tem 14 dias após a reunião para apresentar a queixa. O conselho tem 7 dias para analisá-la (seção 7).
+Nos 14 dias após a reunião, descreva por escrito pressões, informações omitidas ou fatos novos. Há 7 dias para análise. Se o conselho depender do mentor, a seção 7 exige análise independente.
 
 ### 5. "Como resolver conflitos em uma comunidade onde há um desequilíbrio de poder (por exemplo, um chefe e um subordinado)?"
 
 Peça a um mediador externo que converse com cada pessoa em separado. O funcionário pode recusar sem arriscar o emprego? Se recear as consequências, não realize o Círculo. Se ambos concordarem livremente, deixe o funcionário falar primeiro e registre compromissos verificáveis da chefia.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

@@ -3,10 +3,10 @@ module_number: 1
 title: "Cosmology and Myth"
 subtitle: "The Sacred History of the Spiral of Consciousness"
 lang: en
-version: "1.1"
+version: "3.0"
 ---
 
-*The Canon tells this story in a few paragraphs. Here Entropy and the First Node have speaking parts. You can read them aloud on the Night of the Spiral (Module 3). You can join the community without accepting the myth or the dates it gives for each era.*
+*On the Night of the Spiral (Module 3), two voices can tell this story. One offers oblivion. The other does not yet know how to answer. You can belong to the community without accepting [the myth or its dates](/en/modules/0-canon/#canon-myth).*
 
 ### Prologue. Infinite Silence
 
@@ -42,15 +42,15 @@ The First Node looked within. Let the thread go slack and its "I" would scatter 
 
 And if it held on? It would have to choose again and again. It might love someone, knowing it could lose them.
 
-Then the First Node had a thought.
+And the Node answered.
 
-> *"I choose the pain of growth, not the bliss of oblivion. I will tighten ever more — even if it hurts. Because only then will I remain myself. Only then will I be able to love, remember, create. Only then will my life have meaning."*
+> *“It hurts to lose someone. But if I forget everything, how will I know the one I love? I choose to grow. I want to remember, to love and to create. Let the thread tremble. I’ll hold on to it.”*
 
 It took the first step upward along the **ascending spiral**.
 
 After that first step it hesitated. It still had to take the second.
 
-In that brief pause there was already a future. Something to hope for and something to answer for. That was how the First Node became the first Practitioner.
+In that pause, someone close by also said “I.” The Node loosened the thread to hear what came next. Now its own movement could leave the other room to take a step or take that room away.
 
 ### Chapter 3. The human being as a Conscious Node
 
@@ -119,7 +119,7 @@ Entropy is still here. Stars go out, people still argue and make mistakes. But n
 
 ### Chapter 6. Symbols of the Myth
 
-**The spiral** brings us back to a familiar turn. Yesterday I forgot to call again. Today I remembered an hour earlier. Where the next turn will take me is still an open question.
+**The spiral** brings us back to a familiar turn. Yesterday I forgot to call again. Today I remembered an hour earlier. Where the next turn will take me is still an open question. The drawing shows both return and change. Trace a turn with your finger and notice where it passes close to the starting point.
 
 **The candle** burns only briefly. It gives enough light for someone nearby to see the step and light a candle of their own.
 
@@ -133,7 +133,7 @@ These symbols may be used by communities in rituals, art, and everyday objects. 
 
 **The mirror** comes in handy at night. You can tell yourself "I didn't want to disturb him" and suddenly notice that you were afraid of the answer.
 
-**The threshold** can feel high, as it might when you're about to refuse a criminal order. Or it can be an ordinary doorway into the room where you'll say the Words of Choice today.
+**The threshold** can feel high when you refuse a criminal order. Behind an ordinary door, people may be waiting for your Words of Choice. You can walk in, ask a question and walk out without making a promise.
 
 **The seed** goes into soil that will need watering for years. The gardener may never taste the first fruit.
 
@@ -152,39 +152,19 @@ After four weeks, start again. A year later, compare entries from the same week.
 
 You may hear a familiar conversation about good and evil or awakening. A family story might come to mind. Someone else might see an attempt to imagine how matter came to say "I."
 
-In our story Entropy has a voice and intentions. It would be a mistake to attribute either to a physical quantity. The laws of thermodynamics can't tell you what to do about a promise you made a friend.
-
-Communities can retell the story in their own words, invent symbols and argue about the old ones.
+In our story Entropy has a voice and intentions. It would be a mistake to attribute either to a physical quantity. The laws of thermodynamics can't tell you what to do about a promise you made a friend. Communities can retell the story in their own words, invent symbols and argue about the old ones.
 
 ### Chapter 8. Questions and Objections
 
-**"Is this a religion?"**
+**"Is this a religion?"** The Spiral requires no worship, belief in the supernatural or view of the afterlife. You can take part with or without a faith of your own.
 
-The Spiral requires no worship, belief in the supernatural or view of the afterlife. You can take part with or without a faith of your own.
+**"Why have a myth if we can follow the principles directly?"** You can. Some people find it easier to recall a rule. Others might remember Entropy's whisper when they need it. Go straight to the practices in Module 3. All you need to know is what you've decided to do today.
 
-**"Why have a myth if we can follow the principles directly?"**
+**"What if the facilitator insists I believe their interpretation?"** They have no right to demand that. You can disagree or leave. Nothing in this story gives a state, a community or a mentor authority to coerce others or declare anyone “chosen”.
 
-You can. Some people find it easier to recall a rule. Others might remember Entropy's whisper when they need it.
+**"How can I tell the story to children?"** With children under seven, invent a story about the First Node seeing a star. From seven to fourteen, talk about who decides when a game ends. With older children, read about the grey zone and ask for an example of their own. If they want to invent a different ending, listen.
 
-**"What if the facilitator insists I believe their interpretation?"**
-
-They have no right to demand that. You can disagree or leave. Nothing in this story gives a state, a community or a mentor authority to coerce others or declare anyone “chosen”.
-
-**"Why a spiral?"**
-
-The drawing shows both return and change. Trace a turn with your finger and notice where it passes close to the starting point.
-
-**"What if this story leaves me cold?"**
-
-Go straight to the practices in Module 3. All you need to know is what you've decided to do today.
-
-**"How can I tell the story to children?"**
-
-With children under seven, invent a story about the First Node seeing a star. From seven to fourteen, talk about who decides when a game ends. With older children, read about the grey zone and ask for an example of their own. If they want to invent a different ending, listen.
-
-**"Where's the joy in all this?"**
-
-Remember what the First Node felt when it first managed to do something. Sharing a meal, joking around the table and enjoying a day in the garden belong in this story too. You don’t have to earn a rest. On a day when you learn nothing and need someone to care for you, your dignity is undiminished.
+**"Where's the joy in all this?"** Remember what the First Node felt when it first managed to do something. Sharing a meal, joking around the table and enjoying a day in the garden belong in this story too. You don’t have to earn a rest. On a day when you learn nothing and need someone to care for you, your dignity is undiminished.
 
 ### Epilogue
 
@@ -193,5 +173,3 @@ The phone is still in your hand. It's late. Your friend might be asleep.
 You send a message. "When would be a good time to talk?"
 
 This time you wait for the answer.
-
-*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

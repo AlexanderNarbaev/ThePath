@@ -3,10 +3,10 @@ module_number: 1
 title: Cosmologie et mythe
 subtitle: L’histoire sacrée de la Spirale de la conscience
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
-*Le Canon raconte cette histoire en quelques paragraphes. Ici, l’Entropie et le Premier Nœud prennent la parole. On peut se partager les rôles pour lire le récit à voix haute lors de la Nuit de la Spirale (module 3). On peut rejoindre la communauté sans adhérer au mythe ni à la chronologie de ses époques.*
+*La Nuit de la Spirale (module 3), on peut lire ce récit à deux voix. L’une invite à l’oubli. L’autre ne sait pas encore quoi répondre. On peut faire partie de la communauté sans accepter [le mythe ni les dates de ses ères](/fr/modules/0-canon/#canon-myth).*
 
 ### Prologue. Le Silence infini
 
@@ -42,15 +42,15 @@ Le Premier Nœud regarda en lui-même. Il suffirait de relâcher le fil pour que
 
 Et s’il tenait bon ? Il faudrait choisir, encore et encore. Aimer quelqu’un en sachant qu’on risque de le perdre.
 
-Alors le Premier Nœud eut une pensée.
+Le Nœud répondit.
 
-> *« Je choisis la douleur de grandir plutôt que la béatitude de l’oubli. Je resserrerai mon nœud encore et encore, même si cela fait mal. Ce n’est qu’ainsi que je resterai moi-même. Alors seulement je pourrai aimer, me souvenir, créer. Alors seulement ma vie comptera. »*
+> *« Perdre quelqu’un me fait mal. Mais si j’oublie tout, comment reconnaîtrai-je la personne que j’aime ? Je choisis de grandir. Je veux me souvenir, aimer et créer. Que le fil tremble. Je le tiendrai. »*
 
 Il fit son premier pas sur la **spirale ascendante**.
 
 Après ce premier pas, il hésita un instant. Il lui restait à faire le deuxième.
 
-Dans cet intervalle, il y avait déjà un avenir. Quelque chose à espérer. Quelque chose dont il aurait à répondre. C’est ainsi que le Premier Nœud devint le premier Pratiquant.
+Dans ce silence, tout près, quelqu’un dit à son tour « Je ». Le Nœud relâcha le fil pour écouter la suite. De son geste dépendait désormais la place qui resterait à l’autre pour faire un pas.
 
 ### Chapitre 3. L’être humain, un nœud conscient
 
@@ -119,7 +119,7 @@ L’Entropie est toujours là. Les étoiles s’éteignent. Les gens se disputen
 
 ### Chapitre 6. Les symboles du mythe
 
-La **spirale** nous ramène à un détour familier. Hier, j’ai encore oublié d’appeler. Aujourd’hui, je m’en suis souvenu une heure plus tôt. Où nous mènera le prochain tour ? Nul ne le sait encore.
+La **spirale** nous ramène à un détour familier. Hier, j’ai encore oublié d’appeler. Aujourd’hui, je m’en suis souvenu une heure plus tôt. Où nous mènera le prochain tour ? Nul ne le sait encore. Le dessin montre à la fois le retour et le changement. Suivez du doigt un tour de la spirale et repérez l’endroit où vous repassez près du point de départ.
 
 La **bougie** brûle peu de temps. Sa lumière suffit pour que mon voisin distingue la marche et allume la sienne.
 
@@ -133,7 +133,7 @@ Le **pont** relie les rives. Vous est-il arrivé, au cours d’un débat, de ref
 
 Le **miroir** est utile le soir. On peut se dire « Je ne voulais pas le déranger » et s’apercevoir soudain qu’on avait en réalité peur d’entendre la réponse.
 
-Le **seuil** est parfois haut à franchir, par exemple au moment de refuser un ordre criminel. Il peut être aussi tout ordinaire, comme celui de la pièce où vous prononcerez aujourd’hui les Paroles du choix.
+Le **seuil** peut sembler haut quand on refuse un ordre criminel. Derrière une porte ordinaire, on attend vos Paroles du choix. Vous pouvez entrer, poser une question et repartir sans rien promettre.
 
 On met la **graine** en terre. Il faudra arroser cette terre pendant des années. Le jardinier ne goûtera peut-être jamais le premier fruit.
 
@@ -152,39 +152,19 @@ Au bout de quatre semaines, recommencez. Un an plus tard, comparez les notes de 
 
 On peut entendre dans le mythe une conversation familière sur le bien et le mal ou sur l’éveil. Certains se souviendront d’une légende familiale. D’autres y verront simplement une tentative d’imaginer comment la matière en est venue à dire « moi ».
 
-Dans notre récit, l’Entropie a une voix et des intentions. Ce serait une erreur de les attribuer à une grandeur physique. Les lois de la thermodynamique ne vous disent pas quoi faire de la promesse faite à un ami.
-
-Les communautés peuvent raconter cette histoire à leur manière, inventer de nouveaux symboles et débattre des anciens.
+Dans notre récit, l’Entropie a une voix et des intentions. Ce serait une erreur de les attribuer à une grandeur physique. Les lois de la thermodynamique ne vous disent pas quoi faire de la promesse faite à un ami. Les communautés peuvent raconter cette histoire à leur manière, inventer de nouveaux symboles et débattre des anciens.
 
 ### Chapitre 8. Questions et objections
 
-**« Est-ce une religion ? »**
+**« Est-ce une religion ? »** La Spirale n’exige aucun culte, aucune croyance au surnaturel ni aucune conception de l’au-delà. Vous pouvez y participer en gardant votre foi ou sans en avoir.
 
-La Spirale n’exige aucun culte, aucune croyance au surnaturel ni aucune conception de l’au-delà. Vous pouvez y participer en gardant votre foi ou sans en avoir.
+**« À quoi bon un mythe si l’on peut simplement suivre les principes ? »** Vous pouvez tout à fait vous en tenir aux principes. Pour certains, une règle est plus facile à retenir. À d’autres, le murmure de l’Entropie reviendra au moment voulu. Passez aux pratiques du module 3. Il vous suffit de savoir ce que vous avez décidé de faire aujourd’hui.
 
-**« À quoi bon un mythe si l’on peut simplement suivre les principes ? »**
+**« Et si la personne qui anime la rencontre exige que j’adhère à son interprétation ? »** Elle n’en a pas le droit. Vous pouvez exprimer votre désaccord ou partir. Cette histoire ne donne à aucun État, à aucune communauté ni à aucun mentor le droit d’exercer une contrainte sur autrui ou de proclamer quelqu’un élu.
 
-Vous pouvez tout à fait vous en tenir aux principes. Pour certains, une règle est plus facile à retenir. À d’autres, le murmure de l’Entropie reviendra au moment voulu.
+**« Comment raconter ce mythe aux enfants ? »** Avec un enfant de moins de sept ans, essayez d’inventer un conte sur le jour où le Premier Nœud a vu une étoile. De sept à quatorze ans, on peut discuter de qui décide quand le jeu s’arrête. Avec les plus grands, lisez le passage sur la zone grise et demandez-leur de donner leur propre exemple. Si l’enfant veut inventer une autre fin, écoutez-la.
 
-**« Et si la personne qui anime la rencontre exige que j’adhère à son interprétation ? »**
-
-Elle n’en a pas le droit. Vous pouvez exprimer votre désaccord ou partir. Cette histoire ne donne à aucun État, à aucune communauté ni à aucun mentor le droit d’exercer une contrainte sur autrui ou de proclamer quelqu’un élu.
-
-**« Pourquoi une spirale ? »**
-
-Le dessin montre à la fois le retour et le changement. Suivez du doigt un tour de la spirale et repérez l’endroit où vous repassez près du point de départ.
-
-**« Et si ce mythe ne me parle pas ? »**
-
-Passez aux pratiques du module 3. Il vous suffit de savoir ce que vous avez décidé de faire aujourd’hui.
-
-**« Comment raconter ce mythe aux enfants ? »**
-
-Avec un enfant de moins de sept ans, essayez d’inventer un conte sur le jour où le Premier Nœud a vu une étoile. De sept à quatorze ans, on peut discuter de qui décide quand le jeu s’arrête. Avec les plus grands, lisez le passage sur la zone grise et demandez-leur de donner leur propre exemple. Si l’enfant veut inventer une autre fin, écoutez-la.
-
-**« Et la joie, dans tout cela ? »**
-
-Souvenez-vous de ce qu’a ressenti le Premier Nœud la première fois qu’il a réussi à faire quelque chose. Le repas du soir partagé, les plaisanteries à table et le plaisir du travail au jardin font aussi partie de cette histoire. Vous n’avez pas à mériter le repos. Le jour où vous n’apprenez rien et où vous avez vous-même besoin de soins, votre dignité reste intacte.
+**« Et la joie, dans tout cela ? »** Souvenez-vous de ce qu’a ressenti le Premier Nœud la première fois qu’il a réussi à faire quelque chose. Le repas du soir partagé, les plaisanteries à table et le plaisir du travail au jardin font aussi partie de cette histoire. Vous n’avez pas à mériter le repos. Le jour où vous n’apprenez rien et où vous avez vous-même besoin de soins, votre dignité reste intacte.
 
 ### Épilogue
 
@@ -193,5 +173,3 @@ Vous avez toujours le téléphone à la main. Il est tard. Votre ami dort peut-�
 Vous lui écrivez. « Quand est-ce que ça t’arrange de parler ? »
 
 Cette fois, vous attendez la réponse.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

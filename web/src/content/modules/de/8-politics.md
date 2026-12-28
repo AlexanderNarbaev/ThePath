@@ -3,22 +3,14 @@ module_number: 8
 title: Politik und Governance
 subtitle: Soziokratie, Bürgerversammlungen, Zukunftsrat
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
 ## Wer entscheidet?
 
-Der Werkstattkreis darf die Farbe für den Zaun aussuchen. Würde der Anstrich die Jahresrücklage der Gemeinschaft aufbrauchen, muss die Frage vor die Mitgliederversammlung. Die Befugnis des Kreises endet dort, wo seine Entscheidung andere Menschen bindet.
+Der Werkstattkreis kann die Farbe für den Zaun aussuchen. Darf er dafür Geld aus der Hochwasserrücklage ausgeben? Prüft zuerst seinen Auftrag. Über Ausgaben oberhalb der Grenze entscheidet die Mitgliederversammlung. Für eine andere Verwendung zweckgebundener Mittel braucht es einen neuen Beschluss.
 
 Für Gemeinschaft und Staat schlägt die Spirale unterschiedliche Verfahren vor. Ein Kreis erörtert Einwände, eine Bürgerversammlung stimmt ab, das Parlament verantwortet das verabschiedete Gesetz. Das Modell des Ethischen Staates setzt die freiwillige Unterstützung der Bürger voraus. Der Staat darf niemandem die Lehre der Spirale aufzwingen. Er muss seine Entscheidungen öffentlich auch vor denen begründen, die diese Lehre ablehnen.
-
-### Verwandte Module
-
-- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
-- Modul 3 (Praktiken) - Versammlungen der Vernunft, das Bürgerritual.
-- Modul 4 (Resilienz) – Rollenwechsel und Krisenpläne.
-- Modul 5 (Konflikte) - Schiedsgerichtsbarkeit, Versöhnungskreise, das Ausschlussverfahren.
-- Modul 7 (Wirtschaft) – partizipative Haushaltsplanung und Staatsfonds.
 
 ## Abschnitt 1. Grundsätze der politischen Ordnung
 
@@ -29,13 +21,13 @@ Für Gemeinschaft und Staat schlägt die Spirale unterschiedliche Verfahren vor.
 | Transparenz | Entscheidungen und Ausgaben sind öffentlich, persönliche Daten geschützt | Es lässt sich nachprüfen, wofür das Geld ausgegeben wurde |
 | Rotation | Mitglieder des Gemeinschaftsrats amtieren 1–2 Jahre ohne unmittelbare Wiederwahl | Andere Mitglieder sammeln Erfahrung |
 | Recht auf Austritt | Jeder kann ohne Strafe gehen | Niemand darf durch Androhung einer Strafe zum Bleiben gezwungen werden |
-| Gemeinsamer Grundkonsens | Die Grundprinzipien aus Modul 0 bleiben vor Ort unverändert. Alles Weitere lässt sich anpassen | Die Werte bleiben stabil, vor Ort gibt es Spielraum |
+| [Grenzen der Entscheidung](/de/modules/0-canon/#canon-majority) | Regeln und Begründungen stehen zur Diskussion | Eine örtliche Abstimmung kann weder den Kanon ändern noch jemandem den Schutz entziehen |
 
 ## Abschnitt 2. Soziokratie in der Gemeinschaft (Kreise, Konsent und doppelte Verknüpfung)
 
-In der Soziokratie hat jeder Kreis eigene Aufgaben. Die Mitglieder suchen nach einer Lösung, gegen die niemand begründete Einwände erhebt. Dieses Verfahren heißt Konsent.
+In der Soziokratie bearbeitet jeder Kreis seine Aufgaben und prüft begründete Einwände. Die Mitgliederversammlung ist der Basiskreis.
 
-- Zur Mitgliederversammlung (Basiskreis) gehören alle vollberechtigten Mitglieder der Gemeinschaft. Sie beschließt die Satzung und legt gemeinsame Ziele fest. Stimmberechtigte Anhänger und Praktizierende haben je eine Stimme. Der Status verleiht keine Macht. Nach Prüfung des Falls kann das Stimmrecht vorübergehend ruhen (Modul 2, Abschnitt 8). Jeder behält das Recht, gehört zu werden, sich zu verteidigen und die Entscheidung anzufechten. Gäste und Sympathisanten dürfen bei offenen Treffen sprechen. Eine Diskussion auf der Versammlung der Vernunft allein ändert die Satzung nicht.
+- Die Mitgliederversammlung vereint die Vollmitglieder, legt Ziele fest und beschließt die Satzung (Abschnitt 9). Gäste und Sympathisanten dürfen bei offenen Treffen sprechen. Eine Diskussion auf der [Versammlung der Vernunft](/de/modules/3-practices/) allein ändert die Satzung nicht.
 - Arbeitskreise kümmern sich um einzelne Aufgaben, etwa den Garten oder die Werkstatt.
 - Der Mentorenkreis unterstützt die Mitglieder und kümmert sich um die Qualität der Praxis.
 - Der Koordinatorenkreis stimmt die Arbeit der verschiedenen Gruppen aufeinander ab.
@@ -109,11 +101,7 @@ Legt die Regierung eine unrentable Bahnstrecke still, spart sie schon in diesem 
 
 ## Abschnitt 5. Subsidiarität in der Verfassung
 
-Die vorgeschlagene Verfassung des Ethischen Staates verankert die Subsidiarität.
-
 Ein möglicher Verfassungsartikel lautet „Bürger, Familien und Gemeinschaften lösen die Aufgaben selbst, die sie bewältigen können. Kommune, Region oder Staat greifen nur ein, wenn die Aufgabe auf der unteren Ebene nicht gelöst werden kann, und nur im erforderlichen Umfang.“
-
-**Verteilung der Befugnisse auf die einzelnen Ebenen**
 
 | Ebene | Befugnisse |
 |-------|--------|
@@ -136,11 +124,11 @@ Mitglieder der Spirale können Parteien angehören und sich unter den folgenden 
 
 ## Abschnitt 7. Wenn sich eine Gemeinschaft spaltet
 
-Von einer Spaltung sprechen wir, wenn die Gräben so tief sind, dass zwei oder mehr Gruppen nicht mehr in derselben Organisation zusammenarbeiten können. Eine Trennung ist schmerzhaft, manchmal aber notwendig.
+Einzelne können [sofort austreten](/de/modules/0-canon/#canon-join). Dieses Verfahren gilt, wenn zwei oder mehr Gruppen nicht weiter zusammenarbeiten können und Vermögen und Pflichten aufteilen müssen.
 
 ### 7.1. Einer Spaltung vorbeugen
 
-Solange die Parteien bereit sind zu verhandeln, bietet die Gemeinschaft die folgenden Optionen an. Jeder kann jederzeit gehen.
+Diese Schritte setzen Verhandlungsbereitschaft voraus.
 
 1. Bietet allen Gruppen freiwillige Versöhnungskreise nach den Regeln aus Modul 5 an.
 2. Ladet einen externen Mediator aus einer anderen Gemeinschaft oder einen professionellen Moderator ein.
@@ -148,19 +136,17 @@ Solange die Parteien bereit sind zu verhandeln, bietet die Gemeinschaft die folg
 
 ### 7.2. Wenn eine Trennung unvermeidlich ist
 
-Sind alle Möglichkeiten ausgeschöpft und ist ein Zusammenleben unmöglich geworden, gilt das folgende Verfahren.
-
 1. **Ankündigung.** Eine Gruppe teilt dem Gemeinschaftsrat offiziell mit, dass sie die Gemeinschaft verlassen will.
 2. **Verhandlungen über die Teilung.** Die Gruppen teilen Geld und Eigentum im Verhältnis zu ihren Mitgliederzahlen und Beiträgen auf. Den Archivzugang regeln sie gesondert unter Beachtung des Datenschutzes (Modul 6). Kommt keine Einigung zustande, ziehen sie einen externen Schiedsrichter hinzu.
 3. **Schutz der Rechte.** Bis zum Abschluss der Teilung behalten alle unter Beachtung der Schutzmaßnahmen aus Modul 5 Zugang zu den gemeinsamen Ressourcen. Jeder entscheidet frei. Die Spaltung ist kein Ausschlussgrund.
 4. Die Vertreter der beteiligten Seiten unterzeichnen die Vereinbarung. Wurde ein Schiedsrichter hinzugezogen, unterschreibt auch er.
-5. **Neue Gemeinschaften.** Es entstehen zwei oder mehr unabhängige Gemeinschaften. Jede darf sich Gemeinschaft der Spirale nennen, wenn sie den Kanon einhält.
+5. **Neue Gemeinschaften.** Es entstehen zwei oder mehr unabhängige Gemeinschaften. Wer den Kanon einhält, bleibt im Netzwerk und darf sich Gemeinschaft der Spirale nennen.
 
 ### 7.3. Ethische Grenzen
 
 - Gewalt, Drohungen und Erpressung sind bei einer Spaltung verboten.
 - Die Zerstörung von Gemeingut oder digitalen Ressourcen ist verboten.
-- Die Gemeinschaften erkennen einander an. Ihre Wege trennen sich, ohne dass sie einander bekämpfen. Solange sie den Kanon einhalten, gehören beide weiterhin zum Netzwerk der Spirale.
+- Verstößt eine Gemeinschaft gegen die Verbote, verliert sie die Anerkennung. [Die Verantwortung jedes Einzelnen](/de/modules/0-canon/#canon-judgment) wird gesondert geprüft. Alle dürfen sich verteidigen.
 
 ## Abschnitt 8. Ein dezentrales Netzwerk von Gemeinschaften
 
@@ -168,20 +154,23 @@ Gemeinschaften wählen ihre Partner. Die Entscheidungen einer Gruppe können die
 
 - Ein befristeter Netzwerkrat koordiniert eine bestimmte Aufgabe, etwa Hilfe nach einer Überschwemmung. Ist die Arbeit getan, löst sich der Rat auf.
 - Jeder kann eine Vorlage oder Fallstudie zur gemeinsamen Wissensdatenbank beitragen. Mitglieder überprüfen Einreichungen gemeinsam.
-- Auf einer jährlichen Konferenz tauschen die Gemeinschaften Erfahrungen aus und besprechen Textänderungen außerhalb des Kerns des Kanons.
+- Auf der jährlichen Konferenz besprechen die Gemeinschaften Erfahrungen, strittige Regeln und deren Gründe. Man kann einen Irrtum berichtigen und das Versprechen halten.
 - Beiträge zu gemeinsamen Fonds sind freiwillig. Jeder Spender darf den Bericht einsehen.
 
 ## Abschnitt 9. Gemeinschaftsrat und Mitgliederversammlung
 
-Die Mitgliederversammlung findet in der Regel monatlich statt. Ein Drittel der Mitglieder kann eine außerordentliche Versammlung verlangen. Für eine Satzungsänderung ist die Versammlung nur beschlussfähig, wenn mindestens zwei Drittel der Mitglieder anwesend sind. Sie nimmt neue Mitglieder auf, beschließt den Haushalt, genehmigt Ausgaben über der festgelegten Grenze und entscheidet über Teilungen und Zusammenschlüsse. Sie wählt den Rat und kann jedes seiner Mitglieder abberufen.
+Die Mitgliederversammlung tagt gewöhnlich monatlich. Ein Drittel der Beteiligten kann eine außerordentliche Versammlung verlangen. Sie nimmt Mitglieder auf, genehmigt Haushalt und Ausgaben über der Grenze, entscheidet über Teilungen und Zusammenschlüsse, wählt den Rat und kann jedes Ratsmitglied abberufen.
 
-Der Rat hat 3–5 Mitglieder. Die Amtszeit dauert 1–2 Jahre. Zwei Amtszeiten in Folge sind ausgeschlossen. Zwischen den Versammlungen verwaltet der Rat den Haushalt im genehmigten Rahmen, vertritt die Gemeinschaft und beruft Treffen ein. Im Notfall handelt er sofort und legt anschließend Rechenschaft ab. Der Rat darf Beschlüsse der Mitgliederversammlung nicht ändern. Die Versammlung kann Beschlüsse des Rats aufheben.
+Satzungsänderungen setzen die Anwesenheit von zwei Dritteln der Mitglieder voraus. Stimmberechtigte Anhänger und Praktizierende haben je [eine Stimme](/de/modules/0-canon/#canon-voice). Der Status verleiht keine Macht. Nach Prüfung des Falls kann das Stimmrecht vorübergehend ruhen (Modul 2, Abschnitt 8). Alle behalten das Recht, gehört zu werden, sich zu verteidigen und die Entscheidung anzufechten.
+
+Der Rat hat 3–5 Mitglieder mit einer Amtszeit von 1–2 Jahren ohne direkte Wiederwahl. Er beruft Versammlungen ein, vertritt die Gemeinschaft und verwaltet den genehmigten Haushalt. Im Notfall handelt er sofort und berichtet danach. Legt die [Ausgabengrenze für Notfälle](/de/modules/7-economy/) vorher fest. Die Versammlung kann Ratsbeschlüsse aufheben. Der Rat darf ihre Beschlüsse nicht ändern.
 
 Ausschlüsse und Beschwerden folgen dem besonderen Verfahren in Modul 5, Abschnitt 8.
 
 ## Abschnitt 10. Checkliste zur Umsetzung des politischen Modells
 
 Für eine neue Gemeinschaft
+
 - [ ] Eine Satzung nach soziokratischen Grundsätzen ist beschlossen.
 - [ ] Basiskreis, Arbeitskreise und Mentorenkreis sind gebildet.
 - [ ] Der Rat wurde ohne Selbstnominierungen gewählt.
@@ -190,6 +179,7 @@ Für eine neue Gemeinschaft
 - [ ] Für den Fall einer Spaltung gibt es ein Verfahren.
 
 Zur Orientierung für einen Staat, der das Modell des Ethischen Staates anstrebt
+
 - [ ] Die Verfassung verankert das Subsidiaritätsprinzip.
 - [ ] Als vierte, ethische Gewalt besteht ein Zukunftsrat mit Vetorecht.
 - [ ] Bürgerversammlungen sind eine dauerhafte Einrichtung.
@@ -204,7 +194,7 @@ Eine Versammlung zieht sich in die Länge, wenn sowohl die Satzung als auch die 
 
 ### 2. „Wer kontrolliert den Zukunftsrat?“
 
-Die Bürger wählen den Rat nicht direkt. Das Parlament wählt seine Mitglieder mit Zustimmung einer Bürgerversammlung. Der Rat veröffentlicht seine Begründungen. Bürger können Rats- und Mehrheitsbeschlüsse anfechten und unabhängig überprüfen lassen. Für das Überstimmen eines Vetos und die Amtsenthebung eines Ratsmitglieds gelten eigene Verfahren (Abschnitte 4.3 und 4.4).
+Der Rat veröffentlicht seine Gründe. Bürger können Rats- und Mehrheitsbeschlüsse anfechten und unabhängig prüfen lassen. Dafür brauchen sie keine Zweidrittelmehrheit im Parlament. Diese ist nötig, um ein Veto zu überstimmen (Abschnitt 4.3). Über die Amtsenthebung entscheidet ein Gericht (4.4).
 
 ### 3. „Wie lässt sich verhindern, dass Populisten die Kontrolle über Bürgerversammlungen übernehmen?“
 
@@ -213,5 +203,3 @@ Das Losverfahren schützt nicht vor Druck während der Beratung. Prüft, wer die
 ### 4. „Was, wenn die Mehrheit der Bürger den Ethischen Staat ablehnt?“
 
 Respektiert die Ablehnung. Die Bürger können ein kommunales Projekt unterstützen und die Idee eines Zukunftsrats verwerfen. Jede Reformstufe aus Modul 13 erfordert eine eigene Entscheidung.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

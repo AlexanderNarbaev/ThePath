@@ -3,26 +3,18 @@ lang: es
 module_number: 7
 title: "Economía"
 subtitle: "Cooperativas y fondos soberanos a largo plazo"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Cómo administrar el dinero común
 
 Una familia necesita un préstamo sin intereses para reparar los daños de una inundación. El taller pide dinero para una máquina nueva. En la asamblea se descubre que ambos gastos iban a salir de la misma reserva.
 
-Es más fácil resolverlo antes de recaudar dinero. Deja por escrito para qué se piden las aportaciones, quién puede autorizar gastos y dónde se pueden consultar las cuentas. Las aportaciones a la comunidad son voluntarias. El derecho de cada persona a participar en las decisiones no depende de cuánto aporte.
-
-### Módulos relacionados
-
-- El módulo 0, el Canon, expone los axiomas, las prohibiciones y los principios.
-- El módulo 4 trata los planes de emergencia y las reservas.
-- El módulo 8 explica la sociocracia, las asambleas ciudadanas y la toma de decisiones.
-- El módulo 11 aborda el ubuntu, la mirada con dos ojos y la economía del bien común.
-- El módulo 13 presenta las propuestas económicas para el Estado ético.
+Separa las [reservas de emergencia](/es/modules/4-resilience/), los préstamos y las subvenciones antes de recaudar fondos. La familia debe saber quién aprueba un préstamo y el taller, quién decide la subvención y dónde consultar las cuentas. Las aportaciones son voluntarias y no compran [votos adicionales](/es/modules/0-canon/#canon-voice).
 
 ## 1. Tres sectores de la economía
 
-En el modelo de la Espiral, las tres formas de actividad económica podrían convivir en una misma calle.
+En una calle pueden convivir una biblioteca, una panadería cooperativa y una tienda privada. ¿Qué se comparte y quién decide en cada caso? Ubuntu y Two-Eyed Seeing ofrecen distintas miradas sobre [el bien común](/es/modules/11-synthesis/).
 
 | Sector | Qué incluye | Propiedad | Ejemplos |
 |--------|-------------|-----------|----------|
@@ -36,9 +28,9 @@ La Espiral acepta la iniciativa privada y los beneficios siempre que las empresa
 
 ### 2.1. ¿Por qué una cooperativa?
 
-En el modelo de cooperativa de trabajo que propone la Espiral, quienes trabajan en la empresa también la dirigen.
+¿Qué cambia para quien trabaja en la empresa al adquirir una participación?
 
-- Cada trabajador posee una participación.
+- En esta propuesta, los trabajadores comparten la propiedad y la dirección de la empresa.
 - El reparto de beneficios tiene en cuenta el trabajo y la participación en la actividad común, sin depender solo del capital aportado.
 - En la asamblea general cada persona tiene un voto, independientemente del capital aportado.
 - La venta a inversores externos requiere el consentimiento de los trabajadores.
@@ -61,7 +53,7 @@ Los porcentajes y los plazos son ejemplos.
 | Exención del impuesto sobre el patrimonio | Para cooperativas de producción durante los primeros tres a cinco años |
 | Registro y contabilidad simplificados | Reducir los trámites que afrontan las cooperativas pequeñas |
 | Subvenciones y préstamos sin intereses | Financiar la apertura y la ampliación mediante fondos públicos o comunitarios |
-| Preferencia en la contratación pública | En igualdad de condiciones, dar prioridad a bienes y servicios de cooperativas |
+| Preferencia en la contratación pública | En igualdad de condiciones puede darse prioridad a una cooperativa. [Los mismos criterios](/es/modules/14-production/) de remuneración justa y participación en la gestión se aplican a todos los proveedores. |
 
 Antes de adoptar una medida, calcula cuánto costaría al presupuesto público y comprueba si las pequeñas empresas pueden cumplir los requisitos.
 
@@ -93,17 +85,13 @@ Las comunidades reservan dinero para agua, alimentos, medicamentos y suministro 
 
 ## 4. Presupuestos participativos
 
-El presupuesto participativo permite que los habitantes decidan directamente el destino de una parte del dinero común. La Espiral propone como referencia entre el 10 % y el 20 % del presupuesto de una comunidad, municipio o país. Aquí se trata de quién decide. El módulo 13 plantea cuánto dedicar a proyectos de largo plazo. Si los vecinos eligen recuperar un río, ese gasto puede contar en ambas partidas. Por eso no basta con sumar los porcentajes.
+Los habitantes pueden distribuir una parte del presupuesto comunitario, municipal o nacional. La Espiral sugiere un 10–20 %. Esa proporción indica quién decide. El [módulo 13](/es/modules/13-platform/) plantea cuánto invertir en el futuro. Si los vecinos eligen recuperar un río, el gasto entra en ambas partidas y solo se cuenta una vez.
 
-A escala nacional, el proceso podría funcionar así.
-
-1. El parlamento fija por ley qué parte del presupuesto decide la ciudadanía.
+1. En el procedimiento nacional propuesto, el poder legislativo fija la parte que distribuyen los habitantes.
 2. Los habitantes presentan propuestas por internet o en persona.
-3. Los equipos técnicos comprueban la viabilidad de los proyectos.
+3. Los técnicos comprueban la viabilidad. Antes de votar se publican el presupuesto y los argumentos a favor y en contra de cada proyecto.
 4. La ciudadanía elige los proyectos mediante voto secreto, en papel o por vía electrónica.
-5. Las asambleas ciudadanas supervisan la ejecución.
-
-Antes de votar, publica el coste previsto y los argumentos a favor y en contra de cada proyecto. Después explica cómo impugnar la decisión e informa del gasto real y los plazos. Si el parque prometido nunca abre, los vecinos merecen una explicación.
+5. Las [asambleas ciudadanas](/es/modules/8-politics/) supervisan la ejecución. Se informa a los vecinos de gastos, plazos y vías de recurso. Si el parque prometido nunca abre, hay que explicar por qué.
 
 ## 5. Hacia una semana laboral de 30 horas
 
@@ -169,7 +157,7 @@ Varias cooperativas pueden repartirse un pedido grande. Conviene acordar de ante
 
 ### 3. ¿En qué se distingue un fondo soberano del capitalismo de Estado?
 
-El riesgo de control político sigue ahí. Comprueba quién nombra al consejo, si el gobierno puede retirar capital y dónde se publica la auditoría independiente. El apartado 3.1 propone garantías.
+Comprueba las garantías del apartado 3.1 siguiendo un pago discutido. ¿Quién nombró al consejo? ¿Podía el gobierno retirar capital? ¿Dónde explicó el auditor independiente el destino del dinero?
 
 ### 4. ¿Qué ocurre con las criptomonedas y las finanzas descentralizadas?
 
@@ -178,5 +166,3 @@ Un fondo común necesita rendir cuentas y contar con el consentimiento de sus mi
 ### 5. ¿Cómo convencer a las autoridades de que prueben los presupuestos participativos?
 
 La ciudad brasileña de Porto Alegre empezó a experimentar con su presupuesto municipal en 1989. Propón a tu municipio empezar con una proporción pequeña, por ejemplo el 5 %. Explica cómo presentar propuestas sin internet. Al cabo de un año, compara la participación por barrios y muestra qué proyectos se han terminado.
-
-*Este documento forma parte de la Espiral de la Conciencia. Cuando lo compartas, incluye un enlace al conjunto completo de módulos.*

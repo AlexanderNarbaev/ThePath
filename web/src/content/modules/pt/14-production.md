@@ -3,14 +3,14 @@ lang: pt
 module_number: 14
 title: Produção e economia regenerativa
 subtitle: Oficinas comunitárias e Repair Café
-version: '1.1'
+version: "3.0"
 ---
 
 ## Onde uma comunidade pode começar
 
 Para fazer um único furo na parede, você pode comprar uma furadeira, pedir emprestada a do vizinho ou pegar uma na oficina comunitária. A última opção funciona enquanto alguém souber com quem está a furadeira, quem sabe usá-la e de onde virá o dinheiro para o conserto.
 
-Comece com uma questão que os vizinhos já tentam resolver. Para uma oficina, faça uma lista das ferramentas necessárias. Para um jardim, descubra de quem é o terreno. Para uma cooperativa de energia, peça aos participantes que tragam as contas de luz com os dados pessoais ocultos.
+Perguntem aos vizinhos o que falta. A oficina precisa de uma lista de ferramentas, a horta de um acordo com o dono do terreno. Para uma cooperativa de energia, convidem quem quiser a comparar o consumo nas contas de luz, ocultando os dados pessoais.
 
 ## Seção 1. Princípios de uma economia regenerativa
 
@@ -32,16 +32,11 @@ Comece com uma questão que os vizinhos já tentam resolver. Para uma oficina, f
 
 ### 1.3. Os quatro princípios da Espiral na prática
 
-- **Desenvolva suas capacidades.** Aprenda um ofício, a cuidar de um jardim ou a fazer consertos.
-- **Crie e ajude.** Faça coisas úteis e compartilhe o que sabe.
-- **Pense no futuro distante.** Não esgote os recursos. Deixe o planeta melhor do que o encontrou.
-- **Preserve e amplie a consciência.** Preste atenção ao que consome e ao destino dos resíduos.
+Apliquem os [quatro princípios](/pt/modules/0-canon/#canon-growth) a uma furadeira. Quem vai aprender a usá-la? Quem ensinará ao vizinho como trocar a broca? Onde conseguir peças daqui a dez anos? Antes de comprar outra, perguntem o que impediu o conserto da antiga.
 
 ## Seção 2. Produção local e oficinas comunitárias
 
 ### 2.1. Uma oficina comunitária
-
-Na oficina comunitária, você pode pegar uma ferramenta emprestada e aprender a usá-la.
 
 1. Encontre um espaço adequado e verifique quais trabalhos são seguros e permitidos no local.
 2. Descubra quem pode emprestar ferramentas por um tempo.
@@ -67,9 +62,8 @@ Uma vez por mês, os moradores trazem objetos e os consertam com voluntários. I
 
 ### 2.3. Microempresas (cooperativas)
 
-Uma cooperativa é uma empresa cujos trabalhadores são coproprietários e participam da gestão. Pode ser uma padaria, uma marcenaria, uma oficina de costura ou uma unidade de reciclagem de plástico.
+Uma padaria, marcenaria, oficina de costura ou unidade de reciclagem de plástico pode funcionar como cooperativa. Os trabalhadores são coproprietários e [decidem juntos](/pt/modules/7-economy/). Cada um tem um voto, seja qual for sua cota.
 
-**Como começar**
 1. Elaborem um plano de negócios com análise de mercado, concorrência e preços.
 2. Obtenham o capital inicial por empréstimo sem juros do fundo comunitário ou financiamento coletivo.
 3. Capacitem os participantes por meio de cursos e oficinas.
@@ -83,6 +77,7 @@ Uma cooperativa é uma empresa cujos trabalhadores são coproprietários e parti
 Consultem a prefeitura sobre as condições de locação. Se o terreno for particular, combinem com o proprietário o prazo de uso, o acesso à água e o destino das plantações ao fim do contrato.
 
 **Princípios da permacultura em resumo**
+
 - **Policultura.** Escolha várias culturas de acordo com suas necessidades de água e luz.
 - **Cobertura morta.** Cobrir o solo com capim ou palha conserva a umidade e reduz o crescimento de ervas daninhas.
 - **Compostagem.** A matéria orgânica se transforma em adubo.
@@ -147,9 +142,8 @@ Se uma enchente isolar um povoado de seus fornecedores, a oficina só poderá co
 
 ### 5.3. Certificação voluntária de produtos “Compatíveis com a Espiral”
 
-**A ideia:** rotulagem voluntária de bens e serviços que se alinham com os princípios da economia regenerativa e os padrões éticos da Espiral.
+Auditores independentes avaliam bens e serviços segundo seis critérios. Registrem as evidências para cada um deles.
 
-**Critérios de Certificação (Rascunho):**
 1. **Produção.** Em qualquer empresa, inclusive nas cooperativas, os auditores verificam se os trabalhadores recebem remuneração justa e participam da gestão.
 2. **Materiais.** Usam-se materiais reciclados ou renováveis. Substâncias tóxicas são eliminadas ou reduzidas ao mínimo.
 3. **Durabilidade:** o bem é projetado para uma longa vida útil e é reparável.
@@ -157,7 +151,7 @@ Se uma enchente isolar um povoado de seus fornecedores, a oficina só poderá co
 5. **Transparência:** o produtor publica informações sobre a cadeia de abastecimento e o impacto ambiental.
 6. **Proibições.** A produção respeita as três proibições. Excluem-se o trabalho forçado e a fabricação de instrumentos de tortura ou escravização. O selo também exige que não sejam feitos testes cruéis em animais.
 
-Na proposta, auditores independentes concedem o selo. Nas compras públicas, contam as características comprovadas do produto. É possível comprová-las sem o selo. Sua ausência, por si só, não impede o acesso ao mercado.
+Após a avaliação, o auditor pode conceder o selo. Nas compras públicas, as mesmas características podem ser comprovadas de outras formas. A falta do selo, por si só, não impede o acesso ao mercado.
 
 ## Seção 6. Educação e transmissão de habilidades
 
@@ -175,6 +169,8 @@ Na proposta, auditores independentes concedem o selo. Nas compras públicas, con
 A troca segue a ideia de que “você me ensina inglês e eu ensino marcenaria a você”. Mantenham uma tabela simples com três colunas, o nome de cada pessoa, o que sabe fazer e o que quer aprender. Peçam autorização a cada pessoa antes de incluí-la na tabela.
 
 ### 6.3. Aulas para crianças
+
+Trabalhar com crianças exige [formação específica](/pt/modules/0-canon/#canon-voice). Saber usar ferramentas ou ter o título de Praticante não basta.
 
 - Noções básicas de segurança no uso de ferramentas (adolescentes).
 - Objetos simples de madeira.
@@ -202,7 +198,7 @@ ESTATUTO DA OFICINA COMUNITÁRIA “NOME”
 
 1. Finalidade — oferecer aos membros ferramentas para consertos e criações.
 2. Gestão — um coordenador eleito por 1 ano.
-3. Direitos — pegar ferramentas emprestadas por até 7 dias, com registro no livro de empréstimos.
+3. Cada membro pode pegar ferramentas por até 7 dias. Com seu consentimento, anotam-se no registro seu nome e a data de devolução.
 4. Deveres — devolver as ferramentas limpas e comunicar qualquer avaria.
 5. Financiamento — contribuições voluntárias (sugestão de US$ 1 por uso) e financiamento coletivo.
 6. A assembleia define o valor da caução para ferramentas caras e as condições de reembolso. A coordenação aplica as regras acordadas.
@@ -219,11 +215,9 @@ ESTATUTO DA OFICINA COMUNITÁRIA “NOME”
 | Economia se toda a energia gerada substituir a compra a US$ 0,15 por kWh | US$ 1.500 por ano |
 | Período de retorno simples | 10 anos |
 
-Neste exemplo, a comunidade usa toda a energia gerada, a tarifa é constante e não há despesas adicionais. Dividindo os US$ 15.000 pela economia anual de US$ 1.500, chegamos a 10 anos.
+Comparem dois casos com tarifa fixa e sem gastos adicionais. Consumindo toda a energia, dividimos 15.000 dólares pela economia anual de 1.500 dólares e obtemos 10 anos. Com consumo de 80% e sem receita pelo excedente, a economia cai para 1.200 dólares ao ano e o prazo sobe para 12,5 anos.
 
-O investimento pode se pagar em dez anos. Quem vai pagar a desmontagem? Qual será o destino dos painéis usados? Ao avaliar os efeitos por pelo menos 100 anos, indiquem o que poderá ficar no terreno após várias trocas de equipamento. Combinem com o fornecedor, ainda na negociação do contrato, quem receberá os painéis para reciclagem.
-
-Se a comunidade usa apenas 80% da eletricidade e não recebe nada pelo excedente, a economia anual cai para US$ 1.200. O retorno leva 12,5 anos. Uma estimativa real deve também levar em conta a manutenção, substituição de equipamentos, juros sobre empréstimos e mudanças na produção ao longo do tempo.
+Incluam manutenção, reposição, juros do empréstimo e mudanças na produção. Quem pagará a desmontagem? [Pensem](/pt/modules/0-canon/#canon-future) nos próximos 100 anos ou mais. O que ficará no terreno após várias trocas? Combinem antes com o fornecedor quem vai receber os painéis para reciclagem.
 
 ### 8.3. Exemplo didático do Repair Café “Manhã de Maio”
 
@@ -247,6 +241,4 @@ Peça o parecer do auditor sobre cada critério da seção 5.3. Se o fornecedor 
 
 ### 4. "Cooperativas de energia - como isso funciona na prática?"
 
-Comecem com um único telhado. Comparem os horários de geração com o consumo do prédio, consultem o preço da conexão e façam as contas sem a venda de excedentes. Antes de recolher as cotas, expliquem quem pagará os consertos e como cada participante poderá resgatar a cota ao sair.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*
+Comecem por um telhado e os dois cálculos da seção 8.2. Antes da arrecadação, combinem quem vai pagar os reparos e como devolver a cota de quem sair. Quem ficar poderá pagar a manutenção?

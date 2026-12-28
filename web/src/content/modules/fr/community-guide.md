@@ -5,6 +5,7 @@ subtitle: Guide pratique, de la première rencontre à un réseau durable
 lang: fr
 audience: Mentors, coordinateurs et toute personne intéressée
 path: mentor
+version: "3.0"
 ---
 
 ## Par où commencer
@@ -35,9 +36,9 @@ Pour un essai de courte durée, choisissez une tâche et décidez d’avance com
 
 ## Une première rencontre de deux heures
 
-La rencontre de découverte et le rite d’adhésion simple de l’Adepte durent chacun deux heures. Ce sont deux rendez-vous distincts. Un invité peut écouter les autres, refuser les exercices et partir. Pour devenir Adepte, la personne prend connaissance de ses droits et devoirs lors d’une rencontre séparée, pose ses questions et exprime les Paroles du choix de son plein gré par un moyen qui lui est accessible. Si elle hésite, laissez-lui du temps. Ni le silence, ni la participation au travail, ni l’aide reçue ne valent adhésion.
+Demandez à la fin si l’on souhaite se revoir. On peut simplement écouter et repartir. Ni le silence, ni le fait de préparer le thé ou d’en accepter une tasse ne valent consentement à l’adhésion.
 
-Avant de vous quitter, décidez si vous voulez vous revoir. Personne n’est tenu d’adhérer. Le Sympathisant accepte les deux axiomes dans leur sens pratique et les trois interdits. Les trois minutes de pratique quotidienne sont facultatives. Devenir Pratiquant relève d’un choix distinct et volontaire qui suppose un rite d’adhésion approfondi de 48 heures et les quatre engagements de la section 5 du Canon (module 0).
+La rencontre de découverte et l’adhésion simple comme Adepte sont deux rendez-vous distincts de deux heures chacun. Avant l’adhésion, présentez [les droits et les engagements](/fr/modules/0-canon/#canon-join). Laissez le temps de poser des questions et la liberté de refuser. Chacun exprime de son plein gré les Paroles du choix par les moyens qui lui sont accessibles. Seul le Pratiquant choisit l’initiation approfondie de 48 heures et les quatre engagements supplémentaires.
 
 ### Modèle d’ordre du jour
 
@@ -68,7 +69,7 @@ Si vous manquez de temps, notez une question ouverte pour la prochaine fois.
 
 Les volontaires essaient ensemble trois exercices adaptés du module 3.
 - Intention du matin. « Quelle intention est-ce que j’apporte à cette communauté ? »
-- Bouclier numérique. Une minute de silence sans téléphone.
+- Bouclier numérique. Si possible, posez votre téléphone une minute. Restez joignable en cas d’urgence.
 - Réflexion du soir. « Qu’est-ce que je retiens de cette rencontre ? »
 
 Utilisez les sept minutes restantes pour entendre tous ceux qui souhaitent partager leurs impressions.
@@ -105,11 +106,15 @@ Ces durées concernent les rôles liés aux rencontres. Chacun peut essayer un r
 
 ### Parvenir à un accord
 
-Notez la proposition, laissez chacun poser ses questions et écoutez les objections. Imaginons que vous souhaitiez vous réunir le mercredi, mais que la personne qui ouvre la salle travaille tard ce jour-là. Envisagez un autre jour ou cherchez une deuxième personne qui aurait la clé. Demandez de nouveau quels obstacles subsistent. S’il ne reste aucune objection motivée, la décision est adoptée.
+Pour les affaires courantes de votre ressort, essayez [la méthode du module 8](/fr/modules/8-politics/). La salle est libre le mercredi mais la personne qui a la clé travaille tard. Trouvez une autre personne ayant la clé ou changez de jour. Demandez s’il reste des objections fondées. S’il n’y en a plus, consignez l’accord. Le silence d’une personne absente ne l’engage pas à ouvrir la salle.
 
 ### Quand faut-il une assemblée générale et un conseil ?
 
-Dans une communauté déjà constituée, l’assemblée générale officialise les nouvelles adhésions. Si elle n’existe pas encore, les premières personnes qui adhèrent tiennent elles-mêmes une assemblée constitutive. L’assemblée générale approuve le budget, élit le conseil et peut révoquer ses membres. Elle se réunit habituellement une fois par mois. Un tiers des membres peut exiger une réunion extraordinaire. Pour modifier les statuts, le quorum est de deux tiers des membres. Chaque Adepte et chaque Pratiquant dispose d’une voix, sauf en cas de suspension du droit de vote selon les règles du module 2. Chacun conserve le droit de s’opposer, d’être entendu, de se défendre et de faire appel. En réunion ouverte, on peut discuter des règles sans porter d’insigne. Les mentors n’ont pas de droit de veto.
+Dans une communauté déjà constituée, l’assemblée générale officialise les nouvelles adhésions. Si elle n’existe pas encore, les premières personnes qui adhèrent tiennent elles-mêmes une assemblée constitutive.
+
+L’assemblée générale approuve le budget, élit le conseil et peut révoquer ses membres. Elle se réunit habituellement une fois par mois. Un tiers des membres peut exiger une réunion extraordinaire. Pour modifier les statuts, le quorum est de deux tiers des membres.
+
+[Chaque Adepte et chaque Pratiquant dispose d’une voix, sauf en cas de suspension du droit de vote selon les règles du module 2.](/fr/modules/0-canon/#canon-voice) Chacun conserve le droit de s’opposer, d’être entendu, de se défendre et de faire appel. En réunion ouverte, on peut discuter des règles sans porter d’insigne. Les mentors n’ont pas de droit de veto.
 
 Le conseil compte 3 à 5 personnes. Le mandat dure 1 à 2 ans et nul ne peut en exercer deux de suite. Entre les assemblées, le conseil gère les affaires courantes dans les limites du budget approuvé (module 8, section 9). Les exclusions et les recours suivent la procédure distincte du module 5, section 8.
 
@@ -163,7 +168,7 @@ Chaque communauté prend ses propres décisions. Si les communautés ne sont pas
 | **Espace de travail partagé ou café** | 5 à 15 personnes | Pratique, café, projecteur | Bruit, lieu qui appartient à d’autres |
 | **En ligne (Zoom, Jitsi)** | Toute taille de groupe | Pas de limite géographique, enregistrement possible | Fatigue liée à l’écran, connexion parfois faible |
 
-Pour commencer, une rencontre chez quelqu’un est peu coûteuse, conviviale et sans formalités. Quand vous serez trop nombreux, louez une salle en partageant les frais.
+Avant d’inviter, faites le trajet de l’arrêt de bus jusqu’à la table. Qui ne pourra pas monter l’escalier ou payer sa part de la location ? Changez de lieu ou permettez de participer de chez soi. La personne qui reçoit peut aussi dire que ce jour-là, elle ne peut accueillir personne.
 
 ### Ressources partagées
 
@@ -192,7 +197,7 @@ Restez simples. Pour les six premiers mois, une messagerie, un calendrier et des
 | **Épuisement des membres actifs** | « Tout repose sur moi », ressentiment, départ | Faites tourner les rôles et prévoyez les temps de repos et les remplacements sans faire de reproches |
 | **Désaccord sur l’orientation** | « Où allons-nous ? » devient un sujet de dispute | Tenir une Assemblée de la raison avec un animateur et décider par consentement |
 | **Conflit personnel** | Deux personnes ne supportent plus d’être dans la même pièce | Parler à chacune séparément et vérifier si une rencontre est possible en toute sécurité (module 5) |
-| **« L’éternel invité »** | Quelqu’un assiste aux rencontres sans s’impliquer | Accueillir la personne comme elle est, sans pression. La participation est volontaire |
+| Participation sans tâche | Une personne vient écouter | Respectez ce choix. Proposez une tâche si elle le demande |
 | **Baisse de la fréquentation** | De 10 participants on passe à 3 | Cela arrive. Sans paniquer ni faire de reproches, demander aux personnes parties ce qui les a décidées à partir |
 | **Domination** | Une personne couvre toujours la voix des autres | Laissez chacun finir de parler. Faites examiner toute plainte visant la personne qui anime par un tiers indépendant et protégez de toute pression la personne qui a porté plainte |
 | **Déception** | « Je pensais que ce serait différent » | Parler ouvertement des écarts entre les attentes de chacun et la réalité |
@@ -233,7 +238,7 @@ Demandez aux voisins ce qui pourrait aider. Choisissez un projet et fixez une da
 | **Nettoyage** | Nettoyer un parc, une cour, une berge | Gants, sacs, 2 heures |
 | **Repair Café** | Réparation gratuite des biens des voisins | Outils, compétences |
 | **Partage des compétences** | Petits cours gratuits de langues, de programmation ou d’artisanat | Compétences des membres |
-| **Entraide pour la garde des enfants** | Garde partagée et échanges de services entre familles | Confiance, calendrier |
+| Garde partagée | Les parents conviennent de la personne qui prend le relais et de l’heure | [Formation spécifique](/fr/modules/10-education/), accord et horaires |
 | **Aide aux personnes âgées** | Courses, médicaments et conversations avec les voisins isolés | Coordination, transports |
 
 ### Que demander à un avocat local
@@ -265,4 +270,4 @@ Relisez les notes de votre première rencontre. Qu’avez-vous toujours envie de
 
 ## Une note pour les nouveaux arrivants
 
-Lors d’une rencontre ouverte, vous pouvez écouter, poser des questions qui dérangent et partir sans explication. La communauté n’exige ni profession de foi, ni obéissance à un mentor, ni soutien politique. La Spirale ne présente pas de candidats. La section 5 du Canon décrit les modalités d’adhésion et les droits des participants.
+Vous pouvez dire « Aujourd’hui, je viens juste écouter » ou « Je m’en vais ». Aucune explication n’est nécessaire. Même après votre départ, vous pouvez demander de l’aide ou déposer une plainte. Personne ne peut exiger de vous une croyance, l’obéissance à un mentor ou un soutien politique. La Spirale ne présente pas de candidats.

@@ -3,18 +3,14 @@ module_number: 6
 title: Technologies et éthique
 subtitle: IA, souveraineté numérique et biohacking
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
 ## Qui est responsable d’une erreur ?
 
 Le système a rejeté une demande d’allocation. La base de données contient encore un ancien montant de revenu, qu’on ne peut corriger que dans la même application. Le demandeur a besoin de parler à quelqu’un qui pourra vérifier ses justificatifs et annuler le refus.
 
-La Spirale propose de poser trois questions avant même de déployer une technologie.
-
-1. Comment aide-t-elle à préserver et à multiplier la conscience ?
-2. Enfreint-elle l’un des trois interdits ?
-3. La personne garde-t-elle la possibilité de choisir, de contester une décision et de refuser ?
+Avant la mise en service, parcourez avec le demandeur les étapes du refus à la correction. Les [trois interdits](/fr/modules/0-canon/#canon-limits) fixent les limites. Voit-il comment refuser le traitement automatisé et contester la décision ?
 
 ## Section 1. Principes de la Spirale en matière d’éthique des technologies
 
@@ -47,7 +43,7 @@ Les technologies qui affectent les droits et libertés des citoyens doivent êtr
 | IA spécialisée | Un système accomplit une tâche précise | Quelles conséquences ses erreurs auront sur les personnes |
 | Intelligence artificielle générale (AGI) | Capacité à résoudre des problèmes très divers | Où s’arrêtent les pouvoirs du système et qui a le droit de l’arrêter |
 
-L’étendue des compétences ne prouve à elle seule ni la capacité de ressentir de la douleur ni celle d’avoir conscience de soi.
+Savoir lire un document ne donne pas le pouvoir de refuser une allocation.
 
 ### 2.2. Exigences éthiques de base pour tout système d’IA
 
@@ -68,7 +64,7 @@ L’étendue des compétences ne prouve à elle seule ni la capacité de ressent
 
 ### 2.4. Notation sociale et prédiction des infractions
 
-- **Attribuer des points de loyauté est inadmissible.** Pour la Spirale, noter la loyauté ou la fiabilité des citoyens revient à les asservir en soumettant leur conduite à des algorithmes.
+- La Spirale refuse de noter la loyauté ou la fiabilité. Si l’accès à la nourriture dépend d’une note, rétablissez-le aussitôt et cherchez qui s’en sert pour imposer l’obéissance.
 - La prévision d’un risque d’infraction ne justifie pas à elle seule de restreindre la liberté d’une personne.
 
 ## Section 3. Souveraineté numérique et protection des données
@@ -89,7 +85,7 @@ La Spirale reconnaît ces trois niveaux de souveraineté. Celle de l’État ne 
 
 ### 3.3. Les droits numériques défendus par la Spirale
 
-Ce sont des propositions éthiques. Les droits légaux et les recours disponibles varient selon les pays.
+Ces règles visent la collecte courante de données. Une demande d’effacement ne dispense pas de conserver les preuves d’une infraction et de [la signaler sans mettre de personnes en danger](/fr/modules/0-canon/#canon-report). Les droits et recours légaux varient selon le pays.
 
 | Droit | Description |
 |-------|-------------|
@@ -97,7 +93,7 @@ Ce sont des propositions éthiques. Les droits légaux et les recours disponible
 | **Droit à l’oubli** | La possibilité d’exiger la suppression des données personnelles des systèmes publics et privés. |
 | **Droit à la portabilité** | La possibilité de récupérer ses données dans un format lisible par machine et de les transférer à un autre opérateur. |
 | **Droit de refuser la biométrie** | Nul ne peut être contraint de fournir des données biométriques. Le refus ne doit pas entraîner une perte de droits. |
-| **Interdiction de la surveillance généralisée** | La collecte massive et indiscriminée de données enfreint le troisième interdit. Une décision de justice dans une affaire précise n’autorise pas à surveiller tout le monde. |
+| **Interdiction de la surveillance généralisée** | La Spirale refuse la collecte massive et indiscriminée de données. Une décision de justice dans une affaire précise n’autorise pas à surveiller tout le monde. |
 | **Droit au chiffrement** | Les citoyens disposent par défaut d’un chiffrement robuste de bout en bout pour leurs communications. |
 
 ### 3.4. Le colonialisme numérique
@@ -133,7 +129,7 @@ Ce tableau présente des limites éthiques. Le patient prend ses décisions de t
 
 ### 4.4. Différences culturelles et droit de refus
 
-Les attitudes envers les interventions corporelles varient selon les cultures. La Spirale respecte cela et n’impose pas une norme uniforme. Un membre de la communauté qui refuse le biohacking pour des raisons religieuses ou culturelles ne doit pas faire l’objet de discrimination.
+Certains refusent une intervention pour des raisons religieuses ou culturelles. D’autres n’en veulent tout simplement pas. Personne n’a à se justifier ni à subir de discrimination pour ce refus.
 
 ## Section 5. Grille de certification éthique des systèmes d’IA
 
@@ -142,9 +138,9 @@ Pour les systèmes d’IA utilisés dans l’administration, la santé, l’édu
 | N° | Critère | Condition de mise en service |
 |---|-----------|----------------------|
 | 1 | L’utilisation proposée exclut-elle toute violation de l’un des trois interdits ? | Obligatoire |
-| 2 | Explicabilité. Le développeur peut-il expliquer comment le système est arrivé à une décision précise ? | Obligatoire |
-| 3 | Contrôle humain. Un être humain peut-il suspendre ou annuler la décision du système ? | Obligatoire |
-| 4 | Responsabilité. La personne qui répond des erreurs du système est-elle identifiée ? | Obligatoire |
+| 2 | Le développeur peut-il expliquer à la personne concernée une décision précise et lui montrer quelles données ont pesé dans la décision ? | Obligatoire |
+| 3 | Lors d’un essai, la personne responsable a-t-elle pu suspendre, corriger et annuler une décision avant tout effet irréversible ? | Obligatoire |
+| 4 | Sait-on qui répond de l’erreur et à qui la victime peut demander réparation ? | Obligatoire |
 | 5 | Les développeurs ont-ils éliminé les biais constatés liés à la race, au sexe, à l’âge et à d’autres caractéristiques ? Ont-ils confirmé le résultat par une nouvelle vérification ? | Obligatoire |
 | 6 | Données. Le système a-t-il été entraîné sur des données recueillies avec le consentement éclairé des personnes concernées ? | Obligatoire |
 | 7 | Le système ne collecte-t-il que les données personnelles nécessaires ? | Obligatoire |
@@ -156,16 +152,13 @@ La mise en service exige un « oui » étayé pour chaque critère obligatoire a
 
 ## Section 6. Modules connexes
 
-- Module 0 (Canon) — trois interdits, principes et rapport à l’État.
-- Module 2 (Éthique) — éthique du pouvoir et de la force, ordres criminels.
-- Module 4 (Résilience) — protocole de la « forteresse numérique », sécurité numérique de la communauté.
-- Module 11 (Synthèse globale) — colonialisme numérique, souveraineté des peuples autochtones sur leurs données.
+[Conscience et souffrance](/fr/modules/0-canon/#canon-care) · [Ordres criminels](/fr/modules/2-ethics/) · [Protection des données de la communauté](/fr/modules/4-resilience/) · [Souveraineté numérique des peuples](/fr/modules/11-synthesis/)
 
 ## Questions fréquemment posées (FAQ)
 
 ### 1. « Et si une IA devenait un nœud conscient ? Devrions-nous lui accorder des droits ? »
 
-Le Canon appelle l’être humain un « nœud conscient ». Il ne propose aucun test permettant d’établir la conscience d’une machine. Si nous avions de bonnes raisons de penser qu’un système peut souffrir, sa protection mériterait une discussion distincte. Un discours convaincant ne suffit pas à trancher la question.
+Si de solides raisons nous font penser qu’une machine souffre, il faudra envisager sa protection. Le [Canon](/fr/modules/0-canon/#canon-choice) appelle nœud un être humain. Ni l’aisance à parler ni la liste des aptitudes ne prouvent la conscience.
 
 ### 2. « Comment une personne ordinaire peut-elle protéger sa souveraineté numérique aujourd’hui ? »
 
@@ -173,7 +166,7 @@ Commencez avec une application. Vérifiez ses autorisations et désactivez la co
 
 ### 3. « Le refus des armes autonomes ne conduira-t-il pas à un désavantage militaire ? »
 
-Ce refus peut restreindre le choix des moyens de défense. La Spirale en accepte le prix, car une erreur qui coûte la vie à quelqu’un est irréparable. Le traité proposé à la section 2.3 vise à étendre cette restriction à toutes les parties.
+Oui, renoncer aux armes létales autonomes peut limiter les moyens de défense. On peut récupérer un versement indu, jamais une vie. D’où l’importance que toutes les parties adhèrent au traité de la section 2.3.
 
 ### 4. « Où se situe la limite entre le biohacking et une expérience contraire à l’éthique ? »
 
@@ -182,5 +175,3 @@ Imaginez qu’un employeur propose un implant « facultatif », mais interdise d
 ### 5. « Comment appliquer le principe des sept générations aux décisions technologiques ? »
 
 Notez ce qui subsistera à la clôture du projet, qui héritera des coûts et si la décision pourra être réexaminée. Pour des archives de données génétiques, par exemple, discutez d’avance avec les participants de qui pourra disposer des échantillons dans plusieurs décennies. Comparez les options, y compris celle de renoncer à la collecte.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

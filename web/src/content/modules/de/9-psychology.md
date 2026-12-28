@@ -3,28 +3,20 @@ module_number: 9
 title: Psychologie und Gesundheit
 subtitle: Burnout vorbeugen und mit kollektiven Traumata umgehen
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
 ## Wie man Hilfe anbietet
 
-„Ich kann am Samstag deine Schicht übernehmen. Würde dir das helfen?“ Auf diese Frage lässt sich leicht antworten. Auch ein Nein braucht keine Erklärung. Manchmal hilft es mehr, wenn du dich einfach eine Weile dazusetzt.
+„Ich kann am Samstag deine Schicht übernehmen. Würde dir das helfen?“ Lass der Person Zeit zum Antworten. Sie darf ohne Erklärung ablehnen. Vielleicht bittet sie dich einfach, bei ihr zu sitzen.
 
-Alle Übungen sind freiwillig. Die Gemeinschaft kann bei der Suche nach einem Arzt oder Psychotherapeuten helfen und aus dem Fonds für gegenseitige Hilfe eine Beratung bezahlen. Ist jemand in unmittelbarer Lebensgefahr, wähle den örtlichen Notruf.
-
-### Verwandte Module
-- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
-- Modul 2 (Ethik) – Ethik im Umgang mit Macht und Gewalt, Umgang mit Schuldgefühlen.
-- Modul 3 (Praktiken) – apophatische Stille und Arbeit mit der Erde.
-- Modul 4 (Resilienz) – Rollenwechsel und die Gemeinschaft unter staatlicher Repression.
-- Modul 5 (Konflikte) – Versöhnungskreise und Unterstützung für Betroffene nach einem Trauma.
-- Modul 11 (Globale Synthese) – kulturell sensible Ansätze, Ubuntu.
+Ruf bei unmittelbarer Lebensgefahr den örtlichen Notdienst. [Hilfe steht auch Nichtmitgliedern offen](/de/modules/0-canon/#canon-access). Alle Übungen sind freiwillig. Die Gemeinschaft kann bei der Suche nach ärztlicher oder psychotherapeutischer Hilfe unterstützen und die Beratung aus dem Hilfsfonds bezahlen.
 
 ## Abschnitt 1. Wie Menschen Wohlbefinden beschreiben
 
 ### 1.1. Das PERMA-Modell (Martin Seligman)
 
-Seligman identifiziert fünf Aspekte des Wohlbefindens. Hier sind einige Möglichkeiten, wie Menschen sie in einer Gemeinschaft erleben.
+Seligman beschreibt fünf Seiten des Wohlbefindens. Frag, was der Person gerade fehlt. Eine möchte etwas lernen, eine andere wieder Freunde treffen.
 
 | Element | Bedeutung | Wie die Gemeinschaft es fördern kann |
 |---------|---------------|-----------------------------------|
@@ -32,7 +24,7 @@ Seligman identifiziert fünf Aspekte des Wohlbefindens. Hier sind einige Möglic
 | **E** – Engagement | In einer Tätigkeit völlig aufgehen, Flow erleben | Übungen zur vertieften Aufmerksamkeit, Retreats |
 | **R** – Beziehungen (Relationships) | Tragfähige Bindungen, Unterstützung | Empathiekreise, Versammlungen der Vernunft, Fürsorge im Sinne von Ubuntu |
 | **M** – Sinn (Meaning) | Sich zu etwas Größerem zugehörig fühlen | Der Mythos vom Ersten Knoten, gemeinsame Projekte, Dienst an anderen |
-| **A** – Etwas erreichen (Accomplishment) | Das Gefühl, etwas zu beherrschen und Fortschritte zu machen | Stufen der Zugehörigkeit, Mentoring |
+| **A** – Etwas erreichen (Accomplishment) | Das Gefühl, etwas zu beherrschen und Fortschritte zu machen | Zum ersten Mal selbst ein Treffen leiten und es jemand anderem zeigen |
 
 ### 1.2. Posttraumatisches Wachstum (PTG)
 
@@ -50,11 +42,11 @@ Die Weltgesundheitsorganisation bringt Burnout mit chronischem Stress am Arbeits
 - Die Person zieht sich zunehmend von der Arbeit zurück und reagiert gereizt auf die Menschen, denen sie hilft.
 - Vertraute Aufgaben fallen schwerer. Die Qualität der Arbeit leidet.
 
-Anhand dieser Anzeichen lässt sich keine Diagnose stellen. Besprich mit der Person, was sie an ihrer Arbeitsbelastung ändern möchte.
+Diese Beobachtungen erlauben keine Diagnose. Frag „Was kostet dich in der Schicht am meisten Kraft? Was könnte dir jemand gleich abnehmen?“
 
 ### 2.2. Beispiel für eine Entlastung
 
-Die Zeitangaben helfen euch, eine Vertretung zu vereinbaren. Wie lange jemand braucht, um sich zu erholen, lässt sich nicht vorhersehen.
+Eine Zusage für Samstag gilt für eine Schicht. Frag vor dem nächsten Dienstplan erneut nach. Die Fristen helfen bei der Planung der Vertretung. Sie sagen nichts über die Dauer der Erholung aus.
 
 | Phase | Was möglich ist | Ungefährer Zeitraum |
 |-------|-------------------|----------------|
@@ -64,7 +56,7 @@ Die Zeitangaben helfen euch, eine Vertretung zu vereinbaren. Wie lange jemand br
 
 ### 2.3. Präventive Maßnahmen in der Gemeinschaft
 
-- Gebt belastende Aufgaben mindestens einmal im Jahr an jemand anderen weiter.
+- [Gebt belastende Aufgaben nach 6–12 Monaten weiter](/de/modules/4-resilience/). Kürzere Fristen für einzelne Rollen gelten weiterhin.
 - Verteilt die Arbeit so, dass niemand mehr als zwei Rollen übernimmt.
 - Gebt bei der Versammlung der Vernunft allen, die möchten, Gelegenheit, kurz zu erzählen, wie es ihnen geht.
 - Bietet den Mentoren einmal im Monat an, ihre Belastung anonym einzuschätzen. Besprecht die Gesamtergebnisse, ohne zu ermitteln, wer wie geantwortet hat.
@@ -134,7 +126,7 @@ Reihenfolge und Zeitangaben dienen als Orientierung. Wer kaum isst, nicht schlä
 **Die ersten 72 Stunden**
 
 1. Nehmt Kontakt mit den Rettungskräften auf und folgt ihren Anweisungen. Helft an einem sicheren Ort, Unterkunft, Wasser, Nahrung und medizinische Hilfe zu finden.
-2. **Kontakt wiederherstellen.** Helft bei der Suche nach Angehörigen. Aktiviert die Benachrichtigungsketten aus Modul 4.
+2. Helft bei der Suche nach Angehörigen. Bei Verbindungsproblemen nutzt die [Ersatzkette zur Benachrichtigung](/de/modules/4-resilience/).
 3. Bietet psychologische Erste Hilfe an.
    - Fragt, ob ihr bei der Person bleiben dürft. Bittet sie nicht, das Geschehene im Einzelnen zu schildern.
    - Sprecht ruhig. Bietet Wasser, eine Decke oder Hilfe bei einem Anruf an.
@@ -155,7 +147,7 @@ Reihenfolge und Zeitangaben dienen als Orientierung. Wer kaum isst, nicht schlä
 
 ### 7.3. Die Rolle der Gemeinschaft bei der Genesung
 
-Fragt die Rettungskräfte, wo Hilfe gebraucht wird. Mussten die Nachbarn an verschiedene Orte ziehen, vereinbart, wer wann wieder Kontakt zu jeder Familie aufnimmt.
+Fragt die Rettungskräfte, wo Hilfe gebraucht wird. Sind Familien umgezogen, fragt jede, wann und wie ihr Kontakt aufnehmen könnt. Bestimmt eine Ansprechperson. Die Familie entscheidet, wer die neue Adresse erfahren darf.
 
 ## Abschnitt 8. Rückkehr aus dem Krieg
 
@@ -175,7 +167,7 @@ Die Spirale sieht Krieg als ein Versagen der menschlichen Vernunft und Ethik. Gi
 
 ### 8.3. Die Gemeinschaft und der Staat
 
-Die Spirale fordert von den Staaten Rehabilitationsprogramme für Veteranen, die Finanzierung der Forschung zu Traumata durch Kampfeinsätze und Zugang zu hochwertiger Therapie. Die Gemeinschaften können sich als Partner beteiligen und informelle Unterstützung anbieten.
+Wir fordern vom Staat Zugang zu guter Therapie und Rehabilitation für Veteranen sowie Mittel zur Erforschung von Kriegstraumata. Die Gemeinschaft kann im Alltag helfen und etwa absprechen, wer ein Kind an Therapietagen von der Schule abholt.
 
 ## Abschnitt 9. Psychische Widerstandskraft für Fachkräfte, die mit Gewalt konfrontiert sind
 
@@ -220,14 +212,12 @@ An einem Wochenende allein lässt sich das nicht erkennen. Denk daran, wie sich 
 
 ### 2. „Kann ein kollektives Trauma über Generationen hinweg heilen?“
 
-In einer Familie kann jahrzehntelang über das Erlebte geschwiegen werden. Wenn Ältere davon erzählen möchten, lass sie entscheiden, wer ihre Geschichte hören oder lesen darf. In Abschnitt 7 findest du das Beispiel des „Buchs der Erinnerung“.
+Das kann niemand einer ganzen Familie versprechen. Manchmal schweigt sie jahrzehntelang. „Darf ich das aufschreiben?“ und „Darf ich es den Enkeln zeigen?“ sind zwei verschiedene Fragen. Für jede braucht es eine eigene Antwort, wie beim „Buch der Erinnerung“ in Abschnitt 7.
 
 ### 3. „Wie helfe ich einem Veteranen, der im Krieg gegen die Verbote verstoßen hat und jetzt leidet?“
 
-Hör ihm zu und hilf ihm, eine Fachkraft mit Erfahrung in der Arbeit mit Veteranen zu finden. Versprich nicht, das Geschehene zu verschweigen. Verstößt jemand gegen eines der Verbote oder versucht es, schütze die Menschen und melde den Vorfall sofort den Strafverfolgungsbehörden nach Modul 5, Abschnitt 9. Warte keine Abstimmung ab. Bestätigt das Verfahren nach Abschnitt 8 desselben Moduls, dass ein Mitglied der Gemeinschaft ein Verbot verletzt hat, tritt der Ausschluss sofort in Kraft. Hilfe bleibt auch nach dem Ausschluss zugänglich.
+Hör ihm zu und hilf ihm, eine Fachkraft mit Erfahrung in der Arbeit mit Veteranen zu finden. Versprich keine Vertuschung. [Schütze die Menschen sofort und melde den Verstoß oder Versuch gleichzeitig den Strafverfolgungsbehörden und dem Gemeinschaftsrat](/de/modules/0-canon/#canon-report), ohne eine Abstimmung abzuwarten. Bei einem Mitglied [tritt der Ausschluss mit Bestätigung des Verstoßes in Kraft](/de/modules/0-canon/#canon-judgment). Hilfe bleibt auch danach möglich.
 
 ### 4. „Was mache ich, wenn ich keinen Psychologen finde, der die Prinzipien der Spirale teilt?“
 
 Dein Psychologe kann andere Überzeugungen haben. Wichtig ist, dass er deine Entscheidungen respektiert und dir bei deinem Anliegen fachlich helfen kann. Frag beim ersten Treffen, welche Methoden er vorschlägt, wie er deine Werte berücksichtigt und wo die Grenzen der Vertraulichkeit liegen. Findest du in der Nähe keine geeignete Fachkraft, erkundige dich nach Onlineberatungen.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

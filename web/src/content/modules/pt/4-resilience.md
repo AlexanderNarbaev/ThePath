@@ -3,20 +3,12 @@ module_number: 4
 title: Resiliência e antifragilidade
 subtitle: Planos de crise e vida comunitária sob um Estado repressivo
 lang: pt
-version: '1.1'
+version: "3.0"
 ---
 
 A internet caiu de manhã. À noite, vocês iam levar mantimentos aos vizinhos, mas os endereços e a lista de motoristas ficaram no chat do grupo. Para quem vocês podem ligar?
 
-Comecem com uma falha como essa. Verifiquem se há outro meio de contato e quem pode substituir o coordenador. Para treinar, basta sentar à mesa e conversar sobre o caso.
-
-### Módulos relacionados
-- Módulo 0 (Cânone) — axiomas, proibições, princípios, a seção "A Espiral e o Estado".
-- Módulo 3 (Práticas e rituais) — Círculos de Reconciliação, Reuniões da Razão.
-- Módulo 5 (Resolução de Conflitos) - mediação, arbitragem.
-- Módulo 7 (Economia) — fundos de ajuda mútua, estoques de reserva.
-- Módulo 8 (Política e Governança) — sociocracia, descentralização.
-- Módulo 9 (Psicologia e saúde) — esgotamento, apoio psicológico.
+Simulem uma ligação durante a reunião. Quem atende se o coordenador estiver indisponível? Confiram quem ficou sem contato e como saber se os alimentos chegaram.
 
 ## Seção 1. Antifragilidade como filosofia da sociedade civil
 
@@ -34,7 +26,7 @@ Verifiquem também outras dependências. Quem mais tem a chave do depósito? Que
 
 ### 1.2. Limites da ajuda mútua entre cidadãos
 
-Cada pessoa decide que ajuda pode oferecer. A Espiral não forma grupos armados. A legítima defesa está sujeita aos limites da lei e do Cânone.
+Ofereça apenas a ajuda que quiser dar. As comunidades não formam grupos armados. Na defesa da vida valem a lei e [as condições do Cânone](/pt/modules/0-canon/#canon-life).
 
 ## Seção 2. Avaliação de riscos e plano de crise da comunidade
 
@@ -54,7 +46,7 @@ Os números abaixo são exemplos. Avalie a probabilidade e o impacto de 1 a 5 pa
 | Pressão política ou ameaça de proibição | 3 | 5 | 15 | Confirme os dados de contato de um advogado |
 | Coordenador indisponível | 3 | 4 | 12 | Combine quem vai substituí-lo |
 
-Para resultados acima de 10, elabore um plano por escrito. Considere toda ameaça à vida, independentemente da pontuação. Para cada ação, indique quem vai executá-la, quem poderá substituir essa pessoa e quando o plano será testado.
+Acima de 10 pontos, façam um plano por escrito. Incêndio e inundação recebem exatamente 10 no exemplo. Avaliem esses riscos mesmo assim. Se há perigo de vida, a pontuação não importa. Anotem o responsável, o substituto e a data de revisão de cada tarefa.
 
 ### 2.2. Canais de comunicação de reserva
 
@@ -85,7 +77,7 @@ Substitua a água que você armazenou a cada seis meses. Verifique regularmente 
 
 ## Seção 3. Simulações
 
-Uma ou duas vezes por ano, escolham uma situação e conversem sobre o que cada pessoa poderia fazer. A participação é voluntária. Avisem a todos com antecedência que é um exercício. Não encenem situações de violência.
+Pratiquem um cenário uma ou duas vezes por ano. Um exercício pode incluir um dos testes semestrais de comunicação da seção 2.2. Mesmo com um único exercício, façam os dois testes. A participação é voluntária. Avisem com antecedência e não encenem violência.
 
 ### 3.1. Cenários
 
@@ -121,7 +113,7 @@ Se só o coordenador sabe pagar o aluguel, terá de atender ligações até nas 
 | Administrador Técnico | 2 anos | 3 meses |
 | Gestor de Fundo | 1 ano | 6 meses |
 
-Se o trabalho for especialmente desgastante, passe a função a outra pessoa após 6 a 12 meses, mesmo que o prazo habitual seja maior. Para cargos eletivos, siga o estatuto.
+Recomendamos que a coordenação de toda a comunidade mude de mãos em no máximo um ano. No grupo de vizinhos a coordenação muda a cada seis meses (seção 7.3) e no [Círculo de Cuidado](/pt/modules/9-psychology/) a cada três. Transfira tarefas muito exigentes após 6 a 12 meses se o prazo habitual for maior. Nos cargos eletivos, siga o estatuto.
 
 ### 4.3. Como transferir as responsabilidades
 
@@ -187,9 +179,9 @@ Esta seção trata das situações em que o Estado passa a ver a comunidade como
 
 ### 6.3. Ética da resistência
 
-Para a Espiral, um Estado que viola sistematicamente as proibições do Cânone perde a legitimidade ética. As proibições continuam em vigor. Entre as possíveis formas de resistência não violenta estão a defesa jurídica, o testemunho público e a desobediência civil. Cada pessoa decide que riscos aceita correr.
+Quem exerce o poder e viola sistematicamente as proibições [perde o direito moral de exigir obediência](/pt/modules/0-canon/#canon-state). Cada pessoa pode buscar proteção jurídica, falar em público ou optar pela desobediência civil pacífica. Decide quais riscos aceita, sem decidir pelos outros.
 
-Cada pessoa decide se quer dar seu testemunho em público. Em caso de violação ou tentativa de violação de uma das três proibições, proteja as pessoas e avise as autoridades responsáveis pela aplicação da lei imediatamente. Não espere por uma votação. Se todos os meios disponíveis de comunicação apresentarem risco concreto de tortura ou represália violenta, garanta proteção imediata, preserve as provas e procure, com um advogado independente, um meio seguro e legal de comunicar os fatos. Faça a comunicação na primeira oportunidade que satisfaça essas condições. A seção 9.3 do módulo 5 explica como registrar o motivo do atraso, designar o responsável e garantir uma avaliação independente do risco pelo menos a cada 24 horas e sempre que as circunstâncias mudarem.
+Havendo indícios confiáveis de violação ou tentativa de violação de uma proibição, [protejam as pessoas e comuniquem o fato](/pt/modules/0-canon/#canon-report) de imediato, sem esperar a votação. Avisem as autoridades responsáveis pela aplicação da lei e o conselho ao mesmo tempo. Se todos os canais trouxerem risco concreto de tortura ou represália violenta, garantam proteção imediata, preservem as provas e procurem uma via segura e legal com um advogado independente. Anotem o motivo do atraso e o nome do responsável. Uma pessoa independente das partes reavalia o risco pelo menos a cada 24 horas e a cada mudança de situação. Comuniquem na primeira oportunidade segura e legal conforme a [seção 9.3 do módulo 5](/pt/modules/5-conflicts/).
 
 ## Seção 7. Ajuda mútua entre cidadãos em emergências
 
@@ -224,12 +216,12 @@ Resolva cada questão no nível mais próximo que disponha da autoridade e dos r
 
 ## Seção 9. Lista de verificação do preparo da comunidade
 
-Revise esses itens com sua comunidade uma vez por ano.
+Revejam a lista juntos uma vez por ano. Para cada “não”, anotem a próxima ação, o responsável e a data de verificação.
 
 - [ ] Foi realizada uma avaliação de riscos e definidas prioridades.
 - [ ] Existem pelo menos 2 canais de comunicação independentes (um descentralizado).
 - [ ] Há reservas pessoais e comunitárias para 2 semanas.
-- [ ] Pelo menos um workshop foi realizado nos últimos 12 meses.
+- [ ] Nos últimos 12 meses fizemos pelo menos um exercício e dois testes de comunicação com intervalo de seis meses.
 - [ ] Um cronograma de rotação de funções foi aprovado.
 - [ ] Um exercício de segurança digital foi realizado.
 - [ ] Existem cópias digitais e em papel de documentos críticos.
@@ -240,7 +232,7 @@ Revise esses itens com sua comunidade uma vez por ano.
 
 ### 1. "Quanto tempo devo gastar me preparando?"
 
-Escolha uma interrupção provável e um cenário com consequências graves. Teste seus planos e defina uma data para revisá-los. Se a preocupação o mantém acordado ou interfere na vida cotidiana, fale com um profissional (Módulo 9).
+Reservem 85 a 100 minutos para as três primeiras etapas e mais tempo para ajustar o plano. Comecem com uma falha provável e um caso raro e grave. Se a preocupação afetar o sono ou a rotina, conversem com um profissional ([módulo 9](/pt/modules/9-psychology/)).
 
 ### 2. “O que fazer se o Estado proibir as comunidades da Espiral?”
 
@@ -257,5 +249,3 @@ Ajude a pessoa a entrar em contato com um advogado. Pergunte aos familiares quem
 ### 5. “Para que ter reservas comunitárias se já existem serviços públicos de resgate?”
 
 Se a estrada estiver bloqueada, as entregas de água podem ser atrasadas. Enquanto as equipes de emergência lidam com a evacuação, os vizinhos que já estão seguros podem compartilhar seus suprimentos.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

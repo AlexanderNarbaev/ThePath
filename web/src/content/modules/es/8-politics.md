@@ -3,22 +3,14 @@ lang: es
 module_number: 8
 title: "Política y gobernanza"
 subtitle: "Sociocracia, asambleas ciudadanas y Consejo del Futuro"
-version: "1.1"
+version: "3.0"
 ---
 
 ## ¿Quién decide?
 
-El círculo del taller puede elegir el color de la cerca. Si pintarla supone gastar toda la reserva anual de la comunidad, decide la asamblea general. La clave está en saber a quién más compromete la decisión.
+El círculo del taller puede elegir la pintura de la valla. ¿Puede gastar el dinero reservado para inundaciones? Revisa primero sus atribuciones. La asamblea general decide los gastos que superen el límite. Cambiar el destino de una reserva exige una nueva decisión.
 
 La Espiral propone distintos procedimientos para la comunidad y el Estado. En un círculo se examinan las objeciones, en una asamblea ciudadana se vota y el parlamento responde por las leyes que aprueba. El modelo del Estado ético requiere el respaldo libre de la ciudadanía. El Estado no puede imponer la doctrina de la Espiral. Debe justificar públicamente sus decisiones también ante quienes la rechazan.
-
-### Módulos relacionados
-
-- Módulo 0 (Canon). Axiomas, prohibiciones, principios y apartado «La Espiral y el Estado».
-- Módulo 3 (Prácticas). Asambleas de la Razón y ritual cívico.
-- Módulo 4 (Resiliencia). Rotación de funciones y planes de crisis.
-- Módulo 5 (Conflictos). Arbitraje, Círculos de reconciliación y procedimiento de expulsión.
-- Módulo 7 (Economía). Presupuestos participativos y fondos soberanos.
 
 ## 1. Principios de gobierno
 
@@ -29,13 +21,13 @@ La Espiral propone distintos procedimientos para la comunidad y el Estado. En un
 | Transparencia | Las decisiones y los gastos son públicos. Los datos personales se protegen | Cualquiera puede comprobar en qué se gastó el dinero |
 | Rotación | El mandato en el consejo de la comunidad dura uno o dos años, sin reelección inmediata | Otras personas adquieren experiencia |
 | Derecho a salir | Cualquiera puede irse sin penalización | Nadie puede retener a otra persona bajo amenaza de castigo |
-| Núcleo común | Cada comunidad puede adaptar sus normas, salvo los principios fundamentales del Módulo 0 | Las comunidades comparten valores y tienen margen para organizarse |
+| [Límites de la decisión](/es/modules/0-canon/#canon-majority) | Se pueden debatir tanto las normas como sus razones | Una votación local no modifica el Canon ni priva a nadie de protección |
 
 ## 2. La sociocracia en la comunidad
 
-En la sociocracia, cada círculo tiene tareas propias. Sus integrantes buscan una decisión a la que nadie tenga objeciones fundadas.
+En la sociocracia cada círculo atiende sus tareas y examina las objeciones fundadas. La asamblea general es el círculo de base.
 
-- La asamblea general o círculo de base reúne a todos los miembros de pleno derecho. Aprueba los estatutos y fija los objetivos comunes. Cada Seguidor y cada Practicante con derecho a voto dispone de un voto. La categoría no otorga poder. El derecho a voto puede suspenderse temporalmente tras examinar el caso (módulo 2, apartado 8). Todos conservan el derecho a ser escuchados, defenderse y recurrir la decisión. Los invitados y los Simpatizantes pueden intervenir en las reuniones abiertas. Debatir en la Asamblea de la Razón por sí solo no modifica los estatutos.
+- La asamblea general reúne a los miembros de pleno derecho, fija objetivos y aprueba los estatutos (apartado 9). Los invitados y Simpatizantes pueden hablar en reuniones abiertas. Debatir en la [Asamblea de la Razón](/es/modules/3-practices/) no basta para modificar los estatutos.
 - Los círculos operativos se encargan de proyectos concretos, como el huerto o el taller.
 - El círculo de mentores apoya a los miembros y cuida la calidad de las prácticas.
 - El círculo de coordinadores organiza el trabajo entre los grupos.
@@ -109,11 +101,7 @@ Cerrar una línea de ferrocarril deficitaria puede suponer un ahorro este año. 
 
 ## 5. La subsidiariedad en la constitución
 
-El proyecto de Estado ético incorpora el principio de subsidiariedad a la constitución. Este es un ejemplo de cómo podría quedar redactado el artículo.
-
-«Las personas, las familias y las comunidades resuelven por sí mismas los asuntos que están a su alcance. El municipio, la región o el Estado solo intervienen cuando el nivel inferior no puede resolver el problema y únicamente en la medida necesaria».
-
-Así podrían distribuirse las competencias.
+Una posible disposición constitucional. «Las personas, las familias y las comunidades resuelven por sí mismas los asuntos que están a su alcance. El municipio, la región o el Estado solo intervienen cuando el nivel inferior no puede resolver el problema y únicamente en la medida necesaria».
 
 | Nivel | Competencias |
 |-------|--------------|
@@ -136,11 +124,11 @@ Como integrante de la Espiral, puedes afiliarte a un partido y presentarte a un 
 
 ## 7. Cuando una comunidad se divide
 
-A veces dos o más grupos de una comunidad llegan a un desacuerdo tan profundo que ya no pueden trabajar juntos. Separarse puede ser doloroso y, aun así, necesario.
+Una persona puede [irse de inmediato](/es/modules/0-canon/#canon-join). Este procedimiento se aplica cuando dos o más grupos ya no pueden trabajar juntos y deben repartir bienes y obligaciones.
 
 ### 7.1. Cómo prevenir una división
 
-Mientras las partes estén dispuestas a negociar, la comunidad puede ofrecerles varias opciones. Cada persona conserva el derecho de irse en cualquier momento.
+Estos pasos requieren que las partes estén dispuestas a negociar.
 
 1. Invitar a todos los grupos a participar de forma voluntaria en Círculos de reconciliación según las reglas del Módulo 5.
 2. Recurrir a un mediador de otra comunidad o a un profesional de la facilitación.
@@ -148,19 +136,17 @@ Mientras las partes estén dispuestas a negociar, la comunidad puede ofrecerles 
 
 ### 7.2. Si la separación es inevitable
 
-Agotadas las vías de acuerdo, la comunidad sigue este procedimiento.
-
 1. **Aviso.** El grupo que desea separarse lo comunica formalmente al consejo de la comunidad.
 2. **Reparto.** Las partes reparten los fondos y bienes en proporción al número de miembros y a sus aportaciones. Acuerdan por separado el acceso a los archivos respetando la protección de datos (módulo 6). Si no hay acuerdo, recurren a un árbitro externo.
 3. **Protección de los derechos.** Hasta que termine el reparto todos conservan el acceso a los recursos comunes, con las medidas de seguridad del módulo 5. Cada persona elige libremente. La división no justifica expulsar a nadie.
 4. **Firma.** Los representantes de las partes firman el acuerdo. Si intervino un árbitro, también lo firma.
-5. **Nuevas comunidades.** Se forman dos o más comunidades independientes. Cada una puede seguir llamándose comunidad de la Espiral si respeta el Canon.
+5. **Nuevas comunidades.** Se forman dos o más comunidades independientes. Cada una que respete el Canon permanece en la red y puede llamarse comunidad de la Espiral.
 
 ### 7.3. Límites éticos
 
 - Se prohíben la violencia, las amenazas y el chantaje durante la separación.
 - Se prohíbe destruir bienes comunes o recursos digitales.
-- Las comunidades se reconocen mutuamente y siguen formando parte de la red de la Espiral mientras respeten el Canon.
+- Si una comunidad viola las prohibiciones, pierde el reconocimiento. Se examina [la responsabilidad individual](/es/modules/0-canon/#canon-judgment) con derecho a defensa.
 
 ## 8. Una red descentralizada de comunidades
 
@@ -168,14 +154,16 @@ Las comunidades eligen con quién colaborar. Las decisiones de un grupo no oblig
 
 - Un consejo temporal de la red coordina un proyecto concreto, como la ayuda tras una inundación. Se disuelve cuando termina el trabajo.
 - Cualquiera puede proponer una plantilla o un estudio de caso para la base de conocimientos compartida. Los miembros revisan el material en conjunto.
-- En una conferencia anual, las comunidades intercambian experiencias y debaten cambios en los textos que quedan fuera del núcleo del Canon.
+- En la conferencia anual se debaten experiencias, normas discutidas y sus razones. Se puede corregir un argumento equivocado y mantener la promesa.
 - Las aportaciones a los fondos comunes son voluntarias. Cada donante puede consultar las cuentas.
 
 ## 9. El consejo de la comunidad y la asamblea general
 
-La asamblea general suele reunirse una vez al mes. Un tercio de los miembros puede exigir que se convoque una reunión extraordinaria. Para modificar los estatutos se requiere un cuórum de dos tercios de todos los miembros. La asamblea admite a nuevos integrantes, aprueba el presupuesto y los gastos que superen el límite acordado y decide sobre divisiones y fusiones. Elige al consejo y puede revocar el mandato de cualquiera de sus integrantes.
+La asamblea general suele reunirse una vez al mes. Un tercio de los participantes puede exigir una sesión extraordinaria. Admite miembros, aprueba el presupuesto y los gastos por encima del límite, decide las divisiones y fusiones, elige al consejo y puede revocar a cualquiera de sus integrantes.
 
-El consejo tiene entre tres y cinco miembros. Cada mandato dura uno o dos años y nadie puede ejercer dos mandatos consecutivos. Entre reuniones, el consejo administra el presupuesto aprobado, representa a la comunidad y convoca las asambleas. En una emergencia, actúa de inmediato y luego rinde cuentas. El consejo no puede modificar las decisiones de la asamblea. La asamblea sí puede revocar las del consejo.
+Para modificar los estatutos se exige un cuórum de dos tercios de los miembros. Cada Seguidor y Practicante con derecho a voto dispone de [un voto](/es/modules/0-canon/#canon-voice). La categoría no otorga poder. El voto puede suspenderse temporalmente tras examinar el caso (módulo 2, apartado 8). Todos conservan el derecho a ser escuchados, defenderse y recurrir la decisión.
+
+El consejo de 3 a 5 miembros se elige por 1 o 2 años sin mandatos consecutivos. Convoca las asambleas, representa a la comunidad y administra el presupuesto aprobado. En emergencias actúa de inmediato y luego rinde cuentas. Fija de antemano el [límite de gasto urgente](/es/modules/7-economy/). La asamblea puede revocar las decisiones del consejo. El consejo no puede cambiar las de la asamblea.
 
 Las expulsiones y los recursos contra ellas siguen el procedimiento especial del Módulo 5, apartado 8.
 
@@ -206,7 +194,7 @@ Una reunión puede alargarse si se discuten a la vez los estatutos y el color de
 
 ### 2. ¿Quién controla al Consejo del Futuro?
 
-La ciudadanía no elige directamente al Consejo. El parlamento elige a sus miembros con la aprobación de una asamblea ciudadana. El Consejo publica sus razones. La ciudadanía puede impugnar las decisiones del Consejo y de la mayoría y obtener una revisión independiente. Para levantar un veto y destituir a un integrante del Consejo se siguen procedimientos distintos (apartados 4.3 y 4.4).
+El Consejo publica sus razones. La ciudadanía puede impugnar decisiones del Consejo o de la mayoría y obtener una revisión independiente. No necesita dos tercios del parlamento. Ese umbral se exige para levantar un veto (apartado 4.3). Un tribunal decide sobre la destitución (4.4).
 
 ### 3. ¿Cómo evitar que los populistas se adueñen de las asambleas ciudadanas?
 
@@ -215,5 +203,3 @@ El sorteo no impide que haya presiones durante la deliberación. Comprueba quié
 ### 4. ¿Y si la mayoría de la ciudadanía no quiere el Estado ético?
 
 Respeta esa decisión. La ciudadanía puede apoyar un proyecto municipal y rechazar el Consejo del Futuro. Cada etapa de las reformas del Módulo 13 requiere una decisión por separado.
-
-*Este documento forma parte de la Espiral de la Conciencia. Cuando lo compartas, incluye un enlace al conjunto completo de módulos.*

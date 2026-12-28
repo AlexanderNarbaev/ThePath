@@ -3,14 +3,14 @@ lang: es
 module_number: 14
 title: "Producción y economía regenerativa"
 subtitle: "Talleres comunitarios y cafés de reparación"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Por dónde empezar en tu comunidad
 
 Para hacer un solo agujero en la pared puedes comprar un taladro, pedírselo a un vecino o tomarlo prestado del taller comunitario. Esta última opción funciona mientras alguien sepa quién tiene el taladro, quién sabe usarlo y de dónde saldrá el dinero para repararlo.
 
-Empieza por un problema que los vecinos ya estén intentando resolver. Para montar un taller, haz una lista de las herramientas que necesitan. Para un huerto, averigua de quién es la tierra. Si el grupo quiere crear una cooperativa de energía, pide a los interesados que traigan sus facturas de electricidad con los datos personales ocultos.
+Pregunta a los vecinos qué les falta. Para el taller hace falta una lista de herramientas y para el huerto, un acuerdo con el propietario. En una cooperativa energética, invita a quienes quieran a comparar el consumo de sus facturas ocultando los datos personales.
 
 ## 1. Principios de la economía regenerativa
 
@@ -32,16 +32,11 @@ Empieza por un problema que los vecinos ya estén intentando resolver. Para mont
 
 ### 1.3. Relación con los cuatro principios de la Espiral
 
-- **Cultiva tus capacidades.** Aprende un oficio, a cuidar un huerto o a reparar objetos.
-- **Crea y ayuda.** Fabrica cosas útiles y enseña a otros lo que sabes hacer.
-- **Piensa a largo plazo.** Evita agotar los recursos y deja el planeta en mejores condiciones de las que encontraste.
-- **Preserva y amplía la conciencia.** Presta atención a lo que consumes y al destino de tus residuos.
+Aplica los [cuatro principios](/es/modules/0-canon/#canon-growth) a un solo taladro. ¿Quién aprenderá a usarlo? ¿Quién enseñará a un vecino a cambiar la broca? ¿Dónde habrá repuestos dentro de diez años? Antes de comprar otro, pregunta qué impidió arreglar el viejo.
 
 ## 2. Producción local y talleres comunitarios
 
 ### 2.1. El taller comunitario
-
-En un taller compartido, los vecinos pueden pedir herramientas prestadas y aprender a usarlas.
 
 1. Busca un local adecuado y averigua qué trabajos están permitidos y pueden hacerse allí con seguridad.
 2. Pregunta qué herramientas están dispuestos a prestar los vecinos y por cuánto tiempo.
@@ -67,9 +62,7 @@ Una vez al mes, los vecinos traen objetos averiados y los reparan con ayuda de v
 
 ### 2.3. Microempresas cooperativas
 
-En una cooperativa de trabajo, quienes trabajan en la empresa comparten la propiedad y participan en la gestión. Puede ser una panadería, una carpintería, un taller de costura o una planta pequeña de reciclaje de plásticos.
-
-Para ponerla en marcha, sigue estos pasos.
+Una panadería, una carpintería, un taller de costura o una planta de reciclaje de plástico pueden ser cooperativas. Los trabajadores comparten la propiedad y [las decisiones](/es/modules/7-economy/). Cada cual tiene un voto, aporte lo que aporte.
 
 1. Prepara un plan de negocio que tenga en cuenta el mercado, la competencia y los precios.
 2. Reúne el capital inicial mediante un préstamo sin intereses del fondo comunitario o una campaña de financiación colectiva.
@@ -149,9 +142,7 @@ Si una inundación deja al pueblo incomunicado con sus proveedores, el taller so
 
 ### 5.3. Certificación voluntaria de productos compatibles con la Espiral
 
-La propuesta consiste en ofrecer un sello voluntario para los bienes y servicios que cumplan los principios de la economía regenerativa y las normas éticas de la Espiral.
-
-El proyecto contempla seis criterios.
+Auditores independientes evalúan bienes y servicios según seis criterios. Anota las pruebas de cada uno.
 
 1. **Producción.** En todas las empresas, incluidas las cooperativas, se comprueba que la remuneración sea justa y que los trabajadores participen en la gestión.
 2. **Materiales.** Se emplean materiales reciclados o renovables y se eliminan las sustancias tóxicas o se reduce su uso al mínimo.
@@ -160,7 +151,7 @@ El proyecto contempla seis criterios.
 5. **Transparencia.** El productor publica información sobre su cadena de suministro y su impacto ambiental.
 6. **Prohibiciones.** La producción respeta las tres prohibiciones. Se excluyen el trabajo forzoso y la fabricación de instrumentos de tortura o esclavización. El sello exige además que no se realicen pruebas crueles con animales.
 
-Según la propuesta, auditores independientes conceden el sello. En las compras públicas cuentan las características verificadas del producto, que también pueden acreditarse sin el sello. Su ausencia por sí sola no impide el acceso al mercado.
+Tras la revisión, el auditor puede conceder el sello. En las compras públicas se admiten otras pruebas de las mismas características. La falta del sello por sí sola no impide acceder al mercado.
 
 ## 6. Cómo compartir lo que sabes hacer
 
@@ -178,6 +169,8 @@ Según la propuesta, auditores independientes conceden el sello. En las compras 
 «Tú me enseñas inglés y yo te enseño carpintería». Para organizar estos intercambios basta con una tabla de tres columnas. Anota el nombre de cada persona, qué sabe hacer y qué le gustaría aprender. Pide permiso a cada persona antes de incluirla en la tabla.
 
 ### 6.3. Actividades para niños y adolescentes
+
+Trabajar con menores requiere [formación específica](/es/modules/0-canon/#canon-voice). No basta con dominar las herramientas o ser Practicante.
 
 - Uso seguro de herramientas, para adolescentes.
 - Manualidades sencillas con madera.
@@ -205,11 +198,9 @@ ESTATUTOS DEL TALLER COMUNITARIO «NOMBRE»
 
 1. El taller presta herramientas a la comunidad para reparaciones y proyectos creativos.
 2. Los miembros eligen a quien coordina el taller por un año.
-3. Cada miembro puede pedir prestada una herramienta por un máximo de 7 días.
-   El préstamo queda anotado en el registro.
+3. Cada miembro puede llevarse herramientas hasta 7 días. Con su permiso se anotan su nombre y la fecha de devolución.
 4. La herramienta debe devolverse limpia. Hay que informar de cualquier avería.
-5. El taller se financia con aportes voluntarios y campañas de financiación colectiva.
-   Se sugiere aportar un dólar por uso.
+5. El taller se financia con aportes voluntarios y campañas de financiación colectiva. Se sugiere aportar un dólar por uso.
 6. La asamblea fija el importe del depósito para las herramientas costosas y las condiciones para devolverlo. Quien coordina aplica las reglas acordadas.
 7. Antes del primer uso, cada persona recibe instrucciones de seguridad.
 ```
@@ -224,11 +215,9 @@ ESTATUTOS DEL TALLER COMUNITARIO «NOMBRE»
 | Ahorro si toda la energía generada sustituye compras a 0,15 dólares por kWh | 1 500 dólares al año |
 | Plazo simple de recuperación de la inversión | 10 años |
 
-En este ejemplo, la comunidad aprovecha el 100 % de la electricidad generada, la tarifa permanece constante y no hay gastos adicionales. Si dividimos los 15 000 dólares de inversión entre los 1 500 dólares de ahorro anual, obtenemos un plazo de **10 años**.
+Compara dos casos con tarifa fija y sin gastos adicionales. Si se consume toda la energía, dividir 15 000 dólares entre 1 500 de ahorro anual da 10 años. Si se usa el 80 % sin cobrar por el excedente, el ahorro baja a 1 200 dólares al año y el plazo sube a 12,5 años.
 
-La instalación puede amortizarse en diez años. ¿Quién pagará el desmontaje? ¿Adónde irán los paneles usados? Al evaluar las consecuencias a un plazo de al menos 100 años, indiquen qué podría quedar en el terreno tras varias renovaciones de los equipos. Acuerden con el proveedor, mientras aún puedan negociar, quién recogerá los paneles para reciclarlos.
-
-Si la comunidad solo aprovecha el 80 % de la energía y no cobra por los excedentes, el ahorro baja a 1 200 dólares al año. Recuperar la inversión llevaría **12,5 años**. Para calcular el plazo de tu proyecto, incluye también el mantenimiento, la sustitución de equipos, los intereses del préstamo y los cambios de producción con el paso del tiempo.
+Incluye mantenimiento, reposición, intereses del préstamo y cambios de producción. ¿Quién pagará el desmontaje? [Mira hacia el futuro](/es/modules/0-canon/#canon-future) al menos 100 años. ¿Qué quedará en el terreno tras varios recambios? Acuerda con el proveedor quién recogerá los paneles para reciclarlos.
 
 ### 8.3. El café de reparación «Mañana de mayo». Un ejemplo ficticio
 
@@ -252,6 +241,4 @@ Pide las conclusiones de la auditoría sobre cada criterio de la sección 5.3. S
 
 ### 4. ¿Cómo funciona una cooperativa de energía en la práctica?
 
-Empieza por un solo tejado. Compara las horas en que los paneles producirían electricidad con las horas de consumo del edificio. Pide un presupuesto de conexión y haz las cuentas sin dar por hecha la venta de excedentes. Antes de recibir aportes, explica a los socios quién pagará las reparaciones y cómo recuperarán su participación al retirarse.
-
-*Este documento forma parte de la Espiral de la Conciencia. Cuando lo compartas, incluye un enlace al conjunto completo de módulos.*
+Empieza por un tejado y los dos cálculos del apartado 8.2. Antes de recaudar, acuerda quién paga las reparaciones y cómo se devuelve la aportación a quien se retire. ¿Podrán los demás cubrir el mantenimiento?

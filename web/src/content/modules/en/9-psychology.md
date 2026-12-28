@@ -3,28 +3,20 @@ module_number: 9
 title: "Psychology and Health"
 subtitle: "Preventing burnout and responding to collective trauma"
 lang: en
-version: "1.1"
+version: "3.0"
 ---
 
 ## How to offer help
 
-"I can cover your shift on Saturday. Would that help?" It's an offer someone can turn down without having to explain why. Sometimes they'd prefer you to sit with them for a while.
+“I can cover your shift on Saturday. Would that help?” Give the person time to answer. They can say no without explaining. They may just ask you to sit with them.
 
-All the practices here are voluntary. The community can help someone find a doctor or therapist and cover the fee through its mutual aid fund. If someone's life is in immediate danger, call local emergency services.
-
-### Related modules
-- Module 0 (Canon) – axioms, prohibitions, principles, the "Spiral and the State" section.
-- Module 2 (Ethics) – ethics of power and force, working with guilt.
-- Module 3 (Practices) covers apophatic silence and time on the land.
-- Module 4 (Resilience) – role rotation, the community under conditions of repression.
-- Module 5 (Conflicts) – Reconciliation Circles, working with the trauma of victims.
-- Module 11 (Global Synthesis) – culturally sensitive approaches, Ubuntu.
+If a life is in immediate danger, call local emergency services. [Help is available to non-members too](/en/modules/0-canon/#canon-access). All exercises are voluntary. The community can help find a doctor or therapist and pay for a consultation from the mutual aid fund.
 
 ## Section 1. How people describe well-being
 
 ### 1.1. The PERMA Model (Martin Seligman)
 
-Seligman identifies five aspects of well-being. Here are some ways people experience them in a community.
+Seligman describes five aspects of well-being. Ask what the person misses most right now. One person wants to learn a skill, another to see friends again.
 
 | Element | What It Means | How to Cultivate in the Community |
 |---------|---------------|-----------------------------------|
@@ -32,7 +24,7 @@ Seligman identifies five aspects of well-being. Here are some ways people experi
 | **E** – Engagement | A state of total absorption, flow | Deep attention practice, retreats |
 | **R** – Relationships | Meaningful connections, support | Empathy Circles, Gatherings of Reason, Ubuntu care |
 | **M** – Meaning | Belonging to something larger | The myth of the First Node, common projects, service |
-| **A** – Accomplishment | A sense of mastery, progress | Levels of belonging, mentorship |
+| **A** – Accomplishment | A sense of mastery, progress | Lead your first meeting independently and help someone else learn how |
 
 ### 1.2. Post-Traumatic Growth (PTG)
 
@@ -50,11 +42,11 @@ The World Health Organization links burnout to chronic stress at work. In the co
 - They feel increasingly detached from work or resentful of the people they help.
 - Familiar tasks get harder and the quality of their work suffers.
 
-These signs don't establish a diagnosis. Ask what they would like to change about their workload.
+These observations do not give you a diagnosis. Ask “Which part of the shift is most tiring? What could someone else take over now?”
 
 ### 2.2. An example of how to share the load
 
-These time frames are for arranging cover. Nobody can say in advance how long recovery will take.
+Agreeing to cover Saturday means one shift. Ask again before adding anyone to the next rota. The times below help plan cover. They cannot predict recovery.
 
 | Stage | What you could do | Suggested time |
 |-------|-------------------|----------------|
@@ -64,7 +56,7 @@ These time frames are for arranging cover. Nobody can say in advance how long re
 
 ### 2.3. Preventive Measures in the Community
 
-- Rotate demanding duties at least once a year.
+- [Hand over demanding duties after 6–12 months](/en/modules/4-resilience/). Shorter terms for specific roles still apply.
 - Limit each person to two roles.
 - At each Gathering of Reason, invite people to say how they're feeling. Make it easy to pass.
 - Offer mentors an anonymous monthly workload survey. Discuss the findings without trying to identify respondents.
@@ -134,7 +126,7 @@ The timing below is a guide. If someone can barely eat or sleep, has panic attac
 **The first 72 hours**
 
 1. Contact emergency services and follow their instructions. Once it's safe, help people find shelter, water, food and medical care.
-2. Help them reach loved ones. Use the contact arrangements in Module 4.
+2. Help people locate loved ones. If the usual channels are down, use the [backup contact chain](/en/modules/4-resilience/).
 3. Offer psychological first aid.
    - Ask if you can stay. Don't press for details of what happened.
    - Speak calmly. Offer water, a blanket or help making a call.
@@ -155,7 +147,7 @@ The timing below is a guide. If someone can barely eat or sleep, has panic attac
 
 ### 7.3. The Community's Role in Recovery
 
-Ask emergency crews where they need help. If neighbours have had to relocate, agree on who will contact each family again and when.
+Ask emergency crews where help is needed. If families have moved, ask each when and how to get in touch. Name a contact person. Each family decides who may have its new address.
 
 ## Section 8. Returning from war
 
@@ -175,7 +167,7 @@ The Spiral sees war as a failure of human reason and ethics. Give people room to
 
 ### 8.3. The Community and the State
 
-The Spiral calls on states to create psychological rehabilitation programmes for veterans, to fund research on combat trauma, and to ensure access to quality therapy. Spiral communities may act as partners, providing informal support practices.
+We ask governments to provide veterans with access to quality therapy, organise rehabilitation and fund research on combat trauma. The community can offer everyday help, such as arranging who will collect a child from school on appointment days.
 
 ## Section 9. Psychological Resilience for Professionals Confronting Violence
 
@@ -220,14 +212,12 @@ One weekend won't tell you. Think about how work has changed in the last few mon
 
 ### 2. "Can collective trauma across generations be healed?"
 
-Families sometimes go decades without speaking about what happened. If older relatives want to tell their stories, let them decide who gets to hear or read them. See the Book of Memory example in Section 7.
+No one can promise that for a whole family. People may stay silent for decades. “May I write this down?” and “May I show it to the grandchildren?” are separate questions. Each needs its own answer, as in the Book of Memory in section 7.
 
 ### 3. "How do I help a veteran who violated the prohibitions in war and now suffers?"
 
-Listen and help them find a clinician experienced in working with veterans. Do not promise to conceal what happened. If someone breaches a prohibition or attempts to do so, protect people and report it to law enforcement immediately under Module 5, Section 9. Do not wait for a vote. If the procedure in Section 8 of that module confirms that a community member breached a prohibition, expulsion takes effect immediately. Support remains available after expulsion.
+Listen and help the veteran find a clinician experienced in working with veterans. Do not promise secrecy. [Protect people immediately and report the violation or attempt to law enforcement and the community council at the same time](/en/modules/0-canon/#canon-report), without waiting for a vote. For a community member, [expulsion takes effect once the violation is confirmed](/en/modules/0-canon/#canon-judgment). Help remains available afterwards.
 
 ### 4. "What if I can't find a therapist who shares the Spiral's principles?"
 
 Your therapist may have different beliefs. What matters is that they respect your choices and have experience with your concerns. At the first appointment, ask which methods they recommend, how they'll respect your values and what limits apply to confidentiality. If you can't find a suitable therapist nearby, ask about online sessions.
-
-*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

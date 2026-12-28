@@ -3,14 +3,14 @@ lang: en
 module_number: 14
 title: "Production and the Regenerative Economy"
 subtitle: "Community Workshops and Repair Cafés"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Where a community can start
 
 To drill one hole in a wall, you could buy a drill, borrow a neighbor's or check one out of a shared workshop. The last option works as long as someone keeps track of who has the drill, who can use it safely and how to pay for repairs.
 
-Start with a problem neighbors already face. For a workshop, list the tools people need. For a garden, find out who owns the land. For an energy cooperative, ask members to bring electricity bills with personal details removed.
+Ask neighbors what they lack. A workshop needs a list of tools, a garden an agreement with the landowner. For an energy cooperative, invite volunteers to compare consumption on their bills with personal details removed.
 
 ## Section 1. Principles of a regenerative economy
 
@@ -32,16 +32,11 @@ Start with a problem neighbors already face. For a workshop, list the tools peop
 
 ### 1.3. The four principles of the Spiral in practice
 
-- **Develop yourself.** Learn a craft, how to grow food or how to repair things.
-- **Create and help.** Make useful things and share your skills.
-- **Think long term.** Conserve resources and leave the planet in better shape than you found it.
-- **Preserve and multiply consciousness.** Pay attention to what you consume and what happens to your waste.
+Try the [four principles](/en/modules/0-canon/#canon-growth) on a single drill. Who will learn to use it? Who will show a neighbor how to change the bit? Where will spare parts come from in ten years? Before buying a new drill, ask why the old one could not be repaired.
 
 ## Section 2. Local production and shared workshops
 
 ### 2.1. A community workshop
-
-At a shared workshop, people can borrow tools and learn how to use them.
 
 1. Find a suitable space and check what work is safe and permitted there.
 2. Ask which tools people can lend.
@@ -67,9 +62,7 @@ Once a month, residents bring items to fix with volunteers. Advertise which repa
 
 ### 2.3. Small worker cooperatives
 
-In a worker cooperative, the people who work there share ownership and help run the business. A bakery, carpentry shop, sewing workshop or plastic recycling plant could work this way.
-
-Here is one way to get started.
+A bakery, carpentry shop, sewing workshop or plastics recycling plant can operate as a cooperative. Workers own the business and [make decisions together](/en/modules/7-economy/). Each has one vote regardless of the size of their share.
 
 1. Draw up a business plan covering the market, competition and prices.
 2. Raise startup capital through an interest-free loan from the community fund or a crowdfunding campaign.
@@ -149,9 +142,7 @@ If flooding cuts off a village, the workshop can repair a pump only if someone h
 
 ### 5.3. Voluntary certification for Spiral-Compatible products
 
-A voluntary label could identify goods and services that meet the principles of a regenerative economy and the ethical standards of the Spiral.
-
-The proposal sets out six criteria.
+Independent auditors check goods and services against six criteria. Record the evidence for each one.
 
 1. **Production.** Auditors check fair pay and worker participation in management at every enterprise, including cooperatives.
 2. **Materials.** Use recycled or renewable materials. Eliminate toxic substances or keep them to a minimum.
@@ -160,7 +151,7 @@ The proposal sets out six criteria.
 5. **Transparency:** the producer publishes information about the supply chain and environmental impact.
 6. **Prohibitions.** Production must respect all three prohibitions. This rules out forced labor and making instruments of torture or enslavement. The label also requires that no cruel animal testing take place.
 
-Under this proposal, independent auditors award the label. Public buyers consider verified product qualities and accept equivalent evidence without the label. Its absence alone must not bar market access.
+Auditors may award the label after the review. Public buyers accept other evidence of the same qualities. The lack of a label alone must never bar market access.
 
 ## Section 6. Teaching and sharing skills
 
@@ -178,6 +169,8 @@ Under this proposal, independent auditors award the label. Public buyers conside
 “You teach me English and I’ll teach you carpentry.” To help people find a partner, keep a table with three columns for each person’s name, the skills they can share and what they would like to learn. Ask each person’s permission before adding their details.
 
 ### 6.3. Classes for children
+
+Working with children requires [specific training](/en/modules/0-canon/#canon-voice). Tool skills or Practitioner status alone do not qualify anyone.
 
 - Basics of tool safety (for adolescents).
 - Simple wood crafts.
@@ -205,7 +198,7 @@ CHARTER OF THE COMMUNITY WORKSHOP "NAME"
 
 1. Purpose - providing tools to community members for repair and creativity.
 2. Governance - a coordinator, elected for 1 year.
-3. Rights of members: borrow tools (logbook entry) for up to 7 days.
+3. Members may borrow tools for up to 7 days. Enter the borrower’s name and return date in the log with their consent.
 4. Duties: return clean, report breakage.
 5. Financing: voluntary contributions (recommended $1 per use), crowdfunding.
 6. The assembly sets the deposit for expensive tools and the terms for its refund. The coordinator applies the agreed rules.
@@ -222,11 +215,9 @@ CHARTER OF THE COMMUNITY WORKSHOP "NAME"
 | Savings if all generation replaces purchases at $0.15 per kWh | $1,500 a year |
 | Simple payback period | 10 years |
 
-This example assumes the community uses all the output, the tariff stays constant and there are no additional costs. Dividing $15,000 by annual savings of $1,500 gives ten years.
+Compare two cases at a fixed tariff with no extra costs. Using all the output saves $1,500 a year, so $15,000 divided by $1,500 gives 10 years. Using only 80% with no payment for surplus power saves $1,200 a year. Payback takes 12.5 years.
 
-The installation could pay for itself in ten years. Who will pay to dismantle it? Where will the old panels go? Look at least 100 years ahead and describe what might remain on the site after several rounds of replacement. Agree with the supplier, while you can still negotiate, who will take the panels for recycling.
-
-If the community uses only 80% of the electricity and gets nothing for the surplus, annual savings fall to $1,200. Payback takes 12.5 years. A real estimate should also account for maintenance, equipment replacement, interest on loans and changes in output over time.
+Allow for maintenance, replacement, interest on loans and changing output. Who pays for dismantling? [Look ahead](/en/modules/0-canon/#canon-future) at least 100 years. What will remain after several replacements? Agree with the supplier in advance who will take old panels for recycling.
 
 ### 8.3. A fictional Repair Café called May Morning
 
@@ -250,6 +241,4 @@ Ask for the auditor's findings on each criterion in Section 5.3. If a supplier p
 
 ### 4. "Energy cooperatives - how does that work in practice?"
 
-Start with one roof. Compare when the panels would produce electricity with when the building uses it. Get a connection quote and run the numbers without surplus sales. Before collecting contributions, explain who will pay for repairs and how members can redeem their shares on leaving.
-
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*
+Start with one roof and the two calculations in Section 8.2. Before collecting money, agree who pays for repairs and how a departing member recovers their share. Can the remaining members cover maintenance?

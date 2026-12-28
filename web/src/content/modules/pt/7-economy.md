@@ -3,26 +3,18 @@ module_number: 7
 title: Economia
 subtitle: Setor cooperativo e fundos soberanos de longo prazo
 lang: pt
-version: '1.1'
+version: "3.0"
 ---
 
 ## Como administrar o dinheiro de todos
 
 Após a enchente, uma família precisa de um empréstimo sem juros para os reparos. Na oficina, pedem dinheiro para uma máquina nova. Durante a assembleia, os participantes descobrem que contavam com a mesma reserva para cobrir as duas despesas.
 
-É mais fácil resolver essa questão antes de arrecadar dinheiro. Registrem a finalidade das contribuições, quem pode autorizar gastos e onde consultar o relatório. As contribuições para o fundo comunitário são voluntárias. O direito de participar das decisões independe do valor da contribuição.
-
-### Módulos relacionados
-
-- Módulo 0 (Cânone) - axiomas, proibições, princípios.
-- Módulo 4 (Resiliência) - planos de crise, estoques de reserva.
-- Módulo 8 (Política) — sociocracia, assembleias cidadãs e tomada de decisões.
-- Módulo 11 (Síntese global) — Ubuntu, Two-Eyed Seeing e economia do bem comum.
-- Módulo 13 (Plataforma civilizacional) — economia na escala do Estado.
+Antes de arrecadar, separem [reservas de emergência](/pt/modules/4-resilience/), empréstimos e subsídios. A família precisa saber quem aprova o empréstimo e a oficina, quem decide sobre o subsídio e onde consultar as contas. Contribuir é voluntário. Dinheiro não compra [votos extras](/pt/modules/0-canon/#canon-voice).
 
 ## Seção 1. Como convivem os três setores da economia
 
-No modelo da Espiral, todas as três formas de atividade econômica poderiam coexistir em uma única rua.
+Uma só rua pode ter biblioteca, padaria cooperativa e loja particular. O que se compartilha e quem decide em cada caso? Ubuntu e Two-Eyed Seeing oferecem perspectivas distintas sobre o [bem comum](/pt/modules/11-synthesis/).
 
 | Setor | O que inclui | Forma de propriedade | Exemplos |
 |--------|------------------|-------------------|----------|
@@ -36,9 +28,9 @@ A Espiral apoia a iniciativa privada e o lucro desde que a empresa não explore 
 
 ### 2.1. Por que cooperativas?
 
-No modelo proposto de cooperativa de produção, os próprios trabalhadores administram a empresa.
+O que muda para quem trabalha na empresa ao adquirir uma cota?
 
-- Os trabalhadores são coproprietários e têm cotas da cooperativa.
+- Neste modelo, os trabalhadores são coproprietários e administram juntos a empresa.
 - A distribuição dos lucros leva em conta o trabalho e a participação de cada pessoa, além do capital investido.
 - A gestão é democrática. Na assembleia geral, cada pessoa tem um voto, independentemente do valor de sua cota.
 - A empresa não pode ser vendida a investidores externos sem o consentimento dos trabalhadores.
@@ -61,7 +53,7 @@ As taxas e os prazos são ilustrativos.
 | **Isenção de imposto sobre propriedade** | Para cooperativas de produção nos primeiros 3-5 anos de operação. |
 | **Registro e prestação de contas simplificados** | Menos burocracia para as pequenas cooperativas. |
 | **Subvenções e empréstimos sem juros** | Para iniciar e expandir as atividades, por meio de fundos públicos ou da sociedade civil. |
-| **Preferência nas compras públicas** | Em igualdade de condições, dar prioridade aos bens e serviços de cooperativas. |
+| **Preferência nas compras públicas** | Em igualdade de condições, uma cooperativa pode ter preferência. Para todos os fornecedores, verificam-se remuneração justa e participação na gestão [pelos mesmos critérios](/pt/modules/14-production/). |
 
 Antes de adotar um incentivo, estime seu custo para o orçamento público e verifique se as pequenas empresas podem atender às condições.
 
@@ -93,17 +85,13 @@ A comunidade reserva dinheiro em separado para estoques de água, alimentos, med
 
 ## Seção 4. Orçamento participativo em todos os níveis
 
-No orçamento participativo, os próprios moradores decidem como gastar parte do orçamento comum. A Espiral sugere uma parcela de 10% a 20% no âmbito comunitário, municipal ou nacional. Aqui se discute quem decide. O módulo 13 trata da parcela destinada a projetos de longo prazo. Se os moradores escolherem recuperar um rio, a mesma despesa pode entrar nas duas parcelas. Por isso, não basta somar os percentuais.
+Moradores podem decidir o destino de parte do orçamento comunitário, municipal ou nacional. A Espiral sugere de 10% a 20%. Essa parcela diz respeito a quem decide. O [módulo 13](/pt/modules/13-platform/) trata de quanto investir no futuro. Se os moradores escolherem recuperar um rio, o gasto entra nas duas categorias e só se conta uma vez.
 
-Um processo nacional pode funcionar da seguinte forma.
-
-1. Os legisladores estabelecem a parte do orçamento que os moradores controlarão.
+1. No procedimento nacional proposto, o Legislativo define a parcela que os moradores distribuem.
 2. Os moradores enviam propostas online ou pessoalmente.
-3. Especialistas verificam a viabilidade de cada projeto.
+3. Especialistas verificam a viabilidade. Antes da votação, publicam-se custos estimados e argumentos a favor e contra cada projeto.
 4. Os moradores escolhem os projetos por votação secreta, em papel ou eletronicamente.
-5. As assembleias cidadãs acompanham a execução dos projetos.
-
-Antes da votação, publiquem as estimativas de custo e os argumentos a favor e contra cada projeto. Depois, expliquem como contestar a decisão e informem os gastos reais e os prazos. Se o parque prometido nunca abrir, os moradores merecem uma explicação.
+5. As [assembleias cidadãs](/pt/modules/8-politics/) acompanham a execução. Os moradores recebem informações sobre gastos, prazos e como recorrer. Se o parque prometido nunca abrir, merecem saber por quê.
 
 ## Seção 5. Transição para uma jornada semanal de 30 horas
 
@@ -169,7 +157,7 @@ Várias cooperativas podem dividir uma grande encomenda. Combinem de antemão qu
 
 ### 3. “Os fundos soberanos não se parecem demais com o capitalismo de Estado?”
 
-O controle político continua sendo um risco. Verifique quem nomeia os conselheiros, se o governo pode retirar capital e onde foi publicada a auditoria independente. A seção 3.1 propõe limites.
+Testem as garantias da seção 3.1 com um pagamento contestado. Quem nomeou os conselheiros? O governo podia retirar capital? Onde o auditor independente mostrou o destino do dinheiro?
 
 ### 4. "E quanto às criptomoedas e finanças descentralizadas?"
 
@@ -178,5 +166,3 @@ Para um fundo comum, são essenciais a prestação de contas e o consentimento d
 ### 5. “Como convencer o Estado a adotar o orçamento participativo?”
 
 Em Porto Alegre, no Brasil, a experiência começou em 1989 com o orçamento municipal. Proponham à prefeitura começar com uma parcela pequena, como 5%. Expliquem como apresentar um projeto sem internet. Depois de um ano, comparem a participação por bairro e mostrem quais dos projetos escolhidos foram concluídos.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

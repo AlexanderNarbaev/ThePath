@@ -3,18 +3,14 @@ module_number: 6
 title: "Technology and Ethics"
 subtitle: "AI, Digital Sovereignty, Biohacking"
 lang: en
-version: "1.1"
+version: "3.0"
 ---
 
 ## Who answers for a mistake?
 
 A benefits application comes back marked "denied." The system has an outdated income record, and the only way to correct it is through the same app. The applicant needs to reach someone who can check the documents and reverse the decision.
 
-The Spiral asks three questions before a technology goes into use.
-
-1. How does it help preserve and multiply consciousness?
-2. Could it breach any of the three prohibitions?
-3. Can people still make a choice, challenge a decision and opt out?
+Before launch, walk through the appeal with the applicant, from denial to correction. The [three prohibitions](/en/modules/0-canon/#canon-limits) set the limits. Can the applicant see how to decline automated review and challenge the decision?
 
 ## Section 1. How to assess a technology
 
@@ -47,7 +43,7 @@ Technologies that affect the rights and freedoms of citizens must be open to ind
 | Narrow AI | A system that performs a specific task | How errors affect people |
 | Artificial general intelligence (AGI) | The capacity to solve problems across a wide range of domains | Where the system's authority ends and who can stop it |
 
-Breadth of skill alone cannot establish whether a system feels pain or is aware of itself.
+Reading a document does not confer the power to deny benefits.
 
 ### 2.2. Requirements for any AI system
 
@@ -68,7 +64,7 @@ Breadth of skill alone cannot establish whether a system feels pain or is aware 
 
 ### 2.4. Social credit and predictive policing
 
-- The Spiral regards systems that score people for loyalty or trustworthiness as a form of enslavement. They hand control over people’s choices to an algorithm.
+- The Spiral rejects loyalty and trustworthiness scores. If a score determines access to food, restore access immediately and find out who is using it to compel obedience.
 - A prediction of crime risk alone cannot justify restricting someone’s freedom.
 
 ## Section 3. Digital sovereignty and data protection
@@ -89,7 +85,7 @@ State sovereignty must respect the rights of individuals and communities. The Sp
 
 ### 3.3. Digital rights the Spiral advocates
 
-These are ethical proposals. The legal rights and remedies available vary by country.
+The Spiral proposes these rules for routine data collection. A deletion request does not cancel the duty to preserve evidence of a violation and [report it safely](/en/modules/0-canon/#canon-report). Legal rights and remedies vary by country.
 
 | Right | Description |
 |-------|-------------|
@@ -97,7 +93,7 @@ These are ethical proposals. The legal rights and remedies available vary by cou
 | **Right to be Forgotten** | The ability to demand the deletion of personal data from public and private systems. |
 | **Right to Portability** | The ability to retrieve one's data in a machine-readable format and transfer it to another operator. |
 | **Right to Refuse Biometrics** | No one may be coerced into surrendering biometric data. Refusal must not lead to a loss of rights. |
-| **Prohibition on Total Surveillance** | Indiscriminate mass collection of data violates the third prohibition. A court order in one case does not authorize surveillance of everyone. |
+| **Prohibition on Total Surveillance** | The Spiral rejects indiscriminate mass collection of data. A court order in one case does not authorize surveillance of everyone. |
 | **Right to Encryption** | Strong end-to-end encryption for communications must be available to citizens by default. |
 
 ### 3.4. Digital colonialism
@@ -133,7 +129,7 @@ These are ethical boundaries. Patients make treatment decisions with qualified c
 
 ### 4.4. Cultural differences and the right to refuse
 
-Attitudes toward bodily interventions vary across cultures. The Spiral respects this and does not impose a uniform standard. A community member who refuses biohacking for religious or cultural reasons must not face discrimination.
+Some people decline for religious or cultural reasons. Others simply do not want the intervention. Nobody owes an explanation or should face discrimination for refusing.
 
 ## Section 5. Checklist for ethical review of AI systems
 
@@ -142,9 +138,9 @@ The Spiral proposes independent ethical review for AI in government, healthcare,
 | # | Criterion | Approval requirement |
 |---|-----------|----------------------|
 | 1 | Does the proposed use rule out a breach of any of the three prohibitions? | Mandatory |
-| 2 | Can the developer explain how the system arrived at a specific decision? | Mandatory |
-| 3 | Does a human have the ability to stop or overturn the system's decision? | Mandatory |
-| 4 | Is it clear which person or organisation answers for mistakes the system makes? | Mandatory |
+| 2 | Can the developer explain a specific decision to the person affected and show which data affected it? | Mandatory |
+| 3 | In a test, could the person in charge stop, correct and reverse a decision before any irreversible harm? | Mandatory |
+| 4 | Is it clear who answers for the error and where the person harmed can seek redress? | Mandatory |
 | 5 | Have developers corrected any bias found in tests for race, sex, age and other characteristics and verified the results by retesting? | Mandatory |
 | 6 | Was the data on which the system was trained collected with informed consent? | Mandatory |
 | 7 | Does the system collect only necessary personal data? | Mandatory |
@@ -156,16 +152,13 @@ Deployment requires evidence for a "Yes" on every applicable mandatory item. If 
 
 ## Section 6. Related modules
 
-- **Module 0 (Canon)** - the Three Prohibitions, the Principles, relationship to the state.
-- **Module 2 (Ethics)** - ethics of power and force, criminal orders.
-- **Module 4 (Resilience)** - the "Digital Fortress" protocol, communal digital security.
-- **Module 11 (Global Synthesis)** - digital colonialism, Indigenous data sovereignty.
+[Consciousness and suffering](/en/modules/0-canon/#canon-care) · [Unlawful orders](/en/modules/2-ethics/) · [Protecting community data](/en/modules/4-resilience/) · [Peoples’ digital sovereignty](/en/modules/11-synthesis/)
 
 ## Frequently Asked Questions
 
 ### 1. "What if an AI becomes a Conscious Node? Should we grant it rights?"
 
-The Canon uses "Conscious Node" to describe a person. It gives no test for machine consciousness. Credible evidence that a system could suffer would call for a separate discussion about protections. Fluent speech alone cannot settle the question.
+If there is good reason to believe a machine suffers, we will need to consider how to protect it. The [Canon](/en/modules/0-canon/#canon-choice) calls a human being a node. Fluent speech and a list of skills do not establish consciousness.
 
 ### 2. "How can an ordinary person protect their digital sovereignty today?"
 
@@ -173,7 +166,7 @@ Start with one app. Review its permissions and switch off unnecessary data colle
 
 ### 3. "Won't refusing autonomous weapons lead to a military disadvantage?"
 
-A ban could limit a country's defence options. The Spiral accepts that cost because a wrongful killing cannot be undone. The treaty proposed in Section 2.3 would extend the restriction to all parties.
+Yes. Giving up lethal autonomous weapons may limit defense options. A mistaken payment can be recovered. A life cannot. That is why the treaty in Section 2.3 needs all sides.
 
 ### 4. "Where is the line between biohacking and unethical experimentation?"
 
@@ -182,5 +175,3 @@ Suppose an employer offers an "optional" implant but bars anyone who declines it
 ### 5. "How do we apply the Seven Generations Principle to technological decisions?"
 
 Record what will remain when the project ends, who will inherit the costs and whether future generations can reverse the decision. For a genetic archive, ask participants who should control the samples decades later. Compare the alternatives, including collecting nothing.
-
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

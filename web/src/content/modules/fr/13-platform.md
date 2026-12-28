@@ -3,25 +3,14 @@ lang: fr
 module_number: 13
 title: Projet de civilisation
 subtitle: Modèle de l’État éthique
-version: '1.1'
+version: "3.0"
 ---
 
 ## Comment limiter le pouvoir
 
-Imaginons que le Parlement passe outre un veto du Conseil de l’avenir à la majorité des deux tiers. Peut-il rétablir ainsi la peine de mort ? Dans le modèle de la Spirale, une telle loi resterait inconstitutionnelle. Par un vote, on peut contester les conclusions du Conseil. On ne peut pas abolir le premier interdit.
+Le Parlement passe outre un veto du Conseil de l’avenir à la majorité des deux tiers et s’en explique publiquement. Peut-il ainsi rétablir la peine de mort ? Non. Il peut contester l’avis du Conseil, mais [même une majorité](/fr/modules/0-canon/#canon-majority) ne peut abolir un interdit constitutionnel.
 
 Dans ce texte, l’État éthique désigne un projet d’organisation des pouvoirs publics. Les articles, les délais et les garanties qui suivent décrivent ce projet. Les lois en vigueur dans un pays donné peuvent en différer considérablement.
-
-### Modules connexes
-
-- Module 0 (Canon) — axiomes, interdits, principes et section « La Spirale et l’État ».
-- Module 2 (Éthique) — éthique du pouvoir et de la force, dilemme des « mains sales », questions controversées.
-- Module 4 (Résilience) — antifragilité, la communauté sous un État répressif.
-- Module 5 (Conflits) — cercles de réconciliation et relations avec le système judiciaire de l’État.
-- Module 6 (Technologies) — usages militaires de l’IA et souveraineté numérique.
-- Module 7 (Économie) — fonds souverains à long terme, secteur coopératif, la semaine de travail de 30 heures.
-- Module 8 (Politique) — sociocratie, assemblées, quatrième pouvoir, scission.
-- Module 11 (Synthèse globale) — Conseil des civilisations auprès de l’ONU et protocoles de dialogue.
 
 ## Section 1. Définition de l’État éthique
 
@@ -37,7 +26,7 @@ Dans ce modèle, l’État prend cinq engagements.
 
 ### 2.1. Les trois interdits dans la Constitution
 
-Dans ce projet, même un référendum ne peut modifier les dispositions qui suivent. Leur abrogation marquerait la fin de l’État éthique en tant que tel.
+Abolir ces interdits, même par référendum, mettrait fin à l’État éthique.
 
 1. **Interdiction de tuer intentionnellement.** « Nul ne peut ôter intentionnellement la vie à autrui, sauf pour défendre sa propre vie ou celle d’une autre personne face à une menace directe, imminente et avérée. Après chaque recours à la force létale, un examen public indépendant doit établir si une telle menace existait. La peine de mort est interdite. L’État ne procède à aucune exécution extrajudiciaire et n’en commande aucune. »
 2. **Interdiction de la torture.** « La torture et les traitements inhumains ou dégradants sont interdits en toutes circonstances, y compris en temps de guerre et sous l’état d’urgence. Une déclaration obtenue sous la torture est irrecevable comme preuve, sauf contre une personne accusée de torture, pour établir le fait même que la déclaration a été faite. »
@@ -49,42 +38,40 @@ Le projet classe la violation de l’un des trois interdits par un agent public 
 
 Le gouvernement doit expliquer comment il a tenu compte de chaque principe et pourquoi il a choisi telle mesure. Même ceux qui rejettent la Spirale doivent pouvoir examiner ses raisons. L’État ne peut ni imposer cette doctrine ni sanctionner le refus de suivre ces orientations.
 
-- **Développe tes capacités.** L’État garantit l’accès à l’éducation, aux soins de santé et à la culture.
-- **Crée et aide les autres.** La loi encourage le bénévolat, les coopératives et l’entrepreneuriat social.
-- **Pense à l’avenir lointain.** Chaque loi et chaque budget doivent tenir compte des intérêts des générations futures.
-- **Préserve et multiplie la conscience.** L’État protège les citoyens des technologies numériques manipulatrices, encourage l’hygiène numérique et restreint l’usage des algorithmes destructeurs.
+- **[Développez vos capacités](/fr/modules/0-canon/#canon-develop).** L’État garantit l’accès à l’éducation, aux soins de santé et à la culture.
+- **[Créez et aidez les autres](/fr/modules/0-canon/#canon-help).** La loi encourage le bénévolat, les coopératives et l’entrepreneuriat social.
+- **[Pensez à l’avenir lointain](/fr/modules/0-canon/#canon-future).** Chaque loi et chaque budget doivent tenir compte des intérêts des générations futures.
+- **[Préservez et multipliez la conscience](/fr/modules/0-canon/#canon-awareness).** L’État protège les citoyens des technologies numériques manipulatrices, encourage l’hygiène numérique et restreint l’usage des algorithmes destructeurs.
 
 ## Section 3. Le Conseil de l’avenir, un quatrième pouvoir chargé de l’éthique
 
-La Constitution confère au Conseil un statut permanent et délimite ses attributions. La section 4 du module 8 décrit son fonctionnement.
+La Constitution garantit la permanence du Conseil. Trois questions permettent de cerner [ses pouvoirs](/fr/modules/8-politics/) (module 8, section 4).
 
-- Le Conseil compte 21 experts. Chacun siège pour un mandat unique de 12 ans. Un tiers des membres du Conseil est remplacé par roulement tous les quatre ans.
-- Les universités, les académies et les organisations citoyennes proposent des candidats. Le Parlement les élit avec l’approbation d’une assemblée citoyenne.
-- La Constitution réserve une part du budget aux travaux du Conseil. Seul un tribunal indépendant peut révoquer un membre avant la fin de son mandat pour une violation avérée de la loi.
-- Le Conseil peut opposer son veto à un projet de loi qui enfreint l’un des trois interdits, menace la survie de l’humanité ou nuit de façon irréversible aux générations futures. Pour passer outre, le Parlement doit réunir les deux tiers des voix et motiver publiquement sa décision. Les citoyens ont le droit de contester les décisions de la majorité comme celles du Conseil et d’obtenir un réexamen indépendant.
-- Dans son rapport annuel « L’état de l’avenir », le Conseil évalue les conséquences des décisions à 50, 100 et 500 ans. Le rapport aborde notamment le climat, l’IA, l’exploration spatiale et le génie génétique.
+- **Qui nomme et qui peut révoquer ?** Les universités, les académies et les organisations citoyennes proposent des candidats. Le Parlement les élit avec l’approbation d’une assemblée citoyenne. Le Conseil compte 21 experts. Chacun siège pour un mandat unique de 12 ans. Un tiers des membres du Conseil est remplacé par roulement tous les quatre ans. La Constitution réserve une part du budget aux travaux du Conseil. Seul un tribunal indépendant peut révoquer un membre avant la fin de son mandat pour une violation avérée de la loi.
+- **Qui peut contester une décision ?** Le Conseil peut opposer son veto à un projet de loi qui enfreint l’un des trois interdits, menace la survie de l’humanité ou nuit de façon irréversible aux générations futures. Pour passer outre, le Parlement doit réunir les deux tiers des voix et motiver publiquement sa décision. Les citoyens ont le droit de contester les décisions de la majorité comme celles du Conseil et d’obtenir un réexamen indépendant.
+- **Que peut-on vérifier au bout d’un an ?** Dans son rapport annuel « L’état de l’avenir », le Conseil évalue les conséquences des décisions à 50, 100 et 500 ans. Le rapport aborde notamment le climat, l’IA, l’exploration spatiale et le génie génétique.
 
 ## Section 4. La planification à long terme, une obligation constitutionnelle
 
-L’État garantit l’indépendance des fonds du module 7. Leurs conseils d’administration gèrent les sommes confiées. Le plan fixe le calendrier des travaux sur 50 ans. L’évaluation des effets porte sur au moins 100 ans.
+Le plan à 50 ans fixe le calendrier. L’[évaluation des conséquences](/fr/modules/0-canon/#canon-future) porte sur au moins 100 ans. Quelles décisions pourra-t-on revoir et lesquelles lieront les mains de nos descendants ?
 
 - L’État est tenu d’adopter une « Stratégie de développement sur 50 ans », mise à jour tous les 5 ans.
 - Pour la rubrique « Investissements dans l’avenir », nous proposons de consacrer au moins 10 % du budget aux projets à long terme sur le climat, l’espace, les sciences et la conservation des ressources génétiques. Comparons publiquement les options. Que permettrait chaque part et sur quoi faudrait-il économiser aujourd’hui ? Si ce seuil ne peut se justifier devant les citoyens, il faut le revoir ou l’écarter. La part dont les habitants décident directement est une question distincte (module 7).
-- Des fonds indépendants à long terme sont consacrés au climat, à l’espace et au patrimoine génétique. Le gouvernement ne peut y puiser pour ses besoins courants.
+- L’État garantit l’indépendance des [fonds pour le climat, l’espace et le patrimoine génétique](/fr/modules/7-economy/). Leurs conseils d’administration gèrent les sommes confiées. Le gouvernement ne peut y puiser pour ses dépenses courantes.
 - Chaque décision publique importante s’accompagne d’une « Étude d’impact sur les générations futures ». Elle étend le principe de l’évaluation environnementale à toutes les dimensions du préjudice à long terme.
 
 ## Section 5. Les limites éthiques de la défense et de la sécurité
 
 ### 5.1. Devoirs des forces armées et de la police
 
-Les trois interdits restent en vigueur dans l’exercice des fonctions.
-
 **Missions de l’armée**
+
 - Défense de la souveraineté et de l’intégrité territoriale.
 - Participation à des opérations de maintien de la paix sous le mandat d’organisations internationales (ONU ou un organisme légitime analogue).
 - Assistance en cas d’urgence au niveau national et à l’étranger.
 
 **Missions de la police**
+
 - Prévention des infractions et intervention pour y mettre fin.
 - Protection de la vie et des biens des citoyens.
 - Maintien de l’ordre public.
@@ -96,7 +83,7 @@ L’État proposé rejette la guerre d’agression. Il n’envisagerait la force
 1. Légitime défense en réponse à une attaque armée.
 2. Prévention du génocide ou des massacres dans le cadre d’un mandat du Conseil de sécurité des Nations Unies autorisant l’emploi de la force.
 
-Même avec un mandat, chaque usage de la force létale nécessite un examen distinct en vertu du Canon. Y avait-il une menace directe, imminente et avérée pour la vie ? Un examen public indépendant doit suivre.
+Le mandat porte sur l’opération. Chaque recours à la force létale exige un examen indépendant distinct selon les [conditions de défense de la vie](/fr/modules/0-canon/#canon-life) de la section 2.1. Publiez les conclusions sans les données qui mettraient des personnes en danger.
 
 ### 5.3. Interdiction totale des systèmes d’armes létales autonomes (LAWS)
 
@@ -114,7 +101,7 @@ Le projet prévoit de protéger ceux qui refusent de tels ordres contre les pour
 
 L’État protège ses frontières et reconnaît le droit des peuples à l’autodétermination. La souveraineté ne justifie aucune violation des trois interdits. Les autres pays peuvent condamner publiquement ces violations et demander des sanctions conformes au droit.
 
-L’État a d’autres responsabilités à ses frontières.
+Lorsqu’il protège ses frontières, l’État reste tenu à ses obligations envers les personnes.
 
 - Il assure à ses citoyens une vie digne et respecte leurs droits.
 - Il n’isole pas les gens du monde extérieur et ne leur coupe pas l’accès à l’information.
@@ -140,7 +127,7 @@ La Spirale rejette la prise du pouvoir par la violence. Les délais du tableau s
 - Les communautés refusent tout financement public qui les placerait dans une situation de dépendance.
 - Les fonctionnaires agissent dans les limites de leur fonction. L’appartenance à la communauté ne confère aucun pouvoir spécial.
 
-Les communautés restent libres de critiquer les autorités et de mettre fin à la coopération si l’État viole systématiquement les interdictions. Utiliser les symboles de la Spirale pour justifier la répression ou l’agression est inacceptable.
+Un pouvoir qui enfreint systématiquement les interdits perd le droit moral d’exiger l’obéissance. Les communautés peuvent le critiquer et cesser de coopérer. La Spirale défend le [droit à la résistance pacifique](/fr/modules/0-canon/#canon-state). Ses symboles ne sauraient justifier la répression ou l’agression.
 
 ## Questions fréquemment posées (FAQ)
 
@@ -159,5 +146,3 @@ Dans le projet, les régions peuvent organiser leurs écoles et leur administrat
 ### 4. « Que faire si les dirigeants en fonction enfreignent les interdits ? »
 
 Dans le modèle proposé, la fonction exercée n’exonère personne de ses responsabilités. Le Conseil de l’avenir peut ouvrir des audiences. Un tribunal indépendant statue sur la culpabilité. Là où ces garanties font défaut, les médias indépendants et les organisations citoyennes jouent un rôle particulier. Avant de rendre des faits publics, il faut tenir compte des risques pour les victimes et les témoins.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

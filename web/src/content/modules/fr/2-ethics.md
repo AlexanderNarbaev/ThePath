@@ -3,14 +3,14 @@ module_number: 2
 title: Éthique et vertus
 subtitle: Code d’honneur, éthique du pouvoir et de la force
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
 ## Section 1. Interdits et principes
 
 Personne dans la communauté n’a enfreint l’un des trois interdits. Pourtant, voilà trois mois que la même personne assure les permanences de tout le monde. Qui proposera de prendre la relève ?
 
-Le Canon interdit de tuer intentionnellement, de torturer et de réduire quelqu’un en esclavage. La seule exception au premier interdit concerne la défense de la vie (section 3.1). Les quatre principes de l’Épanouissement nous aident à choisir parmi les actes permis.
+[Les trois interdits](/fr/modules/0-canon/#canon-limits) limitent les moyens permis. Seule la défense de la vie aux conditions de la section 3.1 fait exception à l’interdit de tuer intentionnellement. La torture et l’asservissement sont interdits sans exception. Les quatre principes de l’Épanouissement orientent la répartition des permanences.
 
 | Principe | Une question à poser avant de décider |
 |-----------|----------------------------------|
@@ -19,7 +19,7 @@ Le Canon interdit de tuer intentionnellement, de torturer et de réduire quelqu�
 | Pense à l’avenir lointain | Qui paiera le prix du bénéfice d’aujourd’hui ? |
 | Préserve et multiplie la conscience | À quoi est-ce que je consacre mon attention ? |
 
-Ces principes nous guident. Personne n’est exclu de la communauté pour avoir manqué une séance de pratique. Manquer à un devoir ne signifie pas forcément enfreindre l’un des trois interdits. Un mensonge peut détruire la confiance sans constituer un homicide intentionnel. En cas de vol, on cherche à savoir ce qui a été pris et comment réparer le tort. Pour conclure à une réduction en esclavage, il faut établir ce que la personne a subi.
+J’ai promis de remplacer mon voisin et je ne suis pas venu. Il comptait sur moi et a manqué une réunion. [Ce que je lui dois](/fr/modules/0-canon/#canon-duties) est concret. Je peux lui présenter mes excuses, convenir d’un autre remplacement et lui demander ce que je peux encore réparer. La section 8 distingue les conséquences de cette promesse non tenue et celles de la violation d’un interdit.
 
 ## Section 2. Les quatre principes de l’Épanouissement en pratique
 
@@ -31,9 +31,11 @@ Lire un texte exigeant, dormir suffisamment, écouter quelqu’un jusqu’au bou
 
 Un jardin cultivé, un objet réparé, une leçon donnée à un voisin comptent aussi. Si vous en avez l’énergie, consacrez deux heures par semaine à la tâche de quelqu’un d’autre. Dites-lui à l’avance à quelle heure vous devrez vous arrêter.
 
+<span id="ethics-future" aria-hidden="true"></span>
+
 ### 2.3. Pense à l’avenir lointain
 
-Les générations futures ne votent pas à l’assemblée d’aujourd’hui. Avant une décision importante, décrivez en une phrase ce qu’elle coûtera à vos petits-enfants. Le Canon propose de regarder au moins cent ans devant soi, idéalement mille, dix mille, voire un million d’années. Essayez de tenir une « liste de graines », celle des projets que vous semez et qui germeront sans vous.
+Que coûteront à nos petits-enfants les économies d’aujourd’hui ? Si les effets sont durables, [regarde au moins 100 ans devant toi](/fr/modules/0-canon/#canon-future). Note ce qui mérite d’être entrepris même si tu n’en vois jamais le résultat.
 
 ### 2.4. Préserve et multiplie la conscience
 
@@ -64,6 +66,7 @@ La communauté aide à trouver un juriste, réunit un cercle de soutien et verse
 ### 3.3. L’éthique du juge
 
 Voici les devoirs du juge qui partage les principes de la Spirale.
+
 - **Être impartial.** La justice ne dépend ni du statut, ni de l’origine, ni des convictions de la personne jugée.
 - **Respecter la présomption d’innocence.** Nul ne peut être puni tant que sa culpabilité n’a pas été établie par une procédure transparente.
 - **Proportionner la peine.** Elle doit correspondre à la gravité du tort causé et viser la réparation et la réinsertion, en écartant toute logique de vengeance.
@@ -79,8 +82,6 @@ Il peut se tromper en supposant que la personne détenue connaît la réponse ou
 Nous discutons ici de la dimension éthique des décisions. Pour des soins, consultez un médecin. Pour toute question de droit, adressez-vous à un juriste dans votre pays.
 
 ### 5.1. La peine de mort
-
-La Spirale rejette la peine de mort.
 
 - Une condamnation ne prouve pas que la personne menace en cet instant la vie de quelqu’un. L’exécution enfreint le premier interdit.
 - Un tribunal peut se tromper. Après l’exécution, l’erreur est irréparable.
@@ -119,21 +120,24 @@ Souvenez-vous d’un acte que quelqu’un a jugé courageux et quelqu’un d’a
 ## Section 7. Code d’honneur des trois niveaux d’appartenance
 
 ### Sympathisant
+
 - J’accepte les deux axiomes de la Spirale dans leur sens pratique. Mes actes ont des conséquences et mes choix influent sur l’avenir. Je fais des trois interdits ma règle morale personnelle. Personne ne peut soumettre les candidats à une épreuve de foi.
 - Je m’efforce de suivre les quatre principes de l’Épanouissement dans la mesure de mes forces.
 - Si je le souhaite, je consacre trois minutes par jour à exercer mon attention.
 - Je réponds de mes actes et je ne cache aucun tort pour préserver la réputation de la Spirale.
 
 ### Adepte
+
 - Je garde les engagements du Sympathisant. La pratique de base reste volontaire.
 - J’ai exprimé les Paroles du choix de mon plein gré, par un moyen qui m’était accessible. Je comprends ma responsabilité envers la communauté.
-- Je cultive activement les vertus et je participe aux Assemblées de la raison.
-- Je ne fais pas de promesses en l’air et je m’efforce toujours de tenir mes engagements.
+- J’apprends à distinguer le courage de la témérité. Si je le souhaite, j’en discute à l’Assemblée de la raison à partir d’un exemple.
+- Je ne promets que ce que je peux faire et je m’efforce de tenir parole. Si je ne peux pas assurer le remplacement promis, je préviens aussitôt et j’aide à trouver un relais.
 - Je ne me sers pas de mon appartenance à la Spirale pour en tirer un avantage personnel ou obtenir du pouvoir.
 
 ### Pratiquant
+
 - Je respecte les engagements de l’Adepte. Je ne prends les quatre engagements supplémentaires que lors de l’initiation approfondie de 48 heures. Je peux y renoncer et rester Adepte.
-- Je consacre une heure par jour à la pratique, j’observe un jeûne numérique chaque mois et, une fois par an, je fais une retraite et je forme une personne qui débute.
+- Je pratique au moins une heure par jour et j’observe un jeûne numérique par mois. Chaque année, je fais une retraite et j’aide au moins une personne qui débute à apprendre les pratiques.
 - Je n’exige aucun traitement de faveur et je n’impose pas mon chemin à mon élève. L’insigne du Pratiquant ne me donne aucun pouvoir sur autrui.
 
 ## Section 8. Échelle des conséquences et procédure d’exclusion
@@ -148,25 +152,28 @@ Souvenez-vous d’un acte que quelqu’un a jugé courageux et quelqu’un d’a
 | **3** | Faute grave sans violation des interdits du Canon | Sabotage de projets communs, calomnie | Retrait des groupes de travail et suspension du droit de vote pendant un an. Cercle de réconciliation possible avec l’accord des parties |
 | **4** | Violation d’au moins un des trois interdits | Homicide intentionnel hors de l’exception de la section 3.1, torture, réduction en esclavage | Protéger les personnes et prévenir aussitôt les forces de l’ordre selon la section 9 du module 5. Exclusion immédiate dès confirmation selon la section 8.2 |
 
-Aux niveaux 0 à 3, les mesures sont choisies après examen de chaque cas. Nul ne peut être contraint de présenter des excuses ou de se réconcilier. Toute décision de suspendre le droit de vote en précise la durée, d’un à trois mois au niveau 2 et d’un an au niveau 3. La personne garde le droit d’être entendue, de se défendre, de déposer plainte et de contester la suspension.
+Aux niveaux 0 à 3, choisissez la mesure après examen du cas. Les excuses et la réconciliation sont volontaires. Aux niveaux 2 et 3, le droit de vote peut être suspendu. Précisez la durée selon le tableau dans la décision. La personne garde le droit d’être entendue, de se défendre, de déposer plainte et de contester la suspension.
 
 ### 8.2. Procédure d’exclusion de la communauté
 
-Chacun peut alerter le conseil. En cas de violation ou de tentative de violation d’un interdit, protégez les personnes et prévenez immédiatement les forces de l’ordre conformément à la section 9 du module 5, sans attendre le vote. Si toutes les voies disponibles exposent quelqu’un à un risque concret de torture ou de représailles violentes, suivez la section 9.3 du même module.
+Chacun peut saisir le conseil. En cas d’indices fiables de violation ou de tentative de violation d’un interdit, [protégez aussitôt les personnes et alertez en même temps les forces de l’ordre et le conseil](/fr/modules/0-canon/#canon-report). N’attendez pas le vote. Si toutes les voies exposent à la torture ou à des représailles violentes, suivez la section 9.3 du module 5.
 
 En cas de manquement présumé de niveau 4, le conseil se réunit dans les 24 heures suivant le signalement. Si un doute persiste ou si une récusation empêche le conseil de décider, l’assemblée générale se réunit dans les trois jours qui suivent la réunion du conseil. Au moins deux tiers des membres du conseil ou deux tiers des membres présents à l’assemblée habilités à voter sur cette affaire doivent confirmer que ce membre a enfreint l’interdit. L’exclusion prend alors effet immédiatement. Une plainte ne suffit pas à établir la violation. Le membre a le droit de se défendre et de faire appel. La [section 8 du module 5](/fr/modules/5-conflicts/) décrit les procédures des niveaux 3 et 4.
 
 ## Section 9. Éthique pour différents rôles
 
 ### Pour le mentor
+
 **Interdits.** Il est interdit de tirer un avantage personnel de son autorité, d’avoir des relations intimes avec les personnes que l’on accompagne ou d’exiger leur gratitude. Expliquez d’avance dans quelles situations vous devez signaler les faits (module 5, section 9). Dans les autres cas, gardez les confidences reçues tant que la personne ne vous autorise pas à les partager.
 Discutez régulièrement des cas difficiles en supervision et surveillez votre charge de travail (module 9).
 
 ### Pour la personne qui coordonne la communauté
+
 **Interdits.** La gestion opaque des finances, le népotisme et le fait d’ignorer les plaintes sont interdits.
 Rendez compte à la communauté chaque trimestre. Au bout d’un an, passez le relais à un autre membre (module 4).
 
 ### Pour le fonctionnaire
+
 Refusez les ordres criminels. Ne vous servez pas de votre fonction à des fins personnelles et ne dissimulez aucune violation des interdits. Signalez immédiatement toute violation d’un interdit ou tentative, même isolée, selon la section 9 du module 5. Si les plaintes internes restent sans réponse, consultez un juriste sur la possibilité de rendre les faits publics et sur les risques pour les victimes.
 
 ## Section 10. Décision éthique et grille d’autoévaluation
@@ -175,13 +182,13 @@ Refusez les ordres criminels. Ne vous servez pas de votre fonction à des fins p
 
 1. **Interdits.** Si une action enfreint un seul des interdits, renoncez-y.
 2. **Principes.** Quel principe plaide pour cette décision ? Lequel vous fait hésiter ?
-3. **Horizon.** Imaginez les conséquences dans cent ans. Qui en supportera le coût ?
+3. **Horizon.** Qui en paie le prix aujourd’hui ? Si les effets durent, que restera-t-il dans 100 ans et au-delà ? Quand vérifierons-nous les premiers résultats ?
 4. **Pouvoir.** Si quelqu’un dépend de vous ou si vous envisagez de recourir à la force, reportez-vous à la section 3.
 5. **Pause et conseil.** Si vous en avez le temps, attendez vingt-quatre heures et discutez de la décision avec un mentor. Notez sur une ligne la date, la décision et votre argument principal. Ne retardez jamais une aide urgente.
 
 ### 10.2. Grille d’autoévaluation hebdomadaire
 
-Une fois par semaine, le dimanche soir par exemple, cochez ce que vous avez réussi à faire.
+Si vous le souhaitez, revenez chaque semaine sur une décision. Qu’avez-vous fait ? Qu’aurait remarqué la personne concernée ? Vous pouvez garder vos réponses pour vous.
 
 - [ ] J’ai respecté les trois interdits.
 - [ ] J’ai appris quelque chose.
@@ -195,17 +202,11 @@ Choisissez une tâche pour la semaine prochaine. Quel que soit le nombre de case
 
 ## Section 11. Liens avec les autres modules
 
-- **Module 0 (Canon)** — interdits et principes de base, à lire avant ce module.
-- **Module 3 (Pratiques)** — cultiver les vertus par les rites.
-- **Module 5 (Conflits)** — résoudre les différends éthiques grâce aux cercles de réconciliation.
-- **Module 7 (économie)** — l’éthique dans les relations économiques.
-- **Module 9 (Psychologie)** — aborder la culpabilité, les questions de conscience et le pardon.
-- **Module 10 (Éducation)** — comment enseigner l’éthique aux enfants et aux adultes.
-- **Module 11 (Synthèse globale)** — les différences culturelles en matière d’éthique (Ubuntu, confucianisme).
+En cas de désaccord sur les permanences, demandez [qui s’est engagé](/fr/modules/0-canon/#canon-duties). Si les remplacements deviennent habituels, [réexaminez la charge](/fr/modules/9-psychology/). En cas de préjudice, [discutez de sa réparation](/fr/modules/5-conflicts/). Traitez à part [la rémunération et l’aide de la caisse commune](/fr/modules/7-economy/).
 
 ## Section 12. Aide-mémoire pour les décisions difficiles
 
-Si le temps presse, écartez d’abord les actes qui enfreignent les interdits. Vérifiez les limites de vos pouvoirs, pesez les conséquences et agissez. Notez les motifs de votre décision dès que vous en aurez le temps. Les positions controversées de la section 5 peuvent se discuter à l’Assemblée de la raison. Un vote local ne peut pas modifier le Canon.
+La relève tarde et des gens attendent à la porte. Vérifiez que personne n’est en danger. Écartez les actions interdites. Que pouvez-vous faire dans les limites de votre mandat et à qui cela servira-t-il ? Ne promettez rien pour la personne absente. Dès que possible, notez la décision et ses raisons. Les cas de la section 5 peuvent se discuter à l’Assemblée de la raison. [La majorité ne peut lever un interdit](/fr/modules/0-canon/#canon-majority).
 
 ## Questions fréquentes et cas pratiques
 
@@ -231,6 +232,4 @@ Faites cesser le préjudice, protégez les personnes et signalez immédiatement 
 
 ### 6. « Dois-je signaler une violation des interdictions par un autre membre de la communauté ? »
 
-Oui. Protégez les personnes et prévenez aussitôt les forces de l’ordre selon la section 9 du module 5. Prévenez en même temps le conseil selon la section 8. Vous n’avez pas à rencontrer la personne visée par la plainte pour faire ce signalement.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*
+Oui, selon la section 8.2. Vous n’avez pas à rencontrer la personne visée par la plainte.

@@ -1,0 +1,42 @@
+---
+import { BASE_PATH } from '@/constants';
+import { modules } from '@/i18n/modules';
+import { t, type Lang } from '@/i18n/ui';
+
+const { lang, current } = Astro.props as { lang: Lang; current: number };
+// Список из прежних разделов. Оставляем названия и адреса в общем каталоге.
+const related: Partial<Record<number, number[]>> = {
+  3: [0, 4, 5, 9],
+  4: [0, 3, 5, 7, 8, 9],
+  5: [0, 2, 3, 4, 9],
+  7: [0, 4, 8, 11, 13],
+  8: [0, 3, 4, 5, 7],
+  9: [0, 2, 3, 4, 5, 11],
+  10: [0, 2, 3, 5, 9],
+  11: [0, 5, 6, 8, 13],
+  13: [0, 2, 4, 5, 6, 7, 8, 11],
+};
+const targets = modules.filter(item => related[current]?.includes(item.number));
+// Ссылки из прежней редакции должны работать и без JavaScript.
+const title = t('module.related', lang);
+const id = lang === 'es' && current === 9 ? 'otros-módulos' : title.toLowerCase().replaceAll(' ', '-');
+---
+{targets.length > 0 && (
+  <details class="related" id={id}>
+    <summary>{title}</summary>
+    <nav aria-label={title}>
+      {targets.map(item => (
+        <a href={`${BASE_PATH}/${lang}/modules/${item.slug}/`}>
+          <bdi>{item.number}.</bdi> {item.title[lang]}
+        </a>
+      ))}
+    </nav>
+  </details>
+)}
+<style>
+  .related { scroll-margin-top: 6rem; margin-block-end: 1.25rem; }
+  .related:target summary { text-decoration: underline; text-underline-offset: .25em; }
+  summary { cursor: pointer; padding-block: .5rem; font-weight: 600; }
+  nav { display: grid; gap: .25rem; padding-inline-start: 1rem; }
+  a { padding-block: .4rem; text-decoration: underline; text-underline-offset: .2em; }
+</style>

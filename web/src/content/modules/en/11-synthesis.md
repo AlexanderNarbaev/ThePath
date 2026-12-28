@@ -3,20 +3,12 @@ lang: en
 module_number: 11
 title: "Global Synthesis"
 subtitle: "Civilizational Dialogue, Ubuntu and Sobornost"
-version: "1.1"
+version: "3.0"
 ---
 
 ## One river, two maps
 
 Imagine people in two countries mapping spawning grounds along a river that forms their border. Researchers want to release the data so colleagues can check their findings. Fishers fear the precise coordinates will attract poachers. Everyone needs the map. The dispute begins when someone asks who will get to see it.
-
-### Related modules
-
-- Module 0 (Canon) sets ethical limits for Spiral participants.
-- Module 5 (Conflicts) - Reconciliation Circles as a model of dialogue.
-- Module 6 (Technology and Ethics) - digital colonialism, data sovereignty.
-- Module 8 (Politics) - subsidiarity, citizens' assemblies, the Ethical State.
-- Module 13 (Civilizational Platform) - international relations, the Council of the Future.
 
 ## Section 1. Moving beyond universalism and isolation towards dialogue
 
@@ -35,9 +27,7 @@ One party may assume its rules apply to everyone. "We always publish raw data" c
 
 ### 2.1. Ubuntu
 
-One common translation of the Zulu phrase "Umuntu ngumuntu ngabantu" is "A person becomes a person through other people." What the Spiral draws from the Southern African tradition of Ubuntu is the idea that humiliating another person diminishes my own humanity.
-
-In negotiations this gives us a reason to ask who bears the cost. A discussion of sanctions, for example, should include people who may lose access to medicines.
+One common translation of the Zulu phrase "Umuntu ngumuntu ngabantu" is "A person becomes a person through other people." What the Spiral draws from the Southern African tradition of Ubuntu is the idea that humiliating another person diminishes my own humanity. In negotiations this gives us a reason to ask who bears the cost. A discussion of sanctions, for example, should include people who may lose access to medicines.
 
 ### 2.2. Sobornost
 
@@ -51,13 +41,11 @@ The fishers' representative is ready to sign. One family objects because the map
 
 ### 3.1. Two-Eyed Seeing
 
-Mi'kmaw Elder Albert Marshall describes *Etuaptmumk* (Two-Eyed Seeing) through the image of two eyes. One draws on the strengths of Indigenous knowledge, the other on the strengths of Western ways of knowing. Together they can serve the common good.
-
-On the river, researchers could show where and when they took samples. Fishers might describe how the channel shifted over the years. If accounts differ, find out whether they refer to the same season and the same branch of the river.
+Mi'kmaw Elder Albert Marshall describes *Etuaptmumk* (Two-Eyed Seeing) through the image of two eyes. One draws on the strengths of Indigenous knowledge, the other on the strengths of Western ways of knowing. Together they can serve the common good. On the river, researchers could show where and when they took samples. Fishers might describe how the channel shifted over the years. If accounts differ, find out whether they refer to the same season and the same branch of the river.
 
 ### 3.2. Braiding knowledge across borders
 
-In knowledge braiding, participants decide together how to compare sources and what conclusions each can support.
+Agree on what each source can establish. A fisher’s story may tell you where to take the next sample. The result alone gives you no right to publish the fishing spot.
 
 | Stage | Actions |
 |-------|---------|
@@ -72,7 +60,7 @@ In knowledge braiding, participants decide together how to compare sources and w
 ### 3.3. Prohibited practices
 
 - Taking knowledge without consent or failing to pay fairly for it.
-- Publication of results without joint authorship.
+- Claiming sole credit for joint work or naming a co-author without consent.
 - Imposition of one side's methodology as the only "scientific" one.
 
 ## Section 4. The proposed UN Council of Civilizations
@@ -81,7 +69,7 @@ People in one country may hold conflicting views on a shared river. A single com
 
 ### 4.1. Status and membership
 
-- **Status.** The Council would advise the UN General Assembly. It could publish ethical assessments and reports but could not veto Security Council resolutions.
+- **Status.** The Council could advise the General Assembly on the ethics of proposals and publish its assessment alongside minority objections.
 - **Membership.** Participants agree on representation for regions, cultural and religious traditions, and Indigenous peoples. One person cannot speak for every people on a continent.
 - **Selection.** Networks of universities, cultural institutions and recognised spiritual leaders in each region would nominate representatives. Government officials would be ineligible.
 
@@ -94,14 +82,16 @@ People in one country may hold conflicting views on a shared river. A single com
 
 ### 4.3. Limits
 
-The Council would advise and publish findings. It could not authorise force, veto Security Council decisions or compel the parties to agree.
+Even unanimous agreement would give the Council no power to authorise force, veto a Security Council decision or compel the parties to agree.
 
 ## Section 5. Protocols for agreements between countries
 
 These protocols may be used when concluding bilateral and multilateral agreements on matters of science, ecology, technology, and culture.
 
 ### Protocol 1. Acknowledge historical injustice
+
 Before starting any project, the parties publicly acknowledge:
+
 - The facts of colonialism, genocide, slavery, and cultural suppression in the history of their relations.
 - The asymmetry of resources and power in the present.
 - The obligation not to use current dominance to impose decisions.
@@ -112,14 +102,17 @@ Before starting any project, the parties publicly acknowledge:
 - Discuss which claims can be checked and what remains unknown. Equal standing does not make every account equally accurate.
 
 ### Protocol 3. Bring the results together
+
 - Results are published in the languages of all sides.
 - Participants can share findings through articles, oral reports, maps, ceremonies or video diaries.
-- Joint authorship and joint ownership of intellectual property.
+- Record joint authorship and shared intellectual property rights. Ask who wants to be named and who wants only their community credited.
 
 ### Protocol 4. Leaving the project and withdrawing data
+
 Before collecting data, agree on how to leave the project and withdraw consent for further use. Specify who will delete working copies and whom they will notify. Once a map is public, others can copy it. Nobody can promise to recall every copy.
 
 ### Protocol 5. Review who holds power
+
 Every six to twelve months, participants discuss two questions openly. Are old hierarchies reappearing in the project? Are people with less influence being silenced?
 
 ## Section 6. Arranging a meeting
@@ -146,13 +139,15 @@ Before starting any project involving different cultures or states:
 
 ## Section 8. One possible agreement on the river map
 
-The public version marks stretches of river that need protection without giving precise coordinates. The group holds a second map under conditions agreed by the data owners. Reviewers can request access for a specific purpose. If a participant has not agreed to share their records, neither version includes them. If a fisher agrees but the family objects, leave their fishing spot off both maps until it is clear who can give permission. Warn people of any river pollution immediately.
+**Public map.** Mark stretches that need protection. Remove the coordinates and check whether a photo caption still gives away the fishing spot.
+
+**Map for verification.** Data owners set the storage terms. Reviewers request access for a specific task. Neither map may include a record without consent to share it. If a fisher agrees but the family objects, leave the spot off both maps until you know who may consent. Warn people of pollution at once without revealing the fishing spot.
 
 ## Frequently Asked Questions
 
 ### 1. "Isn't the Spiral an attempt to impose Western values on other cultures?"
 
-That risk is real if organisers demand that everyone adopt the Spiral's vocabulary and conclusions in advance. Participants can agree to protect a river while disagreeing about consciousness. The three prohibitions remain binding on Spiral members.
+Test this on the map. Could the fishing family change the publication terms, or did it merely get a translation of a decision already made? People can protect the river without sharing the Spiral’s view of consciousness. Its members remain bound by the three prohibitions.
 
 ### 2. "How do Ubuntu and sobornost fit with individual freedom?"
 
@@ -160,10 +155,8 @@ The Spiral proposes a practical test. Can someone challenge a community represen
 
 ### 3. "What about cultural practices that contradict the Spiral's prohibitions?"
 
-Tradition cannot excuse a breach of the prohibitions. Torture and enslavement are forbidden without exception. Intentional killing is permissible only to protect your own life or someone else’s from a direct, imminent and proven threat. Any use of lethal force must be reviewed publicly afterwards. Protect anyone in danger without waiting for consensus. Give those affected a say in the changes if they want to speak and can do so safely.
+[Tradition cannot excuse a breach of the prohibitions](/en/modules/0-canon/#canon-limits). Torture and enslavement are forbidden without exception. Intentional killing is permissible only to protect your own life or someone else’s from a direct, imminent and proven threat. Any use of lethal force must be reviewed publicly afterwards. Protect anyone in danger without waiting for consensus. Give those affected a say in the changes if they want to speak and can do so safely.
 
 ### 4. "Isn't the Council of Civilizations at the UN a utopia?"
 
 The UN already has advisory bodies. Its Permanent Forum on Indigenous Issues advises the Economic and Social Council. For the proposed Council, one question remains open. How would a community choose and recall representatives when members of the same tradition disagree?
-
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

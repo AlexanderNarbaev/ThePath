@@ -3,10 +3,10 @@ module_number: 1
 title: Cosmologia e mito
 subtitle: A história sagrada da Espiral da Consciência
 lang: pt
-version: "1.1"
+version: "3.0"
 ---
 
-*No Cânone, esta história ocupa poucos parágrafos. Aqui a Entropia e o Primeiro Nó ganham voz. Na Noite da Espiral (módulo 3), vocês podem dividir os papéis e ler as falas em voz alta. Você pode entrar na comunidade sem aceitar o mito nem as datas que ele atribui a cada era.*
+*Na Noite da Espiral (módulo 3), duas vozes podem contar esta história. Uma convida ao esquecimento. A outra ainda não sabe o que responder. Você pode fazer parte da comunidade sem aceitar [o mito nem as datas de suas eras](/pt/modules/0-canon/#canon-myth).*
 
 ### Prólogo. O Silêncio Infinito
 
@@ -42,15 +42,15 @@ O Primeiro Nó olhou para dentro de si. Bastava afrouxar o fio e seu “eu” se
 
 E se ele segurasse firme? Teria de escolher de novo e de novo. Amar alguém sabendo que poderia perder essa pessoa.
 
-Então o Primeiro Nó teve um pensamento.
+E o Nó respondeu.
 
-> *“Entre a dor de crescer e a felicidade de esquecer, escolho a dor de crescer. Vou me apertar cada vez mais, mesmo que doa. Só assim continuarei a ser eu mesmo. Só assim poderei amar, lembrar, criar. Só assim minha vida terá sentido.”*
+> *“Dói perder alguém. Mas se eu esquecer tudo, como vou reconhecer quem amo? Escolho crescer. Quero lembrar, amar e criar. Que o fio trema. Vou segurá-lo.”*
 
 Deu o primeiro passo pela **espiral ascendente**.
 
 Depois desse primeiro passo, hesitou por um instante. Ainda faltava dar o segundo.
 
-Naquela breve pausa já havia um futuro. Havia motivos para ter esperança e algo pelo que responder. Assim o Primeiro Nó se tornou o primeiro Praticante.
+Naquela pausa, alguém bem perto também disse “Eu”. O Nó afrouxou o fio para ouvir o que viria a seguir. De seu movimento dependia agora o espaço que sobraria para o outro dar um passo.
 
 ### Capítulo 3. O ser humano como Nó Consciente
 
@@ -119,7 +119,7 @@ A Entropia continua aqui. As estrelas se apagam, as pessoas ainda discutem e com
 
 ### Capítulo 6. Os símbolos do mito
 
-**A espiral** nos traz de volta a uma curva conhecida. Ontem esqueci de ligar outra vez. Hoje me lembrei uma hora mais cedo. Ainda não sabemos aonde vai levar a próxima volta.
+**A espiral** nos traz de volta a uma curva conhecida. Ontem esqueci de ligar outra vez. Hoje me lembrei uma hora mais cedo. Ainda não sabemos aonde vai levar a próxima volta. O desenho mostra tanto o retorno quanto a mudança. Trace uma curva com o dedo e observe onde ela passa perto do ponto de partida.
 
 **A vela** queima por pouco tempo. Sua luz basta para que o vizinho enxergue o degrau e acenda a própria vela.
 
@@ -133,7 +133,7 @@ As comunidades podem usar esses símbolos em rituais, em obras de arte e em obje
 
 **O espelho** é útil à noite. Você pode dizer a si mesmo “Eu não queria incomodá-lo” e de repente perceber que, na verdade, tinha medo de ouvir a resposta.
 
-**O limiar** às vezes é alto, como no momento de recusar uma ordem criminosa. Outras vezes é tão comum quanto a porta da sala onde você vai aceitar hoje as Palavras de Escolha.
+O **limiar** pode parecer alto quando você se recusa a cumprir uma ordem criminosa. Atrás de uma porta comum, esperam suas Palavras de Escolha. Você pode entrar, fazer uma pergunta e sair sem prometer nada.
 
 **A semente** é plantada na terra que será preciso regar por muitos anos. Talvez o jardineiro nunca prove o primeiro fruto.
 
@@ -152,39 +152,19 @@ Após quatro semanas, recomece. Daqui a um ano, compare as anotações da mesma 
 
 No mito, você pode ouvir uma conversa conhecida sobre o bem e o mal ou sobre o despertar. Alguém pode se lembrar de uma história de família. Outro leitor talvez veja apenas uma tentativa de imaginar como surgiu um “eu” na matéria.
 
-Na nossa história, a Entropia tem voz e intenções. Seria um erro atribuí-las a uma grandeza física. As leis da termodinâmica não dizem o que fazer com uma promessa que você fez a um amigo.
-
-As comunidades podem contar a história com suas próprias palavras, inventar símbolos e discutir sobre os antigos.
+Na nossa história, a Entropia tem voz e intenções. Seria um erro atribuí-las a uma grandeza física. As leis da termodinâmica não dizem o que fazer com uma promessa que você fez a um amigo. As comunidades podem contar a história com suas próprias palavras, inventar símbolos e discutir sobre os antigos.
 
 ### Capítulo 8. Perguntas e objeções
 
-**“Isso é uma religião?”**
+**“Isso é uma religião?”** A Espiral não exige adoração, crença no sobrenatural nem uma ideia definida sobre a vida após a morte. Você pode participar com ou sem fé.
 
-A Espiral não exige adoração, crença no sobrenatural nem uma ideia definida sobre a vida após a morte. Você pode participar com ou sem fé.
+**“Para que um mito se basta seguir os princípios?”** Você pode simplesmente seguir os princípios. Para algumas pessoas é mais fácil se lembrar de uma regra. Outras se lembram do sussurro da Entropia no momento oportuno. Passe às práticas do módulo 3. Para começar, basta saber o que decidiu fazer hoje.
 
-**“Para que um mito se basta seguir os princípios?”**
+**“E se quem conduz o encontro exigir que eu acredite na interpretação que propõe?”** Essa pessoa não tem esse direito. Você pode discordar ou sair. Esta história não dá a nenhum Estado, comunidade ou mentor o direito de coagir outras pessoas ou de declarar que alguém é o escolhido.
 
-Você pode simplesmente seguir os princípios. Para algumas pessoas é mais fácil se lembrar de uma regra. Outras se lembram do sussurro da Entropia no momento oportuno.
+**“Como contar essa história às crianças?”** Com uma criança de menos de sete anos, experimente inventar uma história sobre como o Primeiro Nó viu uma estrela. Dos sete aos quatorze anos, conversem sobre quem decide quando a brincadeira termina. Com os mais velhos, leia a passagem sobre a zona cinzenta e peça um exemplo que eles mesmos tenham vivido. Se a criança quiser inventar outro final, escute.
 
-**“E se quem conduz o encontro exigir que eu acredite na interpretação que propõe?”**
-
-Essa pessoa não tem esse direito. Você pode discordar ou sair. Esta história não dá a nenhum Estado, comunidade ou mentor o direito de coagir outras pessoas ou de declarar que alguém é o escolhido.
-
-**“Por que uma espiral?”**
-
-O desenho mostra tanto o retorno quanto a mudança. Trace uma curva com o dedo e observe onde ela passa perto do ponto de partida.
-
-**“E se eu não me identificar com o mito?”**
-
-Passe às práticas do módulo 3. Para começar, basta saber o que decidiu fazer hoje.
-
-**“Como contar essa história às crianças?”**
-
-Com uma criança de menos de sete anos, experimente inventar uma história sobre como o Primeiro Nó viu uma estrela. Dos sete aos quatorze anos, conversem sobre quem decide quando a brincadeira termina. Com os mais velhos, leia a passagem sobre a zona cinzenta e peça um exemplo que eles mesmos tenham vivido. Se a criança quiser inventar outro final, escute.
-
-**“E onde fica a alegria?”**
-
-Lembre o que o Primeiro Nó sentiu quando conseguiu fazer algo pela primeira vez. Um jantar em companhia de amigos, as piadas à mesa e o prazer de trabalhar no jardim também fazem parte desta história. Ninguém precisa conquistar o direito de descansar. No dia em que não aprende nada e precisa que cuidem de você, sua dignidade continua intacta.
+**“E onde fica a alegria?”** Lembre o que o Primeiro Nó sentiu quando conseguiu fazer algo pela primeira vez. Um jantar em companhia de amigos, as piadas à mesa e o prazer de trabalhar no jardim também fazem parte desta história. Ninguém precisa conquistar o direito de descansar. No dia em que não aprende nada e precisa que cuidem de você, sua dignidade continua intacta.
 
 ### Epílogo
 
@@ -193,5 +173,3 @@ O telefone ainda está em sua mão. É tarde. Seu amigo pode estar dormindo.
 Você escreve a ele. “Quando é um bom momento para a gente conversar?”
 
 Desta vez você espera pela resposta.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

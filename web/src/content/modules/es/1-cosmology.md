@@ -3,10 +3,10 @@ lang: es
 module_number: 1
 title: "Cosmología y mito"
 subtitle: "La historia sagrada de la Espiral de la Conciencia"
-version: "1.1"
+version: "3.0"
 ---
 
-*El Canon cuenta esta historia en unos pocos párrafos. Aquí la Entropía y el Primer Nodo tienen voz propia. Si celebras la Noche de la Espiral, puedes repartir los papeles entre quienes quieran leer en voz alta (módulo 3). Puedes ingresar en la comunidad sin aceptar el mito ni las fechas que asigna a cada era.*
+*En la Noche de la Espiral (módulo 3) pueden leer esta historia a dos voces. Una invita al olvido. La otra aún no sabe qué contestar. Puedes pertenecer a la comunidad sin aceptar [el mito ni las fechas de sus eras](/es/modules/0-canon/#canon-myth).*
 
 ### Prólogo. El Silencio Infinito
 
@@ -42,15 +42,15 @@ El Primer Nodo miró en su interior. Bastaba con aflojar el hilo para que su «y
 
 ¿Y si se sujetaba? Tendría que elegir una y otra vez. Podría llegar a amar a alguien a sabiendas de que lo podía perder.
 
-Entonces el Primer Nodo tuvo un pensamiento.
+Y el Nodo respondió.
 
-> *«Prefiero el dolor de crecer a la dicha del olvido. Apretaré cada vez más los hilos, aunque me duela. Solo así seguiré siendo yo. Solo así podré amar, recordar y crear. Solo así tendrá sentido mi vida».*
+> *«Perder a alguien duele. Pero si lo olvido todo, ¿cómo reconoceré a quien amo? Elijo crecer. Quiero recordar, amar y crear. Que tiemble el hilo. Lo sostendré».*
 
 Dio el primer paso por la **espiral ascendente**.
 
 Tras ese paso vaciló un instante. Le quedaba dar el segundo.
 
-En aquella pausa ya había un futuro. Algo que esperar y algo por lo que responder. Así fue como el Primer Nodo se convirtió en el primer Practicante.
+En esa pausa, alguien muy cerca dijo también «yo». El Nodo aflojó el hilo para oír lo que vendría después. De su movimiento dependía ahora que la otra persona tuviera espacio para dar un paso.
 
 ### Capítulo 3. Cada persona es un Nodo consciente
 
@@ -119,7 +119,7 @@ La Entropía sigue aquí. Las estrellas se apagan y la gente sigue discutiendo y
 
 ### Capítulo 6. Los símbolos del mito
 
-**La espiral** nos devuelve a una curva conocida. Ayer volví a olvidarme de llamar. Hoy me acordé una hora antes. Todavía no sé adónde llevará la próxima vuelta.
+**La espiral** nos devuelve a una curva conocida. Ayer volví a olvidarme de llamar. Hoy me acordé una hora antes. Todavía no sé adónde llevará la próxima vuelta. El dibujo muestra a la vez el regreso y el cambio. Sigue una vuelta con el dedo y observa por dónde pasa cerca del punto de partida.
 
 **La vela** dura poco. Su luz alcanza para que quien camina a mi lado vea el escalón y encienda la suya.
 
@@ -133,7 +133,7 @@ Las comunidades pueden incorporar estos símbolos a los ritos, al arte y a los o
 
 **El espejo** viene bien por la noche. Puedes decirte «No quería molestarlo» y de pronto darte cuenta de que temías su respuesta.
 
-**El umbral** puede resultar difícil de cruzar, como cuando estás a punto de rechazar una orden criminal. A veces es el de una puerta cualquiera, la de la sala donde hoy pronunciarás las Palabras de elección.
+**El umbral** puede parecer alto al negarte a cumplir una orden criminal. Tras una puerta corriente quizá esperen tus Palabras de elección. Puedes entrar, preguntar y salir sin prometer nada.
 
 **La semilla** se planta en una tierra que habrá que regar durante años. Quizá quien la plantó nunca llegue a probar el primer fruto.
 
@@ -152,39 +152,19 @@ Al cabo de cuatro semanas vuelve a empezar. Un año después, compara las anotac
 
 Quizá escuches en el mito una conversación conocida sobre el bien y el mal o sobre el despertar. Tal vez recuerdes un relato familiar. Otra persona verá un intento de imaginar cómo la materia llegó a decir «yo».
 
-En nuestra historia, la Entropía tiene voz e intenciones. Sería un error atribuir ambas cosas a una magnitud física. De las leyes de la termodinámica no se deduce qué hacer con la promesa que le hiciste a un amigo.
-
-Cada comunidad puede contar la historia a su manera, inventar símbolos nuevos y debatir el sentido de los antiguos.
+En nuestra historia, la Entropía tiene voz e intenciones. Sería un error atribuir ambas cosas a una magnitud física. De las leyes de la termodinámica no se deduce qué hacer con la promesa que le hiciste a un amigo. Cada comunidad puede contar la historia a su manera, inventar símbolos nuevos y debatir el sentido de los antiguos.
 
 ### Capítulo 8. Preguntas y objeciones
 
-**«¿Es una religión?»**
+**«¿Es una religión?»** La Espiral no exige culto, creencias sobrenaturales ni una idea determinada de lo que sucede tras la muerte. Puedes participar con tu propia fe o sin ella.
 
-La Espiral no exige culto, creencias sobrenaturales ni una idea determinada de lo que sucede tras la muerte. Puedes participar con tu propia fe o sin ella.
+**«¿Para qué sirve el mito si basta con seguir los principios?»** Puedes seguirlos directamente. A algunas personas les resulta más fácil recordar una regla. Tal vez otras recuerden el susurro de la Entropía justo cuando les haga falta. Pasa a las prácticas del módulo 3. Para empezar basta con saber qué has decidido hacer hoy.
 
-**«¿Para qué sirve el mito si basta con seguir los principios?»**
+**«¿Y si quien dirige la reunión exige que acepte su interpretación?»** No tiene derecho a exigírtelo. Puedes discrepar o marcharte. Esta historia no da a ningún Estado, comunidad o mentor el derecho de coaccionar a otros ni de proclamar a nadie «elegido».
 
-Puedes seguirlos directamente. A algunas personas les resulta más fácil recordar una regla. Tal vez otras recuerden el susurro de la Entropía justo cuando les haga falta.
+**«¿Cómo se lo cuento a los niños?»** Con los menores de siete años, inventa un cuento sobre la primera estrella que vio el Primer Nodo. Entre los siete y los catorce años pueden hablar de quién decide cuándo acaba un juego. Con los mayores, lee el pasaje de la zona gris y pídeles un ejemplo propio. Si quieren inventar otro final, escúchalo.
 
-**«¿Y si quien dirige la reunión exige que acepte su interpretación?»**
-
-No tiene derecho a exigírtelo. Puedes discrepar o marcharte. Esta historia no da a ningún Estado, comunidad o mentor el derecho de coaccionar a otros ni de proclamar a nadie «elegido».
-
-**«¿Por qué una espiral?»**
-
-El dibujo muestra a la vez el regreso y el cambio. Sigue una vuelta con el dedo y observa por dónde pasa cerca del punto de partida.
-
-**«¿Y si el mito no me dice nada?»**
-
-Pasa a las prácticas del módulo 3. Para empezar basta con saber qué has decidido hacer hoy.
-
-**«¿Cómo se lo cuento a los niños?»**
-
-Con los menores de siete años, inventa un cuento sobre la primera estrella que vio el Primer Nodo. Entre los siete y los catorce años pueden hablar de quién decide cuándo acaba un juego. Con los mayores, lee el pasaje de la zona gris y pídeles un ejemplo propio. Si quieren inventar otro final, escúchalo.
-
-**«¿Y la alegría?»**
-
-Recuerda qué sintió el Primer Nodo cuando por fin logró hacer algo. Compartir la cena, bromear en la mesa y disfrutar del trabajo en el huerto también forman parte de la historia. No tienes que ganarte el descanso. El día que no aprendes nada y necesitas que te cuiden, conservas toda tu dignidad.
+**«¿Y la alegría?»** Recuerda qué sintió el Primer Nodo cuando por fin logró hacer algo. Compartir la cena, bromear en la mesa y disfrutar del trabajo en el huerto también forman parte de la historia. No tienes que ganarte el descanso. El día que no aprendes nada y necesitas que te cuiden, conservas toda tu dignidad.
 
 ### Epílogo
 
@@ -193,5 +173,3 @@ Todavía tienes el teléfono en la mano. Es tarde. Quizá tu amigo ya duerma.
 Le escribes «¿Cuándo te viene bien hablar?».
 
 Esta vez esperas la respuesta.
-
-*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye un enlace a la colección completa de módulos.*

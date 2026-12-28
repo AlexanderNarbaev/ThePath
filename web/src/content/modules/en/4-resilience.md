@@ -3,20 +3,12 @@ module_number: 4
 title: "Resilience and Antifragility"
 subtitle: "Planning for a crisis and supporting a community under a repressive government"
 lang: en
-version: "1.1"
+version: "3.0"
 ---
 
 The internet went down this morning. Tonight you're due to deliver groceries to your neighbours, but the addresses and list of drivers are in the group chat. Who can you call?
 
-Start with one failure like this. Check your backup contact method and who can cover for the coordinator. You can practise by talking it through around a table.
-
-### Related modules
-- Module 0 (Canon) — axioms, prohibitions, principles, the section "The Spiral and the State."
-- Module 3 (Practices and Rituals) — Reconciliation Circles, Gatherings of Reason.
-- Module 5 (Conflict Resolution) — mediation, arbitration.
-- Module 7 (Economy) — mutual aid funds, reserve stocks.
-- Module 8 (Politics and Governance) — sociocracy, decentralization.
-- Module 9 (Psychology and Health) — burnout, psychological support.
+Try one phone call as a tabletop exercise. Who answers if the coordinator is unavailable? Check whom you could not reach and how you will know the groceries arrived.
 
 ## Section 1. Antifragility as a Philosophy of Civil Society
 
@@ -34,7 +26,7 @@ Check other dependencies too. Who else has a key to the storeroom? Who could res
 
 ### 1.2. Limits of civilian mutual aid
 
-People decide what help they can offer. The Spiral does not form armed units. Both the law and the Canon limit self-defence.
+Offer only the help you freely choose to give. Communities do not form armed groups. The law and [the Canon’s conditions](/en/modules/0-canon/#canon-life) apply when defending life.
 
 ## Section 2. Risk Assessment and the Community Crisis Plan
 
@@ -54,7 +46,7 @@ The numbers below are examples. Rate likelihood and impact from 1 to 5 for your 
 | Political pressure or threat of a ban | 3 | 5 | 15 | Confirm a lawyer's contact details |
 | Coordinator unavailable | 3 | 4 | 12 | Arrange cover |
 
-Write a plan for any score above 10. Address threats to life regardless of the score. For each action, name the person responsible and their backup. Set a date to test the plan.
+A score above 10 calls for a written plan. Fire and flooding score exactly 10 in this example. Review them anyway. A threat to life matters at any score. For each action, record who will act, who will cover for them and when you will check.
 
 ### 2.2. Backup Communication Channels
 
@@ -85,7 +77,7 @@ Replace water you stored yourself every six months. Check expiry dates on commer
 
 ## Section 3. Practice sessions
 
-Once or twice a year, choose a scenario and discuss what each person could do. Participation is voluntary. Tell everyone beforehand that it's a drill. Don't stage violence.
+Run a scenario once or twice a year. One exercise can include one of the six-monthly communication checks in section 2.2. Even in a year with only one exercise, run both checks. Participation is voluntary. Give advance notice and do not stage violence.
 
 ### 3.1. Scenarios
 
@@ -121,7 +113,7 @@ If only the coordinator knows how to pay the rent, they'll still get calls on ho
 | Technical Administrator | 2 years | 3 months |
 | Fund Manager | 1 year | 6 months |
 
-Hand over especially demanding duties after six to twelve months, even if the role usually lasts longer. Follow the charter for elected positions.
+We recommend that the coordinator of the whole community hand over the role within a year. The neighbourhood group rotates every six months (section 7.3), the [Circle of Care](/en/modules/9-psychology/) every three. Hand over especially demanding duties after 6–12 months if the usual term is longer. Follow the charter for elected posts.
 
 ### 4.3. How to hand over
 
@@ -187,9 +179,9 @@ This section is for situations when the state begins to view the community as a 
 
 ### 6.3. Ethics of resistance
 
-In the Spiral's view, a state that systematically violates the Canon's prohibitions loses ethical legitimacy. The prohibitions still apply. Nonviolent responses include legal action, public testimony and civil disobedience. Each person decides which risks to take.
+Authorities that systematically violate the prohibitions [lose the moral right to demand obedience](/en/modules/0-canon/#canon-state). People may seek legal protection, speak publicly or choose peaceful civil disobedience. Each person decides what risks to take. Nobody can make that choice for someone else.
 
-Each person decides whether to speak publicly. If anyone breaches one of the three prohibitions or attempts to do so, protect people and report it to law enforcement immediately. Do not wait for a vote. If every available way of reporting poses a specific risk of torture or violent reprisals, protect people immediately, preserve evidence and work with an independent lawyer to find a safe, lawful way to report. Report at the first such opportunity. Module 5, Section 9.3 covers recording the reason for the delay, assigning responsibility and arranging an independent review of the risk at least every 24 hours and whenever circumstances change.
+With credible information about a violation or attempt, [protect people and report it](/en/modules/0-canon/#canon-report) immediately, without waiting for a vote. Notify law enforcement and the council at the same time. If every channel poses a specific risk of torture or violent reprisals, protect people immediately, preserve evidence and seek a safe, lawful alternative with an independent lawyer. Record the reason for delay and name the person responsible. An independent person reassesses risk at least once every 24 hours and whenever circumstances change. Report at the first safe, lawful opportunity under [Module 5, section 9.3](/en/modules/5-conflicts/).
 
 ## Section 7. Civic Mutual Aid in Emergency Situations
 
@@ -224,12 +216,12 @@ Handle each task at the nearest level with the authority and resources to do it 
 
 ## Section 9. Community Preparedness Checklist
 
-Review these items with your community once a year.
+Review this list together once a year. For each “no”, name a next step, a responsible person and a review date.
 
 - [ ] Risk assessment has been conducted and priorities set.
 - [ ] There are at least 2 independent communication channels (one decentralized).
 - [ ] We have two weeks of supplies at home and in shared storage.
-- [ ] At least one workshop has been conducted in the last 12 months.
+- [ ] In the last 12 months we ran at least one exercise and two communication checks six months apart.
 - [ ] A role rotation schedule has been approved.
 - [ ] A digital security drill has been conducted.
 - [ ] Digital and paper copies of critical documents exist.
@@ -240,7 +232,7 @@ Review these items with your community once a year.
 
 ### 1. "How much time should I spend preparing?"
 
-Pick one likely disruption and one scenario with severe consequences. Test your plans and set a date to review them. If worry keeps you awake or interferes with everyday life, talk to a professional (Module 9).
+Allow 85–100 minutes for the first three stages, plus time to update the plan. Start with one likely failure and one rare but severe event. If worry disrupts sleep or daily life, talk with a professional ([Module 9](/en/modules/9-psychology/)).
 
 ### 2. What should I do if the state bans Spiral communities?
 
@@ -257,5 +249,3 @@ Help them contact a lawyer. Ask loved ones who can pick up the children, bring g
 ### 5. "Why are community reserves necessary if state rescue services exist?"
 
 If the road is blocked, water deliveries may be delayed. While emergency crews handle evacuation, neighbours who are already safe can share their supplies.
-
-*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

@@ -7,7 +7,6 @@ export interface ModuleMeta {
   subtitle: Record<Lang, string>;
   audience: Record<Lang, string>;
   path: 'quickstart' | 'mentor' | 'coordinator' | 'statesman' | 'deep';
-  version?: string;
 }
 
 export const modules: ModuleMeta[] = [
@@ -48,7 +47,6 @@ export const modules: ModuleMeta[] = [
       hi: 'सभी के लिए',
     },
     path: 'quickstart',
-    version: '3.0',
   },
   {
     number: 1,

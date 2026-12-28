@@ -3,19 +3,12 @@ module_number: 5
 title: Konfliktlösung
 subtitle: Versöhnungskreise, Mediation, Schiedsverfahren
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
 Ein Mitglied der Gemeinschaft leiht sich ein Werkzeug und gibt es kaputt zurück. Die Besitzerin muss ihre Arbeit bis Freitag abschließen. Wer bezahlt die Reparatur und wo bekommt sie für die nächsten drei Tage Ersatz? Mit diesem Gespräch kann ein Versöhnungskreis beginnen.
 
-Sind Menschen in Gefahr, sorgt zuerst für ihre Sicherheit und ruft Hilfe. Wartet mit dem Notruf nicht auf eine interne Klärung.
-
-### Verwandte Module
-
-- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
-- Modul 2 (Ethik) – abgestufte Folgen von Verstößen. Modul 3 (Praktiken) – ein Treffen organisieren.
-- Modul 4 (Resilienz) – Krisenpläne, die Gemeinschaft unter einem repressiven Staat.
-- Modul 9 (Psychologie) — Arbeit mit Trauma, Burnout, kulturelle Sensibilität.
+Bei unmittelbarer Gefahr schützt die Menschen und ruft den Notdienst. Bei einem Verstoß gegen ein Verbot oder einem Versuch gilt sofort Abschnitt 9. Das Treffen kann warten. [Schutz und Meldung](/de/modules/0-canon/#canon-report) sind dringend.
 
 ## Abschnitt 1. Die Philosophie der wiederherstellenden Gerechtigkeit
 
@@ -38,15 +31,9 @@ Die Regeln für die Durchführung eines Kreises sind öffentlich. Die Parteien v
 
 ### 2.1. Geeignete Fälle
 
-Ein Kreis kann bei kleineren und mittelschweren Konflikten zwischen Mitgliedern der Gemeinschaft helfen.
+Im Kreis könnt ihr Sachschäden, kleinere Diebstähle, Kränkungen, Gerüchte, gebrochene Zusagen, Streit im Arbeitsteam oder Satzungsverstöße ohne Verletzung der Verbote besprechen.
 
-- Verletzende Bemerkungen, Verleumdungen und Klatsch.
-- Kleiner Diebstahl oder Sachbeschädigung.
-- Nicht eingehaltene Verpflichtungen.
-- Verstöße gegen die Satzung, die keines der drei Verbote berühren.
-- Meinungsverschiedenheiten in Arbeitsgruppen.
-
-Prüft auch bei einem Streit um Gegenstände zuerst, ob beide Seiten die Teilnahme am Treffen aus freien Stücken ablehnen können.
+[Verleumdung fällt unter Stufe 3](/de/modules/2-ethics/). Ein Kreis kann zur Wiedergutmachung beitragen. Über die Mitgliedschaft entscheidet er nicht. Prüft auch bei einem Streit um eine Sache, ob beide Seiten frei ablehnen können.
 
 ### 2.2. Fälle, die andere Maßnahmen erfordern
 
@@ -103,12 +90,12 @@ Vor dem gemeinsamen Kreis spricht der Moderator mit jeder Seite einzeln (je 30�
 - Die geschädigte Person fragen „Was würde Ihnen jetzt helfen?“
 - Die verantwortliche Person fragen „Bist du bereit, den Schaden anzuerkennen und wiedergutzumachen?“
 
-Das gemeinsame Treffen findet nur statt, wenn beide Seiten ausdrücklich zugestimmt haben.
+Fragt am Ende beider Gespräche „Was würde passieren, wenn du das Treffen ablehnst?“ Der Kreis erfordert die ausdrückliche und freie Zustimmung beider Seiten.
 
 ### 4.3. Raum und Symbole
 
 - **Ort:** Ein gemütlicher Raum, Stühle im Kreis (ohne Tische, um Barrieren zu vermeiden).
-- **Mitte des Kreises:** eine Kerze als Symbol für Wahrheit und Aufmerksamkeit oder ein Gegenstand mit persönlicher Bedeutung.
+- Wählt auf Wunsch aller ein Symbol für das Treffen, etwa eine Kerze oder ein Erinnerungsstück.
 - **Redegegenstand** (Stab, Stein oder Stofftier). Nur wer ihn in der Hand hält, hat das Wort. Gebt ihn reihum oder auf Wunsch weiter.
 
 ## Abschnitt 5. Der gemeinsame Versöhnungskreis Schritt für Schritt
@@ -116,6 +103,7 @@ Das gemeinsame Treffen findet nur statt, wenn beide Seiten ausdrücklich zugesti
 **Plant für die sieben Schritte 95–125 Minuten ein.** Mit Pausen kann das Treffen bis zu zweieinhalb Stunden dauern. Brecht es ab, sobald die Sicherheit gefährdet ist.
 
 ### 5.1. Eröffnung (10 Minuten)
+
 - Der Moderator begrüßt alle. Hat die Gruppe die Kerze als Symbol gewählt, zündet er sie an.
 - Er erinnert daran, wie man um eine Pause bittet oder den Kreis verlässt, wer die schriftliche Vereinbarung einsehen darf und wann der Vorfall gemeldet werden muss. Die Teilnehmer sprechen nacheinander.
 
@@ -138,6 +126,7 @@ Das gemeinsame Treffen findet nur statt, wenn beide Seiten ausdrücklich zugesti
 - Der Moderator lädt die beiden ein, direkt miteinander zu sprechen. Er kann fragen „Was möchtest du der Person, die dir geschadet hat, jetzt sagen?“ und „Was möchtest du der geschädigten Person sagen?“
 
 ### 5.6. Eine Vereinbarung suchen (20–30 Minuten)
+
 - Die Beteiligten schlagen Wege zur Wiedergutmachung vor. Für jeden Schritt halten sie fest, wer ihn bis wann übernimmt und wie sich das Ergebnis überprüfen lässt.
 - Im Beispiel mit dem Werkzeug könnte die Vereinbarung lauten „Ich bringe dir heute bis 18 Uhr Ersatz und bezahle am Freitag die Reparaturrechnung.“
 - Der Moderator liest die Vereinbarung vor und fragt jeden Einzelnen, ob er sein Versprechen einhalten kann.
@@ -196,16 +185,16 @@ Der Ausschluss beendet die Mitgliedschaft und die damit verbundenen Rechte. Niem
 
 ### 8.2. Beschleunigtes Verfahren bei einem Verstoß gegen ein Verbot
 
-1. Liegen verlässliche Hinweise auf einen Verstoß gegen eines der Verbote oder einen entsprechenden Versuch vor, schützt die Betroffenen sofort und informiert die Strafverfolgungsbehörden nach Abschnitt 9. Benachrichtigt zugleich den Rat. Wartet keine Abstimmung ab.
+1. Bei verlässlichen Hinweisen auf einen Verstoß oder Versuch handelt sofort nach Abschnitt 9.1. Wartet weder die Ratssitzung noch eine Abstimmung ab.
 2. Der Rat aus 3–5 Personen tritt innerhalb von 24 Stunden nach Eingang der Meldung zusammen. Er prüft die Belege und hört das Mitglied an, gegen das sich die Beschwerde richtet. Selbst bei eindeutigen Belegen oder einem Geständnis müssen mindestens zwei Drittel der Ratsmitglieder bestätigen, dass der Verstoß vorliegt.
 3. Bleiben Zweifel oder kann der Rat wegen Befangenheit nicht entscheiden, tritt die Mitgliederversammlung innerhalb von drei Tagen nach der Ratssitzung zusammen. Sie hört die Zeugenaussagen und die Argumente zur Verteidigung des Mitglieds an. Mindestens zwei Drittel der Anwesenden, die in diesem Fall stimmberechtigt sind, müssen den Verstoß bestätigen.
 4. In beiden Phasen kann das Mitglied ein anderes Mitglied der Gemeinschaft zu seiner Verteidigung wählen. Die Entscheidung kann vor der Bürgerversammlung, sofern es eine gibt, oder vor einem externen Schiedsgericht angefochten werden.
 
-Bis zur Klärung könnt ihr die Schichten trennen und den Zugang zum Ort der Gefahr vorübergehend beschränken. Legt fest, wer diese Maßnahmen bis wann überprüft. Wer Beschwerde eingelegt hat oder am Streit beteiligt ist, entscheidet nicht über den Fall.
+Während der Prüfung könnt ihr Schichten trennen und den Zugang zum Gefahrenbereich vorübergehend einschränken. Haltet die Frist und den Namen der prüfenden Person fest. Teilt dem Mitglied den Vorwurf mit. Wer Beschwerde einlegt oder am Streit beteiligt ist, entscheidet nicht über den Fall.
 
 Die Zweidrittelmehrheit ist nötig, um den Verstoß festzustellen. Sobald er bestätigt ist, tritt der Ausschluss automatisch und sofort in Kraft. Eine zweite Abstimmung über die Verdienste des Mitglieds findet nicht statt. Reichen die Belege nicht aus, haltet fest, was sich nicht klären ließ. Wird eine Fehlentscheidung aufgehoben, stellt die Rechte des Mitglieds wieder her und berichtigt den Eintrag bei allen, die die frühere Mitteilung erhalten haben.
 
-Auf den Stufen 3 und 4 ist eine Zweidrittelmehrheit erforderlich. Die Satzung regelt die Beschlussfähigkeit. Wer befangen ist, darf auf keiner der beiden Stufen mitentscheiden.
+Auf Stufe 3 und 4 gelten dieselben Regeln für Befangenheit und die Zweidrittelmehrheit. Ein vierköpfiger Rat braucht drei Stimmen. Sind sechs Anwesende der Versammlung in der Sache stimmberechtigt, braucht es vier. Die Satzung regelt die Beschlussfähigkeit.
 
 ### 8.3. Verfahren zum Ausschluss aus anderen Gründen
 
@@ -216,11 +205,11 @@ Auf den Stufen 3 und 4 ist eine Zweidrittelmehrheit erforderlich. Die Satzung re
 
 ## Abschnitt 9. Zusammenarbeit mit der staatlichen Justiz
 
-Der Kanon erkennt das Recht des Staates an, unter Wahrung der drei Verbote rechtmäßigen Zwang auszuüben. Die Gemeinschaft entscheidet nicht über strafrechtliche Schuld und behindert die Justiz nicht.
+Über strafrechtliche Schuld entscheidet ein Gericht. Die Gemeinschaft behindert die Justiz nicht. [Die drei Verbote binden auch den Staat](/de/modules/0-canon/#canon-state).
 
 ### 9.1. Wann melden?
 
-- Ruft bei unmittelbarer Gefahr die Notdienste. Verstößt jemand gegen eines der drei Verbote oder versucht es, schützt die Betroffenen und meldet den Vorfall sofort den Strafverfolgungsbehörden. Wartet keine Abstimmung ab. Geht die Gefahr von den Behörden selbst aus, gilt Abschnitt 9.3.
+- Ruft bei unmittelbarer Gefahr den Notdienst. Bei verlässlichen Hinweisen auf einen Verstoß gegen ein Verbot oder einen Versuch schützt sofort die Betroffenen und informiert zugleich die Strafverfolgungsbehörden und den Rat. Wartet keine Abstimmung ab. Ist der Meldeweg gefährlich, gilt Abschnitt 9.3.
 - Ist sexuelle Gewalt zugleich ein Verstoß gegen eines der Verbote oder ein Versuch dazu, gilt der erste Punkt. Klärt in allen anderen Fällen mit einem Juristen vor Ort, wer gesetzlich verpflichtet ist, was zu melden. Ist eine Meldung vorgeschrieben, erklärt dies der betroffenen Person und helft ihr, Schutz zu bekommen. Besteht keine solche Pflicht, entscheidet die betroffene Person selbst, ob sie sich an die Polizei wendet.
 - Macht Hilfe weder von der Zustimmung zu einem Treffen noch von einer Anzeige bei der Polizei abhängig.
 
@@ -262,7 +251,7 @@ Bei einem langjährigen Konflikt zwischen zwei Gemeinschaften findet ein gemeins
 - [ ] Ich habe ein mögliches Machtgefälle geprüft und bei Bedarf einen externen Mediator eingeladen.
 - [ ] Ich habe mich in Vorgesprächen vergewissert, dass beide Seiten freiwillig teilnehmen.
 - [ ] Ich habe beiden Seiten getrennte Unterstützungskreise angeboten.
-- [ ] Der Raum ist vorbereitet (Stuhlkreis, Kerze, Redegegenstand, Protokollvorlage).
+- [ ] Stuhlkreis, Redegegenstand und Vereinbarungsformular sind bereit. Eine Kerze ist freiwillig.
 - [ ] Ich weiß, was ich tue, wenn die Beteiligten nicht weitermachen wollen.
 - [ ] Für Notfälle habe ich die Kontaktdaten eines Anwalts und eines Psychologen.
 - [ ] Ich verpflichte mich, den Verhaltenskodex für die Moderation einzuhalten.
@@ -282,7 +271,7 @@ Bei einem langjährigen Konflikt zwischen zwei Gemeinschaften findet ein gemeins
 
 Wer sich bewirbt, muss seit mindestens einem Jahr am Gemeinschaftsleben teilnehmen und die Empfehlung eines Mentors haben. In den vergangenen zwei Jahren darf gegen die Person keine Disziplinarmaßnahme oberhalb von Stufe 1 verhängt worden sein.
 
-Das Programm umfasst mindestens 8 Stunden Theorie und Praxis.
+Der Kurs dauert mindestens 8 Stunden und umfasst Übungen. Danach folgt die Praxis in drei Kreisen.
 
 - Philosophie der wiederherstellenden Gerechtigkeit und Grenzen der Methode. Was muss ein Kreis nicht leisten?
 - Verhaltenskodex für die Moderation mit Besprechung realer Fälle.
@@ -336,7 +325,7 @@ Nach der Entscheidung der Behörden stimmte der Nachbar einem getrennten Gesprä
 
 ### 1. „Was tun, wenn die verantwortliche Person die Teilnahme am Versöhnungskreis ablehnt?“
 
-Akzeptiere die Ablehnung. Frag die geschädigte Person, welche Hilfe sie jetzt braucht. Kläre Streitfragen zur Satzung gesondert. Bei einer Bedrohung oder Straftat gilt Abschnitt 9.
+Akzeptiert die Absage. Fragt die Besitzerin des Werkzeugs „Hilft es dir, wenn wir heute Ersatz bringen?“ Klärt Satzungsfragen gesondert. Bei Drohungen oder Straftaten gilt Abschnitt 9.
 
 ### 2. „Kann ein Versöhnungskreis ein Gericht ersetzen?“
 
@@ -348,10 +337,8 @@ Sagt das gemeinsame Treffen ab. Bietet getrennte Unterstützung an (Abschnitt 3)
 
 ### 4. „Was kann eine Seite tun, wenn sie die Entscheidung des Kreises für ungerecht hält?“
 
-Beschreibe in der Beschwerde, wer Druck ausgeübt hat, welche Informationen verschwiegen wurden oder welche neuen Umstände bekannt geworden sind. Dafür hast du nach dem Treffen 14 Tage Zeit. Der Rat prüft die Beschwerde innerhalb von 7 Tagen (Abschnitt 7).
+Schildert Druck, verschwiegene Informationen oder neue Umstände binnen 14 Tagen nach dem Treffen schriftlich. Für die Prüfung bleiben 7 Tage. Ist der Rat vom Mentor abhängig, verlangt Abschnitt 7 eine unabhängige Prüfung.
 
 ### 5. „Wie lösen wir Konflikte bei einem Machtgefälle, etwa zwischen einem Vorgesetzten und einem Mitarbeiter?“
 
 Bittet einen externen Mediator, mit jedem Einzelnen zu sprechen. Kann der Mitarbeiter ablehnen, ohne seinen Arbeitsplatz zu riskieren? Befürchtet er Nachteile, findet kein Kreis statt. Stimmen beide freiwillig zu, lasst den Mitarbeiter zuerst sprechen und haltet überprüfbare Zusagen des Vorgesetzten fest.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

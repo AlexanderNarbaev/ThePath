@@ -3,20 +3,12 @@ lang: en
 module_number: 10
 title: "Education and Mentoring"
 subtitle: "Learning through dialogue and training mentors"
-version: "1.1"
+version: "3.0"
 ---
 
 ## When a student disagrees
 
 A teenager challenges a mentor and spots a mistake in the example. Losing marks for that would give the student a reason to keep quiet next time. A Spiral mentor should be able to pause, check the example with the group and change their mind if necessary.
-
-### Related modules
-
-- Module 0 (The Canon) - axioms, prohibitions, principles, section "The Spiral and the State."
-- Module 2 (Ethics) - the ethics of power, code of honor, the dirty hands dilemma.
-- Module 3 (Practices) - the coming-of-age ritual.
-- Module 5 (Conflicts) - Reconciliation Circles, teaching children non-violent dispute resolution.
-- Module 9 (Psychology) - age-specific characteristics, burnout prevention, moral injury.
 
 ## Section 1. Paulo Freire’s pedagogy of liberation
 
@@ -37,27 +29,35 @@ Notice whether students distinguish facts from guesses, consider consequences fo
 Two sessions a week, each lasting two to three hours, add up to 16-24 hours. Participants spend most of that time in role play and teaching practice. The course has its own numbering, separate from the Spiral's modules.
 
 ### Session 1. Philosophy and ethics of the Spiral (week 1)
+
 Study the axioms, prohibitions, principles and approach to the state in Module 0. Discuss concrete cases. A student believes in predestination and still has to decide when to sow. What would change if the seeds went in a week later? You can assess how a student weighs the consequences of a choice without asking them to renounce their beliefs.
 
 ### Session 2. Guiding dialogue and listening actively (week 1)
-Try Marshall Rosenberg’s principles of nonviolent communication in a role play called “A difficult conversation”.
+
+Role-play a difficult conversation using Rosenberg’s nonviolent communication. Try replacing “You’re humiliating me” with “When you read the note aloud, I feel scared. I need privacy. Please give it back.” Could the student make that request in private?
 
 ### Session 3. Sociocracy and decision-making (week 2)
-Chair a circle meeting. Plan the time, hear objections and record the decision.
+
+Decide in a circle how to handle private notes. Allocate speaking time. Invite an objection and record how it changed the decision.
 
 ### Session 4. Conflict resolution and Reconciliation Circles (week 2)
-Act out a full Reconciliation Circle using Module 5. Review the facilitator’s code of conduct.
+
+Act out a full Reconciliation Circle using Module 5. Review the facilitator’s code of conduct. Then replay the opening. The student declines to meet the teacher. Stop the meeting. How can you return the note and help the student without a joint Circle?
 
 ### Session 5. Psychological support and burnout prevention (week 3)
-Learn to recognise signs of burnout. Practise active listening during a crisis and take part in an Empathy Circle (Module 9).
+
+Practise listening to someone in crisis in a simulated Empathy Circle (Module 9). What signs of burnout would you notice?
 
 ### Session 6. Teaching children and teenagers (week 3)
+
 Design a session for the age group you teach. Use stories, games and conversations to explore the principles of the Spiral.
 
 ### Session 7. Dialogue in the classroom (week 4)
-Design a course where participants develop their own questions. Try giving feedback without grades. Each participant leads a short seminar.
+
+Design a course where the group sets its own questions. Each participant leads a short seminar and practises giving feedback without grades.
 
 ### Session 8. Practical assessment and certification (week 4)
+
 At the interview, each participant explains their lesson plan, then leads a practice circle or seminar. Those who pass receive the basic certificate.
 
 ## Section 3. Mentoring in the armed forces, police and emergency services
@@ -91,9 +91,11 @@ Even when a commander suggests a meeting, anyone can decline. Mentors must not u
 ## Section 4. Programmes for children and teenagers
 
 ### 4.1. Ages 5-8. Stories, drawing and simple rules
+
 Tell a version of the First Node story. A hedgehog in a warm burrow hears sleep calling, "Fall asleep, fade away, nothing will hurt." He chooses to step outside, small and prickly but still himself. Ask when the hedgehog felt scared and what helped him decide. Invite children to draw their own spiral and choose one rule for the week, such as "I ask before borrowing something." Allow up to 30 minutes. If the children think the hedgehog needs a good night’s sleep, let the story end that way.
 
 ### 4.2. Ages 9-12. Comics, heroes and first dilemmas
+
 Children can draw a comic about the First Node and the Forces of Degradation or tell stories about school mediators. Give them a dilemma to play through. You find a wallet and nobody else is around. What would you do and why? Hear different answers. Then try a short practice Circle about a fictional quarrel. The adult keeps everyone to the rules and stops the game if anyone feels uncomfortable.
 
 ### 4.3. Ages 13-17. Debates and an optional course
@@ -102,13 +104,7 @@ Teenagers can try individual debates and projects or a series of meetings.
 
 #### Foundations of the Spiral, an elective for schools and universities
 
-Participation is voluntary. A club or a class in social studies, ethics or philosophy can host this secular course.
-
-**Course Objectives:**
-
-- To acquaint students with universal ethical principles (the Three Prohibitions, the Four Principles of Flourishing).
-- To develop skills of critical thinking, argumentation, and dialogue.
-- To form an understanding of the long-term consequences of personal and collective decisions.
+Participation is voluntary. A club or a class in social studies, ethics or philosophy can host this secular course. By the end, students should be able to challenge a decision, explain an objection, restate the reply fairly and identify who will feel the effects over time. They may also challenge the Spiral’s three prohibitions and four principles.
 
 **Course Structure (12 Lessons of 1 Hour Each):**
 
@@ -127,12 +123,7 @@ Participation is voluntary. A club or a class in social studies, ethics or philo
 | 11 | The Long-Term Future: space, ecology, generations. | Essay "Letter to a Great-Grandchild in 2126" |
 | 12 | Final Lesson: my personal ethical code. | Presentation and discussion |
 
-**Teaching Principles:**
-
-- **No recruitment.** Never use the course to persuade students to join a Spiral community.
-- Respect for diverse worldviews. Students may agree or disagree with the material.
-- Voluntary participation in discussions. No one is obliged to speak.
-- Assessment is limited to self-assessment and voluntary feedback.
+Do not recruit through the course. Students may stay silent. Offer self-assessment and feedback without grades.
 
 ### 4.4. A voluntary coming-of-age ritual
 
@@ -209,7 +200,7 @@ For a community of any size:
 
 ### 1. "How do we teach children the Spiral without imposing it?"
 
-Invite the child to invent another ending for the hedgehog story. If the hedgehog stays in the burrow, ask what the burrow protects him from. Let the child keep that ending.
+Switch roles. Let the child explain what the burrow protects the hedgehog from. Retell the child’s version and ask what you missed. Who got the last edit?
 
 ### 2. "What if the school forbids mentioning the Spiral?"
 
@@ -221,6 +212,8 @@ Look at what follows a refusal. If a student loses invitations to other meetings
 
 ### 4. "Should mentors be certified, and won't that create a hierarchy?"
 
-The mentors’ circle oversees mentors’ work. Tell students who can hear their complaint independently and how to contact that person directly, especially if everyone in the circle depends on the mentor. No one reviews a complaint about their own conduct. Students must not lose access to classes or support for speaking up. Complaints about a Reconciliation Circle follow the rules in Module 5.
+Assess the ability to teach (§ 5.3). Suppose the teacher holds a certificate and the student doesn’t. The student notices a name from a confidential note on the board. Whose word carries more weight? Erase the name at once. Even a first-time visitor can point out a mistake.
 
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*
+### 5. What if the complaint is about the mentor?
+
+The mentors’ circle oversees mentors’ work. [Tell students who can hear their complaint independently and how to contact that person directly, especially if everyone in the circle depends on the mentor](/en/modules/0-canon/#canon-voice). No one reviews a complaint about their own conduct. Students must not lose access to classes or support for speaking up. Complaints about a Reconciliation Circle follow the rules in Module 5.

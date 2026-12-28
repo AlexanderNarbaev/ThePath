@@ -3,20 +3,12 @@ lang: de
 module_number: 10
 title: Bildung und Mentoring
 subtitle: Pädagogik des Dialogs und Ausbildung von Mentoren
-version: '1.1'
+version: "3.0"
 ---
 
 ## Wenn ein Schüler nicht einverstanden ist
 
 Ein Jugendlicher widerspricht seinem Mentor und entdeckt einen Fehler in dessen Beispiel. Bekommt er dafür eine schlechtere Note, behält er die nächste Frage wahrscheinlich für sich. Ein Mentor der Spirale muss innehalten, das Beispiel gemeinsam mit der Gruppe prüfen und nötigenfalls seine Meinung ändern können.
-
-### Verwandte Module
-
-- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
-- Modul 2 (Ethik) - die Ethik der Macht, Ehrenkodex, das Dilemma der schmutzigen Hände.
-- Modul 3 (Praktiken) - das Ritual des Erwachsenwerdens.
-- Modul 5 (Konflikte) – Versöhnungskreise und Wege, Kindern die gewaltfreie Lösung von Streitigkeiten zu vermitteln.
-- Modul 9 (Psychologie) – Besonderheiten der Altersgruppen, Burnout-Prävention, moralische Verletzung.
 
 ## Abschnitt 1. Paulo Freires Pädagogik der Befreiung in der Spirale
 
@@ -37,27 +29,35 @@ Achte darauf, ob der Schüler Tatsachen von Vermutungen unterscheidet, die Folge
 Pro Woche finden zwei Termine von je 2–3 Stunden statt, insgesamt also 16–24 Stunden. Den größten Teil der Zeit spielen die Teilnehmer Situationen durch und üben, selbst Unterricht zu geben. Die Kursmodule sind unabhängig von den Modulen der Spirale nummeriert.
 
 ### Modul 1. Philosophie und Ethik der Spirale (Woche 1)
+
 Ihr vertieft die Axiome, Verbote und Prinzipien aus Modul 0 sowie das Verhältnis zum Staat und besprecht konkrete Fälle. Ein Schüler glaubt an Vorherbestimmung und entscheidet trotzdem, wann er sät. Was würde sich ändern, wenn er eine Woche später säte? Ihr könnt prüfen, wie er die Folgen seiner Wahl abwägt, ohne von ihm zu verlangen, seine Überzeugungen aufzugeben.
 
 ### Modul 2. Gespräche moderieren und aktiv zuhören (Woche 1)
-Grundsätze der gewaltfreien Kommunikation nach Rosenberg. Rollenspiel „Ein schwieriges Gespräch“.
+
+Spielt ein schwieriges Gespräch nach Rosenbergs gewaltfreier Kommunikation. Versucht es statt „Sie stellen mich bloß“ mit „Wenn Sie den Zettel vorlesen, bekomme ich Angst. Mir ist wichtig, dass das unter uns bleibt. Geben Sie ihn mir bitte zurück.“ Könnte das Kind darum auch unter vier Augen bitten?
 
 ### Modul 3. Soziokratie und Entscheidungsfindung (Woche 2)
-Leitet eine Sitzung des Kreises. Teilt die Zeit ein, hört euch die Einwände an und haltet die Entscheidung schriftlich fest.
+
+Entscheidet im Kreis, wie ihr mit privaten Nachrichten umgeht. Teilt die Redezeit auf. Bittet um einen Einwand und haltet fest, was er am Beschluss geändert hat.
 
 ### Modul 4. Konfliktlösung und Versöhnungskreise (Woche 2)
-Ihr spielt den vollständigen Ablauf eines Versöhnungskreises aus Modul 5 in verteilten Rollen durch und besprecht den Verhaltenskodex für die Moderation.
+
+Ihr spielt den vollständigen Ablauf eines Versöhnungskreises aus Modul 5 in verteilten Rollen durch und besprecht den Verhaltenskodex für die Moderation. Spielt den Anfang noch einmal. Das Kind lehnt ein Treffen mit der Lehrkraft ab. Brecht das Treffen ab. Wie könnt ihr den Zettel zurückgeben und dem Kind ohne gemeinsamen Kreis helfen?
 
 ### Modul 5. Psychologische Unterstützung und Burnout-Prävention (Woche 3)
-Anzeichen von Burnout, aktives Zuhören in Krisensituationen, Empathiekreis (Modul 9).
+
+Übt im Rollenspiel eines Empathiekreises (Modul 9), einem Menschen in der Krise aktiv zuzuhören. Woran würdet ihr Burnout erkennen?
 
 ### Modul 6. Bildung für Kinder und Jugendliche (Woche 3)
+
 Was brauchen die einzelnen Altersgruppen? Wie vermitteln Märchen, Spiele und Gespräche die Prinzipien der Spirale? Ihr entwickelt eigene Unterrichtseinheiten.
 
 ### Modul 7. Dialogpädagogik in der Praxis (Woche 4)
-Ihr entwerft einen Kurs, in dem die Teilnehmer eigene Fragen entwickeln, und übt die Beurteilung ohne Noten. Jeder leitet ein kurzes Seminar.
+
+Entwerft einen Kurs, in dem die Gruppe eigene Fragen stellt. Alle leiten einmal ein kurzes Seminar und üben, Rückmeldung ohne Noten zu geben.
 
 ### Modul 8. Abschlussprüfung und Zertifizierung (Woche 4)
+
 Im Gespräch erklärt jeder Teilnehmer seinen Unterrichtsplan, leitet dann einen Übungskreis oder ein Seminar. Wer besteht, erhält das Basiszertifikat.
 
 ## Abschnitt 3. Spezialisierung für staatliche Einrichtungen (Militär, Polizei und Katastrophenschutz)
@@ -91,9 +91,11 @@ Auch wenn die Dienstleitung das Treffen vorgeschlagen hat, kann jeder Beschäfti
 ## Abschnitt 4. Programme für Kinder und Jugendliche
 
 ### 4.1. 5–8 Jahre (Märchen, Ausmalbilder und einfache Regeln)
+
 Erzähl die Geschichte vom Ersten Knoten. In seiner warmen Höhle hört ein Igel den Schlaf rufen. „Schlaf ein, löse dich auf, nichts wird wehtun.“ Der Igel entscheidet sich, hinauszugehen. Klein und stachelig, aber ganz er selbst. Frag die Kinder, wann der Igel Angst hatte und was ihm bei der Entscheidung geholfen hat. Lade sie ein, ihre eigene Spirale zu malen und eine Regel für die Woche zu wählen, etwa „Ich frage, bevor ich etwas nehme, das anderen gehört.“ Plane höchstens 30 Minuten ein. Wenn die Kinder finden, der Igel sollte sich ausschlafen, darf die Geschichte so enden.
 
 ### 4.2. 9–12 Jahre (Comics, Heldengeschichten und erste ethische Dilemmata)
+
 Die Kinder zeichnen einen Comic über den Ersten Knoten und die Kräfte des Verfalls oder erzählen von Streitschlichtern an der Schule. Schlag ihnen für ein Spiel ein Dilemma vor. „Ihr findet eine Geldbörse. Niemand ist in der Nähe. Was tut ihr und warum?“ Hör dir verschiedene Antworten an. Dann könnt ihr mit einem erfundenen Streit einen kurzen Versöhnungskreis üben. Ein Erwachsener achtet auf die Regeln und beendet das Spiel, wenn sich jemand unwohl fühlt.
 
 ### 4.3. 13–17 Jahre (Gespräche über schwierige Fragen, ethische Dilemmata und Wahlkurs)
@@ -102,13 +104,7 @@ Jugendlichen könnt ihr einzelne Debatten und Projekte oder eine Reihe von Treff
 
 #### „Grundlagen der Spirale“ als Wahlkurs an Schulen und Hochschulen
 
-Die Teilnahme ist freiwillig. Der weltliche Kurs kann in einer Arbeitsgemeinschaft oder im Unterricht für Sozialkunde, Ethik oder Philosophie stattfinden.
-
-**Kursziele**
-
-- Die drei Verbote und vier Prinzipien des Gedeihens als universelle ethische Grundsätze kennenlernen.
-- Kritisches Denken, Argumentieren und Dialog einüben.
-- Die langfristigen Folgen persönlicher und gemeinsamer Entscheidungen verstehen.
+Die Teilnahme ist freiwillig. Der weltliche Kurs kann in einer Arbeitsgemeinschaft oder im Unterricht für Sozialkunde, Ethik oder Philosophie stattfinden. Am Kursende können die Lernenden einem Beschluss begründet widersprechen, die Gegenposition wiedergeben und benennen, wen die Folgen auf Dauer treffen. Auch die drei Verbote und vier Prinzipien der Spirale dürfen sie hinterfragen.
 
 **Kursaufbau (12 Einheiten zu je 1 Stunde)**
 
@@ -127,12 +123,7 @@ Die Teilnahme ist freiwillig. Der weltliche Kurs kann in einer Arbeitsgemeinscha
 | 11 | Blick in die ferne Zukunft. Weltraum, Ökologie und Generationen. | Aufsatz „Brief an mein Urenkelkind im Jahr 2126“ |
 | 12 | Zum Abschluss mein persönlicher Ethikkodex. | Vorstellung und Diskussion |
 
-**Grundsätze für den Unterricht**
-
-- Keine Werbung für einen Beitritt zu einer Gemeinschaft der Spirale.
-- Jede Weltanschauung verdient Respekt. Schüler dürfen den Inhalten zustimmen oder widersprechen.
-- Wortmeldungen sind freiwillig. Wer schweigen möchte, hat das Recht dazu.
-- Die Beurteilung erfolgt freiwillig und nur durch Selbsteinschätzung und Rückmeldungen.
+Werbt im Kurs keine Mitglieder an. Die Lernenden dürfen schweigen. Bietet Selbsteinschätzung und Rückmeldung ohne Noten an.
 
 ### 4.4. Das Ritual des Erwachsenwerdens als freiwilliger bürgerschaftlicher Akt
 
@@ -209,7 +200,7 @@ Für Gemeinschaften jeder Größe
 
 ### 1. „Wie vermitteln wir Kindern die Spirale, ohne sie ihnen aufzuzwingen?“
 
-Lade das Kind ein, ein anderes Ende für die Igelgeschichte zu erfinden. Findet es, der Igel hätte in der Höhle bleiben sollen, frag es, wovor die Höhle ihn schützt. Lass dem Kind sein eigenes Ende.
+Tauscht die Rollen. Lass das Kind erzählen, wovor der Bau den Igel schützt. Erzähl seine Fassung nach und frag, was du übersehen hast. Wer durfte zuletzt etwas ändern?
 
 ### 2. „Was, wenn die Schule verbietet, die Spirale zu erwähnen?“
 
@@ -221,6 +212,8 @@ Schau, was nach einem Nein passiert. Wird ein Schüler nicht mehr zu anderen Tre
 
 ### 4. „Brauchen Mentoren ein Zertifikat? Entsteht dadurch eine Hierarchie?“
 
-Der Mentorenkreis ist für die Arbeit der Mentoren verantwortlich. Nennt den Lernenden auch eine unabhängige Ansprechperson, an die sie sich direkt wenden können, besonders wenn der ganze Kreis vom Mentor abhängig ist. Niemand prüft eine Beschwerde über das eigene Verhalten. Wer sich beschwert, darf deshalb weder vom Unterricht ausgeschlossen werden noch Hilfe verlieren. Für Beschwerden über die Leitung eines Versöhnungskreises gilt das Verfahren in Modul 5.
+Geprüft wird, ob jemand unterrichten kann (§ 5.3). Der Lehrer hat ein Zertifikat, die Schülerin keines. Sie entdeckt an der Tafel einen Namen aus einer vertraulichen Notiz. Wessen Wort wiegt mehr? Wischt den Namen sofort weg. Auch wer zum ersten Mal dabei ist, darf auf einen Fehler hinweisen.
 
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*
+### 5. Was, wenn die Beschwerde den Mentor selbst betrifft?
+
+Der Mentorenkreis ist für die Arbeit der Mentoren verantwortlich. [Nennt den Lernenden auch eine unabhängige Ansprechperson, an die sie sich direkt wenden können, besonders wenn der ganze Kreis vom Mentor abhängig ist](/de/modules/0-canon/#canon-voice). Niemand prüft eine Beschwerde über das eigene Verhalten. Wer sich beschwert, darf deshalb weder vom Unterricht ausgeschlossen werden noch Hilfe verlieren. Für Beschwerden über die Leitung eines Versöhnungskreises gilt das Verfahren in Modul 5.

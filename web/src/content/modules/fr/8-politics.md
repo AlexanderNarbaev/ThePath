@@ -3,22 +3,14 @@ module_number: 8
 title: Politique et gouvernance
 subtitle: Sociocratie, assemblées citoyennes et Conseil de l’avenir
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
 ## Qui décide ?
 
-Le cercle de l’atelier peut choisir la peinture de la clôture. Si cet achat doit épuiser toute la réserve annuelle de la communauté, la question revient à l’assemblée générale. Les pouvoirs du cercle s’arrêtent là où sa décision commence à engager d’autres personnes.
+Le cercle de l’atelier peut choisir la peinture de la clôture. Peut-il puiser dans la réserve prévue en cas de crue ? Vérifiez d’abord son mandat. L’assemblée générale décide des dépenses au-delà du plafond. Changer l’affectation d’une réserve exige une nouvelle décision.
 
 La Spirale propose des procédures différentes pour la communauté et pour l’État. Les membres du cercle examinent les objections, l’assemblée citoyenne vote et le Parlement répond de la loi qu’il adopte. Le modèle de l’État éthique suppose le libre soutien des citoyens. L’État ne peut imposer la doctrine de la Spirale. Il doit justifier publiquement ses décisions, y compris devant ceux qui rejettent cette doctrine.
-
-### Modules connexes
-
-- Module 0 (Canon). Les axiomes, les interdits, les principes et la section « La Spirale et l’État ».
-- Module 3 (Pratiques). L’Assemblée de la raison et le rituel civique.
-- Module 4 (Résilience) — rotation des rôles, plans de crise.
-- Module 5 (Conflits). L’arbitrage, les Cercles de réconciliation et la procédure d’exclusion.
-- Module 7 (Économie) — budgétisation participative, fonds souverains.
 
 ## Section 1. Principes de gouvernance
 
@@ -29,13 +21,13 @@ La Spirale propose des procédures différentes pour la communauté et pour l’
 | Transparence | Les décisions et les dépenses sont publiques. Les données personnelles restent protégées | On peut vérifier où est allé l’argent |
 | Rotation | Les conseillers communautaires siègent pour un à deux ans sans être rééligibles immédiatement. | D’autres acquièrent de l’expérience |
 | Droit de quitter la communauté | Chacun peut partir sans pénalité | Personne ne peut être retenu par la menace d’une sanction |
-| **Socle commun** | Les principes fondamentaux du module 0 ne peuvent être modifiés localement. Le reste peut être adapté | Les valeurs communes laissent une marge de manœuvre locale |
+| [Limites des décisions](/fr/modules/0-canon/#canon-majority) | Les règles et leurs justifications peuvent être débattues | Un vote local ne peut modifier le Canon ni priver quelqu’un de protection |
 
 ## Section 2. La sociocratie dans la communauté (cercles, consentement et double lien)
 
-Chaque cercle sociocratique a un mandat défini. Les membres cherchent une décision à laquelle personne n’a d’objection motivée.
+En sociocratie, chaque cercle s’occupe de ses tâches et examine les objections motivées. L’assemblée générale constitue le cercle de base.
 
-- L’assemblée générale, ou cercle de base, réunit tous les membres de plein droit. Elle approuve les statuts et fixe les objectifs communs. Les Adeptes et les Pratiquants ayant le droit de vote disposent chacun d’une voix. Le statut ne confère aucun pouvoir. Le droit de vote peut être suspendu temporairement après examen du cas (module 2, section 8). Chacun garde le droit d’être entendu, de se défendre et de faire appel. Les invités et les Sympathisants peuvent s’exprimer aux rencontres ouvertes. Une discussion à l’Assemblée de la raison ne suffit pas à modifier les statuts.
+- L’assemblée générale réunit les membres de plein droit, fixe les objectifs et approuve les statuts (section 9). Les invités et les Sympathisants peuvent prendre la parole aux rencontres ouvertes. Un débat à l’[Assemblée de la raison](/fr/modules/3-practices/) ne suffit pas à modifier les statuts.
 - Les cercles opérationnels gèrent des projets tels que le jardin ou l’atelier.
 - Le cercle des mentors soutient les membres et veille à la qualité de la pratique.
 - Le cercle des coordinateurs aide les groupes à travailler ensemble.
@@ -109,11 +101,7 @@ En fermant une ligne ferroviaire déficitaire, le gouvernement économisera de l
 
 ## Section 5. Subsidiarité dans la Constitution
 
-La constitution proposée de l’État éthique consacre la subsidiarité.
-
 Voici un exemple d’article de la Constitution. « Les citoyens, les familles et les communautés règlent eux-mêmes les questions qui sont à leur portée. La commune, la région ou l’État n’interviennent que si la question ne peut être résolue à l’échelon inférieur et dans la seule mesure nécessaire. »
-
-**Répartition des compétences par échelon**
 
 | Niveau | Compétences |
 |-------|--------|
@@ -136,11 +124,11 @@ Les membres de la Spirale peuvent adhérer à un parti et se faire élire à des
 
 ## Section 7. Quand une communauté se scinde
 
-Une scission est une division profonde et irréconciliable au sein d’une communauté, lorsque deux factions ou plus ne peuvent plus coopérer au sein d’une structure unique. C’est un processus douloureux mais parfois nécessaire.
+Chacun peut [partir immédiatement](/fr/modules/0-canon/#canon-join). Cette procédure concerne les groupes, au moins deux, qui ne peuvent plus travailler ensemble et doivent se répartir biens et obligations.
 
 ### 7.1. Prévenir une scission
 
-Tant que les parties sont prêtes à négocier, la communauté leur propose les étapes suivantes. Chacun reste libre de partir à tout moment.
+Ces démarches supposent que les parties acceptent de négocier.
 
 1. Inviter tous les groupes à des cercles de réconciliation volontaires selon les règles du module 5.
 2. Inviter un médiateur extérieur issu d’une autre communauté ou un animateur professionnel.
@@ -148,19 +136,17 @@ Tant que les parties sont prêtes à négocier, la communauté leur propose les 
 
 ### 7.2. Si une scission est inévitable
 
-Lorsque toutes les mesures ont été épuisées et que la coexistence est devenue impossible, voici comment procéder.
-
 1. **Notification.** Le groupe qui souhaite se retirer en informe officiellement le conseil de la communauté.
 2. **Négociation du partage.** Les groupes répartissent les fonds et les biens au prorata des effectifs et des contributions. Ils conviennent séparément de l’accès aux archives dans le respect des règles de protection des données (module 6). Faute d’accord, ils font appel à un arbitre extérieur.
 3. **Protection des droits.** Chacun conserve l’accès aux ressources communes jusqu’à la fin du partage, sous réserve des mesures de sécurité du module 5. Chacun choisit librement. La scission ne justifie aucune exclusion.
 4. Les représentants des parties signent l’entente. Si un arbitre a participé, il signe également.
-5. **Nouvelles communautés.** Deux communautés indépendantes, ou davantage, voient le jour. Chacune peut se dire communauté de la Spirale si elle respecte le Canon.
+5. **Nouvelles communautés.** Deux communautés indépendantes ou plus voient le jour. Chacune reste dans le réseau et peut se dire communauté de la Spirale si elle respecte le Canon.
 
 ### 7.3. Limites éthiques
 
 - L’utilisation de la violence, des menaces ou du chantage pendant une scission est interdite.
 - La destruction de biens communs ou de ressources numériques est interdite.
-- Les communautés se reconnaissent mutuellement. Leurs chemins se séparent sans qu’elles se fassent la guerre. Toutes restent membres du réseau de la Spirale si elles respectent le Canon.
+- Une communauté qui enfreint les interdits perd sa reconnaissance. On examine [la responsabilité de chacun](/fr/modules/0-canon/#canon-judgment) séparément, dans le respect des droits de la défense.
 
 ## Section 8. Un réseau décentralisé de communautés
 
@@ -168,20 +154,23 @@ Les communautés choisissent leurs partenaires. Les décisions d’un groupe ne 
 
 - Un conseil temporaire du réseau coordonne une tâche précise, par exemple l’aide après une inondation. Il est dissous quand la tâche est achevée.
 - Chacun peut proposer un modèle ou une étude de cas pour la base de connaissances commune. Les participants vérifient les documents ensemble.
-- Lors d’une conférence annuelle, les communautés comparent leurs expériences et discutent des révisions de documents en dehors du noyau du Canon.
+- À la conférence annuelle, les communautés discutent de leurs expériences, des règles contestées et de leurs raisons. On peut corriger un argument erroné et tenir sa promesse.
 - Les contributions aux fonds communs sont volontaires. Chaque donateur a le droit de consulter le rapport.
 
 ## Section 9. Le conseil de la communauté et l’assemblée générale
 
-L’assemblée générale se réunit en principe une fois par mois. Un tiers des membres peut exiger une réunion extraordinaire. Toute modification des statuts exige la présence d’au moins deux tiers des membres. L’assemblée admet les nouveaux membres et approuve le budget ainsi que les dépenses dépassant le plafond convenu. Elle décide des scissions et des fusions. Elle élit le conseil et peut révoquer n’importe lequel de ses membres.
+L’assemblée générale se réunit en principe chaque mois. Un tiers des participants peut exiger une réunion extraordinaire. Elle admet les membres, approuve le budget et les dépenses au-delà du plafond, décide des scissions et des fusions, élit le conseil et peut révoquer chacun de ses membres.
 
-Le conseil compte trois à cinq membres élus pour un à deux ans. Nul ne peut exercer deux mandats consécutifs. Entre les assemblées, le conseil gère le budget approuvé, représente la communauté et convoque les réunions. En cas d’urgence, il intervient immédiatement et rend compte de ses actes ensuite. Le conseil ne peut pas modifier les décisions de l’assemblée. L’assemblée peut annuler les décisions du conseil.
+Pour modifier les statuts, le quorum est de deux tiers des membres. Les Adeptes et les Pratiquants ayant le droit de vote disposent chacun d’[une voix](/fr/modules/0-canon/#canon-voice). Le statut ne confère aucun pouvoir. Le vote peut être suspendu temporairement après examen du cas (module 2, section 8). Chacun garde le droit d’être entendu, de se défendre et de faire appel.
+
+Le conseil de 3 à 5 membres est élu pour 1 à 2 ans sans mandats consécutifs. Il convoque les assemblées, représente la communauté et gère le budget approuvé. En cas d’urgence, il agit aussitôt et rend compte ensuite. Fixez d’avance le [plafond des dépenses urgentes](/fr/modules/7-economy/). L’assemblée peut annuler les décisions du conseil. Le conseil ne peut pas modifier celles de l’assemblée.
 
 Les exclusions et les appels suivent la procédure spéciale du module 5, section 8.
 
 ## Section 10. Points à vérifier pour mettre en place le modèle politique
 
 Pour une nouvelle communauté
+
 - [ ] Les statuts fondés sur la sociocratie sont approuvés.
 - [ ] Cercles formés (de base, opérationnels, mentors).
 - [ ] Le conseil a été élu par les membres selon la procédure d’élection sans candidat.
@@ -190,6 +179,7 @@ Pour une nouvelle communauté
 - [ ] La procédure en cas de scission est définie.
 
 Quelques repères pour un pays qui souhaite adopter le modèle de l’État éthique
+
 - [ ] La Constitution consacre le principe de subsidiarité.
 - [ ] Un quatrième pouvoir éthique, le Conseil de l’avenir, a été créé avec un droit de veto.
 - [ ] Les assemblées citoyennes sont devenues une institution permanente.
@@ -204,7 +194,7 @@ Une réunion peut s’éterniser si l’ordre du jour comprend à la fois les st
 
 ### 2. « Qui contrôle le Conseil de l’avenir ? »
 
-Les citoyens n’élisent pas le Conseil directement. Le Parlement élit ses membres avec l’accord d’une assemblée citoyenne. Le Conseil publie ses motifs. Les citoyens peuvent contester les décisions du Conseil et celles de la majorité et obtenir un réexamen indépendant. Des procédures distinctes permettent de passer outre un veto et de destituer un membre du Conseil (sections 4.3 et 4.4).
+Le Conseil publie ses motifs. Les citoyens peuvent contester les décisions du Conseil ou de la majorité et obtenir un réexamen indépendant. Les deux tiers des voix du Parlement sont nécessaires pour passer outre un veto (section 4.3), jamais pour déposer un recours. Un tribunal statue sur la destitution (4.4).
 
 ### 3. « Comment empêcher les populistes de prendre le contrôle des assemblées citoyennes ? »
 
@@ -213,5 +203,3 @@ Le tirage au sort ne peut empêcher la pression pendant les délibérations. Vé
 ### 4. « Et si la majorité des citoyens ne veut pas de l’État éthique ? »
 
 Respectez ce refus. Les citoyens peuvent soutenir un projet municipal et rejeter l’idée d’un Conseil de l’avenir. Chaque étape des réformes du module 13 appelle une décision distincte.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

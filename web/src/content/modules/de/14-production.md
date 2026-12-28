@@ -3,14 +3,14 @@ lang: de
 module_number: 14
 title: Produktion und regenerative Wirtschaft
 subtitle: Gemeinschaftswerkstätten und Repair Cafés
-version: '1.1'
+version: "3.0"
 ---
 
 ## Wo eine Gemeinschaft anfangen kann
 
 Für ein einziges Loch in der Wand kannst du eine Bohrmaschine kaufen, beim Nachbarn ausleihen oder aus einer Gemeinschaftswerkstatt holen. Die dritte Möglichkeit funktioniert, solange jemand weiß, wer die Bohrmaschine gerade hat, wer sie bedienen kann und woher das Geld für Reparaturen kommt.
 
-Beginnt mit einer Aufgabe, die eure Nachbarn ohnehin lösen wollen. Für eine Werkstatt stellt eine Liste der benötigten Werkzeuge zusammen. Für einen Garten klärt, wem das Grundstück gehört. Für eine Energiegenossenschaft bittet die Beteiligten, ihre Stromrechnungen mitzubringen und dabei persönliche Daten unkenntlich zu machen.
+Fragt die Nachbarn, was ihnen fehlt. Für die Werkstatt braucht ihr eine Werkzeugliste, für den Garten eine Vereinbarung mit dem Grundstückseigentümer. Wer möchte, kann für die Energiegenossenschaft den Verbrauch anhand anonymisierter Rechnungen vergleichen.
 
 ## Abschnitt 1. Grundsätze einer regenerativen Wirtschaft
 
@@ -32,16 +32,11 @@ Beginnt mit einer Aufgabe, die eure Nachbarn ohnehin lösen wollen. Für eine We
 
 ### 1.3. Die vier Prinzipien der Spirale in der Praxis
 
-- **Entwickle dich weiter.** Lerne ein Handwerk, gärtnere oder lerne, Dinge zu reparieren.
-- **Schaffe etwas und hilf anderen.** Stelle Nützliches her und gib dein Können weiter.
-- **Denk weit voraus.** Erschöpfe die Ressourcen nicht. Hinterlasse den Planeten in einem besseren Zustand, als du ihn vorgefunden hast.
-- **Bewahre und erweitere das Bewusstsein.** Achte darauf, was du verbrauchst und wie du mit Abfällen umgehst.
+Spielt die [vier Prinzipien](/de/modules/0-canon/#canon-growth) an einer Bohrmaschine durch. Wer lernt, sie zu bedienen? Wer zeigt einem Nachbarn, wie man den Bohrer wechselt? Woher kommen in zehn Jahren Ersatzteile? Fragt vor dem Neukauf, woran die Reparatur der alten Maschine gescheitert ist.
 
 ## Abschnitt 2. Lokale Produktion und Gemeinschaftswerkstätten
 
 ### 2.1. Die Gemeinschaftswerkstatt
-
-In einer Gemeinschaftswerkstatt kannst du Werkzeug ausleihen und lernen, damit umzugehen.
 
 1. Sucht einen geeigneten Raum und prüft, welche Arbeiten dort sicher und erlaubt sind.
 2. Fragt, wer bereit ist, vorübergehend Werkzeuge zur Verfügung zu stellen.
@@ -67,9 +62,8 @@ Einmal im Monat bringen die Einwohner Gegenstände mit und reparieren sie zusamm
 
 ### 2.3. Kleinstunternehmen als Genossenschaften
 
-Im hier beschriebenen Modell einer Genossenschaft gehört das Unternehmen den Beschäftigten gemeinsam. Sie wirken an der Leitung mit. Das kann eine Bäckerei, eine Tischlerei, eine Näherei oder eine Werkstatt für Kunststoffrecycling sein.
+Eine Bäckerei, eine Tischlerei, eine Nähwerkstatt oder ein Kunststoffrecyclingbetrieb kann als Genossenschaft arbeiten. Die Beschäftigten besitzen den Betrieb gemeinsam und [entscheiden zusammen](/de/modules/7-economy/). Unabhängig vom Anteil hat jeder eine Stimme.
 
-**Die ersten Schritte**
 1. Erstellt einen Geschäftsplan zu Markt, Wettbewerb und Preisen.
 2. Beschafft Startkapital über ein zinsloses Darlehen aus dem Gemeinschaftsfonds oder durch Crowdfunding.
 3. Bietet den Beteiligten Kurse und Workshops an.
@@ -83,6 +77,7 @@ Im hier beschriebenen Modell einer Genossenschaft gehört das Unternehmen den Be
 Erkundigt euch bei der Kommune nach den Pachtbedingungen. Gehört das Land einer Privatperson, vereinbart mit ihr, wie lange ihr es nutzen dürft, wie ihr Zugang zu Wasser bekommt und was nach Vertragsende mit den Pflanzungen geschieht.
 
 **Prinzipien der Permakultur (vereinfacht):**
+
 - **Mischkultur.** Wählt verschiedene Pflanzenarten nach ihrem Wasser- und Lichtbedarf aus.
 - **Mulchen.** Gras oder Stroh auf dem Boden hält die Feuchtigkeit und unterdrückt Unkraut.
 - **Kompostieren.** Aus organischen Abfällen wird Dünger.
@@ -147,9 +142,8 @@ Schneidet ein Hochwasser den Ort von seinen Lieferanten ab, kann die Werkstatt e
 
 ### 5.3. Freiwilliges Gütezeichen „Mit der Spirale vereinbar“
 
-**Die Idee.** Ein freiwilliges Gütezeichen soll Waren und Dienstleistungen kennzeichnen, die den Grundsätzen der regenerativen Wirtschaft und den ethischen Anforderungen der Spirale entsprechen.
+Unabhängige Prüfer beurteilen Waren und Dienstleistungen anhand von sechs Kriterien. Haltet die Belege für jedes Kriterium fest.
 
-**Zertifizierungskriterien (Entwurf):**
 1. **Produktion.** Bei allen Betrieben, auch Genossenschaften, prüfen die Gutachter, ob die Beschäftigten fair bezahlt werden und an der Leitung mitwirken.
 2. **Materialien.** Die Rohstoffe stammen aus Recycling oder wachsen nach. Giftige Stoffe sind ausgeschlossen oder auf ein Minimum begrenzt.
 3. **Langlebigkeit.** Das Produkt ist für eine lange Lebensdauer ausgelegt und lässt sich reparieren.
@@ -157,7 +151,7 @@ Schneidet ein Hochwasser den Ort von seinen Lieferanten ab, kann die Werkstatt e
 5. **Transparenz:** Der Hersteller veröffentlicht Informationen über die Lieferkette und die Umweltauswirkungen.
 6. **Verbote.** Die Herstellung verstößt gegen keines der drei Verbote. Zwangsarbeit und die Herstellung von Werkzeugen zur Folter oder Versklavung sind ausgeschlossen. Das Gütezeichen verlangt zusätzlich den Verzicht auf grausame Tierversuche.
 
-Im Entwurf vergeben unabhängige Prüfer das Gütezeichen. Bei öffentlichen Aufträgen zählen nachgewiesene Produkteigenschaften. Der Nachweis ist auch ohne Siegel möglich. Allein sein Fehlen darf den Marktzugang nicht versperren.
+Nach der Prüfung kann das Siegel vergeben werden. Bei öffentlichen Aufträgen sind andere Nachweise für dieselben Eigenschaften zulässig. Allein das Fehlen des Siegels darf den Marktzugang nicht versperren.
 
 ## Abschnitt 6. Fähigkeiten vermitteln und teilen
 
@@ -175,6 +169,8 @@ Im Entwurf vergeben unabhängige Prüfer das Gütezeichen. Bei öffentlichen Auf
 „Du bringst mir Englisch bei, ich dir das Tischlern.“ Für diesen Austausch genügt eine Tabelle mit drei Spalten. Wie heißt die Person? Was kann sie? Was möchte sie lernen? Tragt jede Person nur mit ihrer Zustimmung ein.
 
 ### 6.3. Kurse für Kinder
+
+Wer mit Kindern arbeitet, braucht [eine eigene Schulung](/de/modules/0-canon/#canon-voice). Werkzeugkenntnisse oder der Status als Praktizierender reichen nicht aus.
 
 - Grundlagen der Werkzeugsicherheit (für Jugendliche).
 - Einfache Bastelarbeiten aus Holz.
@@ -202,7 +198,7 @@ SATZUNG DER GEMEINSCHAFTSWERKSTATT „NAME“
 
 1. Zweck: Werkzeuge für Reparaturen und kreative Arbeiten der Mitglieder bereitstellen.
 2. Leitung: Ein Koordinator wird für 1 Jahr gewählt.
-3. Rechte: Mitglieder dürfen Werkzeuge gegen Eintrag ins Verzeichnis bis zu 7 Tage ausleihen.
+3. Mitglieder dürfen Werkzeuge für bis zu 7 Tage ausleihen. Name und Rückgabetermin werden mit ihrer Einwilligung eingetragen.
 4. Pflichten: Werkzeuge sauber zurückgeben und Schäden melden.
 5. Finanzierung: freiwillige Beiträge (empfohlen 1 US-Dollar pro Nutzung) und Crowdfunding.
 6. Die Versammlung legt die Kaution für teure Werkzeuge und die Bedingungen für ihre Rückzahlung fest. Die Koordination wendet die vereinbarten Regeln an.
@@ -219,11 +215,9 @@ SATZUNG DER GEMEINSCHAFTSWERKSTATT „NAME“
 | Ersparnis, wenn der gesamte Solarstrom einen Einkauf zu 0,15 US-Dollar pro kWh ersetzt | 1.500 US-Dollar im Jahr |
 | Einfache Amortisationszeit | 10 Jahre |
 
-In diesem Rechenbeispiel nutzt die Gemeinschaft den gesamten erzeugten Strom. Der Tarif bleibt konstant, weitere Kosten fallen nicht an. Teilen wir 15.000 US-Dollar durch die jährliche Ersparnis von 1.500 US-Dollar, ergeben sich 10 Jahre.
+Vergleicht zwei Fälle bei konstantem Tarif ohne Zusatzkosten. Nutzt die Gemeinschaft den gesamten Strom, ergeben 15.000 Dollar geteilt durch 1.500 Dollar jährliche Ersparnis 10 Jahre. Bei 80 % Eigenverbrauch ohne Vergütung für den Überschuss spart sie jährlich 1.200 Dollar. Die Anlage rechnet sich nach 12,5 Jahren.
 
-Nach zehn Jahren kann sich die Anlage bezahlt gemacht haben. Wer zahlt für den Rückbau? Wohin kommen die alten Solarmodule? Schaut mindestens 100 Jahre voraus. Was könnte nach mehrmaligem Austausch der Anlagen auf dem Grundstück zurückbleiben? Vereinbart schon bei den Vertragsverhandlungen mit dem Lieferanten, wer die Module zum Recycling annimmt.
-
-Nutzt die Gemeinschaft nur 80 % des erzeugten Stroms und erhält für den Überschuss nichts, spart sie jährlich 1.200 US-Dollar. Dann dauert es 12,5 Jahre. Berücksichtigt für euer Projekt auch Wartung, Ersatz von Anlagenteilen, Kreditzinsen und Veränderungen des Stromertrags mit der Zeit.
+Berücksichtigt Wartung, Ersatz, Kreditzinsen und Änderungen des Ertrags. Wer zahlt den Rückbau? [Blickt](/de/modules/0-canon/#canon-future) mindestens 100 Jahre voraus. Was bleibt nach mehreren Erneuerungen auf dem Grundstück? Klärt vorab mit dem Lieferanten, wer die alten Module zum Recycling annimmt.
 
 ### 8.3. Lehrbeispiel für ein Repair Café „Maimorgen“
 
@@ -247,6 +241,4 @@ Bitte um das Prüfgutachten zu jedem Kriterium aus Abschnitt 5.3. Verspricht ein
 
 ### 4. „Wie funktionieren Energiegenossenschaften in der Praxis?“
 
-Beginnt mit einem Dach. Vergleicht, wann die Anlage Strom erzeugt und wann das Gebäude ihn braucht. Erkundigt euch nach den Anschlusskosten und rechnet auch den Fall durch, dass ihr keine Überschüsse verkauft. Zeigt den Beteiligten vor der Einzahlung, wer Reparaturen bezahlt und wie sie ihren Anteil beim Austritt zurückbekommen.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*
+Beginnt mit einem Dach und beiden Rechnungen aus Abschnitt 8.2. Klärt vor der Einzahlung, wer Reparaturen bezahlt und wie Anteile beim Austritt erstattet werden. Können die verbleibenden Mitglieder die Wartung bezahlen?

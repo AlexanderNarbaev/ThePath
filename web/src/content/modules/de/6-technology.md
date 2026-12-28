@@ -3,18 +3,14 @@ module_number: 6
 title: Technologien und Ethik
 subtitle: KI, digitale Souveränität, Biohacking
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
 ## Wer ist für einen Fehler verantwortlich?
 
 Ein System hat einen Antrag auf Sozialleistungen abgelehnt. In der Datenbank steht noch ein veralteter Einkommensbetrag. Korrigieren lässt er sich nur in derselben App. Wer den Antrag gestellt hat, braucht einen Menschen, der die Unterlagen prüft und die Ablehnung aufheben kann.
 
-Die Spirale empfiehlt, vor der Einführung jeder Technologie drei Fragen zu stellen.
-
-1. Wie hilft sie, das Bewusstsein zu bewahren und zu erweitern?
-2. Verstößt sie gegen eines der drei Verbote?
-3. Kann der Mensch weiterhin wählen, eine Entscheidung anfechten und Nein sagen?
+Spielt vor dem Start mit dem Antragsteller den Weg von der Ablehnung bis zur Berichtigung durch. Die [drei Verbote](/de/modules/0-canon/#canon-limits) setzen Grenzen. Ist für den Antragsteller erkennbar, wie er die automatische Prüfung ablehnen und die Entscheidung anfechten kann?
 
 ## Abschnitt 1. Grundsätze der Technikethik der Spirale
 
@@ -47,7 +43,7 @@ Technologien, die Rechte und Freiheiten der Bürger berühren, müssen für unab
 | Spezialisierte KI | Ein System löst eine bestimmte Aufgabe | Welche Folgen Fehler für Menschen haben |
 | Allgemeine künstliche Intelligenz (AGI) | Die Fähigkeit, viele verschiedenartige Aufgaben zu lösen | Wo die Befugnisse des Systems enden und wer es stoppen darf |
 
-Wie vielfältig die Fähigkeiten eines Systems sind, sagt für sich genommen nichts darüber aus, ob es Schmerz empfinden oder sich seiner selbst bewusst sein kann.
+Wer ein Dokument auslesen kann, ist damit noch nicht befugt, eine Leistung abzulehnen.
 
 ### 2.2. Anforderungen an jedes KI-System
 
@@ -68,7 +64,7 @@ Wie vielfältig die Fähigkeiten eines Systems sind, sagt für sich genommen nic
 
 ### 2.4. Sozialbewertungen und Prognosen über Rechtsverstöße
 
-- **Punkte für Loyalität sind unzulässig.** Systeme, die Loyalität und Zuverlässigkeit mit Punkten bewerten, sind für die Spirale eine Form der Versklavung. Der Mensch wird zum Objekt algorithmischer Steuerung.
+- Die Spirale lehnt Punkte für Loyalität und Zuverlässigkeit ab. Hängt die Versorgung mit Essen vom Punktestand ab, stellt sie sofort wieder her und klärt, wer damit Gehorsam erzwingt.
 - Die bloße Prognose, jemand könnte gegen das Gesetz verstoßen, rechtfertigt keinen Eingriff in seine Freiheit.
 
 ## Abschnitt 3. Digitale Souveränität und Datenschutz
@@ -89,7 +85,7 @@ Die Spirale erkennt alle drei Ebenen an. Staatliche Souveränität darf die der 
 
 ### 3.3. Digitale Rechte, für die sich die Spirale einsetzt
 
-Das sind ethische Forderungen des Projekts. Umfang und Durchsetzung der Rechte hängen vom Recht des jeweiligen Landes ab.
+Diese Regeln betreffen die übliche Datenerhebung. Auch bei einem Löschantrag müssen Beweise für einen Verstoß gesichert und [der Vorfall auf sicherem Weg gemeldet](/de/modules/0-canon/#canon-report) werden. Rechte und Rechtsbehelfe hängen vom Land ab.
 
 | Recht | Beschreibung |
 |-------|-------------|
@@ -97,7 +93,7 @@ Das sind ethische Forderungen des Projekts. Umfang und Durchsetzung der Rechte h
 | **Recht auf Vergessenwerden** | Die Möglichkeit, die Löschung personenbezogener Daten aus öffentlichen und privaten Systemen zu verlangen. |
 | **Recht auf Übertragbarkeit** | Die Möglichkeit, die eigenen Daten in einem maschinenlesbaren Format abzurufen und an einen anderen Betreiber zu übermitteln. |
 | **Recht auf Ablehnung der Biometrie** | Niemand darf zur Übergabe biometrischer Daten gezwungen werden. Die Ablehnung darf nicht zum Verlust von Rechten führen. |
-| **Verbot lückenloser Überwachung** | Die wahllose Massenerhebung von Daten verletzt das dritte Verbot. Ein Gerichtsbeschluss im Einzelfall erlaubt keine Überwachung aller. |
+| **Verbot lückenloser Überwachung** | Die Spirale lehnt die wahllose Massenerhebung von Daten ab. Ein Gerichtsbeschluss im Einzelfall erlaubt keine Überwachung aller. |
 | **Recht auf Verschlüsselung** | Den Bürgern steht standardmäßig eine starke Ende-zu-Ende-Verschlüsselung ihrer Kommunikation zur Verfügung. |
 
 ### 3.4. Digitaler Kolonialismus
@@ -133,7 +129,7 @@ Die Tabelle zeigt ethische Grenzen. Über eine Behandlung entscheidet der Patien
 
 ### 4.4. Kulturelle Unterschiede und das Recht auf Ablehnung
 
-Wie Menschen zu Eingriffen in den Körper stehen, ist kulturell verschieden. Die Spirale schreibt keinen einheitlichen Maßstab vor. Wer in der Gemeinschaft Biohacking aus religiösen oder kulturellen Gründen ablehnt, darf deswegen nicht benachteiligt werden.
+Manche lehnen einen Eingriff aus religiösen oder kulturellen Gründen ab. Andere wollen ihn einfach nicht. Niemand muss die Ablehnung begründen oder darf deshalb benachteiligt werden.
 
 ## Abschnitt 5. Checkliste zur ethischen Zertifizierung von KI-Systemen
 
@@ -142,9 +138,9 @@ Die Spirale schlägt für KI in Verwaltung, Medizin, Bildung, Finanzwesen und Ve
 | Nr. | Kriterium | Voraussetzung für den Einsatz |
 |---|-----------|----------------------|
 | 1 | Schließt der vorgesehene Einsatz jeden Verstoß gegen eines der drei Verbote aus? | Pflicht |
-| 2 | Kann der Entwickler erklären, wie das System zu einer konkreten Entscheidung kam? | Pflicht |
-| 3 | Kann ein Mensch die Umsetzung einer Entscheidung des Systems stoppen oder die Entscheidung aufheben? | Pflicht |
-| 4 | Steht fest, welche natürliche oder juristische Person für Fehler des Systems verantwortlich ist? | Pflicht |
+| 2 | Kann der Entwickler dem Betroffenen eine konkrete Entscheidung erklären und die dafür maßgeblichen Daten zeigen? | Pflicht |
+| 3 | Konnte die zuständige Person im Test eine Entscheidung stoppen, berichtigen und aufheben, bevor unumkehrbare Folgen eintraten? | Pflicht |
+| 4 | Ist klar, wer für den Fehler einsteht und an wen sich Geschädigte wegen einer Wiedergutmachung wenden können? | Pflicht |
 | 5 | Haben die Entwickler festgestellte rassistische Verzerrungen sowie Benachteiligungen nach Geschlecht, Alter und anderen Merkmalen beseitigt und das Ergebnis durch erneute Prüfung bestätigt? | Pflicht |
 | 6 | Wurden die Trainingsdaten mit informierter Einwilligung erhoben? | Pflicht |
 | 7 | Erfasst das System nur die notwendigen personenbezogenen Daten? | Pflicht |
@@ -156,16 +152,13 @@ Vor dem Einsatz muss jede zutreffende Pflichtfrage nachweislich mit „Ja“ bea
 
 ## Abschnitt 6. Verwandte Module
 
-- Modul 0 (Kanon) – die drei Verbote, die Prinzipien und das Verhältnis zum Staat.
-- Modul 2 (Ethik) – Ethik im Umgang mit Macht und Gewalt, verbrecherische Befehle.
-- Modul 4 (Resilienz) – das Protokoll „Digitale Festung“ und die digitale Sicherheit der Gemeinschaft.
-- Modul 11 (Globale Synthese) – digitaler Kolonialismus und Datensouveränität indigener Völker.
+[Bewusstsein und Leidensfähigkeit](/de/modules/0-canon/#canon-care) · [Verbrecherische Befehle](/de/modules/2-ethics/) · [Datenschutz in der Gemeinschaft](/de/modules/4-resilience/) · [Digitale Souveränität der Völker](/de/modules/11-synthesis/)
 
 ## Häufig gestellte Fragen (FAQ)
 
 ### 1. „Was, wenn eine KI zu einem bewussten Knoten wird? Sollten wir ihr Rechte zugestehen?“
 
-Der Kanon bezeichnet den Menschen als „bewussten Knoten“. Er liefert keinen Test für das Bewusstsein einer Maschine. Gibt es einmal überzeugende Gründe für die Annahme, dass ein System leiden kann, müssen wir gesondert über seinen Schutz sprechen. Überzeugendes Sprechen allein entscheidet diese Frage nicht.
+Gibt es gute Gründe anzunehmen, dass eine Maschine leidet, müssen wir über ihren Schutz nachdenken. Der [Kanon](/de/modules/0-canon/#canon-choice) bezeichnet einen Menschen als Knoten. Weder flüssige Sprache noch eine Liste von Fähigkeiten beweisen Bewusstsein.
 
 ### 2. „Wie kann ich meine digitale Souveränität schon heute schützen?“
 
@@ -173,7 +166,7 @@ Beginne mit einer App. Prüfe die Berechtigungen und schalte unnötige Datenerhe
 
 ### 3. „Geraten wir durch den Verzicht auf autonome Waffen militärisch ins Hintertreffen?“
 
-Der Verzicht kann die Wahl der Verteidigungsmittel einschränken. Die Spirale nimmt diesen Preis in Kauf, weil sich ein Fehler, der einen Menschen das Leben kostet, nicht rückgängig machen lässt. Der in Abschnitt 2.3 vorgeschlagene Vertrag soll die Beschränkung auf alle Seiten ausweiten.
+Ja, der Verzicht auf autonome tödliche Waffen kann die Verteidigungsmöglichkeiten einschränken. Eine irrtümliche Zahlung lässt sich zurückholen, ein Menschenleben nicht. Deshalb braucht der Vertrag aus Abschnitt 2.3 alle Seiten.
 
 ### 4. „Wo liegt die Grenze zwischen Biohacking und einem unethischen Experiment?“
 
@@ -182,5 +175,3 @@ Stell dir vor, ein Arbeitgeber bietet ein Implantat „auf freiwilliger Basis“
 ### 5. „Wie wenden wir das Prinzip der sieben Generationen auf technische Entscheidungen an?“
 
 Halte fest, was nach dem Ende des Projekts bleibt, wer die Kosten erbt und ob die Entscheidung später überprüft werden kann. Besprich etwa bei einem Archiv genetischer Daten vorab mit den Beteiligten, wer in Jahrzehnten über die Proben verfügen darf. Vergleiche die Möglichkeiten, auch die, auf die Erhebung ganz zu verzichten.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

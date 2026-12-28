@@ -3,26 +3,18 @@ module_number: 7
 title: Wirtschaft
 subtitle: Genossenschaften und langfristig angelegte Staatsfonds
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
 ## Wie gehen wir mit gemeinsamem Geld um?
 
 Nach einer Überschwemmung braucht eine Familie ein zinsloses Darlehen für Reparaturen. Die Werkstatt bittet um Geld für eine neue Maschine. Auf der Versammlung stellt sich heraus, dass beide Ausgaben aus derselben Rücklage bezahlt werden sollten.
 
-Solche Konflikte lassen sich leichter lösen, bevor ihr Geld sammelt. Haltet fest, wofür die Menschen Geld geben, wer Ausgaben genehmigen darf und wo der Bericht zu finden ist. Beiträge zum Gemeinschaftsfonds sind freiwillig. Das Recht, mitzuentscheiden, hängt nicht von der Höhe des Beitrags ab.
-
-### Verwandte Module
-
-- Modul 0 (Kanon) - Axiome, Verbote, Prinzipien.
-- Modul 4 (Resilienz) - Krisenpläne, Reservebestände.
-- Modul 8 (Politik) - Soziokratie, Bürgerversammlungen, Entscheidungsfindung.
-- Modul 11 (Globale Synthese) – Ubuntu, Two-Eyed Seeing und Gemeinwohlökonomie.
-- Modul 13 (Zivilisationsplattform) - Wirtschaft auf der Ebene des Staates.
+Trennt [Notreserven](/de/modules/4-resilience/), Darlehenskasse und Zuschüsse, bevor ihr Geld sammelt. Die Familie soll wissen, wer ein Darlehen bewilligt, die Werkstatt, wer über ihren Zuschuss entscheidet und wo sie den Bericht findet. Beiträge sind freiwillig. Eine [zusätzliche Stimme](/de/modules/0-canon/#canon-voice) kann man nicht kaufen.
 
 ## Abschnitt 1. Wie drei Wirtschaftssektoren zusammenwirken
 
-Im Modell der Spirale können drei Formen des Wirtschaftens sogar in derselben Straße nebeneinander bestehen.
+In einer Straße können eine Bibliothek, eine Genossenschaftsbäckerei und ein privater Laden liegen. Was ist jeweils gemeinschaftlich und wer entscheidet? Ubuntu und Two-Eyed Seeing eröffnen unterschiedliche Perspektiven auf das [Gemeinwohl](/de/modules/11-synthesis/).
 
 | Sektor | Was gehört dazu? | Eigentumsform | Beispiele |
 |--------|------------------|-------------------|----------|
@@ -36,9 +28,9 @@ Die Spirale befürwortet private Initiative und Gewinne, sofern das Unternehmen 
 
 ### 2.1. Warum Genossenschaften?
 
-Im vorgeschlagenen Modell einer Produktionsgenossenschaft führen die Beschäftigten das Unternehmen selbst.
+Was ändert sich für Beschäftigte, wenn sie einen Anteil erwerben?
 
-- Die Beschäftigten halten Anteile und sind Miteigentümer.
+- In diesem Modell gehört der Betrieb den Beschäftigten. Sie leiten ihn gemeinsam.
 - Für die Gewinnverteilung zählen neben dem Kapital auch Arbeit und Beteiligung.
 - In der Mitgliederversammlung gilt das demokratische Prinzip „Eine Person, eine Stimme“, unabhängig von der Höhe des Anteils.
 - Das Unternehmen kann nicht ohne Zustimmung der Arbeitnehmer an externe Investoren verkauft werden.
@@ -61,7 +53,7 @@ Die Steuersätze und Fristen in der Tabelle sind Beispiele.
 | **Steuerbefreiung für Betriebsvermögen** | Für Produktionsgenossenschaften in den ersten 3–5 Jahren. |
 | **Vereinfachte Registrierung und Berichterstattung** | Bürokratieabbau für kleine Genossenschaften. |
 | **Zuschüsse und zinslose Darlehen** | Für Gründung und Ausbau über staatliche oder zivilgesellschaftliche Fonds. |
-| **Vorrang bei öffentlichen Aufträgen** | Bei sonst gleichen Bedingungen erhalten Waren und Dienstleistungen von Genossenschaften den Vorzug. |
+| **Vorrang bei öffentlichen Aufträgen** | Bei sonst gleichen Angeboten können Genossenschaften Vorrang haben. Faire Bezahlung und Mitbestimmung werden bei allen Anbietern [nach denselben Kriterien](/de/modules/14-production/) geprüft. |
 
 Vor Einführung der Vergünstigungen sollte geprüft werden, wie viel sie den öffentlichen Haushalt kosten und ob kleine Unternehmen die Bedingungen erfüllen können.
 
@@ -93,17 +85,13 @@ Die Gemeinschaft legt gesondert Geld für Vorräte an Wasser, Lebensmitteln und 
 
 ## Abschnitt 4. Bürgerbeteiligung am Haushalt auf allen Ebenen
 
-Bei der partizipativen Haushaltsplanung entscheiden die Einwohner selbst, wofür ein Teil des gemeinsamen Budgets ausgegeben wird. Als Richtwert schlägt die Spirale 10–20 % vor, ob in der Gemeinschaft, in der Kommune oder im Staat. Hier geht es darum, wer entscheidet. Modul 13 behandelt den Anteil für langfristige Vorhaben. Entscheiden sich die Einwohner für die Renaturierung eines Flusses, kann dieselbe Ausgabe unter beide Anteile fallen. Die Prozentsätze lassen sich daher nicht einfach addieren.
+Die Einwohner können über einen Teil des Haushalts der Gemeinschaft, der Kommune oder des Staates bestimmen. Die Spirale schlägt 10–20 % vor. Hier geht es darum, wer entscheidet, in [Modul 13](/de/modules/13-platform/) darum, wie viel in die Zukunft fließt. Wählen die Einwohner eine Flussrenaturierung, fällt sie unter beide Anteile. Die Ausgabe zählt nur einmal.
 
-Auf staatlicher Ebene wäre dieser Ablauf denkbar.
-
-1. Der Gesetzgeber legt fest, über welchen Anteil des Haushalts die Einwohner entscheiden.
+1. Im vorgeschlagenen staatlichen Verfahren legt der Gesetzgeber den Anteil fest, über den die Einwohner bestimmen.
 2. Die Bewohner reichen ihre Vorschläge online oder persönlich ein.
-3. Spezialisten prüfen die Machbarkeit jedes Projekts.
+3. Fachleute prüfen die Machbarkeit. Vor der Abstimmung werden Kostenschätzungen sowie Argumente für und gegen jedes Vorhaben veröffentlicht.
 4. Die Bewohner wählen Projekte in geheimer Abstimmung, auf Papier oder elektronisch.
-5. Bürgerversammlungen überwachen die Umsetzung.
-
-Veröffentlicht vor der Abstimmung die Kostenvoranschläge und die Argumente für und gegen jedes Projekt. Erklärt danach, wie man die Entscheidung anfechten kann, und berichtet über Ausgaben und Termine. Öffnet der versprochene Park nie, verdienen die Einwohner eine Erklärung.
+5. [Bürgerversammlungen](/de/modules/8-politics/) überwachen die Umsetzung. Die Einwohner erfahren, was ausgegeben wird, welche Fristen gelten und wie sie Einspruch erheben können. Bleibt der versprochene Park geschlossen, haben sie eine Erklärung verdient.
 
 ## Abschnitt 5. Übergang zu einer 30-Stunden-Woche
 
@@ -169,7 +157,7 @@ Mehrere Genossenschaften können sich einen großen Auftrag teilen. Vereinbart i
 
 ### 3. „Sind Staatsfonds dem Staatskapitalismus nicht zu ähnlich?“
 
-Das Risiko politischer Kontrolle bleibt. Prüft, wer die Mitglieder des Kuratoriums ernennt, ob die Regierung Kapital entnehmen kann und wo der unabhängige Prüfbericht veröffentlicht ist. Abschnitt 3.1 schlägt Schutzvorkehrungen vor.
+Prüft die Sicherungen aus Abschnitt 3.1 an einer strittigen Zahlung. Wer hat das Kuratorium bestellt? Konnte die Regierung Kapital entnehmen? Wo belegt der unabhängige Prüfer, wohin das Geld geflossen ist?
 
 ### 4. „Wie steht es um Kryptowährungen und dezentrale Finanzdienste?“
 
@@ -178,5 +166,3 @@ Bei einem gemeinsamen Fonds zählen Rechenschaft und die Zustimmung der Mitglied
 ### 5. „Wie überzeugen wir den Staat, die Bürger an der Haushaltsplanung zu beteiligen?“
 
 Im brasilianischen Porto Alegre begann der Versuch 1989 mit dem städtischen Haushalt. Schlagt eurer Kommune vor, mit einem kleinen Anteil zu beginnen, zum Beispiel 5 %. Erklärt, wie man ohne Internet einen Projektvorschlag einreicht. Vergleicht nach einem Jahr die Beteiligung in den Stadtteilen und zeigt, welche der ausgewählten Projekte abgeschlossen wurden.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

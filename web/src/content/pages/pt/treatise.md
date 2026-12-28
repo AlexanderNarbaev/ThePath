@@ -9,9 +9,9 @@ description: "Um tratado sobre liberdade, ajuda mútua e o preço do progresso. 
 
 Quero decidir como viver. As outras pessoas também. O que fazer quando a minha escolha atrapalha alguém?
 
-Primeiro vou perguntar o que está acontecendo. Se a pessoa estiver em perigo agora, vou ajudar como puder. Ela pode me pedir ajuda. Também pode me dizer não.
+Se alguém estiver em perigo, farei o que puder na hora. Quando estivermos a salvo, vou perguntar em que atrapalhei. Às vezes, a primeira coisa que posso fazer por alguém é parar de ajudar.
 
-Hoje vou experimentar uma coisa simples. Antes de fazer algo no lugar de outra pessoa, vou perguntar se ela quer ajuda. Depois vou perguntar se ficou mais fácil para ela. Não preciso entrar em nenhum grupo para começar.
+Hoje, antes de assumir uma tarefa que alguém está fazendo, vou pedir licença e esperar a resposta. Depois vou perguntar se ajudou. Dá para experimentar sem entrar em nenhum grupo.
 
 </details>
 
@@ -25,7 +25,7 @@ Talvez nada. Pode ser que o menino estivesse cansado e que a avó, tão concentr
 
 Depois da aula, a avó tem vontade de anotar num caderno, toda noite, o que o neto aprendeu. Suponha que o menino passe a escolher só as tarefas que rendem um ponto no caderno. Ganha habilidade e perde liberdade.
 
-Chamamos de desenvolvimento o aumento da capacidade real de entender o mundo, fazer escolhas, cuidar uns dos outros e corrigir erros. Vale testar a definição a cada vez. Quem agora pode fazer algo que considera importante? À custa de quem? Quem pode interromper a aula e o que perde com isso?
+Desenvolver-se, para nós, é ganhar capacidade de entender, escolher, cuidar e corrigir erros. Como perceber isso? Que coisa importante para ele o menino já consegue fazer sozinho? Quanto custou a lição a cada um? Quem podia interrompê-la?
 
 **Para que crescer?** Qualquer um tem o direito de dizer que já é feliz aqui, nesta cozinha. A liberdade de parar também importa. Valorizamos o progresso porque ele abre espaço para diferentes maneiras de viver, inclusive a de preservar o que já amamos. O valor de uma pessoa permanece intacto mesmo que ela nada produza, nada aprenda e dependa inteiramente dos cuidados dos outros.
 
@@ -40,9 +40,9 @@ O neto para de contar os pontos que acertou e percebe como a avó está cansada.
 
 ## 2. De onde vem o dever?
 
-A seção 1 do [Cânone](/pt/modules/0-canon/) reúne duas afirmações. Nossos atos têm consequências. Podemos contribuir para moldar o futuro. Quem acredita na predestinação também pode pensar que a colheita depende de sua decisão de semear ou não. Podemos trabalhar juntos no campo e continuar discordando sobre o destino.
+Duas pessoas levam água até a lavoura. Uma acredita que a colheita está predestinada, a outra tem dúvidas. Ambas sabem o que acontecerá à plantação se fecharem o canal. [Os dois axiomas do Cânone](/pt/modules/0-canon/) bastam para trabalharem juntas. E se uma delas cortar a água do vizinho para colher mais grãos?
 
-Dessas premissas, por si sós, não se conclui que tenho o dever de proteger a vida de outra pessoa. Um tirano astuto também sabe prever consequências. Aqui fazemos uma escolha moral. **A dor importa para quem a sente. Não tenho motivo para desconsiderá-la só porque é outra pessoa que a sente.**
+Ele sabe muito bem o que vai acontecer. De onde vem então o dever de proteger a vida alheia? Nossa escolha ética parte de uma ideia simples. **A dor importa para quem a sente. Que direito tenho de ignorá-la só porque é outra pessoa que está sofrendo?**
 
 **E se eu não me importar e for mais forte?** Às vezes, quem age com crueldade tira proveito disso. Prometer à vítima que o mal sempre se volta contra quem o pratica seria um consolo vazio. Mas, se alguém exige que reconheçamos seu direito de fazer aquilo pelo qual nos puniria, podemos perguntar o que justifica essa diferença. A força explica por que cedemos. Não cria consentimento. Quando os argumentos falham, ainda temos motivos para nos unir em defesa de quem corre perigo.
 
@@ -61,7 +61,7 @@ Prometi buscar minha filha na escola. No portão, encontro outra criança perdid
 
 Meu dever cresce com o que prometi, com a dependência que a outra pessoa tem de mim e com a minha capacidade de ajudar. Posso ficar com as duas crianças e pedir ajuda. Posso confiar o cuidado delas a quem aceitar a tarefa. Não posso simplesmente decidir que outra pessoa vai se encarregar disso.
 
-**Onde termina meu dever?** Se um esforço a mais me impedir de cumprir um dever igualmente urgente, tenho motivos para pedir que alguém me substitua. Se uma família, um hospital ou uma comunidade só se sustenta à custa do sacrifício constante de uma só pessoa, é hora de redistribuir o trabalho. Quando alguém está doente há anos, perguntar quem pode vir na quinta-feira ajuda mais do que elogiar pela enésima vez a dedicação da filha.
+**Até quando tenho que dar conta de tudo sem ajuda?** Posso pedir que alguém me substitua enquanto ainda tenho forças. Se uma família, um hospital ou uma comunidade depende do sacrifício constante de uma pessoa, é hora de dividir melhor o trabalho. A filha que cuida do pai há anos já ouviu muitos elogios. Quem vem na quinta-feira?
 
 O dever especial que tenho para com alguém próximo não me dá o direito de mentir em seu favor. O Alcorão ([4:135](https://quran.com/an-nisa/135)) pede um testemunho justo, mesmo contra nós ou nossa família. Posso acompanhar meu irmão a uma audiência, sentar ao lado dele e protestar se o humilharem. Se ele fez mal a alguém, meu afeto não muda o que vi.
 
@@ -82,7 +82,7 @@ As [três proibições](/pt/modules/2-ethics/) valem tanto para quem venceu quan
 
 **Suponhamos que a tortura salve uma cidade com toda a certeza.** Vamos aceitar a hipótese por inteiro. Nesse caso, a recusa tem um preço terrível. Ainda assim, não reconhecemos a ninguém o direito de torturar outra pessoa. Esse é um limite da nossa ética. Quem defende de forma coerente que se deve buscar o maior benefício total pode discordar de nós. Numa cidade de verdade há ainda outra questão. Quem receberá o poder de declarar que uma suposição é uma certeza? Como a pessoa mantida em cativeiro poderá contestar quem tem esse poder?
 
-As [três proibições do Cânone](/pt/modules/0-canon/#canon-limits) abrangem tudo o que devemos uns aos outros? Vejamos o caso de uma promessa. Disse à minha vizinha que passaria às sete para regar as flores dela. Mudei de ideia e não avisei. Não matei, torturei nem escravizei ninguém. As flores sobreviveram ao calor. Por que devo desculpas a ela? Fui eu que lhe dei motivos para contar comigo. A expressão “matar a confiança” traduz o que sente quem foi enganado. Essa metáfora não basta para deduzir da proibição de matar o dever de cumprir a palavra.
+Prometi à vizinha regar as flores às sete. Não fui nem avisei. As flores resistiram ao calor. Respeitei [as três proibições](/pt/modules/0-canon/#canon-limits). Por que pedir desculpas? Contando comigo, ela recusou outra oferta de ajuda. Tirei dela a oportunidade de combinar com outra pessoa. O dever de [cumprir a palavra](/pt/modules/0-canon/#canon-duties) tem fundamento próprio.
 
 <details class="objection" id="objection-4">
 <summary>E se os opressores cooperarem muito bem entre si?</summary>
@@ -95,7 +95,7 @@ Se falamos do negócio dos traficantes, aí está um contraexemplo. Se falamos d
 
 ## 5. Um barco, duas margens
 
-O barco só consegue chegar a tempo a uma das margens. De um lado esperam cinco pessoas e do outro, uma. Os seis correm o mesmo perigo. Suponha que todos na margem a que o barco chegar sobrevivam e que todos na outra morram. Escolheríamos as cinco. Além da igual dignidade de cada pessoa, há outra razão para essa escolha. Em condições iguais, quando não é preciso matar ninguém como meio de salvar os demais, procuramos reduzir o número de mortes.
+O barco só chegará a tempo a uma margem. Cinco pessoas esperam de um lado e uma do outro. Todas correm o mesmo perigo. Quem alcançarmos vai viver. Os demais morrerão. A mesma dignidade dá a cada pessoa o mesmo direito de pedir socorro. Como atender a seis pedidos iguais? Em condições iguais, se salvar uns não exigir matar ninguém, escolhemos a margem onde podemos salvar mais vidas.
 
 Vamos mudar as circunstâncias. As cinco pessoas têm um telhado firme onde podem esperar outro barco. A correnteza já está levando a pessoa que ficou sozinha. Agora devemos buscá-la primeiro. Se houver apenas uma pessoa de cada lado e nenhuma razão para dar preferência a uma delas, podemos fazer um sorteio se der tempo.
 
@@ -116,7 +116,7 @@ Na fábrica, pedem a um operário que assine um termo de consentimento para ser 
 
 No discurso das Quatro Liberdades, [Roosevelt](https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress) colocou lado a lado a liberdade de expressão, a de culto, a de viver sem passar necessidade e a de viver sem medo. É fácil testar essa relação na fábrica. O operário pode discordar, manter o próprio sustento e conseguir que alguém independente do diretor reveja a decisão?
 
-**Mas o trabalho em conjunto exige disciplina.** Sim. Para desligar uma máquina que oferece perigo, o encarregado não precisa convocar uma reunião. Recebeu essa autoridade para uma tarefa específica e pelo tempo que durar o perigo. Tem a obrigação de explicar o que fez. O operário tem o direito de comunicar um erro do encarregado. Uma ordem para esconder um acidente ultrapassa os limites dessa autoridade. [Como distinguir responsabilidade de submissão](/pt/modules/8-politics/).
+**E a disciplina?** O encarregado pode parar uma máquina perigosa na hora. Deve explicar sua decisão, e o trabalhador tem o direito de apontar um erro. Pode também ordenar que todos se calem sobre o acidente? [Ninguém lhe deu esse poder](/pt/modules/8-politics/).
 
 Imagine que o encarregado recebe reclamações às terças-feiras às dez da manhã. Nesse horário o operário está na máquina e perderá a gratificação se sair. Além do direito de reclamar, vamos garantir tempo remunerado, alguém para cobrir o posto e um canal que dispense a intermediação do encarregado. Só então saberemos se todos estão tão satisfeitos assim.
 
@@ -128,7 +128,7 @@ Imagine um país que, em dez anos, construiu uma indústria poderosa à custa de
 - Que outros caminhos havia na época? Quanto tempo e esforço teriam exigido?
 - Mesmo que só seja possível atingir uma meta por meio da coerção, isso dá a alguém o direito de escravizar outras pessoas?
 
-O êxito por si só não prova que aquele era o único caminho. E, se não houver outro meio de alcançar a meta, precisamos rever a própria meta. Acelerar a produção de aço não nos diz se um engenheiro vai ter coragem de alertar os outros sobre uma rachadura perigosa numa ponte.
+O aço está aí. O que prova que a coerção era necessária? Se atingir a meta exige escravizar pessoas, temos de rever a meta. Quanto à ponte, pergunto ao engenheiro se pode avisar sem medo que há uma rachadura no pilar.
 
 A questão persiste mesmo em tempos de paz e abundância. Ainda que as máquinas um dia produzam o suficiente para todos, haverá uma única baía tranquila, várias pessoas querendo morar ali e o direito dos futuros moradores de conhecer a baía intacta. A [economia](/pt/modules/7-economy/) sempre nos leva de volta à pergunta sobre quem deve decidir e quem precisa ser ouvido.
 
@@ -156,7 +156,7 @@ Nos Analectos de Confúcio ([13.23](https://warwick.ac.uk/fac/arts/classics/intr
 
 Um Praticante não pode dar ordens, mas pode orientar quem chega e tem prioridade nos retiros. Suponha que na nossa comunidade só os Praticantes expliquem as regras. Uma mãe que cria os filhos sozinha não pode se ausentar pelos dois dias necessários para chegar a esse nível. Quem vai ouvir a interpretação dela?
 
-O conselho pode retirar a condição de Praticante de quem transforma respeito em poder. Mas quem vai ter coragem de reclamar se todos no conselho são alunos desse mentor? É preciso garantir uma análise independente da queixa, custear o cuidado das crianças durante a reunião e assegurar a quem não tem insígnia o direito de discutir as regras. Se ainda assim nenhuma decisão puder ser tomada sem o aval do mentor, ele tem poder.
+Se o conselho depende do mentor, [alguém independente, de fora do conselho, deve analisar a queixa](/pt/modules/0-canon/#canon-voice). A essa altura, a mãe já ficou sem voz. O que podemos fazer antes da reunião? Pagar pelo cuidado dos filhos e dar a ela a palavra sem exigir distintivo. Depois, verificar se ela pôde influir na decisão apesar da oposição do mentor.
 
 </details>
 
@@ -166,7 +166,7 @@ Em um século muda até a língua em que discutimos. Como escolher pelos nossos 
 
 **As crianças também precisam comer hoje.** Para quem mora rio abaixo seria cômodo fechar a única fábrica e deixar que a cidade pagasse sozinha pela água limpa. Um plano de recuperação precisa garantir renda às famílias durante a transição, indicar quem responde pelo trabalho e envolver os dois lados na análise da água. Se esperar puder causar danos irreversíveis, é preciso parar a atividade perigosa imediatamente. Nesse caso, ajudar as famílias é igualmente urgente.
 
-O horizonte de cem anos do Cânone indica até onde levar as perguntas. Para o mês que vem precisamos de nomes, dinheiro e prazos. Nenhuma previsão para daqui a um século nos dispensa de verificar os resultados daqui a um mês.
+O rio nos dá dois prazos. [Olhemos pelo menos 100 anos à frente](/pt/modules/0-canon/#canon-future) para pensar no que pode ficar no fundo do rio. Quem vai colher amostras daqui a um mês, quem vai pagar e que resultado nos fará mudar o plano?
 
 <details class="objection" id="objection-9">
 <summary>Se essas crianças nem sequer nasceriam sem a fábrica, a quem vamos prejudicar?</summary>
@@ -181,7 +181,7 @@ Temos o dever de deixar água potável para quem vier a morar aqui, seja quem fo
 
 Um bebê ainda não pode protestar. Uma pessoa inconsciente não pode dizer o que deseja. São motivos para ter um cuidado especial. Do contrário, bastaria ao mais forte calar alguém e depois invocar o silêncio dessa pessoa. Procuramos conhecer a vontade que ela já manifestou, envolvemos as pessoas próximas e verificamos se quem a representa está decidindo o destino dela em benefício próprio.
 
-Depois de uma longa pausa, uma mulher consegue apontar com os olhos para um de dois cartões. O filho costuma se antecipar e responder por ela. Vamos dar tempo a ela, trocar os cartões de lugar e conferir o que o olhar indica. Se a resposta divergir da vontade do filho, isso não justifica repetir a pergunta até ele gostar do resultado.
+Uma mulher consegue [responder com o olhar](/pt/modules/0-canon/#canon-awareness) escolhendo um de dois cartões. O filho responde mais depressa. Vamos dar tempo a ela, trocar os cartões de lugar e confirmar o sentido do olhar. Conferiríamos a resposta com o mesmo empenho se fosse a que o filho queria?
 
 E um animal capaz de sofrer? Exigir que fale a nossa língua para merecer compaixão seria arbitrário. Temos motivos para reduzir o sofrimento dos animais mesmo quando há desacordo sobre os limites de seus direitos.
 
@@ -193,16 +193,16 @@ No último canto da [Ilíada](https://classics.mit.edu/Homer/iliad.24.xxiv.html)
 
 Reconhecer a humanidade de quem causou o dano, perdoar essa pessoa, voltar a confiar nela e devolver a ela a autoridade que tinha são quatro decisões distintas. Quem sofreu o dano pode recusar um encontro. Os demais continuam com o dever de impedir que o dano prossiga e apurar o que aconteceu. Admitir a culpa com sinceridade pode ser o primeiro passo para reparar o dano. Isso, por si só, não torna inofensiva uma pessoa perigosa.
 
-**Existe um caminho de volta?** Uma pessoa pode mudar de vida, assumir a responsabilidade, reparar o dano e ajudar onde sua presença for segura e bem-vinda. Não pode exigir acesso a quem feriu nem o antigo lugar na comunidade. [Como lidar com conflitos](/pt/modules/5-conflicts/).
+**O que muda com o perdão?** Confirmada a violação de uma proibição, [a exclusão da comunidade](/pt/modules/5-conflicts/) tem efeito imediato. O perdão não a anula. A recusa de perdoar não retira o direito de recorrer. Se a pessoa prejudicada não quiser mais contato, a reparação pode ser feita por meio de um intermediário.
 
 Segundo uma interpretação da ideia sul-africana de [Ubuntu](https://www.scielo.org.za/j/ahrlj/a/zR3yDrPFqgrbKPqfSXpgyFw/?lang=en), nossas relações com os outros fazem parte de quem nos tornamos. É fácil se enganar aqui. Os vizinhos que, em nome da união, exigem que a pessoa ferida volte ao grupo rompem o próprio vínculo com ela. Às vezes o primeiro gesto de uma comunidade depois de um conflito é levar o jantar a alguém que hoje não quer ver ninguém e ir embora.
 
 <details class="objection" id="objection-11">
 <summary>E se os próprios agentes a quem temos de comunicar o caso torturarem os detidos?</summary>
 
-O Cânone exige que o caso seja encaminhado às autoridades responsáveis pela aplicação da lei e proíbe a tortura. A seção 9 do módulo 5 exige que se comunique o caso assim que houver uma forma segura e legal de fazê-lo. Imagine que os policiais da única delegacia acessível torturem os detidos e que, no momento, não haja uma forma segura de comunicar o caso.
+Há informações confiáveis sobre uma tentativa de homicídio. É preciso avisar a polícia imediatamente. Mas, de manhã, todas as vias disponíveis expõem um detido a risco concreto de tortura. Ao meio-dia uma advogada independente encontra um caminho seguro e legal. Podemos esperar pela reunião do conselho à noite?
 
-Protegemos a vítima de imediato, preservamos as provas e procuramos um meio seguro e legal de comunicar o caso com a ajuda de um advogado independente. Registramos por que foi preciso adiar a comunicação e quem é responsável por fazê-la. Uma pessoa independente reavalia o risco a cada mudança das circunstâncias e pelo menos uma vez a cada vinte e quatro horas. Cumprimos [o dever de comunicar](/pt/modules/0-canon/#canon-report) na primeira oportunidade segura e legal. Também respondemos pela demora e pelo risco de novos danos.
+Não. [Comunicamos o caso ao meio-dia](/pt/modules/0-canon/#canon-report). Já pela manhã devemos proteger as pessoas, avisar o conselho, preservar as provas e buscar uma saída com a advogada. Registramos o motivo da demora e o nome de quem deve comunicar o caso. Uma pessoa independente deve reavaliar o risco a cada mudança de circunstâncias e pelo menos uma vez por dia. Isso não dá licença para esperar um dia.
 
 </details>
 
@@ -212,7 +212,7 @@ Uma pessoa espera reencontrar quem morreu. Outra tem certeza de que a vida em co
 
 [A história do Primeiro Nó](/pt/modules/1-cosmology/) apresenta uma imagem da escolha diante da perda. Podemos acolhê-la como parábola, lê-la em companhia de alguém ou deixá-la de lado. Cabe, antes de tudo, a quem está de luto dizer se determinado ritual lhe faz bem. Para saber se o ritual ajuda muita gente, precisamos de [outro tipo de evidência](/pt/modules/scientific-foundations/).
 
-**Um esforço que tem fim pode ter sentido?** A música acaba. Isso não tira o sentido do tempo que passamos juntos ouvindo a música. Podemos buscar uma vida mais longa e dar valor à única noite de que dispomos.
+**O que sobra quando a música acaba?** Talvez nada. Mas quem pediu a música teve tempo de ouvir uma voz querida. Importa prolongar a vida e importa também como essa pessoa escolheu passar a noite.
 
 <details class="objection" id="objection-12">
 <summary>E se a própria busca do sucesso nos desviar do caminho?</summary>
@@ -231,7 +231,7 @@ Imaginemos que fosse possível tirar dela tudo o que aprendeu com os outros. Jun
 
 **Como distinguir então a vocação da obediência?** O pai diz que adora ouvi-la cantar. Se ela passar um ano fora do coral, ainda terá lugar à mesa da família? Terá tempo para descobrir o que mais desperta seu interesse? Poderá voltar sem passar pela humilhação de admitir que o pai tinha razão em tudo?
 
-Muitas vezes pedimos a uma pessoa que se decida enquanto outras têm nas mãos o poder de premiar ou castigar. Numa hora dessas, podemos começar mudando a nossa própria promessa. “Vou ajudar a pagar seus estudos, seja qual for a profissão que você escolher.” Depois, podemos esperar em silêncio, sem preencher a pausa com conselhos.
+O pai pode dar o primeiro passo. “Vou ajudar a pagar seus estudos, seja qual for a profissão que você escolher.” E deixar o silêncio durar, sem enchê-lo de conselhos.
 
 <details class="objection" id="objection-13">
 <summary>Basta que o pai não se oponha?</summary>
@@ -250,7 +250,7 @@ Para quem tem fé, o dever de alimentar um hóspede pode vir de Deus. Para outra
 
 **E se a minha família considerar uma traição a minha recusa em participar de um rito?** Quem dá valor ao rito pode me contar por que a minha recusa dói. Tenho o direito de explicar quanto me custa participar. A intimidade nos permite pedir muito uns aos outros. Assim que dizer não põe alguém em risco de perder a casa, o pedido vira uma ordem.
 
-Talvez alguém encontre na imagem da Espiral um sentido para a vida inteira. Outra pessoa pode levar daqui uma única ideia sobre hospitalidade. As duas têm o mesmo direito de se sentar à mesa. Toda fé, inclusive a fé no progresso, se torna perigosa nas mãos de quem controla a porção de outra pessoa.
+Isso vale para nós também. Se quem serve a comida perguntar “Você é dos nossos?”, uma pessoa com fome pode dizer não e [receber sua porção](/pt/modules/0-canon/#canon-access)?
 
 Fica mais difícil quando a vila tem um único salão e duas famílias precisam se despedir de seus entes queridos na mesma hora. Será preciso dividir o horário ou encontrar outro local. Alguém terá de esperar. Combinemos o procedimento antes de saber qual família chegará primeiro. Mesmo que todos aceitem as regras, talvez ainda devamos desculpas a quem esperou.
 
@@ -269,7 +269,7 @@ Uma avaliação honesta começa com uma pergunta incômoda. Se quem gosta dos en
 
 Se abandonar uma proibição muda a própria natureza da Espiral, é possível discutir essa proibição a sério? Nesse caso, em que ela difere de um dogma? Chamar algo de axioma não prova nada.
 
-Voltemos ao argumento do quarto capítulo. A aliança entre traficantes de pessoas refuta uma das justificativas para a proibição de escravizar. Abandonamos essa justificativa. O compromisso de não escravizar ninguém continua valendo. Proibir até mesmo a crítica às justificativas seria dogmatismo. A própria norma também pode ser contestada. Se algum dia a abandonarmos, teremos de admitir com franqueza que fundamos outra comunidade. A fidelidade a essa proibição define os limites da Espiral. Não garante a verdade de suas ideias.
+No capítulo 4, os traficantes de pessoas refutaram nosso argumento sobre as vantagens de cooperar. Tivemos de abandonar o argumento. Examinemos a própria regra. Suponha que uma assembleia aprove por unanimidade a servidão por dívida. Quem à mesa falou pelo futuro devedor? Poderíamos conservar o nome da Espiral e quebrar a promessa que nos reuniu. O nome não nos dá razão. A própria promessa pode ser criticada.
 
 </details>
 
@@ -281,7 +281,7 @@ Suponha que o padeiro tenha conseguido garantir essa hora para si. Ele foi à ap
 
 O que essa hora produziu? Talvez a menina tenha ganhado coragem. Mesmo que nunca mais suba a um palco, aquele encontro já teve sentido. A música, a brincadeira, a amizade e o descanso têm valor mesmo quando nada mais vem depois.
 
-**Quem ficou cuidando do forno e quem vai pôr as crianças para dormir?** Quem está cansado precisa de descanso, mesmo que nunca possa substituir outra pessoa. Devemos dividir o trabalho entre as pessoas que têm condições de fazê-lo. Comecemos por quem já decide como os outros usam seu tempo.
+**Quem ficou junto ao forno?** Se a colega que cobriu o turno dele chega tarde para ver os filhos, a hora livre só mudou de mãos. Como [dividir o trabalho](/pt/modules/14-production/) para que até quem nunca poderá cobrir um turno consiga descansar?
 
 <details class="objection" id="objection-16">
 <summary>Quem pode dizer “chega” ao forno?</summary>
@@ -305,7 +305,7 @@ Em outra ocasião talvez consigamos mais. Diga com suas palavras uma coisa pela 
 <details class="objection" id="objection-17">
 <summary>E se a Espiral tiver maioria no parlamento?</summary>
 
-O Cânone proíbe transformar a Espiral em ideologia de Estado. Pela proposta do módulo 13, o governo deve explicar como leva em conta cada um dos quatro princípios. Os cidadãos que se recusam a segui-los não sofrem punição. Mas o orçamento é de todos. No espírito do liberalismo político de John Rawls, como justificar o exercício do poder sobre cidadãos que rejeitam nossa doutrina?
+Na proposta do [módulo 13](/pt/modules/13-platform/), o governo explica como levou em conta os quatro princípios. O Cânone proíbe impor a Espiral. Suponha que eu não sofra punição por discordar. Ainda assim, pago impostos. Na linha de John Rawls, pergunto como o governo pode justificar esse gasto perante mim se não compartilho sua fé no Florescimento.
 
 O módulo 13 propõe destinar pelo menos um décimo do orçamento a projetos de longo prazo. Por que fixar justamente esse percentual se hoje um hospital está fechando uma ala? Mostremos o que cada percentual permitiria fazer e quem sairia prejudicado em cada caso. Se não pudermos justificar esse mínimo aos demais cidadãos, teremos de [rever ou rejeitar a proposta](/pt/modules/0-canon/#canon-state), mesmo com votos suficientes para aprová-la.
 
@@ -317,7 +317,7 @@ O módulo 13 propõe destinar pelo menos um décimo do orçamento a projetos de 
 
 Da próxima vez, a avó pergunta ao neto se ele quer terminar de cerzir a meia. Ele prefere ensinar a avó a enviar mensagens de voz. Ela toca várias vezes no lugar errado. Agora é ele que tem vontade de tomar o celular das mãos dela e fazer tudo sozinho.
 
-Os quatro princípios do Florescimento se encontram nesse pequeno gesto. Aprender por conta própria algo difícil. Dar ao outro a oportunidade de tentar. Pensar no que vai ficar com ele quando já não estivermos por perto. E perceber o momento em que a pressa nos impede de ouvir a resposta.
+“Em qual bolinha eu aperto?” O menino se senta sobre as mãos para resistir à tentação. A avó grava sozinha a primeira mensagem. “Aprendi. Amanhã você pode dormir até mais tarde.” Ele ouve duas vezes.
 
 E se o menino sempre concordar de bom grado com a avó? Quem é livre também tem o direito de dizer sim. Um dia ele vai dizer “hoje estou cansado” e deixar a agulha de lado. O que acontecerá no dia seguinte? Se ele continuar sendo bem-vindo na cozinha e puder pedir outra aula por iniciativa própria, teremos motivos para acreditar que na véspera ele teve escolha.
 
