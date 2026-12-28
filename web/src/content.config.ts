@@ -1,4 +1,6 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
+import { LOCALES } from '@/constants';
 import { glob } from 'astro/loaders';
 
 const modules = defineCollection({
@@ -8,7 +10,7 @@ const modules = defineCollection({
     title: z.string(),
     subtitle: z.string().optional(),
     version: z.string().optional(),
-    lang: z.enum(['ru', 'en']),
+    lang: z.enum(LOCALES),
     audience: z.string().optional(),
     path: z.enum(['quickstart', 'mentor', 'coordinator', 'statesman', 'deep']).optional(),
     topics: z.array(z.string()).optional(),
@@ -19,7 +21,7 @@ const pages = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
   schema: z.object({
     title: z.string(),
-    lang: z.enum(['ru', 'en']),
+    lang: z.enum(LOCALES),
     description: z.string().optional(),
   }),
 });

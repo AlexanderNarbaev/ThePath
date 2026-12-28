@@ -5,8 +5,8 @@ const { headings = [], lang = 'ru' } = Astro.props as { headings?: Heading[]; la
 if (headings.length === 0) return null;
 ---
 
-<nav class="toc" aria-label="Table of contents">
-  <details open>
+<nav class="toc" aria-label={t('toc.title', lang)}>
+  <details open={headings.length <= 12}>
     <summary class="toc-title">{t('toc.title', lang)}</summary>
     <ul class="toc-list">
       {headings.map((h) => (

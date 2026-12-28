@@ -7,7 +7,7 @@ const { lang, term } = Astro.props as { lang: Lang; term?: string };
 <div class="comments-section" style="margin-top:2rem;padding-top:2rem;border-top:1px solid var(--color-border);">
   <h3>{t('comments.title', lang)}</h3>
   <p style="font-size:0.8rem;color:var(--color-text-secondary);margin-bottom:1rem;">
-    {t('comments.powered', lang)} — {t('comments.github_required', lang)}
+    {t('comments.powered', lang)} · {t('comments.github_required', lang)}
   </p>
   <script is:inline define:vars={{ lang, term }}>
     (() => {

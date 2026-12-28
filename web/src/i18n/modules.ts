@@ -1,9 +1,11 @@
+import type { Lang } from '@/constants';
+
 export interface ModuleMeta {
   number: number;
   slug: string;
-  title: Record<'ru' | 'en', string>;
-  subtitle: Record<'ru' | 'en', string>;
-  audience: Record<'ru' | 'en', string>;
+  title: Record<Lang, string>;
+  subtitle: Record<Lang, string>;
+  audience: Record<Lang, string>;
   path: 'quickstart' | 'mentor' | 'coordinator' | 'statesman' | 'deep';
   version?: string;
 }
@@ -24,6 +26,6 @@ export const modules: ModuleMeta[] = [
   { number: 12, slug: '12-library', title: { ru: 'Библиотека Спирали', en: 'Library of the Spiral' }, subtitle: { ru: 'Аннотированная библиография', en: 'Annotated Bibliography' }, audience: { ru: 'Все', en: 'Everyone' }, path: 'deep' },
   { number: 13, slug: '13-platform', title: { ru: 'Цивилизационная платформа', en: 'Civilizational Platform' }, subtitle: { ru: 'Модель Этического государства', en: 'Model of the Ethical State' }, audience: { ru: 'Законодатели, госслужащие, координаторы', en: 'Legislators, Civil Servants, Coordinators' }, path: 'statesman' },
   { number: 14, slug: '14-production', title: { ru: 'Производство и регенеративная экономика', en: 'Production and Regenerative Economy' }, subtitle: { ru: 'Общинные мастерские, Repair Café, энергокооперативы', en: 'Community Workshops, Repair Café, Energy Cooperatives' }, audience: { ru: 'Координаторы, предприниматели, инженеры', en: 'Coordinators, Entrepreneurs, Engineers' }, path: 'coordinator' },
-  { number: 99, slug: 'scientific-foundations', title: { ru: 'Научные и философские основания', en: 'Scientific & Philosophical Foundations' }, subtitle: { ru: 'От термодинамики до Ubuntu — почему Спираль работает', en: 'From Thermodynamics to Ubuntu — Why the Spiral Works' }, audience: { ru: 'Изучающие, скептики, исследователи', en: 'Researchers, Skeptics, Scholars' }, path: 'deep' },
+  { number: 99, slug: 'scientific-foundations', title: { ru: 'Научные и философские основания', en: 'Scientific & Philosophical Foundations' }, subtitle: { ru: 'Что можно проверить и где начинается этический выбор', en: 'What we can test and where ethical judgment begins' }, audience: { ru: 'Изучающие, скептики, исследователи', en: 'Researchers, Skeptics, Scholars' }, path: 'deep' },
   { number: 98, slug: 'community-guide', title: { ru: 'Руководство по созданию общины', en: 'Community Startup Guide' }, subtitle: { ru: 'От первого собрания до устойчивой сети', en: 'From First Gathering to Sustainable Network' }, audience: { ru: 'Наставники, координаторы, все', en: 'Mentors, Coordinators, Everyone' }, path: 'mentor' },
 ];

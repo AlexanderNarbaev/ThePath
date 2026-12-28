@@ -16,19 +16,19 @@ if (!page) return Astro.redirect(`${BASE_PATH}/${lang}`);
 const { Content } = await render(page);
 ---
 
-<BaseLayout lang={lang} title={t('manifesto.title', lang)}>
+<BaseLayout lang={lang} title={page.data.title} description={page.data.description}>
   <div class="content-wide">
-    <article class="manifesto">
+    <article class="manifesto reading">
       <div class="manifesto-header">
-        <div class="meta-label">{t('manifesto.section_label', lang)}</div>
+        <h1>{page.data.title}</h1>
       </div>
       <Content />
     </article>
     <div class="manifesto-cta">
       <h2>{t('manifesto.next_title', lang)}</h2>
       <div class="manifesto-cta-links">
-        <a href={`/ThePath/${lang}/paths/quickstart`} class="btn-primary">{t('paths.quick_title', lang)}</a>
-        <a href={`/ThePath/${lang}/map`} class="btn-secondary">{t('map.view_all', lang)}</a>
+        <a href={`${BASE_PATH}/${lang}/paths/quickstart`} class="btn-primary">{t('paths.quick_title', lang)}</a>
+        <a href={`${BASE_PATH}/${lang}/map`} class="btn-secondary">{t('map.view_all', lang)}</a>
       </div>
     </div>
   </div>
@@ -37,14 +37,13 @@ const { Content } = await render(page);
 <style>
   .manifesto-header { text-align: center; margin-bottom: 2rem; }
   .manifesto {
-    border: 2px solid var(--color-gold);
-    border-radius: 12px;
-    padding: 3rem 2rem;
+    border-top: 1px solid var(--color-gold);
+    padding: 2rem clamp(1rem,5vw,4rem);
     margin: 2rem 0;
-    background: var(--color-card-bg);
-    box-shadow: 0 0 40px rgba(230, 193, 123, 0.05);
+    max-width: 49rem;
+    margin-inline: auto;
   }
-  .manifesto :global(h1) {
+  .manifesto h1 {
     font-size: 2.5rem;
     font-weight: 300;
     letter-spacing: -0.02em;
@@ -59,7 +58,7 @@ const { Content } = await render(page);
     color: var(--color-gold);
   }
   .manifesto :global(h3) {
-    color: var(--color-cosmic-text);
+    color: var(--color-text-primary);
     font-weight: 500;
     margin-top: 1.5rem;
   }
@@ -71,7 +70,7 @@ const { Content } = await render(page);
     margin: 1.5rem 0;
   }
   .manifesto :global(strong) {
-    color: var(--color-cosmic-text);
+    color: var(--color-text-primary);
   }
   .manifesto-cta {
     text-align: center;
@@ -95,7 +94,7 @@ const { Content } = await render(page);
   }
   @media (max-width: 768px) {
     .manifesto { padding: 1.5rem 1rem; }
-    .manifesto :global(h1) { font-size: 1.75rem; }
+    .manifesto h1 { font-size: 1.75rem; }
     .manifesto-cta { padding: 1.5rem 1rem; }
   }
 </style>
