@@ -10,7 +10,12 @@ Un vecino devuelve rota una herramienta que pidió prestada. La dueña necesita 
 
 **Si alguien está en peligro, busca un lugar seguro y pide ayuda.** No esperes a que la comunidad se reúna para llamar a emergencias.
 
-El Canon (módulo 0) define las prohibiciones. Consulta la escala de consecuencias en el módulo 2, las reuniones en el 3, los planes de crisis en el 4 y el apoyo psicológico en el 9.
+### Módulos relacionados
+
+- El módulo 0 (Canon) expone las prohibiciones y la relación con el Estado.
+- El módulo 2 presenta la escala de consecuencias y el 3 explica cómo organizar una reunión.
+- El módulo 4 aborda los planes de crisis y la presión de las autoridades.
+- El módulo 9 trata el trauma, el agotamiento y las diferencias culturales.
 
 ## 1. Justicia restaurativa
 
@@ -25,7 +30,7 @@ El Canon (módulo 0) define las prohibiciones. Consulta la escala de consecuenci
 
 ### 1.2. Principios de la reunión
 
-Cada participante decide si quiere estar presente. Escucha a quienes han sufrido las consecuencias y da a quien causó el daño la oportunidad de asumir su responsabilidad. Nadie tiene que perdonar.
+Cada participante decide si quiere estar presente. Escucha a quienes han sufrido las consecuencias y da a quien causó el daño la oportunidad de asumir su responsabilidad. Puede ofrecer una disculpa, pagar la reparación o arreglar el objeto. La comunidad ayuda a cumplir lo acordado. Nadie tiene que perdonar ni retomar la relación.
 
 Las reglas son públicas. Antes de empezar, las partes acuerdan quién puede asistir y a quién comunicarán el resultado. Quien facilita la reunión explica los límites de la confidencialidad (apartado 9).
 
@@ -47,7 +52,7 @@ Cualquiera puede negarse o retirarse sin dar explicaciones, incluso en plena reu
 
 ## 3. Círculos de apoyo por separado
 
-Puedes aceptar una conversación con personas de confianza y dejarlo ahí.
+Antes de preparar una reunión conjunta, quien facilita ofrece a cada parte una conversación por separado con personas de su confianza. Puedes aceptar ese apoyo y dejarlo ahí.
 
 ### 3.1. Apoyo a la persona afectada
 
@@ -75,11 +80,11 @@ El facilitador comprueba por separado el consentimiento y la seguridad de cada p
 | Acompañantes | Una o dos personas de confianza por parte | Apoyar y ayudar a formular ideas. |
 | Testigos, si hacen falta | Personas con información directa | Relatar lo que observaron sin emitir juicios. |
 
-Si una persona depende de la otra, recurre a un mediador externo. Evalúa en privado el riesgo de presión.
+Las partes eligen a sus acompañantes. Si una persona depende de la otra, recurre a un mediador externo. Evalúa en privado el riesgo de presión.
 
 ### 4.2. Conversaciones previas
 
-Dedica entre 30 y 60 minutos a cada parte por separado. Pregunta qué ocurrió, qué espera de la reunión, qué teme y con quién desea acudir. Explica el procedimiento, la posibilidad de retirarse y qué se anotará. Confirma que acepta participar.
+Dedica entre 30 y 60 minutos a cada parte por separado. Pregunta qué ocurrió, qué espera de la reunión, qué teme y con quién desea acudir. Explica el procedimiento, la posibilidad de retirarse y qué se anotará. Habla de cómo afrontar los momentos difíciles. Pregunta a la persona afectada qué le ayudaría ahora y a quien causó el daño si está dispuesto a reconocerlo y repararlo. Reúne a las partes solo cuando ambas hayan dado su consentimiento expreso.
 
 ### 4.3. Espacio
 
@@ -91,7 +96,7 @@ Reserva entre una hora y media y dos horas y media. Los tiempos son orientativos
 
 ### 5.1. Apertura (10 minutos)
 
-Explica el propósito, las reglas y la confidencialidad. Comprueba el consentimiento. Habla quien tenga el objeto de turno. Los demás escuchan sin interrumpir. Se puede pasar el turno.
+Explica cómo pedir una pausa o retirarse, quién tendrá acceso al acta y cuándo habrá que informar a las autoridades. Confirma que todos quieren participar. Habla quien tenga el objeto de turno. Los demás escuchan sin interrumpir. Se puede pasar el turno.
 
 ### 5.2. Relato de la persona afectada (15 a 20 minutos)
 
@@ -115,13 +120,15 @@ Anota acciones concretas, plazos, responsable del seguimiento y qué pasará si 
 
 ### 5.7. Cierre (10 minutos)
 
-Confirma los compromisos y la próxima fecha. Deja una última ronda voluntaria para quienes quieran hablar. Guarda solo los datos acordados.
+Si hay acuerdo, las partes y quien facilita lo firman y fijan una fecha de seguimiento. En caso contrario, deja constancia de las cuestiones pendientes. Pueden terminar sin firmar. Guarda solo los datos acordados.
 
 ### 5.8. Seguimiento en una a cuatro semanas
 
 Habla con cada parte. Si se incumplió un plazo, pregunta qué lo impidió. Reunirse de nuevo exige renovar el consentimiento. Las cuestiones de estatutos pueden pasar a arbitraje interno.
 
 ## 6. Código de quien facilita
+
+Si tienes una relación estrecha con una de las partes o dependes de ella, cede la facilitación a otra persona.
 
 | Principio | En la práctica | Ejemplo de infracción |
 |---|---|---|
@@ -132,7 +139,7 @@ Habla con cada parte. Si se incumplió un plazo, pregunta qué lo impidió. Reun
 | Confidencialidad | Respeta lo pactado y explica las excepciones. | Publicar un conflicto familiar en el chat. |
 | Competencia | Fórmate, cuida los tiempos y registra lo acordado. | Tolerar la discriminación. |
 
-Ante una infracción del código se suspende la sesión. El consejo revisa la queja y puede designar a otro facilitador o a un mediador externo.
+Antes de empezar, cualquiera de las partes puede pedir que se cambie de facilitador. Si se infringe el código durante la reunión, se suspende la sesión. El consejo examina la queja y designa a otra persona o a un mediador externo. Quien incumpla el código de forma reiterada pierde el derecho a facilitar círculos.
 
 ## 7. Reclamaciones sobre el procedimiento o el resultado
 
@@ -140,7 +147,7 @@ Se puede reclamar por presión, parcialidad, incumplimiento de las reglas, infor
 
 1. Presenta por escrito los motivos al consejo dentro de los 14 días posteriores al círculo.
 2. El consejo dispone de 7 días para examinar la queja. Puede pedir explicaciones a los participantes y al facilitador.
-3. Si la queja tiene fundamento, invita a un mediador externo. Toda nueva reunión requiere consentimiento. Los desacuerdos sobre estatutos pueden pasar a arbitraje interno.
+3. Si la queja tiene fundamento, el consejo invita a un mediador externo. Toda nueva reunión requiere consentimiento. Los desacuerdos sobre estatutos pueden pasar a arbitraje interno.
 4. Ahí termina esta revisión interna. Cualquier persona puede acudir a los tribunales con independencia del proceso comunitario.
 
 ## 8. Expulsión de un miembro
@@ -198,7 +205,9 @@ Si toda persona nueva oye «aquella historia» en su primer mes y los antiguos m
 1. El consejo nombra lo ocurrido, por ejemplo una filtración de datos, sin revelar detalles privados.
 2. En otra reunión, quien lo desee explica el impacto. La responsabilidad se investiga por separado.
 3. Se pueden encender velas al cerrar. Deja por escrito los compromisos.
-4. Revisa los avances durante los tres meses siguientes. Si el asunto vuelve a ocupar cada reunión, busca facilitación externa.
+4. Revisa los avances durante los tres meses siguientes. Si el asunto vuelve a ocupar cada reunión, busca facilitación externa. Consulta el módulo 9 sobre el apoyo después de un trauma y el 4 sobre presiones externas.
+
+Si dos comunidades llevan tiempo en conflicto, celebra una reunión conjunta solo si ambas están de acuerdo.
 
 ## 13. Lista de comprobación para facilitar un círculo
 
@@ -225,7 +234,16 @@ Si toda persona nueva oye «aquella historia» en su primer mes y los antiguos m
 
 ## 15. Formación de mentores
 
-El curso dura al menos ocho horas e incluye ejercicios prácticos de justicia restaurativa y sus límites, código de conducta, recursos, análisis de casos, círculos separados, diferencias de poder, interrupción de una sesión, registro y seguimiento.
+Para presentarte necesitas llevar al menos un año en la comunidad y contar con la recomendación de un mentor. No debes haber recibido sanciones de nivel superior a 1 en los dos últimos años.
+
+El curso dura al menos ocho horas e incluye teoría y práctica.
+
+- Qué puede resolver la justicia restaurativa y cuáles son sus límites.
+- Cómo aplicar el código de conducta a casos concretos y examinar reclamaciones.
+- Cómo organizar círculos de apoyo por separado.
+- Cómo detectar y compensar las diferencias de poder.
+- Cuándo hacer una pausa o poner fin a la sesión.
+- Cómo redactar el acta y comprobar el cumplimiento de los acuerdos.
 
 Observa dos círculos y comparte la facilitación de un tercero con alguien experimentado. Revisa casos con un facilitador experimentado o un mediador externo cada trimestre y tras cada caso difícil. El consejo certifica a propuesta de un mentor y revisa la certificación cada dos años.
 
@@ -235,10 +253,10 @@ Observa dos círculos y comparte la facilitación de un tercero con alguien expe
 
 ```
 Fecha y lugar __________________
-Participantes y facilitador __________________
+Partes, funciones y nombre de quien facilita __________________
 
-1. Daño reconocido __________________
-2. Acciones para repararlo, quién y cómo __________________
+1. Daño descrito en una frase acordada por las partes __________________
+2. Quién reparará el daño, qué hará y cómo se comprobará __________________
 3. Fecha límite __________________
 4. Responsable del seguimiento __________________
 5. Qué haremos en caso de retraso __________________
@@ -253,12 +271,22 @@ Una vecina sufría presiones reiteradas de otro miembro y temía verlo. El conse
 
 ## Preguntas frecuentes
 
-**¿Qué pasa si quien causó el daño se niega a participar?** Respeta su decisión y pregunta a la persona afectada qué necesita. Examina aparte las infracciones de los estatutos. Si hay amenazas o delitos, consulta el apartado 9.
+### 1. ¿Qué pasa si quien causó el daño se niega a participar?
 
-**¿Puede el círculo sustituir a un tribunal?** Puede acordar quién sustituye una herramienta. No puede imponer una pena ni decidir sobre responsabilidad penal.
+Respeta su decisión y pregunta a la persona afectada qué necesita. Examina aparte las infracciones de los estatutos. Si hay amenazas o delitos, consulta el apartado 9.
 
-**¿Y si la persona afectada tiene miedo?** Cancela la reunión y ofrece apoyo por separado. Hasta para enviar una disculpa a través de otra persona hace falta el consentimiento de quien la recibirá.
+### 2. ¿Puede el círculo sustituir a un tribunal?
 
-**¿Qué hago si el acuerdo me parece injusto?** Describe la presión, la información omitida o los nuevos hechos. Dispones de 14 días para reclamar y el consejo de 7 para revisar el caso.
+Puede acordar quién sustituye una herramienta. No puede imponer una pena ni decidir sobre responsabilidad penal.
 
-**¿Y si una persona es jefa de la otra?** Pide a un mediador externo que hable con cada una en privado. Si negarse puede poner en peligro el empleo o hay temor a represalias, no organices el círculo. Si hay consentimiento libre, ofrece el primer turno al empleado y registra compromisos verificables de quien lo dirige.
+### 3. ¿Y si la persona afectada tiene miedo?
+
+Cancela la reunión y ofrece apoyo por separado. Hasta para enviar una disculpa a través de otra persona hace falta el consentimiento de quien la recibirá.
+
+### 4. ¿Qué hago si el acuerdo me parece injusto?
+
+Describe la presión, la información omitida o los nuevos hechos. Puedes reclamar hasta 14 días después de la reunión. El consejo dispone de 7 días para revisar el caso (apartado 7).
+
+### 5. ¿Y si una persona es jefa de la otra?
+
+Pide a un mediador externo que hable con cada una en privado. Si negarse puede poner en peligro el empleo o hay temor a represalias, no organices el círculo. Si hay consentimiento libre, ofrece el primer turno al empleado y registra compromisos verificables de quien lo dirige.
