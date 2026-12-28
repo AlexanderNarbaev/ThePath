@@ -1,0 +1,24 @@
+---
+import { getEntry, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ReviewSheet from '@/components/project/ReviewSheet.astro';
+import { getLangPaths } from '@/utils/static-paths';
+import type { Lang } from '@/constants';
+
+export const getStaticPaths = getLangPaths;
+const lang = Astro.params.lang as Lang;
+const page = await getEntry('pages', `${lang}/project`);
+if (!page) throw new Error('Нет страницы о проекте для ' + lang);
+const { Content } = await render(page);
+---
+<BaseLayout lang={lang} title={page.data.title} description={page.data.description} ogType="article">
+  <article class="reading">
+    <h1>{page.data.title}</h1>
+    <Content />
+    <ReviewSheet lang={lang} />
+  </article>
+</BaseLayout>
+<style>
+  article { max-width: 49rem; margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) 1.4rem; }
+  h1 { font: normal clamp(2.35rem, 5vw, 3.75rem)/1.07 var(--font-display); margin-bottom: 1.5rem; text-wrap: balance; }
+</style>

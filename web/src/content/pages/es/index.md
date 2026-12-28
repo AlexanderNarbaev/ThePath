@@ -1,13 +1,15 @@
 ---
 lang: es
-title: "¿A quién le dedicas tu atención?"
-description: "La Espiral de la Conciencia reúne prácticas breves para cada día y lecturas sobre ética. Dedica un minuto a un ejercicio o examina una decisión que afecta a otras personas."
+title: "¿Quién decide? ¿Quién puede objetar?"
+description: "Una familia discute sobre el uso del teléfono durante la cena. Una ciudad traslada una parada de autobús. ¿Cómo dar voz a las personas afectadas? La ética de la Espiral parte de tres prohibiciones y cuatro principios."
 ---
 
 ## ¿Por qué una espiral?
 
-Ayer, durante la cena, abriste las redes sociales sin pensarlo. Hoy te diste cuenta y dejaste el teléfono boca abajo. Quizá mañana acuerden en casa dejar los teléfonos en la entrada. La situación se repite y tu decisión puede cambiar.
+Durante la cena dejas el teléfono para escuchar a tu hijo hasta el final. Al día siguiente toda la familia acuerda dejar los teléfonos en la entrada. Una semana después tu hija te pregunta por qué ella tiene que cumplir la regla si tú sigues atendiendo llamadas del trabajo.
 
-El [Canon](/es/modules/0-canon/) relaciona los hábitos personales con la responsabilidad que tenemos hacia los demás. Si convocas una reunión a las siete de la tarde, ¿quién se queda fuera? Si decides por toda una ciudad, ¿quién puede cuestionar tu decisión?
+Vuelves a la misma pregunta desde otro ángulo. Al principio te distraía la pantalla. Ahora importa quién pone las reglas y a quién se le permiten excepciones.
 
-La Espiral tiene su propio [mito de origen](/es/modules/1-cosmology/). Puedes leerlo como una parábola o explorar los [límites de las analogías científicas](/es/modules/scientific-foundations/). No hace falta unirse a ningún grupo ni compartir las creencias religiosas de otras personas.
+El [Canon](/es/modules/0-canon/) fija límites al ejercicio del poder. La Espiral también tiene un [mito de origen](/es/modules/1-cosmology/) que puedes leer como una parábola. Personas con distintas creencias o sin religión pueden trabajar juntas.
+
+[Cómo nació la Espiral y qué queda por comprobar](/es/project/)

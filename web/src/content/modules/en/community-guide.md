@@ -31,6 +31,8 @@ If you live far apart, start with a call. See whether a quarterly visit would wo
 
 Allow about 10 minutes for the Manifesto and 20 for the Canon (Module 0). Mark one passage you'd like to discuss.
 
+For a short trial, pick one task and agree on how anyone can opt out. Open the [shift example and agreement worksheet](/en/project/#worksheet) during the meeting.
+
 ## A two-hour first meeting
 
 By the end of the meeting, decide whether you want to meet again. Attending doesn't commit you to membership. The ceremony for joining as a Follower is a separate event (Module 0).

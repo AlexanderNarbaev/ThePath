@@ -4,9 +4,9 @@ title: "Manifiesto de la Espiral de la Conciencia"
 description: "Qué límites nos ponemos y exigimos a quienes gobiernan, y cómo dar voz a las personas que vivirán con las consecuencias de una decisión."
 ---
 
-En la mesa es fácil decir que en casa todos tienen voz. Cuesta más dejar el teléfono cuando tu hijo intenta explicarte por tercera vez por qué le da miedo ir a la escuela. Y cuesta aún más dejar que lo que te diga cambie una decisión que ya habías tomado por él.
+Imagina que la ciudad ha trasladado una parada de autobús. El trayecto ahora dura dos minutos menos. Una vecina que lleva un cochecito de bebé tiene que dar un rodeo para evitar las escaleras. El informe municipal no cuenta los diez minutos más que tarda en llegar a pie.
 
-A eso lo llamamos la Espiral. Volvemos a encontrarnos ante la misma elección. Esta vez sabemos qué pasó la última vez.
+Asumir la responsabilidad implica saber a quién afectará la decisión, escuchar objeciones y reparar el daño. Cuanto más poder tenemos, menos oportunidades pueden tener los demás de pedirnos cuentas.
 
 ## Qué nos une
 
@@ -35,7 +35,7 @@ Cuando hay varias opciones aceptables, cuatro principios nos ayudan a decidir d�
 
 ## Cuando la decisión afecta a otras personas
 
-Imagina que el ayuntamiento quiere trasladar una parada de autobús. Según el informe, se acortará el viaje. ¿Para quién? Recorre el nuevo trayecto con alguien que lleva a su bebé en un cochecito todos los días. Cuenta los escalones del paso subterráneo. Antes de empezar las obras, explica quién escuchará las objeciones y en qué circunstancias se cambiará el plan.
+Volvamos a la parada. Antes de iniciar las obras, recorre el camino desde el portal hasta el autobús con quienes lo usan. Si ya hay escaleras, indica quién recibirá las objeciones y cuándo responderá. Tras los cambios, vuelve a medir el trayecto completo. Volver a examinar las consecuencias de una decisión da sentido a la Espiral.
 
 También pedimos a la policía, al ejército y a los tribunales que respondan por sus actos. Según el Canon, quien ejerce una función pública debe rechazar toda orden que infrinja cualquiera de las tres prohibiciones. Un gobierno que las vulnera sistemáticamente pierde el derecho moral a exigir obediencia. Esta es la postura ética de la Espiral. La valoración jurídica depende de cada caso.
 
@@ -43,7 +43,7 @@ Defendemos la participación ciudadana pacífica, las decisiones transparentes y
 
 ## Tres minutos para hoy
 
-**Por la mañana**, elige una acción. «Después de cenar le preguntaré a mi hijo qué pasó en la escuela y lo escucharé hasta el final».
+**Por la mañana**, elige una acción. «Hoy acompañaré a mi vecina a la parada del autobús».
 
 **Antes de usar una pantalla**, di para qué la necesitas. Si tomaste el teléfono por costumbre, déjalo a un lado cinco minutos.
 

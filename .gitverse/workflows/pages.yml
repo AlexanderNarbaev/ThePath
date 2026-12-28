@@ -24,6 +24,8 @@ jobs:
         working-directory: web
         env:
           BASE_PATH: /thepath
+          SITE_URL: https://alexandrnarbaev.gitverse.site
+          PUBLIC_WEB3FORMS_KEY: 35bd2f30-526a-416a-84c7-14c4436477fe
 
       - name: Upload pages artifact
         uses: actions/upload-pages-artifact@v1
