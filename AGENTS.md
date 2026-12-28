@@ -136,3 +136,9 @@ npm run preview    # предпросмотр собранного сайта
 - Пароли в `infra/docker-compose.yml` — только значения по умолчанию для локальной разработки; реальные значения передаются через env (`PG_PASSWORD`, `MONGO_PASSWORD`, `MINIO_PASSWORD`).
 - Сайт статический, бэкенда и пользовательских данных нет; форма контактов — через внешний Web3Forms.
 - Файл `SECURITY` в корне пуст — политика безопасности не оформлена.
+
+## AI Dev Tools (via opencode_initializer)
+- DevoxxGenie (JetBrains, Apache 2.0) — local LLMs, RAG, MCP
+- Cline (VS Code+JetBrains, Apache 2.0) — AI agent, Ollama
+- Tabby (VS Code+JetBrains, Apache 2.0) — self-hosted completion
+- Aider (CLI, Apache 2.0) — git-aware edits
