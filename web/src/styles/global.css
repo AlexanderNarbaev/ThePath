@@ -65,7 +65,7 @@
 [data-theme="light"] .btn-secondary:hover { background: rgba(139, 105, 20, 0.1); }
 
 @layer base {
-  html { scroll-behavior: smooth; font-size: 16px; }
+  html { overflow-wrap: anywhere; scroll-behavior: smooth; font-size: 16px; }
   body {
     font-family: var(--font-body);
     line-height: 1.8;
@@ -79,14 +79,14 @@
   a { color: var(--color-gold); text-decoration: none; transition: color 0.2s; }
   a:hover { color: var(--color-gold-hover); }
   blockquote {
-    border-left: 3px solid var(--color-gold);
+    border-inline-start: 3px solid var(--color-gold);
     padding: 0.5rem 1.5rem;
     margin: 1.5rem 0;
     font-style: italic;
   color: var(--color-text-secondary);
   }
   table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.9rem; }
-  th, td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid var(--color-border); }
+  th, td { padding: 0.75rem 1rem; text-align: start; border-bottom: 1px solid var(--color-border); }
   th { font-weight: 600; background: var(--color-bg-secondary); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
   code {
     font-family: var(--font-mono);
@@ -247,7 +247,7 @@
 .ethical-compass h3 { margin: 0 0 0.75rem; font-size: 1rem; }
 .ec-text { font-size: 0.9rem; color: var(--color-text-secondary); margin-bottom: 1rem; line-height: 1.5; }
 .ec-options { display: flex; flex-direction: column; gap: 0.5rem; }
-.ec-btn { padding: 0.6rem 1rem; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-bg-secondary); color: var(--color-text-primary); cursor: pointer; font-size: 0.85rem; text-align: left; transition: all 0.2s; min-height: 44px; }
+.ec-btn { padding: 0.6rem 1rem; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-bg-secondary); color: var(--color-text-primary); cursor: pointer; font-size: 0.85rem; text-align: start; transition: all 0.2s; min-height: 44px; }
 .ec-btn:hover { border-color: var(--color-gold); background: rgba(230,193,123,0.1); color: var(--color-gold); }
 .ec-reset { padding: 0.5rem 1rem; border: none; background: transparent; color: var(--color-gold); cursor: pointer; font-size: 0.85rem; margin-top: 0.75rem; }
 
@@ -269,7 +269,7 @@
   h1 { font-size: 18pt; }
   h2 { font-size: 14pt; color: #000; }
   h3 { font-size: 12pt; }
-  blockquote { border-left: 2px solid #999; }
+  blockquote { border-inline-start: 2px solid #999; }
   table { border: 1px solid #999; }
   th, td { border: 1px solid #999; }
   .prose h2 { border-bottom: 1px solid #999; }
@@ -297,8 +297,13 @@
 [data-theme="light"] :is(.btn-primary, .btn-primary:hover, .path-tab.active, .skip-link) { color: white; }
 .btn-primary { font-family: var(--font-body); font-size: .95rem; }
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html { overflow-wrap: anywhere; scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
 }
 .prose .task-list-item { list-style: none; margin-inline-start: -1.4em; }
-.prose .task-list-item input[type="checkbox"] { width: 1.1em; height: 1.1em; vertical-align: -0.14em; accent-color: var(--color-gold); cursor: pointer; margin-right: .25rem; }
+.prose .task-list-item input[type="checkbox"] { width: 1.1em; height: 1.1em; vertical-align: -0.14em; accent-color: var(--color-gold); cursor: pointer; margin-inline-end: .25rem; }
+
+:lang(ar), :lang(hi) { letter-spacing: normal !important; }
+html:is(:lang(ar), :lang(hi)) :is(h1, h2, h3) { line-height: 1.45; }
+:dir(rtl) :is(.sim-option, .search-result, input, textarea) { text-align: start; }
+:dir(rtl) input[type="email"] { direction: ltr; }

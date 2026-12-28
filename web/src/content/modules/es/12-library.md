@@ -12,6 +12,14 @@ version: "1.1"
 
 Los autores de esta biblioteca discrepan entre sí y también con la Espiral. Los números al final de cada entrada indican en qué módulos puedes encontrar temas para debatir. La sección 20 propone tres rutas de lectura.
 
+**Cómo poner a prueba un argumento convincente**
+
+En el capítulo III de El Estado y la revolución, Lenin trata el derecho a revocar cargos. Ponlo a prueba en tu consejo. ¿Quién convoca la asamblea si quien la preside se niega a incluir su propia revocación en el orden del día? Los estatutos deben prever otra vía.
+
+Compara el discurso de Stalin a los dirigentes de la industria en 1931, el informe de Jrushchov sobre el culto a la personalidad en 1956 y los documentos sobre el trabajo forzoso. Separa las promesas de los resultados. ¿A quién convenía cada explicación? ¿Qué cuentan quienes pagaron con su trabajo?
+
+Al leer La ciencia de vencer de Suvórov, fíjate en la necesidad de entender la propia tarea. Supón que un subordinado detecta antes un error. ¿Quién tiene tiempo y autoridad para detener una acción peligrosa?
+
 ## 1. Fundamentos de filosofía y ética
 
 - **Platón. La República.** ¿Qué es la justicia, cómo sería una sociedad ideal y qué papel tendría el conocimiento en su gobierno? *Módulos 0 y 8.*
@@ -192,7 +200,7 @@ Los autores de esta biblioteca discrepan entre sí y también con la Espiral. Lo
 
 - **Nikolái Fiódorov. Filosofía de la causa común.** La regulación de la naturaleza y la resurrección de los antepasados como proyecto colectivo de la humanidad. *Módulo 0.*
 
-- **Konstantín Tsiolkovski. Sueños de la Tierra y el cielo.** La expansión por el espacio como una necesidad de la evolución. *Módulos 0 y 13.*
+- **Konstantín Tsiolkovski. Sueños de la Tierra y el cielo y los efectos de la gravitación universal**. ¿Cómo cambiaría la vida cotidiana en un mundo con otra gravedad? *Módulos 0, 13.*
 
 - **Vladímir Vernadski. La biosfera y la noosfera.** El paso de la biosfera a la esfera de la razón. *Módulo 0.*
 

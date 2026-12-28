@@ -33,6 +33,7 @@ const moduleCards = modules.map((m) => ({
     <h1>{t('map.title', lang)}</h1>
     <PathTracker lang={lang} client:visible />
     <div class="map-text prose"><Content /></div>
+    <a href={base + "/" + lang + "/treatise/"}>{t("treatise.contents", lang)} ↗</a>
 
     <section class="map-section">
       <h2>{t('map.modules', lang)}</h2>

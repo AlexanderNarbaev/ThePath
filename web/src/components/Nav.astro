@@ -24,6 +24,7 @@ const langPath = `/${lang}`;
     <div class="nav-links" id="nav-menu">
       <a href={`${base}${langPath}/start/`} class:list={['nav-link', { active: currentPath.includes('/start') }]}>{t('nav.start', lang)}</a>
       <a href={`${base}${langPath}/manifesto/`} class:list={['nav-link', { active: currentPath.includes('/manifesto') }]}>{t('nav.manifesto', lang)}</a>
+      <a href={`${base}${langPath}/treatise/`} class:list={['nav-link', { active: currentPath.includes('/treatise/') }]}>{t('nav.treatise', lang)}</a>
       <a href={`${base}${langPath}/map/`} class:list={['nav-link', { active: currentPath.includes('/map') }]}>{t('nav.map', lang)}</a>
       <a href={`${base}${langPath}/questions/`} class:list={['nav-link', { active: currentPath.includes('/questions') }]}>{t('nav.questions', lang)}</a>
       <a href={`${base}${langPath}/community/`} class:list={['nav-link', { active: currentPath.includes('/community') }]}>{t('nav.community', lang)}</a>
@@ -74,12 +75,12 @@ const langPath = `/${lang}`;
   .nav-link.active { color: var(--color-accent); font-weight: 600; }
   .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 0.25rem; }
   .nav-toggle span { display: block; width: 22px; height: 2px; margin: 5px 0; background: var(--color-text-primary); border-radius: 2px; }
-  @media (min-width: 1051px) and (max-width: 1180px) {
+  @media (min-width: 1161px) and (max-width: 1360px) {
     .nav-link { padding-inline: 0.45rem; }
     .nav-inner { padding-inline: 1rem; }
   }
-  @media (max-width: 1050px) {
-    .nav-controls { margin-left: auto; gap: 0.5rem; }
+  @media (max-width: 1160px) {
+    .nav-controls { margin-inline-start: auto; gap: 0.5rem; }
     .nav-inner { gap: 0.75rem; padding-inline: 1rem; }
     .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--color-nav-bg); flex-direction: column; padding: 1rem; border-bottom: 1px solid var(--color-border); gap: 0.5rem; align-items: stretch; z-index: 50; overflow-y: auto; max-height: calc(100dvh - 60px); }
     .nav-links.open { display: flex; }

@@ -12,7 +12,7 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1] / "web" / "dist"
 BASE = os.getenv("BASE_PATH", "/ThePath").rstrip("/")
 ORIGIN = os.getenv("SITE_URL", "https://alexandernarbaev.github.io").rstrip("/")
-LANGS = {"ru", "en", "es"}
+LANGS = {"ru", "en", "es", "fr", "de", "pt", "zh", "ar", "hi"}
 COUNTER = "thepath-gitverse" if BASE == "/thepath" else "alex-narbaev"
 errors = []
 pages = {}
@@ -26,6 +26,10 @@ class Page(HTMLParser):
         self.ids = set()
         self.lang = self.canonical = None
         self.h1 = 0
+        self.direction = self.original = None
+        self.in_note = self.in_reading = False
+        self.chapters = []
+        self.contents = []
         self.article = []
         self.prose_depth = 0
         markup = file.read_text(encoding="utf-8")
@@ -53,6 +57,18 @@ class Page(HTMLParser):
                 self.article[-1]["checkbox"] += 1
         if tag == "html":
             self.lang = attrs.get("lang")
+            self.direction = attrs.get("dir")
+        if tag == "p" and "translation-note" in (attrs.get("class") or "").split():
+            self.in_note = True
+        if self.in_note and tag == "a" and attrs.get("hreflang") == "ru":
+            self.original = attrs.get("href")
+        if tag == "article" and "reading" in (attrs.get("class") or "").split():
+            self.in_reading = True
+        if self.in_reading:
+            if tag == "h2":
+                self.chapters.append(attrs.get("id"))
+            if tag == "a" and (attrs.get("href") or "").startswith("#"):
+                self.contents.append(unquote(attrs["href"][1:]))
         if tag == "h1":
             self.h1 += 1
         if "id" in attrs:
@@ -70,6 +86,10 @@ class Page(HTMLParser):
                 self.links.append(ref)
 
     def handle_endtag(self, tag):
+        if tag == "p":
+            self.in_note = False
+        if tag == "article":
+            self.in_reading = False
         if tag == "div" and self.prose_depth:
             self.prose_depth -= 1
 
@@ -90,6 +110,12 @@ for path, page in pages.items():
         lang, _, rest = relative.partition("/")
         if lang not in LANGS or page.lang != lang or page.h1 != 1:
             errors.append(f"{path} lang={page.lang}, h1={page.h1}")
+        if page.direction != ("rtl" if lang == "ar" else "ltr"):
+            errors.append(f"{path} — неверное направление письма")
+        if lang != "ru" and page.original != f"{BASE}/ru/{rest}":
+            errors.append(f"{path} — нет пометки перевода со ссылкой на оригинал")
+        if rest == "treatise/" and (len(set(page.chapters)) != 13 or page.chapters != page.contents):
+            errors.append(f"{path} — оглавление должно вести ко всем 13 главам по порядку")
         if page.canonical != path or page.alternates != {
             code: f"{BASE}/{code}/{rest}" for code in LANGS
         }:
@@ -148,10 +174,14 @@ for item in ElementTree.parse(ROOT / "rss.xml").findall(".//item/link"):
 
 for lang in sorted(LANGS):
     index = json.loads((ROOT / f"search-index-{lang}.json").read_text(encoding="utf-8"))
-    if len(index) != 17 or {entry["number"] for entry in index} != {*range(15), 98, 99}:
+    articles = {entry["slug"] for entry in index if entry["number"] is None}
+    if articles != {"treatise", "map", "manifesto", "project"}:
+        errors.append(f"{lang} — нет ключевых статей в поиске")
+    if len(index) != 21 or {entry["number"] for entry in index} != {*range(15), 98, 99, None}:
         errors.append(f"{lang} — состав поискового индекса")
     for entry in index:
-        route = f"{BASE}/{lang}/modules/{entry['slug']}/"
+        prefix = "" if entry["number"] is None else "modules/"
+        route = f"{BASE}/{lang}/{prefix}{entry['slug']}/"
         if route not in pages or not entry["text"].strip():
             errors.append(f"{route} — нет страницы или текста в поиске")
 

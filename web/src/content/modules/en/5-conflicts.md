@@ -184,6 +184,8 @@ Expulsion is a last resort. It ends membership and the rights that come with it.
 3. If doubts remain, a general assembly meets within three days to hear testimony and the member's defence. Expulsion requires two thirds of the votes of members present.
 4. At either stage, the member may choose another member to speak in their defence. They may appeal to the community's civic assembly, if it has one, or to external arbitration.
 
+While checking the facts, separate shifts or temporarily restrict access to a place of danger. Set a time for review and name a reviewer. Complainants and parties to the dispute cannot judge the case. A two-thirds vote is needed to establish the breach. Once confirmed, expulsion takes effect immediately without a second vote on the member’s merits. If evidence falls short, record what remains unproven. If a mistaken decision is reversed, restore the person’s rights and correct the record with everyone who received the earlier notice.
+
 ### 8.3. Other grounds for expulsion
 
 1. The council, the Circle coordinator or a group representing at least 10% of the members may propose expulsion.

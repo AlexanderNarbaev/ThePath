@@ -6,7 +6,7 @@ import { paths } from '@/i18n/paths';
 export const GET: APIRoute = ({ site }) => {
   const base = `${site?.origin ?? SITE_URL}${BASE_PATH}`;
   const routes = [
-    '', 'start/', 'project/', 'map/', 'manifesto/', 'glossary/', 'questions/', 'community/', 'contact/', 'simulator/',
+    '', 'start/', 'project/', 'treatise/', 'map/', 'manifesto/', 'glossary/', 'questions/', 'community/', 'contact/', 'simulator/',
     ...modules.map((mod) => `modules/${mod.slug}/`),
     ...paths.map((path) => `paths/${path.id}/`),
   ];

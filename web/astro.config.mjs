@@ -24,7 +24,7 @@ export default defineConfig({
           filter: ['a'],
           visit(node, ctx) {
             const href = node.properties?.href;
-            if (typeof href === 'string' && /^\/(ru|en|es)\//.test(href)) {
+            if (typeof href === 'string' && /^\/(ru|en|es|fr|de|pt|zh|ar|hi)\//.test(href)) {
               ctx.setProperty(node, 'href', base + href);
             }
           },
@@ -50,7 +50,7 @@ export default defineConfig({
   },
   i18n: {
     defaultLocale: 'ru',
-    locales: ['ru', 'en', 'es'],
+    locales: ['ru', 'en', 'es', 'fr', 'de', 'pt', 'zh', 'ar', 'hi'],
     routing: {
       prefixDefaultLocale: true,
     },

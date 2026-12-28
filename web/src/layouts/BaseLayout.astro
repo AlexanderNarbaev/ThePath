@@ -13,12 +13,12 @@ const siteName = t('site.name', lang);
 const pageDesc = description ?? t('hero.subtitle', lang);
 const base = BASE_PATH;
 const pageTitle = title === siteName ? title : `${title} · ${siteName}`;
-const locales: Record<Lang, string> = { ru: 'ru_RU', en: 'en_US', es: 'es_ES' };
+const locales: Record<Lang, string> = { ru: 'ru_RU', en: 'en_US', es: 'es_ES', fr: 'fr_FR', de: 'de_DE', pt: 'pt_PT', zh: 'zh_CN', ar: 'ar_AR', hi: 'hi_IN' };
 const ogImage = new URL(`${base}/og-image-${lang}.svg`, Astro.url).href;
 ---
 
 <!doctype html>
-<html lang={lang} data-theme="dark">
+<html lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'} data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />

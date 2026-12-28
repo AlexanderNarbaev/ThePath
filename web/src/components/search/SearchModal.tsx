@@ -5,12 +5,14 @@ import { t, type Lang } from '@/i18n/ui';
 import { BASE_PATH } from '@/constants';
 
 interface Props { lang: Lang; }
-interface Result { slug: string; num: number; title: string; snippet?: string; }
-interface IndexEntry { slug: string; number: number; title: string; text: string; }
+interface Result { slug: string; num: number | null; title: string; snippet?: string; }
+interface IndexEntry { slug: string; number: number | null; title: string; text: string; }
 
 // В испанском ищем «ética» и по «etica». Ñ и N остаются разными буквами.
 function normalize(text: string, lang: Lang): string {
   const lower = text.toLocaleLowerCase(lang);
+  if (['fr', 'de', 'pt'].includes(lang)) return lower.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  if (lang === 'ar') return lower.replace(/[\u0640\u064b-\u065f]/g, '');
   return lang === 'es' ? lower.normalize('NFD').replace(/[\u0301\u0308]/g, '').normalize('NFC') : lower;
 }
 
@@ -102,8 +104,8 @@ export default function SearchModal({ lang }: Props) {
                 <p class="search-empty">{t(index === null ? 'search.loading' : 'search.empty', lang)}</p>
               )}
               {results.map((r) => (
-                <a key={r.slug} href={`${BASE_PATH}/${lang}/modules/${r.slug}/`} class="search-result" onClick={() => setOpen(false)}>
-                  <span class="search-result-num">{r.num < 15 ? r.num : '§'}</span>
+                <a key={r.slug} href={`${BASE_PATH}/${lang}/${r.num === null ? '' : 'modules/'}${r.slug}/`} class="search-result" onClick={() => setOpen(false)}>
+                  <span class="search-result-num">{r.num !== null && r.num < 15 ? r.num : '§'}</span>
                   <span class="search-result-body">
                     <span>{r.title}</span>
                     {r.snippet && <span class="search-snippet">{r.snippet}</span>}

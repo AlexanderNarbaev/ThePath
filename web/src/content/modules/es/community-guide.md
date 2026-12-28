@@ -35,6 +35,8 @@ Para una primera prueba, elijan una tarea y acuerden cómo podrá retirarse cada
 
 ## Primera reunión de dos horas
 
+La primera reunión y el ingreso sencillo duran dos horas cada uno. Son encuentros distintos. Las visitas pueden escuchar, omitir las prácticas y marcharse. Para ser Seguidor, la persona se informa de sus derechos y deberes, plantea sus dudas y pronuncia libremente las Palabras de elección. Dale tiempo si duda. Ni el silencio ni prestar o recibir ayuda convierten a nadie en miembro.
+
 Al terminar, decidan si quieren volver a verse. La asistencia no implica ingresar como miembro. La ceremonia de ingreso como Seguidor se organiza por separado.
 
 ### Propuesta de agenda
@@ -52,7 +54,7 @@ Lean en voz alta los tres primeros apartados del Canon, con los dos axiomas, las
 Dediquen unos 13 minutos a cada ronda. Responder es voluntario.
 
 - ¿Qué te resultó evidente o cercano?
-- ¿Qué te pareció dudoso, confuso o contradictorio? Aunque las prohibiciones son límites del Canon, podemos discrepar sobre cómo interpretarlas.
+- ¿Qué te parece discutible? Puedes cuestionar tanto las prohibiciones como su interpretación. Pon un ejemplo. ¿A quién podría perjudicar la decisión? Nadie puede suspender una prohibición por votación en esta reunión.
 - ¿Qué te preocupa? «¿Podría convertirse en una secta?», «¿Es compatible con mi fe?» o «¿Es arriesgado reunirse donde vivimos?».
 
 Si se acaba el tiempo, anoten una pregunta pendiente para la próxima vez.

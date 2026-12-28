@@ -12,4 +12,4 @@ You’ve come back to the same question from a different angle. At first the scr
 
 The [Canon](/en/modules/0-canon/) sets limits on the use of power. The Spiral also has an [origin story](/en/modules/1-cosmology/) you can read as a parable. People of any faith or none can work together.
 
-[How the Spiral began and what remains to be tested](/en/project/)
+[Treatise. What is progress for?](/en/treatise/) · [Making a decision together](/en/project/)

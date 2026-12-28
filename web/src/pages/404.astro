@@ -23,6 +23,7 @@ const titles = Object.fromEntries(LOCALES.map((lang) => [lang, t('404.title', la
       const code = relative.split('/')[1];
       const locale = Object.hasOwn(titles, code) ? code : 'ru';
       document.documentElement.lang = locale;
+      document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
       document.title = '404 · ' + titles[locale];
       if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
     </script>

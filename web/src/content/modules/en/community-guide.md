@@ -35,6 +35,8 @@ For a short trial, pick one task and agree on how anyone can opt out. Open the [
 
 ## A two-hour first meeting
 
+The introductory meeting and the joining ceremony each take two hours. They are separate occasions. Guests may listen, skip the exercises and leave. To become a Follower, a person learns about rights and duties, asks questions and freely speaks the Words of Choice. Allow time for doubts. Silence, helping out or receiving help never makes someone a member.
+
 By the end of the meeting, decide whether you want to meet again. Attending doesn't commit you to membership. The ceremony for joining as a Follower is a separate event (Module 0).
 
 ### Agenda Template
@@ -57,7 +59,7 @@ Take turns reading the first three sections of the Canon aloud. They cover the t
 Three rounds of ~13 minutes. The facilitator asks questions — everyone answers voluntarily:
 
 - **Round 1: What resonated?** Which axiom, prohibition, or principle triggered an inner "yes"? What felt self-evident?
-- **Round 2: What raises questions?** What seemed debatable, unclear, contradictory? Disagreeing is allowed — that's normal. Prohibitions are not debated (they are red lines), but their *understanding* is.
+- **Round 2. What do you question?** You can challenge the prohibitions themselves and the way we interpret them. Give an example. Who could suffer from the proposed decision? Nobody at this meeting can vote to suspend a prohibition.
 - **Round 3: What scares you?** Is there anything in the Spiral that causes anxiety? For example: "Could this become a cult?", "How does this fit with my faith?", "Is this risky under the current regime?"
 
 If you run out of time, jot down an open question for next time.

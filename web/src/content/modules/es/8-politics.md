@@ -35,7 +35,7 @@ La Espiral propone distintos procedimientos para la comunidad y el Estado. En un
 
 En la sociocracia, cada círculo tiene tareas propias. Sus integrantes buscan una decisión a la que nadie tenga objeciones fundadas.
 
-- El círculo de base, o asamblea general, reúne a todos los miembros. Aprueba los estatutos y fija los objetivos comunes.
+- La asamblea general o círculo de base reúne a todos los miembros de pleno derecho. Aprueba los estatutos y fija los objetivos comunes. Cada Seguidor y cada Practicante tiene un voto. Las visitas y los Simpatizantes pueden intervenir en las reuniones abiertas. Debatir en la Asamblea de la Razón por sí solo no modifica los estatutos.
 - Los círculos operativos se encargan de proyectos concretos, como el huerto o el taller.
 - El círculo de mentores apoya a los miembros y cuida la calidad de las prácticas.
 - El círculo de coordinadores organiza el trabajo entre los grupos.

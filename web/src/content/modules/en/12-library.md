@@ -12,6 +12,14 @@ For a discussion of who runs the workshop, try Elinor Ostrom's *Governing the Co
 
 These authors disagree with one another and with the Spiral. Module numbers at the end of each entry suggest topics for discussion. Section 20 offers three reading paths.
 
+**How to test a powerful argument**
+
+In Chapter III of The State and Revolution, Lenin discusses the right to recall officials. Test that right on your council. Who calls a meeting if the chair refuses to put their own recall on the agenda? The charter needs a second way to convene it.
+
+Compare Stalin’s speech to business executives in 1931, Khrushchev’s report on the cult of personality in 1956 and records of forced labour. Separate promises from results. Who benefited from each explanation? What do the people whose labour paid for the result say?
+
+In Suvorov’s The Science of Victory, consider the importance of understanding one’s task. Suppose a subordinate spots an error before the commander. Who has the time and authority to stop a dangerous action?
+
 ## Section 1. Philosophy and ethics
 
 - **Plato. "The Republic"**. A classic inquiry into justice, the nature of the ideal society, and the role of knowledge in governance. *Modules 0, 8.*
@@ -188,11 +196,11 @@ These authors disagree with one another and with the Spiral. Module numbers at t
 
 ## Section 15. Russian philosophy
 
-- **Alexei Khomyakov (articles and letters, collection "On the Old and the New")**. The philosophy of sobornost as free unity in love. *Modules 8, 11.*
+- **Alexei Khomyakov. On the Old and the New, and selected letters**. The philosophy of sobornost as free unity in love. *Modules 8, 11.*
 
 - **Nikolai Fyodorov. "The Philosophy of the Common Task"**. The idea of the regulation of nature and the resurrection of ancestors as a collective project of humanity. *Module 0.*
 
-- **Konstantin Tsiolkovsky. "Dreams of Earth and Sky"**. Cosmic expansion as a necessity of evolution. *Modules 0, 13.*
+- **Konstantin Tsiolkovsky. Dreams of Earth and Sky and the Effects of Universal Gravitation**. How might ordinary life change in a world with different gravity? *Modules 0, 13.*
 
 - **Vladimir Vernadsky. "The Biosphere and the Noosphere"**. The teaching on the transition of the biosphere into the sphere of reason. *Module 0.*
 

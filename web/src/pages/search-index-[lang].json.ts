@@ -38,7 +38,12 @@ export const GET: APIRoute = async ({ params }) => {
       text: stripMarkdown(e.body ?? ''),
     };
   });
-  return new Response(JSON.stringify(index), {
+  const pages = await getCollection('pages', e => e.data.lang === lang && e.id !== lang);
+  const readings = pages.map(e => ({
+    slug: e.id.split('/').pop(), number: null, title: e.data.title,
+    text: e.data.title + ' ' + stripMarkdown(e.body ?? ''),
+  }));
+  return new Response(JSON.stringify([...readings, ...index]), {
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
   });
 };

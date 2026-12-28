@@ -1,4 +1,5 @@
 ---
+import { t } from '@/i18n/ui';
 import { BASE_PATH, type Lang } from '@/constants';
 import { home } from '@/i18n/home';
 
@@ -14,6 +15,7 @@ const copy = home[lang];
     <p class="lead">{description}</p>
     <div class="actions">
       <a class="btn-primary" href="#practices">{copy.start}</a>
+      <a class="reading-link" href={BASE_PATH + '/' + lang + '/treatise/'}>{t('nav.treatise', lang)} <span aria-hidden="true">↗</span></a>
       <a class="reading-link" href={BASE_PATH + '/' + lang + '/manifesto/'}>{copy.read} <span aria-hidden="true">↗</span></a>
     </div>
   </div>

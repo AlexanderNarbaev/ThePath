@@ -3,7 +3,7 @@
 **Моральный компас для человека, гражданина и власти.**
 Здесь собраны практики для повседневной жизни, способы договариваться и предложения о том, как устроить общину и ограничить власть. Начните с [Манифеста](docs/Manifesto.md) или выберите вопрос на [Карте](docs/Map.md).
 
-[Как возникла Спираль](web/src/content/pages/ru/project.md) объясняет замысел, роль ИИ в подготовке текстов и статус предложений. Для первой встречи на сайте есть [лист договорённости](https://alexandernarbaev.github.io/ThePath/ru/project/#worksheet). Можно сохранить его пустым или заполнить вместе.
+[Ради чего идти вперёд](web/src/content/pages/ru/treatise.md) — трактат в тринадцати главах. Как поступить, если можно спасти только один берег? Сколько стоит согласие, когда за отказ грозит потеря дома? Кто вправе простить обидчика? Для первой встречи на сайте есть [лист договорённости](https://alexandernarbaev.github.io/ThePath/ru/project/#worksheet). Можно сохранить его пустым или заполнить вместе.
 
 ## Три запрета
 
@@ -41,7 +41,9 @@
 
 ## Сайт
 
-[Русский](https://alexandernarbaev.github.io/ThePath/ru/) · [English](https://alexandernarbaev.github.io/ThePath/en/) · [Español](https://alexandernarbaev.github.io/ThePath/es/)
+[Русский](https://alexandernarbaev.github.io/ThePath/ru/) · [English](https://alexandernarbaev.github.io/ThePath/en/) · [Español](https://alexandernarbaev.github.io/ThePath/es/) · [Français](https://alexandernarbaev.github.io/ThePath/fr/) · [Deutsch](https://alexandernarbaev.github.io/ThePath/de/) · [Português](https://alexandernarbaev.github.io/ThePath/pt/) · [中文](https://alexandernarbaev.github.io/ThePath/zh/) · [العربية](https://alexandernarbaev.github.io/ThePath/ar/) · [हिन्दी](https://alexandernarbaev.github.io/ThePath/hi/)
+
+[Зеркало на GitVerse](https://alexandrnarbaev.gitverse.site/thepath/ru/). Восемь переводов опубликованы для предварительного чтения. Исправления можно предложить через форму на странице «Контакты».
 
 ## Разработка
 
