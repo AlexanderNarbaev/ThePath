@@ -5,7 +5,14 @@ import { satteri } from '@astrojs/markdown-satteri';
 
 const base = (process.env.BASE_PATH || '/ThePath').replace(/\/$/, '');
 
+// GitVerse Pages ограничивает имена файлов. У динамического маршрута Astro
+// стандартное имя стиля может содержать две точки подряд.
+const mirror = base === '/thepath';
+const assetFileNames = 'assets/style-[hash][extname]';
+const jsFile = ({ name }) => 'assets/' + name.replace(/[^a-zA-Z0-9_-]/g, '-') + '-[hash].js';
+
 export default defineConfig({
+  build: { assets: mirror ? 'assets' : '_astro' },
   site: process.env.SITE_URL || 'https://alexandernarbaev.github.io',
   base: base || '/',
   // В статьях храним ссылки от корня сайта. Префикс задаёт площадка публикации.
@@ -28,6 +35,18 @@ export default defineConfig({
   integrations: [preact()],
   vite: {
     plugins: [tailwindcss()],
+    ...(mirror && {
+      build: { rolldownOptions: { output: { assetFileNames } } },
+      environments: {
+        client: {
+          build: {
+            rolldownOptions: {
+              output: { entryFileNames: jsFile, chunkFileNames: jsFile, assetFileNames },
+            },
+          },
+        },
+      },
+    }),
   },
   i18n: {
     defaultLocale: 'ru',

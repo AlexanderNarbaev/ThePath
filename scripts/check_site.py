@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -66,6 +67,12 @@ class Page(HTMLParser):
         if tag == "div" and self.prose_depth:
             self.prose_depth -= 1
 
+
+if BASE == "/thepath":
+    for file in ROOT.rglob("*"):
+        pattern = r"[a-zA-Z0-9][a-zA-Z0-9_-]*" + (r"\.[a-zA-Z0-9]+" if file.is_file() else "")
+        if not re.fullmatch(pattern, file.name):
+            errors.append(f"Неподходящее имя для GitVerse Pages → {file.relative_to(ROOT)}")
 
 for file in ROOT.rglob("*.html"):
     path = BASE + "/" + file.relative_to(ROOT).as_posix().removesuffix("index.html")
