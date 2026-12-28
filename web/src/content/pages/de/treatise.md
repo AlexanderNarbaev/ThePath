@@ -40,7 +40,7 @@ Der Enkel hört auf, gelungene Stiche zu zählen, und merkt, wie müde Oma ist. 
 
 ## 2. Woher kommt die Pflicht?
 
-Abschnitt 1 des [Kanons](/de/modules/0-canon/) stellt zwei Aussagen nebeneinander. Unser Handeln hat Folgen. Die Zukunft ist nicht vorherbestimmt. Auch wer an Vorherbestimmung glaubt, kann überzeugt sein, dass die Ernte davon abhängt, ob er das Korn aussät. Wir können gemeinsam aufs Feld gehen und weiter über das zweite Axiom streiten.
+Abschnitt 1 des [Kanons](/de/modules/0-canon/) stellt zwei Aussagen nebeneinander. Unser Handeln hat Folgen. Wir können die Zukunft mitgestalten. Auch wer an Vorherbestimmung glaubt, kann überzeugt sein, dass die Ernte davon abhängt, ob er das Korn aussät. Wir können gemeinsam aufs Feld gehen und weiter über das Schicksal streiten.
 
 Aus diesen beiden Annahmen folgt noch keine Pflicht, das Leben eines anderen Menschen zu schützen. Auch ein gerissener Tyrann kann Folgen vorhersehen. Hier treffen wir eine moralische Entscheidung. **Der Schmerz eines anderen Menschen ist für denjenigen, der ihn spürt, von Bedeutung. Ich habe keinen Grund, diesen Schmerz außer Acht zu lassen, nur weil ich ihn nicht selbst spüre.**
 
@@ -82,12 +82,12 @@ Was aber, wenn der Hirte schon beschuldigt wird? Um ihn zu entlasten, sage ich, 
 
 **Angenommen, durch Folter ließe sich mit Sicherheit eine Stadt retten.** Nehmen wir das Gedankenexperiment beim Wort. Dann hat die Weigerung einen furchtbaren Preis. Trotzdem verweigern wir einem Menschen das Recht, einen anderen zu foltern. Hier verläuft eine Grenze unserer Ethik. Wer konsequent den größtmöglichen Gesamtnutzen anstrebt, mag uns widersprechen. In einer wirklichen Stadt stellt sich noch eine weitere Frage. Wer bekommt die Macht, eine Vermutung zur Gewissheit zu erklären, und wie kann ein Gefangener dem widersprechen?
 
-In den Antworten auf häufige Fragen am Ende des Kerntexts des Kanons findet sich [das Argument, aus den drei Verboten ließen sich alle weiteren moralischen Pflichten ableiten](/de/modules/0-canon/#canon-limits). Nehmen wir ein Versprechen. Ich habe meiner Nachbarin zugesagt, um sieben ihre Blumen zu gießen. Dann habe ich es mir anders überlegt und ihr nicht Bescheid gesagt. Ich habe niemanden getötet, gefoltert oder versklavt. Die Blumen haben die Hitze überstanden. Warum schulde ich ihr eine Entschuldigung? Ich selbst habe ihr Grund gegeben, sich auf mich zu verlassen. Wer sagt, Täuschung töte Vertrauen, beschreibt, wie es sich anfühlt, im Stich gelassen zu werden. Aus dem Verbot zu töten lässt sich mit dieser Metapher keine Pflicht ableiten, sein Wort zu halten.
+Erfassen die [drei Verbote des Kanons](/de/modules/0-canon/#canon-limits) alles, was wir einander schulden? Nehmen wir ein Versprechen. Ich habe meiner Nachbarin zugesagt, um sieben ihre Blumen zu gießen. Dann habe ich es mir anders überlegt und ihr nicht Bescheid gesagt. Ich habe niemanden getötet, gefoltert oder versklavt. Die Blumen haben die Hitze überstanden. Warum schulde ich ihr eine Entschuldigung? Ich selbst habe ihr Grund gegeben, sich auf mich zu verlassen. Wer sagt, Täuschung töte Vertrauen, beschreibt, wie es sich anfühlt, im Stich gelassen zu werden. Aus dem Verbot zu töten lässt sich mit dieser Metapher keine Pflicht ableiten, sein Wort zu halten.
 
 <details class="objection" id="objection-4">
 <summary>Was, wenn die Unterdrücker bestens zusammenarbeiten?</summary>
 
-Menschenhändler können einander jahrelang vertrauen, Wort halten und die Gewinne teilen. Laut Abschnitt 2 des Kerntexts machen Verstöße gegen die Verbote dauerhafte Zusammenarbeit unmöglich. Von wessen Zusammenarbeit reden wir?
+Menschenhändler können einander jahrelang vertrauen, Wort halten und die Gewinne teilen. Begründen wir die Verbote allein mit dem Nutzen dauerhafter Zusammenarbeit, müssen wir fragen, von wessen Zusammenarbeit wir reden.
 
 Geht es um die Geschäfte der Händler, haben wir ein Gegenbeispiel. Geht es um die freiwillige Zusammenarbeit aller Betroffenen, haben wir der gefangenen Person bereits das Recht zugestanden, selbst über ihre Teilnahme zu entscheiden. Wir verteidigen dieses Recht auch um den Preis, eine stabile Ordnung zu stürzen. Aus dem Nutzen der Zusammenarbeit allein lässt es sich nicht ableiten.
 
@@ -265,11 +265,11 @@ Fragen wir diejenigen, die nicht mehr kommen, ob sie uns sagen möchten, warum. 
 Eine ehrliche Prüfung beginnt mit einer unbequemen Frage. Die Zufriedenen loben unsere Treffen. Wer unzufrieden ist, sei „noch nicht so weit“, sagen wir. Welche Antwort könnte uns dann zum Umdenken bringen? Gibt es keine, schützen wir den eigenen Standpunkt vor jeder Prüfung.
 
 <details class="objection" id="objection-15">
-<summary>Wie lässt sich über einen unveränderlichen Kanon streiten?</summary>
+<summary>Darf man den Kanon selbst infrage stellen?</summary>
 
-Wenn man jede Regel hinterfragen kann, warum soll der Kern unveränderlich sein? Und wenn man es nicht kann, worin liegt dann der Unterschied zu einem Dogma? Die Bezeichnung „Axiom“ beweist für sich genommen nichts.
+Wenn wir ein Verbot aufgeben, verändern wir die Spirale selbst. Können wir dann ernsthaft über dieses Verbot diskutieren? Was unterscheidet es von einem Dogma? Die Bezeichnung „Axiom“ beweist für sich genommen nichts.
 
-Nehmen wir das Argument aus Kapitel 4. Dass Menschenhändler zusammenarbeiten, widerlegt eine der Begründungen für das Verbot der Versklavung. Diese Begründung geben wir auf. Das Versprechen, niemanden zu versklaven, gilt weiter. Würden wir sogar die Kritik an den Begründungen verbieten, wäre das ein Dogma. Auch die Regel selbst darf man infrage stellen. Geben wir sie eines Tages auf, müssen wir ehrlich einräumen, dass wir eine andere Gemeinschaft gegründet haben. Der unveränderliche Kern legt fest, wo die Grenzen der Spirale liegen. Er garantiert nicht, dass ihre Überzeugungen wahr sind.
+Nehmen wir das Argument aus Kapitel 4. Dass Menschenhändler zusammenarbeiten, widerlegt eine der Begründungen für das Verbot der Versklavung. Diese Begründung geben wir auf. Das Versprechen, niemanden zu versklaven, gilt weiter. Würden wir sogar die Kritik an den Begründungen verbieten, wäre das ein Dogma. Auch die Regel selbst darf man infrage stellen. Geben wir sie eines Tages auf, müssen wir ehrlich einräumen, dass wir eine andere Gemeinschaft gegründet haben. Das Festhalten am Verbot markiert die Grenzen der Spirale. Es garantiert nicht, dass ihre Überzeugungen wahr sind.
 
 </details>
 

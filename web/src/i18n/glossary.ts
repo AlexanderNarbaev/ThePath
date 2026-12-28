@@ -512,41 +512,41 @@ export const terms: Record<Lang, Entry>[] = [
     ru: {
       term: 'Слова выбора',
       definition:
-        'Текст, произносимый при вступлении. Не молитва — публичное свидетельство о выборе восходящей спирали.',
+        'При вступлении в общину человек добровольно выражает свой выбор вслух или другим доступным ему способом. Текст приведён в разделе 4 Канона.',
     },
     en: {
       term: 'Words of Choice',
       definition:
-        'A public statement made when joining the community. In their own voice, people express their choice of the ascending spiral. The words have no status as a prayer.',
+        'When joining the community, each person freely expresses their choice aloud or in another way accessible to them. The text appears in section 4 of the Canon.',
     },
     es: {
       term: 'Palabras de elección',
       definition:
-        'Declaración pública que se pronuncia al ingresar en la comunidad para expresar la decisión de seguir la espiral ascendente. No tiene carácter religioso.',
+        'Al ingresar en la comunidad, expresas tu elección libremente, en voz alta o de otra forma que te resulte accesible. El texto figura en el apartado 4 del Canon.',
     },
     fr: {
       term: 'Paroles du choix',
       definition:
-        'En prononçant ces paroles lors de l’adhésion, on déclare publiquement avoir choisi la spirale ascendante. Ce texte n’a pas valeur de prière.',
+        'Lors de son entrée dans la communauté, chacun exprime librement son choix à voix haute ou par tout autre moyen qui lui est accessible. Le texte figure à la section 4 du Canon.',
     },
     de: {
       term: 'Worte der Entscheidung',
       definition:
-        'Mit diesen Worten erklärt man beim Beitritt öffentlich, dass man sich für die aufsteigende Spirale entschieden hat. Der Text hat keine Gebetsfunktion.',
+        'Beim Eintritt in die Gemeinschaft bekundet jeder Mensch die eigene Entscheidung freiwillig, mündlich oder auf eine andere ihm zugängliche Weise. Der Wortlaut steht in Abschnitt 4 des Kanons.',
     },
     pt: {
       term: 'Palavras de Escolha',
       definition:
-        'Ao dizer essas palavras na cerimônia de adesão, a pessoa declara em público que escolheu a espiral ascendente. O texto não tem caráter de oração.',
+        'Ao entrar na comunidade, cada pessoa expressa sua escolha livremente, em voz alta ou por outro meio ao seu alcance. O texto está na seção 4 do Cânone.',
     },
-    zh: { term: '选择之词', definition: '加入社群时当众说出的话，表明自己选择了上升的螺旋。这段话没有祈祷的含义。' },
+    zh: { term: '选择之词', definition: '加入社群时，每个人都出于自愿，朗读这段话或用其他适合自己的方式表达选择。全文见《螺旋准则》第4节。' },
     ar: {
       term: 'كلمات الاختيار',
-      definition: 'كلمات ينطق بها المرء عند الانضمام ليعلن اختياره اللولب الصاعد أمام الآخرين. ولا تُعَدّ صلاة.',
+      definition: 'عند الانضمام إلى الجماعة، يعبّر الشخص عن اختياره طوعًا بصوت مسموع أو بأيّ وسيلة أخرى متاحة له. يرد النص في القسم الرابع من الميثاق.',
     },
     hi: {
       term: 'चुनाव के शब्द',
-      definition: 'समुदाय से जुड़ते समय बोले जाने वाले शब्द। इनके ज़रिए व्यक्ति सबके सामने ऊपर उठता सर्पिल चुनने की बात कहता है। इनका स्वरूप प्रार्थना का नहीं है।',
+      definition: 'समुदाय में शामिल होते समय व्यक्ति अपनी मर्ज़ी से बोलकर या किसी और सुलभ तरीक़े से अपना चुनाव ज़ाहिर करता है। पूरा पाठ मूल संहिता के खंड 4 में है।',
     },
   },
   {

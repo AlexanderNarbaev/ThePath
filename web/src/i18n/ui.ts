@@ -5,7 +5,6 @@ export type { Lang };
 export const ui = {
   ru: {
     'canon.apply': 'Как применять Канон',
-    'canon.notice': 'Если короткая формула и подробное правило звучат по-разному, при решении конкретного дела руководствуйтесь разъяснениями.',
     'nav.treatise': 'Трактат',
     'treatise.contents': 'Вопросы трактата',
     'treatise.objections': 'Возражения к Спирали',
@@ -214,7 +213,6 @@ export const ui = {
   },
   en: {
     'canon.apply': 'Applying the Canon',
-    'canon.notice': 'When a short formula and a detailed rule seem to disagree, use these clarifications to decide the case at hand.',
     'nav.treatise': 'Treatise',
     'treatise.contents': 'Questions in the treatise',
     'treatise.objections': 'Objections to the Spiral',
@@ -422,7 +420,6 @@ export const ui = {
   },
   es: {
     'canon.apply': 'Cómo aplicar el Canon',
-    'canon.notice': 'Si una fórmula breve y una regla detallada parecen discrepar, usa estas aclaraciones para resolver el caso concreto.',
     'nav.treatise': 'Tratado',
     'treatise.contents': 'Preguntas del tratado',
     'treatise.objections': 'Objeciones a la Espiral',
@@ -629,7 +626,6 @@ export const ui = {
   },
   fr: {
     'canon.apply': 'Comment appliquer le Canon',
-    'canon.notice': 'Si une formule brève et une règle détaillée semblent se contredire, appuyez-vous sur ces précisions pour trancher le cas concret.',
     'nav.treatise': 'Traité',
     'treatise.contents': 'Les questions du traité',
     'treatise.objections': 'Objections à la Spirale',
@@ -836,7 +832,6 @@ export const ui = {
   },
   de: {
     'canon.apply': 'Den Kanon anwenden',
-    'canon.notice': 'Wenn eine Kurzformel und die ausführliche Regel unterschiedlich klingen, gelten für den konkreten Fall diese Erläuterungen.',
     'nav.treatise': 'Abhandlung',
     'treatise.contents': 'Fragen der Abhandlung',
     'treatise.objections': 'Einwände gegen die Spirale',
@@ -1045,7 +1040,6 @@ export const ui = {
   },
   pt: {
     'canon.apply': 'Como aplicar o Cânone',
-    'canon.notice': 'Quando uma fórmula breve e a regra detalhada parecerem divergir, use estes esclarecimentos para decidir o caso concreto.',
     'nav.treatise': 'Tratado',
     'treatise.contents': 'Questões do tratado',
     'treatise.objections': 'Objeções à Espiral',
@@ -1251,7 +1245,6 @@ export const ui = {
   },
   zh: {
     'canon.apply': '如何运用《螺旋准则》',
-    'canon.notice': '如果简短的说法与详细规则看起来有出入，处理具体事情时请以这里的说明为准。',
     'nav.treatise': '论述',
     'treatise.contents': '各章问题',
     'treatise.objections': '对螺旋理念的质疑',
@@ -1451,7 +1444,6 @@ export const ui = {
   },
   ar: {
     'canon.apply': 'كيف نطبّق الميثاق؟',
-    'canon.notice': 'إذا بدا أنّ العبارة المختصرة تختلف عن القاعدة المفصّلة، فاعتمد هذه الإيضاحات عند البتّ في الحالة المعروضة.',
     'nav.treatise': 'رسالة فلسفية',
     'treatise.contents': 'أسئلة الرسالة',
     'treatise.objections': 'اعتراضات على اللولب',
@@ -1653,7 +1645,6 @@ export const ui = {
   },
   hi: {
     'canon.apply': 'मूल संहिता को व्यवहार में कैसे अपनाएँ',
-    'canon.notice': 'अगर छोटा सूत्र और विस्तृत नियम अलग बातें कहते लगें, तो किसी मामले का फ़ैसला करते समय इन स्पष्टीकरणों को आधार बनाएँ।',
     'nav.treatise': 'दार्शनिक निबंध',
     'treatise.contents': 'निबंध के प्रश्न',
     'treatise.objections': 'सर्पिल पर आपत्तियाँ',

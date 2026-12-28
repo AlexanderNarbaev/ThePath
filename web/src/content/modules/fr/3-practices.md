@@ -50,7 +50,7 @@ Remarquez ce qui s’est bien passé. Si vous avez du mal à trouver les mots, r
 
 ## Partie 2. Pratiques hebdomadaires facultatives
 
-Choisissez ce que votre emploi du temps permet. L’Assemblée de la raison peut aussi avoir lieu une fois par mois, comme le prévoit le cycle hebdomadaire du Canon.
+Choisissez ce que votre emploi du temps permet. L’Assemblée de la raison peut aussi avoir lieu une fois par mois, comme le propose [la section 6 du Canon](/fr/modules/0-canon/#canon-practice).
 
 ### 2.1 Assemblée de la raison (1 à 2 heures)
 

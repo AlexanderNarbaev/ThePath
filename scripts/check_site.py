@@ -196,7 +196,6 @@ for path, page in pages.items():
             errors.append(f"{path} → {href} (якорь)")
 
 # У переведённых разделов должны сохраниться таблицы, цитаты и пункты опросников.
-# В испанском Каноне вопросы FAQ оформлены как h3, в оригинале они выделены жирным.
 for path, source in pages.items():
     if not path.startswith(f"{BASE}/ru/modules/"):
         continue
@@ -209,8 +208,6 @@ for path, source in pages.items():
             errors.append(f"{target} — различается число разделов")
             continue
         for number, (original, translated) in enumerate(zip(source.article, translation.article)):
-            if lang == "es" and path.endswith("/0-canon/") and number == 11:
-                original = original + Counter(h3=7)
             for tag in sorted(original.keys() | translated.keys()):
                 if original[tag] != translated[tag]:
                     errors.append(
