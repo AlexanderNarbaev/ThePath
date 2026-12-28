@@ -650,11 +650,30 @@ export default function EthicalSimulator({ lang }: Props) {
 
   useEffect(() => {
     setReady(true);
-    const shared = readResult(new URLSearchParams(window.location.search));
-    if (shared) {
+    // Фрагмент не попадает в HTTP-запрос. Прежние ссылки с ?s= всё ещё читаются.
+    function showShared() {
+      const url = new URL(window.location.href);
+      const fragment = new URLSearchParams(url.hash.slice(1));
+      const fromHash = url.hash.startsWith('#s=');
+      if (fromHash && url.searchParams.has('s')) return;
+      const source = fromHash ? fragment : url.searchParams;
+      const shared = readResult(source);
+      if (!shared) return;
+      if (!fromHash) {
+        url.hash = 's=' + source.get('s');
+        url.searchParams.delete('s');
+        url.pathname = url.pathname.replace(/\/index\.html$/, '/');
+        window.history.replaceState(window.history.state, '', url);
+      }
+      setHistory([]);
+      setShowLink(false);
+      setCopied(false);
       setScores(shared);
       setStep('result');
     }
+    showShared();
+    window.addEventListener('hashchange', showShared);
+    return () => window.removeEventListener('hashchange', showShared);
   }, []);
 
   function handleAnswer(optionScores: Scores) {
@@ -713,6 +732,7 @@ export default function EthicalSimulator({ lang }: Props) {
     setShowLink(false);
     const url = new URL(window.location.href);
     url.searchParams.delete('s');
+    if (url.hash.startsWith('#s=')) url.hash = '';
     window.history.replaceState(window.history.state, '', url);
   }
 
@@ -730,7 +750,8 @@ export default function EthicalSimulator({ lang }: Props) {
 
   if (step === 'result') {
     const hash = `c${scores[0]}-j${scores[1]}-w${scores[2]}`;
-    const shareUrl = `${window.location.origin}${window.location.pathname}?s=${hash}`;
+    const pagePath = window.location.pathname.replace(/\/index\.html$/, '/');
+    const shareUrl = `${window.location.origin}${pagePath}#s=${hash}`;
     const pcts = scores.map((s, i) => Math.round((s / maxima[i]) * 100));
 
     return (
