@@ -1,35 +1,38 @@
 ---
-import { t, type Lang } from '../../i18n/ui';
-const { lang } = Astro.props as { lang: Lang };
+import { BASE_PATH, type Lang } from '@/constants';
+import { home } from '@/i18n/home';
+
+interface Props { lang: Lang; title: string; description: string }
+const { lang, title, description } = Astro.props;
+const copy = home[lang];
 ---
 
-<div class="hero">
-  <div class="hero-content">
-    <div class="meta-label"># {t('hero.meta', lang)}</div>
-    <h1 set:html={t('hero.title_new', lang)}></h1>
-    <p class="hero-subtitle">{t('hero.subtitle_new', lang)}</p>
-    <div class="hero-cta">
-      <a href="#explore" class="btn-primary">{t('hero.cta_explore', lang)}</a>
-      <a href="#practices" class="btn-secondary">{t('hero.cta_practice', lang)}</a>
+<header class="hero">
+  <div>
+    <p class="meta-label">{copy.intro}</p>
+    <h1>{title}</h1>
+    <p class="lead">{description}</p>
+    <div class="actions">
+      <a class="btn-primary" href="#practices">{copy.start}</a>
+      <a class="reading-link" href={BASE_PATH + '/' + lang + '/manifesto/'}>{copy.read} <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-</div>
+  <img src={BASE_PATH + '/media/spiral.webp'} width="1254" height="1254" fetchpriority="high" alt={copy.illustration} />
+</header>
 
 <style>
-  .hero { position: relative; text-align: center; padding: 6rem 1.5rem 4rem; overflow: hidden; }
-  .hero-content { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; }
-  .hero h1 { font-size: 2.8rem; font-weight: 300; line-height: 1.25; letter-spacing: -0.01em; color: var(--color-cosmic-text); margin-bottom: 1rem; }
-  .hero h1 span { color: var(--color-gold); }
-  .hero-subtitle { font-size: 1.05rem; color: var(--color-cosmic-text-secondary); margin: 0 auto 2rem; line-height: 1.6; max-width: 500px; }
-  .hero-cta { display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 1rem; flex-wrap: wrap; }
-  .hero-cta .btn-primary { /* keep existing btn-primary style */ }
-  .hero-cta .btn-secondary {
-    display: inline-block; padding: 0.7em 1.5em; font-size: 0.95rem; font-weight: 500;
-    text-decoration: none; border-radius: 0.25rem; cursor: pointer;
-    transition: background 0.15s, color 0.15s;
-    border: 1px solid var(--color-gold); color: var(--color-gold); background: transparent;
+  .hero { display: grid; grid-template-columns: 1.04fr 1fr; gap: 5%; align-items: center; padding: clamp(2rem,5vw,4rem) 0; }
+  h1 { font: normal clamp(2.4rem,5.1vw,4.1rem)/1.06 var(--font-display); letter-spacing: -0.035em; text-wrap: balance; margin: 1rem 0 1.5rem; }
+  .meta-label { color: var(--color-gold); font-weight: 600; display: flex; align-items: center; gap: 1rem; }
+  .meta-label:before { content: ''; width: 2rem; height: 1px; background: currentColor; }
+  .lead { font-size: clamp(1.02rem,1.5vw,1.17rem); line-height: 1.65; color: var(--color-text-secondary); max-width: 45ch; }
+  .actions { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem 1.65rem; align-items: center; }
+  .reading-link { font-size: 0.96rem; font-weight: 500; }
+  .reading-link:hover { text-decoration: underline; text-underline-offset: .3em; }
+  img { width: 100%; border-radius: 48% 48% 1.25rem 1.25rem; border: 1px solid var(--color-border); }
+  @media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; gap: 2rem; }
+    img { aspect-ratio: 1.6; object-fit: cover; border-radius: 1rem; }
+    .actions { margin-top: 1.5rem; }
   }
-  .hero-cta .btn-secondary:hover { background: var(--color-gold); color: #0d0d1a; }
-  .hero-hint { font-size: 0.8rem; color: var(--color-cosmic-text-secondary); }
-  @media (max-width: 768px) { .hero { padding: 4rem 1rem 2.5rem; } .hero h1 { font-size: 1.8rem; } }
 </style>

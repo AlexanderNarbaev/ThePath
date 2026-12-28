@@ -40,7 +40,7 @@ export default function ContactForm({ lang, web3Key }: Props) {
         setName(''); setEmail(''); setSubject(''); setMessage('');
       } else {
         setStatus('error');
-        setErrorMsg(data.message || t('contact.error', lang));
+        setErrorMsg(t('contact.error', lang));
       }
     } catch {
       setStatus('error');
@@ -61,20 +61,20 @@ export default function ContactForm({ lang, web3Key }: Props) {
   return (
     <form class="cf-form" onSubmit={handleSubmit} novalidate>
       <div class="cf-grp">
-        <label class="cf-lbl">{t('contact.name', lang)}</label>
-        <input type="text" value={name} onInput={e => setName((e.target as HTMLInputElement).value)} placeholder={t('contact.name_ph', lang)} class="cf-inp" />
+        <label class="cf-lbl" for="cf-name">{t('contact.name', lang)}</label>
+        <input type="text" id="cf-name" value={name} onInput={e => setName((e.target as HTMLInputElement).value)} placeholder={t('contact.name_ph', lang)} class="cf-inp" />
       </div>
       <div class="cf-grp">
-        <label class="cf-lbl">{t('contact.email', lang)}</label>
-        <input type="email" value={email} onInput={e => setEmail((e.target as HTMLInputElement).value)} placeholder="email@example.com" class="cf-inp" />
+        <label class="cf-lbl" for="cf-email">{t('contact.email', lang)}</label>
+        <input type="email" id="cf-email" value={email} onInput={e => setEmail((e.target as HTMLInputElement).value)} placeholder="email@example.com" class="cf-inp" />
       </div>
       <div class="cf-grp">
-        <label class="cf-lbl">{t('contact.subject', lang)}</label>
-        <input type="text" value={subject} onInput={e => setSubject((e.target as HTMLInputElement).value)} placeholder={t('contact.subject_ph', lang)} class="cf-inp" />
+        <label class="cf-lbl" for="cf-subject">{t('contact.subject', lang)}</label>
+        <input type="text" id="cf-subject" value={subject} onInput={e => setSubject((e.target as HTMLInputElement).value)} placeholder={t('contact.subject_ph', lang)} class="cf-inp" />
       </div>
       <div class="cf-grp">
-        <label class="cf-lbl">{t('contact.message', lang)}</label>
-        <textarea value={message} onInput={e => setMessage((e.target as HTMLTextAreaElement).value)} placeholder={t('contact.message_ph', lang)} rows={7} class="cf-inp" />
+        <label class="cf-lbl" for="cf-message">{t('contact.message', lang)}</label>
+        <textarea id="cf-message" value={message} onInput={e => setMessage((e.target as HTMLTextAreaElement).value)} placeholder={t('contact.message_ph', lang)} rows={7} class="cf-inp" />
       </div>
 
       <input type="text" name="_honey" style="display:none" autocomplete="off" />
@@ -84,7 +84,10 @@ export default function ContactForm({ lang, web3Key }: Props) {
       </button>
 
       {status === 'error' && (
-        <p class="cf-err" dangerouslySetInnerHTML={{ __html: errorMsg + ' &nbsp;|&nbsp; ' + t('contact.fallback', lang) }} />
+        <p class="cf-err" role="alert">
+          {errorMsg}{' '}
+          <span dangerouslySetInnerHTML={{ __html: t('contact.fallback', lang) }} />
+        </p>
       )}
     </form>
   );

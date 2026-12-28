@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { LOCALES } from '../constants';
+import { LOCALES, type Lang } from '../constants';
 import { modules as moduleMeta } from '../i18n/modules';
 
 export function getStaticPaths() {
@@ -25,7 +25,7 @@ function stripMarkdown(md: string): string {
 }
 
 export const GET: APIRoute = async ({ params }) => {
-  const lang = params.lang as 'ru' | 'en';
+  const lang = params.lang as Lang;
   const entries = await getCollection('modules', (e) => e.data.lang === lang);
   const index = entries.map((e) => {
     const slug = e.id.split('/').pop() || e.id;
@@ -33,8 +33,8 @@ export const GET: APIRoute = async ({ params }) => {
     return {
       slug,
       number: e.data.module_number,
-      title: e.data.title,
-      subtitle: e.data.subtitle ?? meta?.subtitle[lang] ?? '',
+      title: meta?.title[lang] ?? e.data.title,
+      subtitle: meta?.subtitle[lang] ?? e.data.subtitle ?? '',
       text: stripMarkdown(e.body ?? ''),
     };
   });

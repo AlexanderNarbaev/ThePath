@@ -5,7 +5,7 @@ interface Props { lang: Lang; title: string; }
 const { lang, title } = Astro.props;
 const url = Astro.url.href;
 const encodedUrl = encodeURIComponent(url);
-const encodedTitle = encodeURIComponent(title || 'Спираль Сознания');
+const encodedTitle = encodeURIComponent(title || t('site.name', lang));
 ---
 
 <div class="share-buttons">

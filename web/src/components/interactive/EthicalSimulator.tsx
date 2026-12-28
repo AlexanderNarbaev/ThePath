@@ -1,15 +1,17 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang; }
 
+type Scores = [number, number, number];
+
 interface Scenario {
   id: string;
-  title: Record<string, string>;
-  text: Record<string, string>;
+  title: Record<Lang, string>;
+  text: Record<Lang, string>;
   options: {
-    label: Record<string, string>;
-    scores: [number, number, number];
+    label: Record<Lang, string>;
+    scores: Scores;
   }[];
 }
 
@@ -35,7 +37,7 @@ const scenarios: Scenario[] = [
       en: 'You, an AI engineer, are asked to develop an algorithm for an autonomous drone that will make lethal force decisions without human input. It doubles your salary.',
     },
     options: [
-      { label: { ru: 'Откажусь — автономное оружие без человека нарушает запрет «Не убивай»', en: 'Refuse — autonomous weapons without humans violate "Do Not Kill"' }, scores: [1, 3, 2] },
+      { label: { ru: 'Откажусь — автономное оружие без человека нарушает запрет «Не убивай умышленно»', en: 'Refuse — autonomous weapons without humans violate "Do Not Kill Intentionally"' }, scores: [1, 3, 2] },
       { label: { ru: 'Соглашусь, но потребую аудит безопасности', en: 'Accept but demand safety audit' }, scores: [1, 1, 1] },
       { label: { ru: 'Соглашусь — это всего лишь работа', en: 'Accept — it\'s just a job' }, scores: [0, 0, 0] },
     ],
@@ -115,14 +117,48 @@ const results = [
   },
 ];
 
+// У каждой шкалы свой максимум. Например, не во всех ситуациях можно получить три балла за милосердие.
+const maxima = results.map((_, i) =>
+  scenarios.reduce((sum, scenario) => sum + Math.max(...scenario.options.map((o) => o.scores[i])), 0)
+);
+
+function readResult(params: URLSearchParams): Scores | null {
+  const values = params.getAll('s');
+  if (values.length !== 1) return null;
+  const match = /^c(0|[1-9]\d?)-j(0|[1-9]\d?)-w(0|[1-9]\d?)$/.exec(values[0]);
+  if (!match) return null;
+  const score: Scores = [Number(match[1]), Number(match[2]), Number(match[3])];
+  if (score.some((n, i) => n > maxima[i])) return null;
+
+  // Проверяем, что такая сумма действительно получается хотя бы при одном наборе ответов.
+  function possible(step: number, remaining: Scores): boolean {
+    if (step === scenarios.length) return remaining.every((n) => n === 0);
+    return scenarios[step].options.some(({ scores: [c, j, w] }) =>
+      remaining[0] >= c && remaining[1] >= j && remaining[2] >= w &&
+      possible(step + 1, [remaining[0] - c, remaining[1] - j, remaining[2] - w])
+    );
+  }
+
+  return possible(0, score) ? score : null;
+}
+
 export default function EthicalSimulator({ lang }: Props) {
   const [step, setStep] = useState<'start' | number | 'result'>('start');
-  const [scores, setScores] = useState<[number, number, number]>([0, 0, 0]);
-  const [history, setHistory] = useState<[number, number, number][]>([]);
+  const [scores, setScores] = useState<Scores>([0, 0, 0]);
+  const [history, setHistory] = useState<Scores[]>([]);
   const [copied, setCopied] = useState(false);
+  const [showLink, setShowLink] = useState(false);
 
-  function handleAnswer(optionScores: [number, number, number]) {
-    const newScores: [number, number, number] = [
+  useEffect(() => {
+    const shared = readResult(new URLSearchParams(window.location.search));
+    if (shared) {
+      setScores(shared);
+      setStep('result');
+    }
+  }, []);
+
+  function handleAnswer(optionScores: Scores) {
+    const newScores: Scores = [
       scores[0] + optionScores[0],
       scores[1] + optionScores[1],
       scores[2] + optionScores[2],
@@ -145,11 +181,15 @@ export default function EthicalSimulator({ lang }: Props) {
     setStep(step - 1);
   }
 
-  function copyResult(url: string) {
-    navigator.clipboard.writeText(url).then(() => {
+  async function copyResult(url: string) {
+    try {
+      await navigator.clipboard.writeText(url);
+      setShowLink(false);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
-    });
+    } catch {
+      setShowLink(true);
+    }
   }
 
   function reset() {
@@ -157,14 +197,16 @@ export default function EthicalSimulator({ lang }: Props) {
     setScores([0, 0, 0]);
     setHistory([]);
     setCopied(false);
+    setShowLink(false);
+    const url = new URL(window.location.href);
+    url.searchParams.delete('s');
+    window.history.replaceState(window.history.state, '', url);
   }
-
-  const maxPossible = scenarios.length * 3;
 
   if (step === 'start') {
     return (
       <div class="simulator">
-        <h2>{t('simulator.title', lang)}</h2>
+        <h1>{t('simulator.title', lang)}</h1>
         <p class="sim-subtitle">{t('simulator.subtitle', lang)}</p>
         <button class="sim-btn" onClick={() => setStep(0)}>{t('simulator.start', lang)}</button>
       </div>
@@ -174,18 +216,17 @@ export default function EthicalSimulator({ lang }: Props) {
   if (step === 'result') {
     const hash = `c${scores[0]}-j${scores[1]}-w${scores[2]}`;
     const shareUrl = `${window.location.origin}${window.location.pathname}?s=${hash}`;
-    const maxPerScale = maxPossible / 3;
-    const pcts = scores.map(s => Math.round((s / maxPerScale) * 100));
+    const pcts = scores.map((s, i) => Math.round((s / maxima[i]) * 100));
 
     return (
       <div class="simulator sim-result">
-        <h2>{t('simulator.title', lang)}</h2>
+        <h1>{t('simulator.title', lang)}</h1>
         <div class="sim-scales">
           {results.map((r, i) => (
             <div class="sim-scale">
-              <div class="sim-scale-label">{r.title[lang]}</div>
+              <div class="sim-scale-label">{r.title[lang]} · {pcts[i]}%</div>
               <div class="sim-scale-bar">
-                <div class="sim-scale-fill" style={`width:${Math.min(pcts[i], 100)}%`} />
+                <div class="sim-scale-fill" style={`width:${pcts[i]}%`} />
               </div>
               <div class="sim-scale-text">{pcts[i] >= 60 ? r.high[lang] : r.low[lang]}</div>
             </div>
@@ -197,6 +238,10 @@ export default function EthicalSimulator({ lang }: Props) {
           </button>
           <button class="sim-btn sim-btn-secondary" onClick={reset}>{t('simulator.retry', lang)}</button>
         </div>
+        {showLink && (
+          <input class="sim-share-link" type="text" readOnly value={shareUrl}
+            aria-label={t('share.copy', lang)} onFocus={(e) => e.currentTarget.select()} />
+        )}
       </div>
     );
   }
@@ -207,7 +252,7 @@ export default function EthicalSimulator({ lang }: Props) {
     <div class="simulator">
       <div class="sim-progress">{t('compass.progress', lang).replace('{current}', String((step as number) + 1)).replace('{total}', String(scenarios.length))}</div>
       <div class="sim-progress-bar"><div class="sim-progress-fill" style={`width:${progressPct}%`} /></div>
-      <h3>{current.title[lang]}</h3>
+      <h1>{current.title[lang]}</h1>
       <p class="sim-text">{current.text[lang]}</p>
       <div class="sim-options">
         {current.options.map((opt) => (

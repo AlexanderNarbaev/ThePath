@@ -131,6 +131,7 @@
 }
 
 .content {
+  width: 100%;
   flex: 1;
   max-width: var(--max-width-content);
   padding: 2rem 1.5rem 4rem;
@@ -273,3 +274,31 @@
   th, td { border: 1px solid #999; }
   .prose h2 { border-bottom: 1px solid #999; }
 }
+
+/* Статьи читаются после сброса браузерных стилей Tailwind. */
+:root { --font-display: Georgia, 'Times New Roman', serif; }
+:where(h1, h2, h3, h4, section, article, details)[id] { scroll-margin-top: 5rem; }
+.content, .content-wide, .page-layout > * { min-width: 0; }
+:is(.prose, .reading, .content-wide) { overflow-wrap: anywhere; }
+:is(.prose, .reading) { font-size: clamp(1.025rem, 1vw + .45rem, 1.125rem); line-height: 1.75; }
+:is(.prose, .reading, .content-wide) > :is(p, ul, ol, blockquote, pre) { margin-block: 1em; }
+:is(.prose, .reading, .content-wide) > :is(ul, ol), :is(.prose, .reading) li :is(ul, ol) { padding-inline-start: 1.45em; list-style: revert; }
+:is(.prose, .reading, .content-wide) li + li { margin-top: .38em; }
+:is(.prose, .reading, .content-wide) li::marker { color: var(--color-gold); }
+:is(.prose, .reading, .content-wide) > :is(p, ul, ol, blockquote) a { text-decoration: underline; text-underline-offset: .19em; }
+:is(.reading, .prose) hr { margin: 2rem 0; border-color: var(--color-border); }
+:is(.reading, .prose) h4 { font-weight: 600; margin-block: 1em .3em; }
+:is(.reading, .prose) h2, .manifesto h1 { font-family: var(--font-display); text-wrap: balance; }
+:is(.reading, .prose) pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+:is(.reading, .prose) code { background: var(--color-bg-secondary); }
+:is(.reading, .prose) pre code { background: transparent; }
+:is(.prose, .reading, .content-wide) > table { display: block; overflow-x: auto; overflow-wrap: normal; }
+:is(.prose, .reading, .content-wide) > table :is(td, th) { min-width: 6rem; vertical-align: top; }
+[data-theme="light"] :is(.btn-primary, .btn-primary:hover, .path-tab.active, .skip-link) { color: white; }
+.btn-primary { font-family: var(--font-body); font-size: .95rem; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}
+.prose .task-list-item { list-style: none; margin-inline-start: -1.4em; }
+.prose .task-list-item input[type="checkbox"] { width: 1.1em; height: 1.1em; vertical-align: -0.14em; accent-color: var(--color-gold); cursor: pointer; margin-right: .25rem; }

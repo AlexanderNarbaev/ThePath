@@ -13,12 +13,14 @@ const lang = Astro.params.lang as Lang;
 
 <BaseLayout lang={lang} title={t('simulator.title', lang)}>
   <div class="content-wide" style="max-width:700px;">
-    <EthicalSimulator lang={lang} client:idle />
+    <EthicalSimulator lang={lang} client:load />
   </div>
 </BaseLayout>
 
-<style>
-  .simulator { background: var(--color-card-bg); border: 1px solid var(--color-border); border-radius: 12px; padding: 2rem; }
+<style is:global>
+  .simulator h1 { font-size: clamp(1.5rem, 4vw, 2rem); }
+  .sim-share-link { display: block; width: 100%; padding: .75rem; margin-top: .75rem; background: var(--color-bg-secondary); color: var(--color-text-primary); }
+  .simulator { background: var(--color-card-bg); border: 1px solid var(--color-border); border-radius: 12px; padding: clamp(1rem, 4vw, 2rem); }
   .sim-subtitle { color: var(--color-text-secondary); margin-bottom: 1.5rem; }
   .sim-text { color: var(--color-text-secondary); margin-bottom: 1.5rem; line-height: 1.6; }
   .sim-progress { font-size: 0.8rem; color: var(--color-text-secondary); margin-bottom: 0.5rem; }
@@ -28,9 +30,9 @@ const lang = Astro.params.lang as Lang;
   .sim-options { display: flex; flex-direction: column; gap: 0.75rem; }
   .sim-option { padding: 1rem; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-bg-secondary); color: var(--color-text-primary); text-align: left; cursor: pointer; font-size: 0.95rem; transition: all 0.2s; }
   .sim-option:hover { border-color: var(--color-gold); }
-  .sim-btn { padding: 0.75rem 2rem; background: var(--color-gold); color: #0a0a14; border: none; border-radius: 8px; font-weight: 600; font-size: 1rem; cursor: pointer; }
+  .sim-btn { padding: 0.75rem 2rem; background: var(--color-gold); color: var(--color-bg-primary); border: none; border-radius: 8px; font-weight: 600; font-size: 1rem; cursor: pointer; }
   .sim-btn-secondary { background: transparent; color: var(--color-text-secondary); border: 1px solid var(--color-border); }
-  .sim-actions { display: flex; gap: 1rem; margin-top: 1.5rem; }
+  .sim-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
   .sim-scales { display: flex; flex-direction: column; gap: 1.5rem; margin: 1.5rem 0; }
   .sim-scale-label { font-weight: 600; margin-bottom: 0.25rem; color: var(--color-accent); }
   .sim-scale-bar { height: 8px; background: var(--color-bg-secondary); border-radius: 4px; overflow: hidden; }

@@ -1,36 +1,64 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { t, type Lang } from '../i18n/ui';
-import { BASE_PATH } from '../constants';
-import SearchModal from '../components/search/SearchModal';
-const url = Astro.url.pathname;
-const base = BASE_PATH;
-const lang: Lang = (url.startsWith(`${base}/en/`) || url.startsWith(`${base}/en`) || url.includes('/en/')) ? 'en' : 'ru';
+import { t } from '@/i18n/ui';
+import { BASE_PATH, LOCALES } from '@/constants';
+import SearchModal from '@/components/search/SearchModal';
+import LanguageSwitch from '@/components/LanguageSwitch.astro';
+import '@/styles/global.css';
+
+const titles = Object.fromEntries(LOCALES.map((lang) => [lang, t('404.title', lang)]));
 ---
 
-<BaseLayout lang={lang} title={t('404.title', lang)}>
-  <div class="content" style="text-align:center;padding:4rem 1.5rem 2rem;">
-    <h1 style="font-size:5rem;margin-bottom:0;opacity:0.3;">404</h1>
-    <p style="font-size:1.25rem;color:var(--color-text-secondary);margin-bottom:1rem;">
-      {t('404.title', lang)}
-    </p>
-    <div style="display:flex;justify-content:center;margin-bottom:2rem;">
-      <SearchModal lang={lang} client:load />
-    </div>
-    <p style="font-size:0.9rem;color:var(--color-text-secondary);margin-bottom:2rem;">
-      {t('404.suggestions', lang)}
-    </p>
-    <div class="suggestions">
-      <a href={`${base}/${lang}/`} class="sugg-link">{t('nav.home', lang)}</a>
-      <a href={`${base}/${lang}/map`} class="sugg-link">{t('nav.map', lang)}</a>
-      <a href={`${base}/${lang}/manifesto`} class="sugg-link">{t('nav.manifesto', lang)}</a>
-      <a href={`${base}/${lang}/glossary`} class="sugg-link">{t('404.glossary', lang)}</a>
-      <a href={`${base}/${lang}/modules/0-canon`} class="sugg-link">{t('404.canon', lang)}</a>
-    </div>
-  </div>
-</BaseLayout>
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <title>404</title>
+    <link rel="icon" href={`${BASE_PATH}/favicon.ico`} />
+    <script is:inline define:vars={{ base: BASE_PATH, titles }}>
+      // На статическом хостинге один файл 404.html обслуживает все языки.
+      const path = location.pathname;
+      const relative = path.startsWith(base + '/') ? path.slice(base.length) : path;
+      const code = relative.split('/')[1];
+      const locale = Object.hasOwn(titles, code) ? code : 'ru';
+      document.documentElement.lang = locale;
+      document.title = '404 · ' + titles[locale];
+      if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+    </script>
+  </head>
+  <body>
+    <main class="content">
+      <h1>404</h1>
+      {LOCALES.map((lang) => (
+        <section lang={lang}>
+          <h2>{t('404.title', lang)}</h2>
+          <p>{t('404.suggestions', lang)}</p>
+          <SearchModal lang={lang} client:visible />
+          <div class="suggestions">
+            <a href={`${BASE_PATH}/${lang}/`} class="sugg-link">{t('nav.home', lang)}</a>
+            <a href={`${BASE_PATH}/${lang}/map`} class="sugg-link">{t('nav.map', lang)}</a>
+            <a href={`${BASE_PATH}/${lang}/manifesto`} class="sugg-link">{t('nav.manifesto', lang)}</a>
+            <a href={`${BASE_PATH}/${lang}/glossary`} class="sugg-link">{t('404.glossary', lang)}</a>
+            <a href={`${BASE_PATH}/${lang}/modules/0-canon`} class="sugg-link">{t('404.canon', lang)}</a>
+          </div>
+          <LanguageSwitch lang={lang} currentPath="/" />
+        </section>
+      ))}
+    </main>
+    <script is:inline>
+      for (const section of document.querySelectorAll('main section[lang]')) {
+        section.hidden = section.lang !== document.documentElement.lang;
+      }
+    </script>
+  </body>
+</html>
 
 <style>
+  main { text-align: center; }
+  h1 { font-size: 5rem; opacity: 0.4; }
+  h2 { margin-block: 0.5rem; }
+  section:not([hidden]) { display: grid; gap: 1.25rem; justify-items: center; padding-block: 1rem; }
   .suggestions { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; max-width: 500px; margin: 0 auto; }
   .sugg-link { padding: 0.5rem 1rem; border: 1px solid var(--color-border); border-radius: 8px; color: var(--color-text-secondary); text-decoration: none; font-size: 0.85rem; transition: all 0.2s; }
   .sugg-link:hover { border-color: var(--color-gold); color: var(--color-gold); }
