@@ -3,19 +3,12 @@ module_number: 5
 title: "Conflict Resolution"
 subtitle: "Reconciliation Circles, Mediation, Arbitration"
 lang: en
-version: "1.1"
+version: "3.0"
 ---
 
 A member borrows a tool and returns it broken. The owner needs to finish a job by Friday. Who will pay for the repair, and where can she find a replacement for the next three days? A Reconciliation Circle might start with that conversation.
 
-If people are in danger, get to safety and call for help. Never delay calling emergency services for an internal review.
-
-### Related modules
-
-- Module 0 (Canon) covers the axioms, prohibitions, principles and the relationship between the Spiral and the state.
-- Module 2 (Ethics) sets out the scale of consequences. Module 3 (Practices) covers planning a meeting.
-- Module 4 (Resilience) — crisis plans, the community under a repressive state.
-- Module 9 (Psychology) — working with trauma, burnout, cultural sensitivity.
+In immediate danger, protect people and call emergency services first. For a violation of a prohibition or an attempt, follow section 9 at once. A meeting can wait. [Protection and reporting](/en/modules/0-canon/#canon-report) cannot.
 
 ## Section 1. The Philosophy of Restorative Justice
 
@@ -38,15 +31,9 @@ The rules for holding a Circle are public. The parties agree in advance on who c
 
 ### 2.1. Appropriate Cases
 
-A Circle may help resolve minor or moderate disputes between members.
+A Circle can address damaged property, petty theft, hurt feelings, gossip, broken promises, disagreements at work or a charter breach that violates none of the prohibitions.
 
-- Hurtful remarks, slander and gossip.
-- Petty theft or property damage.
-- Broken commitments.
-- Breaches of the charter that don't involve the Three Prohibitions.
-- Disagreements in working groups.
-
-Even in a dispute over property, first check whether both parties are free to decline.
+[Defamation is a Level 3 matter](/en/modules/2-ethics/). A Circle can help repair the harm. It cannot decide membership. Even in a dispute over property, first check that both parties are free to decline.
 
 ### 2.2. Inappropriate Cases (require other measures)
 
@@ -100,16 +87,15 @@ The facilitator speaks to each party separately for 30–60 minutes.
 - Check that the person is taking part freely.
 - Ask what they hope for, what worries them and what they need.
 - Prepare them for the possibility of strong emotions.
-
 - Ask the person harmed, “What would help you now?”
 - Ask the other party, “Are you willing to acknowledge the harm and put it right?”
 
-Hold a meeting only if both parties explicitly agree.
+End each conversation by asking “What would happen if you said no to the meeting?” Proceed only with both parties’ free and explicit consent.
 
 ### 4.3. Space and Symbols
 
 - **Place:** a cozy room, chairs in a circle (without tables, to avoid barriers).
-- **Center of the circle:** a candle (symbol of truth and attention) or a meaningful object.
+- If everyone wishes, choose a symbol for the meeting, such as a candle or a keepsake.
 - **"Talking piece"** (a staff, stone, soft toy) — only the person holding it may speak. Passed around the circle or upon request.
 
 ## Section 5. Scenario of the Joint Reconciliation Circle (Step by Step)
@@ -117,6 +103,7 @@ Hold a meeting only if both parties explicitly agree.
 **Allow 95–125 minutes for the seven stages, or up to two and a half hours with breaks.** Stop the meeting if it becomes unsafe.
 
 ### 5.1. Opening (10 minutes)
+
 - Welcome everyone and light a candle if the group chose one for the meeting.
 - Explain how to take a break or leave, who will see any written agreement and when reporting is necessary. Ask people to take turns.
 
@@ -139,6 +126,7 @@ Hold a meeting only if both parties explicitly agree.
 - Invite the parties to talk directly. Ask each in turn, “What would you like to say to the other person now?” Give each a chance to correct misunderstandings.
 
 ### 5.6. Seeking an Agreement (20–30 minutes)
+
 - Invite the parties to propose ways to repair the harm. For each step, name the person responsible, set a deadline and agree on how to check the result.
 - In the example with the tool, someone might promise, "I'll bring you a replacement by 6 pm today and pay the repair bill on Friday."
 - Read the commitments aloud and ask each person if they can keep their promises.
@@ -197,16 +185,16 @@ Expulsion ends membership and the rights that come with it. Filing a complaint i
 
 ### 8.2. Expedited procedure for a breach of a prohibition
 
-1. On receiving credible information about an actual or attempted breach of a prohibition, immediately protect people and notify law enforcement under Section 9. Alert the council at the same time. Do not wait for a vote.
+1. On credible information of a breach or attempt, act immediately under section 9.1. Do not wait for a council meeting or a vote.
 2. The council of three to five members meets within 24 hours of receiving the report. It considers the evidence and hears the person facing the complaint. Even where the evidence is clear or the member admits the breach, at least two thirds of the council must vote to confirm it.
 3. If doubts remain or a conflict of interest prevents the council from deciding, the general assembly meets within three days of the council meeting. It hears testimony and the member’s defence. At least two thirds of the members present and entitled to vote on the case must confirm the breach.
 4. At either stage, the member may choose another member to speak in their defence. They may appeal to the community's civic assembly, if it has one, or to external arbitration.
 
-While checking the facts, you may separate shifts or temporarily restrict access to a place of danger. Set a time for review and name a reviewer. Complainants and parties to the dispute cannot judge the case.
+While checking the facts, you may separate shifts and temporarily restrict access to a dangerous area. Record the time limit and name the reviewer. Tell the member what they are accused of. Neither complainants nor parties to the dispute may judge the case.
 
 A two-thirds vote is needed to establish the breach. Once confirmed, expulsion takes effect immediately without a second vote on the member’s merits. If evidence falls short, record what remains unproven. If a mistaken decision is reversed, restore the person’s rights and correct the record with everyone who received the earlier notice.
 
-Levels 3 and 4 both require a two-thirds majority. The charter sets the quorum. The same conflict-of-interest rule applies at both levels.
+At Levels 3 and 4 the same recusal rule applies, with a two-thirds majority required. A four-member council needs three votes. If six people present at the assembly can vote on the case, four votes are needed. The charter determines the quorum.
 
 ### 8.3. Other grounds for expulsion
 
@@ -217,11 +205,11 @@ Levels 3 and 4 both require a two-thirds majority. The charter sets the quorum. 
 
 ## Section 9. Interaction with the State Judicial System
 
-The Canon recognises the state's authority to exercise lawful coercion within the Three Prohibitions. The community cannot determine criminal guilt or obstruct justice.
+Criminal guilt is for the court to decide. The community must not obstruct justice. [The three prohibitions bind the state too](/en/modules/0-canon/#canon-state).
 
 ### 9.1. When to report
 
-- Call emergency services if anyone is in immediate danger. If someone breaches or attempts to breach any of the three prohibitions, protect people and report it to law enforcement immediately. Do not wait for a vote. If the authorities themselves pose a threat, follow Section 9.3.
+- Call emergency services in immediate danger. If you have credible information about a violation of a prohibition or an attempt, protect people immediately and notify law enforcement and the council at the same time. Do not wait for a vote. If reporting itself poses a danger, follow section 9.3.
 - The first rule also applies when sexual violence involves an actual or attempted breach of a prohibition. In all other cases, consult a local lawyer about who must report what under the law. If reporting is mandatory, explain this to the person harmed and help them find protection. If there's no duty to report, leave the decision to them.
 - Never make help conditional on agreeing to a meeting or filing a police report.
 
@@ -263,7 +251,7 @@ In a long-standing conflict between communities, hold a joint meeting only if bo
 - [ ] I checked for power imbalances and invited an external mediator where necessary.
 - [ ] I spoke to each party privately to confirm consent.
 - [ ] I offered separate support circles to both parties.
-- [ ] The space has been prepared (circle, candle, talking piece, minutes template).
+- [ ] Chairs are in a circle. The talking piece and agreement form are ready. A candle is optional.
 - [ ] I know the plan of action if the parties refuse to continue.
 - [ ] I have the contacts of a lawyer and a psychologist in case of emergency situations.
 - [ ] I pledge to abide by the Facilitator's Code of Conduct.
@@ -283,7 +271,7 @@ In a long-standing conflict between communities, hold a joint meeting only if bo
 
 Candidates must have at least a year in the community, a mentor's recommendation and no disciplinary action above Level 1 in the past two years.
 
-The course takes at least eight hours and includes practical exercises.
+The course lasts at least 8 hours and includes exercises. Candidates then gain experience in three Circles.
 
 - Restorative justice and its limits.
 - The Facilitator's Code, appeals and case discussions.
@@ -294,7 +282,9 @@ The course takes at least eight hours and includes practical exercises.
 
 Observe two Circles and co-facilitate a third with an experienced colleague.
 
-Review cases with an experienced facilitator or outside mediator every quarter and after each difficult case. The community council grants certification on a mentor's recommendation and reviews it every two years.
+Review cases with an experienced facilitator or outside mediator every quarter and after each difficult case.
+
+The community council grants certification on a mentor's recommendation and reviews it every two years.
 
 ## Section 16. Examples and Templates
 
@@ -332,7 +322,7 @@ After the authorities reached a decision, the neighbour agreed to a separate con
 
 ### 1. What if the person who caused harm declines the Circle?
 
-Accept the refusal. Ask the person harmed what help they need now. Consider charter issues separately. If there's a threat or a crime, follow Section 9.
+Accept that choice. Ask the owner of the tool “Would it help if we brought a replacement today?” Handle charter disputes separately. For threats or crimes, follow section 9.
 
 ### 2. "Can a Reconciliation Circle replace a court?"
 
@@ -344,10 +334,8 @@ Cancel the joint meeting. Offer separate support (Section 3). Even a written apo
 
 ### 4. "What if the Circle's decision seems unfair to one of the parties?"
 
-Explain who applied pressure, what information was withheld or what new facts have emerged. File your complaint within 14 days of the meeting. The council has seven days to review it (Section 7).
+Within 14 days of the meeting, describe in writing any pressure, withheld information or new facts. Review takes up to 7 days. If the council depends on the mentor, section 7 requires an independent review.
 
 ### 5. What if one party has power over the other, as a manager does over an employee?
 
 Ask an outside mediator to speak to each person in private. Could the employee decline without risking their job? If they fear reprisals, don't hold a Circle. If both freely agree, let the employee speak first and record commitments by the manager that can be verified.
-
-*This text is part of the Spiral of Consciousness. If you share it, please include a link to the full set of modules.*

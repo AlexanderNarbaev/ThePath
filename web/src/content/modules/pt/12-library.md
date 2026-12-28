@@ -3,14 +3,14 @@ lang: pt
 module_number: 12
 title: Biblioteca da Espiral
 subtitle: Bibliografia comentada
-version: '1.1'
+version: "3.0"
 ---
 
 ## Por onde começar
 
-Para discutir quem tem poder na oficina, leia *Governing the Commons*, de Elinor Ostrom. Para debater se a maioria tem o direito de decidir por todos, procure Tocqueville. As duas obras estão na seção 2.
+Na oficina há uma única máquina para todos. A maioria vota pelo fechamento às seis. Dois sócios trabalham até as sete. Do que ainda são donos em pé de igualdade com os demais? Leia em paralelo Ostrom sobre os bens comuns e Tocqueville sobre o poder da maioria (seção 2). Compare os argumentos com [os limites do poder da maioria](/pt/modules/0-canon/#canon-majority) no Cânone.
 
-Os autores desta biblioteca discordam entre si e também da Espiral. As referências aos módulos no fim de cada comentário ajudam a encontrar um tema para a conversa. Se preferir seguir um plano, há três roteiros de leitura na seção 20.
+Os autores discordam entre si e da Espiral. Os números após cada resenha indicam os módulos. A seção 20 propõe três percursos.
 
 **Como testar um argumento convincente**
 
@@ -50,7 +50,7 @@ Ao ler *A ciência da vitória*, de Suvorov, observe a exigência de compreender
 
 - **Jürgen Habermas. Facticidade e validade**. Teoria discursiva do direito e da democracia. Fundamentos das assembleias e da democracia deliberativa. *Módulos 8, 11.*
 
-- **Elinor Ostrom. Governing the Commons: The Evolution of Institutions for Collective Action**. Como as comunidades administram recursos comuns sem privatização nem controle estatal. *Módulos 7, 8.*
+- **Elinor Ostrom. Governing the Commons: The Evolution of Institutions for Collective Action**. Como as pessoas que compartilham um recurso definem as regras de acesso? Quem fica com a chave da oficina? *Módulos 7, 8.*
 
 - **Gabriel Almond e Sidney Verba. The Civic Culture**. Atitudes e valores políticos que contribuem para a estabilidade da democracia. *Módulos 8, 10.*
 
@@ -118,7 +118,7 @@ Ao ler *A ciência da vitória*, de Suvorov, observe a exigência de compreender
 
 ## Seção 8. Cooperação, sociocracia e autogoverno
 
-- **Robert Axelrod. A evolução da cooperação**. Um clássico da teoria dos jogos sobre a cooperação no dilema do prisioneiro repetido. *Módulo 8.*
+- **Robert Axelrod. A evolução da cooperação**. Como surge a cooperação no dilema do prisioneiro repetido? Examine o [contraexemplo do capítulo 4](/pt/treatise/#objection-4). Quem sofre quando os opressores cooperam? *Módulo 8.*
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. Como um grupo toma uma decisão na ausência de objeções fundamentadas. *Módulo 8.*
 
@@ -250,13 +250,13 @@ Ao ler *A ciência da vitória*, de Suvorov, observe a exigência de compreender
 
 ## Seção 20. Três caminhos de leitura
 
-**O essencial em um mês.** Reserve uma semana para cada livro. Comece com *Ética a Nicômaco*, de Aristóteles, e depois leia *Em busca de sentido*, de Frankl. Dedique a terceira semana a *Governing the Commons*, de Ostrom, e a quarta a *A evolução da cooperação*, de Axelrod.
+**Quatro semanas sobre cooperação.** Um livro por semana. Leia a *Ética a Nicômaco* de Aristóteles e *Em busca de sentido* de Frankl com uma pergunta em mente. O que ainda depende de mim quando as circunstâncias são difíceis? Volte à oficina com *Governing the Commons* de Ostrom e *A evolução da cooperação* de Axelrod. O que uma troca de turnos resolveria e o que ficaria pendente?
 
-**Para mentores.** Leia Rosenberg sobre comunicação, Zehr sobre justiça restaurativa e van der Kolk sobre trauma. Termine com *Pedagogia do oprimido*, de Freire. Após cada livro, discutam na Reunião da Razão um exemplo inventado para a aula.
+**Para mentores.** Leia Rosenberg sobre comunicação, Zehr sobre justiça restaurativa e van der Kolk sobre trauma. Termine com *Pedagogia do oprimido*, de Freire. Após cada livro, discutam na Reunião da Razão um exemplo inventado para a aula. Experimentem [o caso do bilhete pessoal](/pt/modules/10-education/). Quem decide se o aluno se reúne com o professor?
 
-**Para quem governa.** Comece com Walzer sobre os limites do uso da força e Rawls sobre justiça. Em seguida, compare a visão de Arendt sobre o abuso de poder com o estudo de Ostrom sobre autogoverno.
+**Para quem governa.** Comece com Walzer sobre os limites do uso da força e Rawls sobre justiça. Em seguida, compare a visão de Arendt sobre o abuso de poder com o estudo de Ostrom sobre autogoverno. Quem pode interromper a execução de uma ordem? Compare a resposta com [a seção 8 do Cânone](/pt/modules/0-canon/#canon-state).
 
-Traga uma ideia com a qual você discorde para a reunião, juntamente com a página onde os outros podem encontrá-la.
+Leve uma página de que discorde. Peça a outra pessoa que defenda o argumento do autor. Troquem de papéis. Cada um anota o que agora espera da regra sobre a chave.
 
 ## Perguntas mais frequentes
 
@@ -271,5 +271,3 @@ Escolha uma pergunta da sua experiência. Para discutir as consequências da col
 ### 3. “Há pensadores de fora do Ocidente?”
 
 As Seções 12-16 abrangem o conhecimento indígena e autores da África, Ásia, Rússia e América Latina. Tente ler Sen ao lado de Tutu. Como cada um entende a justiça após o dano?
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

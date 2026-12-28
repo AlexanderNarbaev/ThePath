@@ -3,20 +3,12 @@ module_number: 4
 title: Resilienz und Antifragilität
 subtitle: Krisenpläne und Gemeinschaft in einem repressiven Staat
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
 Heute Morgen ist das Internet ausgefallen. Für heute Abend habt ihr geplant, den Nachbarn Lebensmittel zu bringen. Die Adressen und die Fahrerliste stehen im Gruppenchat. Wen könnt ihr anrufen?
 
-Fangt mit einem solchen Ausfall an. Prüft, ob es einen anderen Weg gibt, einander zu erreichen, und wer den Koordinator vertreten kann. Als Übung reicht es, die Situation gemeinsam am Tisch durchzuspielen.
-
-### Verwandte Module
-- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
-- Modul 3 (Praktiken und Rituale) — Versöhnungskreise, Versammlungen der Vernunft.
-- Modul 5 (Konfliktlösung) – Mediation, Schiedsverfahren.
-- Modul 7 (Wirtschaft) – Fonds für gegenseitige Hilfe und Vorräte.
-- Modul 8 (Politik und Governance) — Soziokratie, Dezentralisierung.
-- Modul 9 (Psychologie und Gesundheit) — Burnout, psychologische Unterstützung.
+Spielt am Tisch einen Anruf durch. Wer antwortet, wenn der Koordinator nicht erreichbar ist? Prüft, wen ihr nicht erreicht habt und wie ihr erfahrt, ob das Essen angekommen ist.
 
 ## Abschnitt 1. Antifragilität als Philosophie der Zivilgesellschaft
 
@@ -34,7 +26,7 @@ Prüft frühzeitig auch andere Abhängigkeiten. Wer hat noch einen Schlüssel zu
 
 ### 1.2. Grenzen gegenseitiger Hilfe in der Zivilgesellschaft
 
-Die Menschen entscheiden, welche Hilfe sie anbieten können. Die Spirale bildet keine bewaffneten Einheiten. Sowohl das Gesetz als auch der Kanon beschränken die Selbstverteidigung.
+Helft nur in dem Umfang, den ihr freiwillig übernehmt. Gemeinschaften bilden keine bewaffneten Gruppen. Für den Schutz des Lebens gelten das Gesetz und [die Bedingungen des Kanons](/de/modules/0-canon/#canon-life).
 
 ## Abschnitt 2. Risikobewertung und Krisenplan der Gemeinschaft
 
@@ -54,7 +46,7 @@ Die Zahlen sind Beispiele. In eurer Gegend kann die Einschätzung anders ausfall
 | Politischer Druck oder Drohung mit einem Verbot | 3 | 5 | 15 | Kontaktdaten eines Anwalts bestätigen |
 | Koordinator nicht erreichbar | 3 | 4 | 12 | Vertretung vereinbaren |
 
-Erstellt bei einem Ergebnis über 10 einen schriftlichen Plan. Berücksichtigt Lebensgefahr bei jeder Punktzahl. Haltet für jede Maßnahme fest, wer sie übernimmt, wer diese Person vertritt und wann ihr den Plan überprüft.
+Über 10 Punkten braucht ihr einen schriftlichen Plan. Brand und Hochwasser erreichen hier genau 10. Prüft sie trotzdem. Lebensgefahr zählt bei jedem Punktwert. Haltet für jede Aufgabe fest, wer sie übernimmt, wer einspringt und wann ihr sie überprüft.
 
 ### 2.2. Ersatzwege für die Kommunikation
 
@@ -85,7 +77,7 @@ Tauscht selbst abgefülltes Wasser alle sechs Monate aus. Achtet bei originalver
 
 ## Abschnitt 3. Übungen
 
-Wählt ein- bis zweimal im Jahr eine Situation aus und besprecht, was jeder Einzelne tun kann. Die Teilnahme ist freiwillig. Sagt allen vorher, dass es sich um eine Übung handelt. Stellt keine Gewaltszenen nach.
+Übt ein Szenario ein- bis zweimal jährlich. Eine Übung könnt ihr mit einem der halbjährlichen Verbindungstests aus Abschnitt 2.2 verbinden. Auch in Jahren mit nur einer Übung finden beide Tests statt. Die Teilnahme ist freiwillig. Kündigt die Übung an und stellt keine Gewalt nach.
 
 ### 3.1. Szenarien
 
@@ -121,7 +113,7 @@ Weiß nur der Koordinator, wie die Miete überwiesen wird, muss er auch im Urlau
 | Technischer Administrator | 2 Jahre | 3 Monate |
 | Fondsverantwortlicher | 1 Jahr | 6 Monate |
 
-Gebt besonders belastende Aufgaben nach 6–12 Monaten weiter, auch wenn die Rolle gewöhnlich länger besetzt bleibt. Bei Wahlämtern gilt die Satzung.
+Für die Koordination der ganzen Gemeinschaft empfehlen wir eine Amtszeit von höchstens einem Jahr. In der Nachbarschaftsgruppe wechselt die Leitung alle sechs Monate (Abschnitt 7.3), im [Fürsorgekreis](/de/modules/9-psychology/) alle drei. Gebt besonders belastende Aufgaben nach 6–12 Monaten weiter, wenn die übliche Amtszeit länger ist. Bei Wahlämtern gilt die Satzung.
 
 ### 4.3. Übergabe der Aufgaben
 
@@ -187,9 +179,9 @@ Dieser Abschnitt gilt, wenn der Staat in der Gemeinschaft eine Bedrohung sieht. 
 
 ### 6.3. Ethik des Widerstands
 
-Nach Ansicht der Spirale verliert ein Staat, der systematisch gegen die Verbote des Kanons verstößt, seine ethische Legitimität. Die Verbote gelten weiterhin. Gewaltfreie Reaktionen umfassen rechtliche Schritte, öffentliche Zeugenaussagen und zivilen Ungehorsam. Jeder Mensch entscheidet, welche Risiken er eingehen will.
+Wer an der Macht ist und systematisch die Verbote verletzt, [verliert das moralische Recht, Gehorsam zu verlangen](/de/modules/0-canon/#canon-state). Jeder kann Rechtsschutz suchen, öffentlich aussagen oder friedlichen zivilen Ungehorsam wählen. Jeder entscheidet selbst, welches Risiko er eingeht. Niemand entscheidet für andere.
 
-Jeder Mensch entscheidet selbst, ob er öffentlich aussagt. Verstößt jemand gegen eines der drei Verbote oder versucht es, schützt die Menschen und meldet den Vorfall sofort den Strafverfolgungsbehörden. Wartet keine Abstimmung ab. Besteht bei jedem verfügbaren Meldeweg die konkrete Gefahr von Folter oder gewaltsamer Vergeltung, schützt die Menschen sofort, sichert Belege und sucht mit unabhängigem anwaltlichem Beistand einen sicheren, rechtmäßigen Weg. Meldet den Vorfall bei der ersten solchen Gelegenheit. Modul 5, Abschnitt 9.3 beschreibt, wie ihr den Grund der Verzögerung festhaltet, eine verantwortliche Person benennt und die Gefahr mindestens alle 24 Stunden sowie bei jeder Änderung der Lage unabhängig prüfen lasst.
+Bei verlässlichen Hinweisen auf einen Verstoß oder Versuch [schützt die Menschen und meldet den Vorfall](/de/modules/0-canon/#canon-report) sofort, ohne auf eine Abstimmung zu warten. Informiert zugleich die Strafverfolgungsbehörden und den Rat. Drohen auf allen Meldewegen konkret Folter oder gewaltsame Vergeltung, schützt die Menschen sofort, sichert Belege und sucht mit unabhängigem anwaltlichem Beistand einen sicheren, rechtmäßigen Weg. Haltet den Grund der Verzögerung und die verantwortliche Person fest. Eine unabhängige Person prüft die Gefahr mindestens alle 24 Stunden und bei jeder Änderung der Lage. Meldet den Vorfall bei der ersten sicheren, rechtmäßigen Gelegenheit gemäß [Modul 5, Abschnitt 9.3](/de/modules/5-conflicts/).
 
 ## Abschnitt 7. Gegenseitige Hilfe in Notlagen
 
@@ -224,12 +216,12 @@ Löst jede Aufgabe auf der nächstgelegenen Ebene, die über die nötigen Befugn
 
 ## Abschnitt 9. Checkliste zur Vorbereitung der Gemeinschaft
 
-Prüft gemeinsam einmal im Jahr, wie weit ihr seid.
+Geht die Liste einmal jährlich gemeinsam durch. Haltet bei jedem Nein den nächsten Schritt, die zuständige Person und den Prüftermin fest.
 
 - [ ] Wir haben Risiken bewertet und Prioritäten gesetzt.
 - [ ] Wir haben mindestens 2 unabhängige Kommunikationskanäle, davon einen dezentralen.
 - [ ] Unsere persönlichen und gemeinsamen Vorräte reichen für 2 Wochen.
-- [ ] In den letzten 12 Monaten haben wir mindestens einen Workshop durchgeführt.
+- [ ] In den letzten 12 Monaten gab es mindestens eine Übung und zwei Verbindungstests im Abstand von sechs Monaten.
 - [ ] Der Plan für den Rollenwechsel ist beschlossen.
 - [ ] Wir haben eine Übung zur digitalen Sicherheit durchgeführt.
 - [ ] Von wichtigen Dokumenten gibt es digitale Kopien und Papierkopien.
@@ -240,7 +232,7 @@ Prüft gemeinsam einmal im Jahr, wie weit ihr seid.
 
 ### 1. „Wie viel Zeit soll ich für die Vorbereitung aufwenden?“
 
-Wähle einen wahrscheinlichen Ausfall und einen Fall mit schwerwiegenden Folgen. Teste die Pläne und lege den nächsten Prüftermin fest. Lassen dich die Gedanken an die Gefahr nicht schlafen und belasten sie deinen Alltag, sprich mit einer Fachkraft darüber (Modul 9).
+Plant für die ersten drei Schritte 85–100 Minuten und dann Zeit für die Überarbeitung ein. Beginnt mit einer wahrscheinlichen Störung und einem seltenen, schweren Fall. Stört die Sorge Schlaf oder Alltag, sucht fachlichen Rat ([Modul 9](/de/modules/9-psychology/)).
 
 ### 2. „Was können wir tun, wenn der Staat die Gemeinschaften der Spirale verbietet?“
 
@@ -257,5 +249,3 @@ Hilf der Person, einen Anwalt zu erreichen. Frag ihre Angehörigen, wer heute di
 ### 5. „Wozu brauchen wir gemeinsame Vorräte, wenn es staatliche Rettungsdienste gibt?“
 
 Wenn die Straße blockiert ist, kann sich die Wasserlieferung verzögern. Während die Rettungskräfte die Evakuierung durchführen, können Nachbarn, die bereits in Sicherheit sind, ihre Vorräte teilen.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

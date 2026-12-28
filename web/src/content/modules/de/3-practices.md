@@ -3,28 +3,18 @@ module_number: 3
 title: Praktiken und Rituale
 subtitle: Von 3 Minuten am Tag bis zu den Festen im Jahreslauf
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
-Fang mit einer Übung an. Sie dauert eine Minute. Liest du das am Abend, beginne mit dem Rückblick vor dem Schlafengehen. Für den morgendlichen Vorsatz ist morgen Zeit.
-
-Drei Minuten am Tag, eine für jede Übung. Du kannst sie ausprobieren, ohne der Gemeinschaft beizutreten oder etwas zu versprechen. Du kannst jederzeit aufhören. Wer freiwillig die Verpflichtungen eines Praktizierenden übernimmt, folgt einem anderen Zeitplan (Teil 9).
-
-### Verwandte Module
-- Modul 0 (Kanon) – zum Verständnis der Axiome, Verbote und Prinzipien.
-- Modul 4 (Resilienz) – Krisenvorsorge und regelmäßiger Rollenwechsel.
-- Modul 5 (Konfliktlösung) – genauer Ablauf eines Versöhnungskreises.
-- Modul 9 (Psychologie) – Burnout vorbeugen und durch praktische Arbeit wieder mit der Erde in Berührung kommen.
+Ist es schon Abend? Dann fang mit der letzten Minute des Tages an. Probier morgen früh die erste Übung aus. Du musst weder beitreten noch etwas versprechen und kannst jederzeit aufhören. Für Praktizierende gilt der eigene Ablauf in Teil 9.
 
 ## Teil 1. Tägliche Übungen (für alle, 3 Minuten)
 
-Nimm dir für jede Übung eine Minute. Du kannst sie über den Tag verteilen.
-
 ### 1.1 Morgendlicher Vorsatz (1 Minute)
 
-Wenn du aufwachst, atme tief durch, bevor du nach deinem Handy greifst. Sag diese Worte zu dir selbst oder laut.
+Atme morgens einmal tief durch, bevor du zum Handy greifst. Frag dich laut oder in Gedanken.
 
-> *„Heute wähle ich die aufsteigende Spirale. Ich werde keines der drei Verbote verletzen. Ich werde bewusst etwas tun, damit mein Bewusstsein oder das eines anderen Menschen wächst.“*
+> *Welche eine Sache kann ich heute in der Zeit, die ich habe, für mich oder jemand anderen tun?*
 
 Nimm dir für heute eine Sache vor. Du könntest zehn Seiten lesen, einer Nachbarin helfen oder eine Stunde ohne Handy verbringen.
 
@@ -34,16 +24,16 @@ Versuch, diese Minute mit einer Gewohnheit zu verbinden. Du wäschst dir das Ges
 
 Halte eine Minute inne, bevor du an diesem Tag zum ersten Mal zum Handy greifst oder dich an den Computer setzt.
 
-> *„Warum öffne ich das? Ist es eine bewusste Entscheidung oder fliehe ich vor der Stille?“*
+> *Was brauche ich hier? Woran merke ich, dass ich fertig bin?*
 
-Willst du nur die Stille füllen, leg das Gerät für fünf Minuten beiseite. Wasch dir das Gesicht, streck dich oder schau aus dem Fenster. Erwartest du eine Nachricht von der Arbeit, entscheide, ob sie warten kann. Nimm dringende Anrufe gleich an.
+Hast du den Feed aus Gewohnheit geöffnet, leg das Handy fünf Minuten weg. Wasch dir das Gesicht, streck dich oder schau aus dem Fenster. Eine berufliche Nachricht kann manchmal warten. Nimm einen dringenden Anruf sofort an.
 
 ### 1.3 Rückblick am Abend (1 Minute)
 
 Atme vor dem Schlafengehen tief ein und beantworte drei Fragen.
 
 - *„Was habe ich getan, um das Bewusstsein zu bewahren und zu erweitern?“*
-- *„Wo habe ich der Entropie nachgegeben?“*
+- *Wann habe ich bemerkt, dass die Gewohnheit für mich entscheidet?*
 - *„Was mache ich morgen anders?“*
 
 Achte darauf, was dir gelungen ist. Findest du nur schwer Worte, denk an den schönsten Moment des Tages und an eine Sache, die du morgen anders machen möchtest.
@@ -55,6 +45,7 @@ Wählt aus, wofür ihr Zeit habt. Die Versammlung der Vernunft kann auch einmal 
 ### 2.1 Versammlung der Vernunft (1–2 Stunden)
 
 Der folgende Ablauf dauert eine Stunde. Wenn ihr zwei Stunden habt, nutzt die übrige Zeit für Fragen oder gemeinsame Arbeit.
+
 1. **Eröffnung (5 Min.).** Der Moderator zündet eine Kerze an oder lädt zu einer Minute der Stille ein. Er sagt „Wir kommen zusammen, um gemeinsam zu lernen und Gutes zu tun.“
 2. **Neues aus der Wissenschaft (15 Min.).** Ein Teilnehmer berichtet über eine wissenschaftliche Entdeckung der letzten Woche.
 3. **Ethisches Dilemma (20 Min.).** Besprecht einen kurzen Fall aus dem Alltag. Etwa „Ein Freund will sich Geld fürs Glücksspiel leihen. Soll ich es ihm geben?“
@@ -62,6 +53,7 @@ Der folgende Ablauf dauert eine Stunde. Wenn ihr zwei Stunden habt, nutzt die ü
 5. **Abschluss (5 Min.).** Zeit für einen Rückblick und gute Wünsche. Zum Schluss sagt ihr „Wir wachsen gemeinsam. Bis zum nächsten Treffen.“
 
 **Varianten**
+
 - Online (Zoom, Discord) – legt mit der Funktion „Hand heben“ die Reihenfolge der Wortmeldungen fest.
 - Für kleine Gruppen (2–4 Personen) – ein informelles Gespräch bei Tee.
 - Für große Gruppen (10+ Personen) – strenge Zeitvorgaben und ein Moderator.
@@ -75,20 +67,21 @@ Der folgende Ablauf dauert eine Stunde. Wenn ihr zwei Stunden habt, nutzt die ü
 3. Bleib eine Weile still sitzen. Hör auf, wenn die Übung Angst in dir auslöst.
 
 **Varianten**
+
 - Für Anfänger: 5 Minuten.
 - Für Kinder eine Minute Stille mit dem Satz „Ich bin nicht das Schreien, nicht das Stampfen, nicht die Prügelei …“
 - Du kannst dir auch eine Aufnahme anhören, auf der eine Stimme die Verneinungen nacheinander spricht.
 
 ### 2.3 Vertiefte Aufmerksamkeit (1 Stunde ohne Bildschirme)
 
-**Ziel.** Lerne, dich länger auf eine Sache zu konzentrieren.
+Ziel. Lerne, dich länger auf eine Sache zu konzentrieren.
 
-**So geht es**
 - Wähle eine Tätigkeit. Du kannst ein Buch lesen, zeichnen, Handarbeiten machen, putzen oder ohne Handy spazieren gehen.
 - Entferne alle ablenkenden Geräte. Behalte die Geräte griffbereit, die du für die Verständigung, deine Gesundheit oder für Notfälle brauchst.
 - Widme dich dieser einen Tätigkeit 1 Stunde lang, ohne zu etwas anderem zu wechseln.
 
 **Varianten**
+
 - Beginne mit 30 Minuten.
 - Für Kinder eignen sich 15 Minuten Spiel ohne elektronische Geräte.
 
@@ -106,15 +99,15 @@ Schreibe an diesem Abend ein paar Zeilen. Wann wolltest du am liebsten deinen Fe
 
 ### 3.2 Die Stunde des eingestandenen Nichtwissens (30–60 Minuten)
 
-**Zweck:** Entwicklung von intellektueller Demut und Neugier.
+Zweck: Entwicklung von intellektueller Demut und Neugier.
 
-**Ablauf in der Gruppe**
 1. Setzt euch in einen Kreis.
 2. Reihum vervollständigt jeder den Satz *„Was ich nicht weiß, ist …“* Du kannst auch aussetzen.
 3. Niemand gibt Ratschläge oder löst Probleme. Hört einfach zu.
 4. Wenn alle einverstanden sind, zeichnet die beste Frage mit einem kleinen Abzeichen aus. Es verleiht keine Vorrechte.
 
 **Varianten**
+
 - Allein kannst du unter der Überschrift „10 Dinge, die ich nicht weiß“ einen Tagebucheintrag schreiben.
 
 ### 3.3 Das Bürgerritual (offenes monatliches Treffen)
@@ -122,6 +115,7 @@ Schreibe an diesem Abend ein paar Zeilen. Wann wolltest du am liebsten deinen Fe
 Ladet alle ein, die die Frage betrifft. Gäste dürfen die Axiome und Verbote der Spirale hinterfragen. Mitgliedschaft, Staatsangehörigkeit, Beruf und Glaube spielen für die Teilnahme keine Rolle.
 
 Plant für das Treffen 75–95 Minuten ein.
+
 1. **Eröffnung (5 Min.).** Der Moderator zündet eine Kerze an und sagt „Wir sind als freie Menschen zusammengekommen, um gemeinsam darüber nachzudenken, wie wir unsere Gesellschaft gerechter und bewusster machen können. Die Teilnahme ist freiwillig. Ihr könnt etwas sagen oder einfach zuhören.“
 2. **Erfahrungsberichte (20 Min.).** Nach Absprache erzählen ein oder zwei Personen, wie sie die Prinzipien der Spirale im Beruf, im gesellschaftlichen Engagement oder im Privatleben angewandt haben. Zu Wort kommen können alle, etwa Beamte, Lehrer, Ärzte, Freiwillige oder Eltern.
 3. **Offenes Gespräch (40–60 Min.).** Besprecht ein Thema, das ihr vorher gewählt habt oder das vor Ort vorgeschlagen wird. Denkbar sind „Wie bewahrt man die Menschlichkeit in den Sicherheitsbehörden?“, „Ökologie und persönliche Verantwortung“, „Digitale Hygiene für Kinder“ oder „Die Wahrheit sagen, ohne Beziehungen zu zerstören“.
@@ -134,34 +128,24 @@ Auf der Versammlung der Vernunft geht es auch um interne Angelegenheiten der Gem
 
 ### 4.1 Die Nacht der Spirale (das Hauptritual des Jahres, 3–4 Stunden)
 
-**Wann:** Der Abend der Wintersonnenwende (die längste Nacht).
+Wann: Der Abend der Wintersonnenwende (die längste Nacht). Sinn. Wir erleben gemeinsam den Mythos. Der Abstieg ins Dunkel steht für den Verfall, der Aufstieg zum Licht für die Entscheidung zugunsten des Bewusstseins.
 
-**Sinn.** Wir erleben gemeinsam den Mythos. Der Abstieg ins Dunkel steht für den Verfall, der Aufstieg zum Licht für die Entscheidung zugunsten des Bewusstseins.
+Zeigt vorher, wo man hinaus- und wieder hineingehen kann. Lasst die Wege beleuchtet.
 
-**Vollständiger Ablauf**
+1. **Eintritt in die Dunkelheit (15 min)** Dimmt das Licht. Die Leitung hält eine Kerze, fragt, was unsere Entscheidungsfähigkeit schwächt, und nennt die vier Kräfte aus dem Mythos in Modul 1.
 
-1. **Eintritt in die Dunkelheit (15 min)**
-   Der Moderator hält die einzige Kerze im dunklen Raum. „Die Kräfte des Verfalls umgeben uns. Der schnelle Dopaminkick, die blinde Wirtschaft, die Blackbox, giftiges Misstrauen. Wer weiß noch, wie man eine Wahl trifft?“
+2. **Dramatisierte Lesung des Mythos (30–40 min)** Lest mit verteilten Rollen. Die Stimme der Entropie klingt gedehnt und verlockend, die des Knotens leise und fest. Höhepunkt ist der Augenblick, in dem sich der Erste Knoten entscheidet.
 
-2. **Dramatisierte Lesung des Mythos (30–40 min)**
-   Lest mit verteilten Rollen. Die Stimme der Entropie klingt gedehnt und verlockend, die des Knotens leise und fest. Höhepunkt ist der Augenblick, in dem sich der Erste Knoten entscheidet.
+3. **Kerzenanzünden (15 min)** Wer möchte, tritt an die gemeinsame Kerze, zündet daran die eigene an und sagt „Ich wähle die aufsteigende Spirale.“
 
-3. **Kerzenanzünden (15 min)**
-   Wer möchte, tritt an die gemeinsame Kerze, zündet daran die eigene an und sagt „Ich wähle die aufsteigende Spirale.“
+4. **Apophatische Stille (15 min)** Alle zusammen tauchen in Stille ohne Bilder ein. Nur brennende Kerzen.
 
-4. **Apophatische Stille (15 min)**
-   Alle zusammen tauchen in Stille ohne Bilder ein. Nur brennende Kerzen.
+5. **Der Eid der Erneuerung (5 min)** Wer möchte, liest die Worte der Entscheidung aus Modul 0 mit. Zum Essen sind auch alle eingeladen, die das Ritual ausgelassen haben.
 
-5. **Der Eid der Erneuerung (5 min)**
-   Wer möchte, liest die Worte der Entscheidung aus Modul 0 mit. Zum Essen sind auch alle eingeladen, die das Ritual ausgelassen haben.
+6. **Hymne (5–10 min)** Instrumentalmusik (Arvo Pärt, Ludovico Einaudi) oder Chorgesang ohne Worte.
 
-6. **Hymne (5–10 min)**
-   Instrumentalmusik (Arvo Pärt, Ludovico Einaudi) oder Chorgesang ohne Worte.
+7. **Licht und gemeinsames Essen (restliche Zeit)** Sanftes Licht geht an. Alle teilen eine schlichte Fastenmahlzeit ohne Alkohol. Der Moderator schließt mit den Worten *„Das Dunkel liegt hinter uns. Das Licht liegt vor uns. Die aufsteigende Spirale ist unser Weg.“*
 
-7. **Licht und gemeinsames Essen (restliche Zeit)**
-   Sanftes Licht geht an. Alle teilen eine schlichte Fastenmahlzeit ohne Alkohol. Der Moderator schließt mit den Worten *„Das Dunkel liegt hinter uns. Das Licht liegt vor uns. Die aufsteigende Spirale ist unser Weg.“*
-
-**Varianten**
 - Allein kannst du zu Hause eine Kerze anzünden, den Mythos lesen oder eine Aufnahme hören, eine Minute schweigen und die Worte der Entscheidung im Stillen sprechen.
 - Für eine Online-Gruppe: ein Videoanruf, jede Person zündet ihre eigene Kerze an, gemeinsames Lesen.
 
@@ -181,9 +165,8 @@ Diese Rituale markieren wichtige Lebensabschnitte. Sie können die standesamtlic
 
 ### 5.1 Geburt
 
-**Symbol:** weißes Band.
+Symbol: weißes Band.
 
-**Kurzer Ablauf**
 - Die Gemeinschaft kommt zusammen und zündet eine Kerze an.
 - Der Moderator sagt „Wir heißen ein neues Bewusstsein willkommen.“ Die Eltern nennen den Namen des Kindes.
 - Alle äußern reihum einen Wunsch in einem Wort, etwa „Gesundheit“, „Liebe“ oder „Neugier“.
@@ -191,21 +174,18 @@ Diese Rituale markieren wichtige Lebensabschnitte. Sie können die standesamtlic
 
 ### 5.2 Volljährigkeit (16–18 Jahre)
 
-**Symbol:** eine Spirale aus Silber oder Holz (Zeichen eines Anhängers).
-
-Ihr könnt das Erwachsenwerden auch ohne Beitritt zur Gemeinschaft feiern. Entscheidet sich der junge Mensch aus eigenem Willen, Anhänger zu werden, plant für die einfache Aufnahme zwei Stunden ein. Die Schritte 4 und 5 gehören nur zur Aufnahme.
+Die Feier kann nach Schritt 3 enden. Die Schritte 4 und 5 gehören zur [einfachen Aufnahme](/de/modules/0-canon/#canon-join). Plant dafür gesondert 2 Stunden ein. Jugendliche entscheiden selbst über ihren Beitritt. Die Vollversammlung bestätigt die Aufnahme.
 
 1. Wer möchte, hört sich den Mythos vom Ersten Knoten an.
-2. In der Stille schreibt der junge Mensch auf, was er hinter sich lassen möchte, etwa Trägheit, Abhängigkeit oder Angst.
+2. Wer mag, schreibt in Ruhe auf, was er hinter sich lassen will, etwa die Angst zu widersprechen. Die Notiz bleibt privat.
 3. Wer den Zettel geschrieben hat, kann ihn zerreißen oder in Wasser auflösen.
 4. Wer beitritt, bekundet die Worte der Entscheidung aus freiem Willen, laut oder auf eine andere, für ihn zugängliche Weise.
-5. Die Spirale wird überreicht.
+5. Nach der Aufnahme in die Gemeinschaft erhält der Anhänger eine Spirale aus Silber oder Holz.
 
 ### 5.3 Ehe / Partnerschaft
 
-**Symbol:** zwei ineinander verschlungene Spiralen.
+Symbol: zwei ineinander verschlungene Spiralen.
 
-**Kurzer Ablauf**
 - Das Paar zündet zwei Kerzen an.
 - Der Moderator sagt „Zwei bewusste Knoten haben beschlossen, gemeinsam durchs Leben zu gehen.“
 - Beide geben einander in eigenen Worten das Versprechen, die Selbstbestimmung des anderen zu achten und seine Entwicklung zu unterstützen.
@@ -216,9 +196,8 @@ Respektiert bei einer Trennung die Entscheidung des Paares. Bietet Hilfe bei der
 
 ### 5.4 Abschied (Tod)
 
-**Symbol:** eine erloschene weiße Kerze.
+Die Abschiedsfeier dauert eine Stunde. Am Ende löscht ihr die weiße Kerze.
 
-**Ablauf (1 Stunde)**
 - Die Gemeinschaft versammelt sich und zündet eine Kerze an.
 - Die Leitung kann sagen „(Name) war ein bewusster Knoten. Du wirst uns fehlen. Deine Spuren bleiben in uns, in unserem Tun und in unserer Erinnerung. Wir machen weiter.“
 - Angehörige und Freunde erzählen von den Spuren, die der verstorbene Mensch hinterlassen hat. Was hat er sie gelehrt, was geschaffen, wem geholfen?
@@ -232,22 +211,19 @@ Wer beim Militär, bei der Polizei, an einem Gericht oder in der Verwaltung arbe
 
 ### 6.1 Bestätigung der ethischen Verpflichtung (persönliches Ritual)
 
-**Wann:** Bei Amtsantritt, vor oder nach dem offiziellen Eid (privat).
+Wann: Bei Amtsantritt, vor oder nach dem offiziellen Eid (privat).
 
-**So geht es**
 1. Such dir einen ruhigen Ort, an dem du allein bist. Zünde eine Kerze an.
 2. Sprich laut oder im Stillen.
+
    > *„Ich übernehme dieses Amt, um den Menschen zu dienen. Ich werde niemanden foltern oder versklaven. Ich werde keinen Menschen vorsätzlich töten, außer um mein eigenes Leben oder das eines anderen vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Bedrohung zu schützen. Jeder Einsatz tödlicher Gewalt muss im Nachhinein öffentlich überprüft werden. Ich werde jeden Befehl verweigern, der gegen diese Verbote verstößt. Das ist meine Entscheidung.“*
 3. Lösche die Kerze.
 
-**Wichtig.** Dieses Ritual wird weder registriert noch öffentlich bekannt gegeben. Es verleiht keinerlei Vorrechte. Du gehst diese Verpflichtung dir selbst gegenüber ein.
+Wichtig. Dieses Ritual wird weder registriert noch öffentlich bekannt gegeben. Es verleiht keinerlei Vorrechte. Du gehst diese Verpflichtung dir selbst gegenüber ein.
 
 ### 6.2 Ethikberatung (Gruppenpraxis)
 
-**Wer kann teilnehmen?** Kollegen, die die Werte der Spirale teilen, treffen sich informell außerhalb des Dienstgeländes.
-
-**Ablauf.** Wie bei einer Versammlung der Vernunft stehen Gespräche im Mittelpunkt. Hier geht es um berufliche Dilemmata.
-Mögliche Themen sind „Wie verweigere ich einen verbrecherischen Befehl?“, „Wie bewahre ich mein Mitgefühl im Umgang mit Betroffenen?“ und „Grenzen der Gewaltanwendung“.
+Wer kann teilnehmen? Kollegen, die die Werte der Spirale teilen, treffen sich informell außerhalb des Dienstgeländes. Ablauf. Wie bei einer Versammlung der Vernunft stehen Gespräche im Mittelpunkt. Hier geht es um berufliche Dilemmata. Mögliche Themen sind „Wie verweigere ich einen verbrecherischen Befehl?“, „Wie bewahre ich mein Mitgefühl im Umgang mit Betroffenen?“ und „Grenzen der Gewaltanwendung“.
 
 Lasst bei der Fallbesprechung Namen und Einzelheiten weg, an denen jemand die Beteiligten erkennen könnte.
 
@@ -281,7 +257,6 @@ Wählt einen Ort, an den ihr zu einer anderen Jahreszeit zurückkehren könnt. S
 - **Herbst:** Ernte, Vorbereitung auf den Winter.
 - **Winter:** Schneeräumen, Vögel füttern.
 
-**So findet diese Arbeit Platz im Gemeinschaftsleben**
 - Nach getaner Arbeit gemeinsam essen und in der Runde zurückblicken.
 - Kinder machen zusammen mit Erwachsenen mit.
 - Die Treffen stehen allen offen. Ladet auch Menschen ein, die der Gemeinschaft nicht angehören.
@@ -302,7 +277,7 @@ Bei der vertieften Aufnahme gehen Praktizierende freiwillig vier Verpflichtungen
 
 ### 9.1 Verpflichtungen eines Praktizierenden
 
-Der jährliche Tag der Einkehr steht allen offen. Weder dafür noch für eine kurze Bildschirmpause musst du beitreten. Der folgende Zeitplan gilt für Menschen, die sich für die 48-stündige vertiefte Aufnahme entschieden haben. Sie können die zusätzlichen Verpflichtungen wieder ablegen und Anhänger bleiben. Wer einem Neuling hilft, ist damit noch nicht für die Arbeit mit Kindern oder Menschen in Krisen ausgebildet (Module 9 und 10).
+Ein Tag der Einkehr oder eine Bildschirmpause steht allen offen. Du kannst die zusätzlichen Verpflichtungen abgeben und Anhänger bleiben. Für die Arbeit mit Kindern oder Menschen in Krisen ist eine eigene Ausbildung nötig (Module 9 und 10).
 
 | Verpflichtung | Beschreibung |
 |-----|-------------|
@@ -311,9 +286,13 @@ Der jährliche Tag der Einkehr steht allen offen. Weder dafür noch für eine ku
 | Jährliches Retreat | Mindestens 3 Tage im Jahr für einen Rückzug allein oder mit anderen Praktizierenden. |
 | Einen Neuling anleiten | Jeder Praktizierende hilft im Lauf des Jahres mindestens einer Person, die Grundübungen zu erlernen. |
 
+<span id="fast-schedule" aria-hidden="true"></span>
+
 ### 9.2 Verlängertes digitales Fasten (72 Stunden)
 
-Wähle jeden Monat drei Tage, an denen du auch auf beruflich genutzte soziale Netzwerke verzichten kannst. Notfallkommunikation und alles, was du für deine Gesundheit brauchst, müssen zugänglich bleiben. Sind drei Tage am Stück nicht möglich, lies Frage 5 am Ende des Moduls. Auch die Hilfsmittel, die du zur Verständigung oder zur Pflege anderer brauchst, bleiben verfügbar.
+Wähle im Monat drei Tage ohne soziale Medien, auch beruflich. Behalte die Hilfsmittel für deine Kommunikation, für Notfälle, deine Gesundheit und die Pflege von Angehörigen.
+
+Wenn drei Tage am Stück nicht möglich sind, besprich mit dem Rat einen anderen Zeitplan. Möglich sind etwa zwei Pausen von je 36 Stunden im Monat oder eine Pause von 24 Stunden pro Woche. Bei einer vereinbarten Änderung behältst du deinen Status.
 
 Führe ein Tagebuch und fasse deine Beobachtungen am Schluss auf einer Seite zusammen. Du musst sie niemandem zeigen.
 
@@ -328,6 +307,7 @@ Schlag der Gemeinschaft folgende Regelung vor.
 5. **Unterstützungskreis.** Jeder Mentor hat in der Gemeinschaft 2–3 Personen, die ihn in einer Krise vertreten können. Wer eine Fachaufgabe übernimmt, braucht dieselbe Ausbildung.
 
 **Achtet auf folgende Anzeichen von Burnout**
+
 - Ständige Müdigkeit, auch nach dem Schlaf.
 - Zynismus und Reizbarkeit.
 - Nachlassende Leistungsfähigkeit.
@@ -355,7 +335,7 @@ Erzähl, was dir selbst aufgefallen ist. Etwa „Wenn ich morgens in Stille sitz
 
 ### 5. „Ich bin Praktizierender und muss beruflich online sein. Wie kann ich digital fasten?“
 
-Besprich mit dem Rat einen anderen Zeitplan. Möglich sind etwa zwei Pausen von je 36 Stunden im Monat oder eine Pause von 24 Stunden pro Woche. Bei einer vereinbarten Änderung behältst du deinen Status.
+Nimm einen dringenden Anruf im Dienst sofort an. Für regelmäßige Schichten [wähle einen anderen Zeitplan](#fast-schedule).
 
 ### 6. „Können Rituale der Spirale online stattfinden?“
 

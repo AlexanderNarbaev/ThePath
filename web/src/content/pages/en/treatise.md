@@ -9,9 +9,9 @@ description: "A treatise on freedom, mutual aid and the price of progress. What 
 
 I want to choose how I live. Other people do too. What if my choice gets in someone else’s way?
 
-First I’ll ask what’s happening to them. If they’re in danger now, I’ll help as best I can. They can ask me for help. They can also say no to me.
+If someone is in danger, I’ll do what I can right away. Once we’re safe, I’ll ask how I got in their way. Sometimes the first thing I can do for someone is to stop helping.
 
-Here’s one thing I can try today. Before I do something for someone, I’ll ask if they want my help. Afterwards I’ll ask if it made things easier. I don’t have to join anything to begin.
+Today, before taking over a task, I’ll ask permission and wait for an answer. Later I’ll ask if it helped. Anyone can try this without joining a group.
 
 </details>
 
@@ -25,7 +25,7 @@ Perhaps nothing. The boy might have been tired. His grandmother may have been so
 
 After the lesson Grandma is tempted to keep a notebook and record what her grandson learns each evening. Suppose he starts choosing only the things that earn him a tick. He’ll gain skills and lose freedom.
 
-By development we mean a real gain in our ability to understand the world, make choices, care for one another and put mistakes right. Let’s put that definition to the test each time we use it. Who can now do something that matters to them? At whose expense? Who has the right to stop the lesson, and what will it cost them?
+By growth we mean becoming better able to understand, choose, care and correct mistakes. How would we recognise it? What can the boy now do for himself that matters to him? What did the lesson cost each of them? Who could have stopped it?
 
 **Why grow at all?** Anyone is entitled to say they’re happy right here in this kitchen. The freedom to stop matters too. We value development because it gives us room to live in different ways. That includes keeping what we already love. A person remains precious even when they produce nothing, learn nothing and depend entirely on others for care.
 
@@ -40,9 +40,9 @@ The boy stops counting the stitches he got right and notices how tired his grand
 
 ## 2. Where does duty come from?
 
-Section 1 of the [Canon](/en/modules/0-canon/) puts two claims side by side. Our actions have consequences. We can help shape the future. Someone who believes in predestination may still think the harvest depends on whether they sow the seed. We can go out into the field together while continuing to disagree about fate.
+Two farmers are bringing water to a field. One believes the harvest is foreordained. The other has doubts. Both know what closing the canal would do to the crops. The [two axioms of the Canon](/en/modules/0-canon/) give them enough common ground to work together. What if one cuts off the neighbour’s water to grow more grain?
 
-These premises alone do not oblige me to protect anyone else’s life. A cunning tyrant can foresee consequences too. Here we make a moral choice. **Someone else’s pain matters to the person who feels it. The mere fact that it is theirs gives me no reason to discount it.**
+He knows exactly what will happen. Where, then, does a duty to protect another life come from? Our moral choice begins with a simple observation. **Pain matters to the person who feels it. What entitles me to dismiss it just because someone else is hurting?**
 
 **What if I don’t care and I’m stronger?** Cruelty can pay. Promising the victim that the cruelty will inevitably come back to haunt the perpetrator would be cold comfort. But if the strong demand the right to do what they would punish us for doing, we may ask what justifies the difference. Force explains why we yield. It cannot create consent. When arguments fail, others still have reason to join together for protection.
 
@@ -61,7 +61,7 @@ I promised to pick up my daughter from school. At the gate I find a child who ha
 
 The more someone depends on me, the more I’ve promised and the more I can help, the greater my duty. I can stay with both children and call for help. I can entrust their care to someone who accepts it. I cannot simply decide that someone else must take over.
 
-**Where does my duty end?** When further effort would prevent me from meeting equally urgent obligations, I have good reason to ask someone to take over. If a family, a hospital or a community would fall apart without one person’s constant self-sacrifice, it’s time to share the work differently. When someone is ill for years, asking who can come on Thursday helps more than praising a devoted daughter yet again.
+**How long must I manage alone?** I can ask for relief while I still have strength left. If a family, hospital or community depends on one person’s endless sacrifice, it’s time to share the work differently. The daughter who has cared for her father for years knows how much everyone admires her. Who’s coming on Thursday?
 
 A special duty to someone close gives me no right to lie for them. The Qur’an ([4:135](https://quran.com/an-nisa/135)) calls for just testimony even against oneself or one’s own family. I can go with my brother to a hearing, sit beside him and speak up if anyone humiliates him. If he did harm, my love for him does nothing to change what I saw.
 
@@ -82,7 +82,7 @@ The [three prohibitions](/en/modules/2-ethics/) bind the victor and the majority
 
 **Suppose torture is certain to save a city.** Let’s accept the premise of the thought experiment in full. Refusing to torture would carry a terrible price. Even so, we would give no one the right to torture another person. This is a boundary of our ethics. Someone committed to maximising total welfare may disagree. In a real city there is a further question. Who gets the power to declare a guess a certainty, and how can a prisoner challenge them?
 
-Do [the Canon’s three prohibitions](/en/modules/0-canon/#canon-limits) cover everything we owe one another? Try it with a promise. I told my neighbour I would come at seven to water her flowers. I changed my mind and didn’t let her know. I didn’t kill, torture or enslave anyone. The flowers survived the heat. Why do I owe her an apology? I gave her reason to count on me. To say that deceit kills trust captures something of how it feels to be let down. But we cannot use that metaphor to derive the duty to keep a promise from the prohibition on killing.
+I promised my neighbour I’d water her flowers at seven. I didn’t show up or call. The flowers survived the heat. I observed [all three prohibitions](/en/modules/0-canon/#canon-limits). What do I owe her an apology for? Counting on me, she turned down another offer of help. I cost her the chance to make other arrangements. That gives me a reason to [keep my word](/en/modules/0-canon/#canon-duties) in its own right.
 
 <details class="objection" id="objection-4">
 <summary>What if oppressors cooperate very well?</summary>
@@ -95,7 +95,7 @@ If we mean the traffickers’ own enterprise, we have a counterexample. If we me
 
 ## 5. One boat, two banks
 
-A boat can reach only one bank in time. Five people are waiting on one side and one on the other. All six face the same danger. Suppose everyone on the bank the boat reaches will live and everyone on the other bank will die. We would rescue the five. Equal dignity alone does not settle this. We also seek to minimise deaths when all else is equal and no one has to be killed as a means of saving others.
+The boat can reach only one bank in time. Five people are waiting on one side, one on the other. All face the same danger. Those we reach will live. The rest will die. Equal dignity gives each an equal claim to rescue. How do we weigh six such claims? All else being equal, if saving some requires killing no one, we choose the bank where we can save more lives.
 
 Suppose the five are safe on a sturdy roof for long enough to wait for another boat. The current is already sweeping the lone person away. Now we should pick up that person first. If there is just one person on each bank and there is no reason to favour either, we would draw lots if time allowed.
 
@@ -116,7 +116,7 @@ A factory worker is asked to sign a form consenting to round-the-clock surveilla
 
 In his Four Freedoms speech [Roosevelt](https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress) placed freedom of speech and worship alongside freedom from want and fear. We can test that connection at the factory. Can the worker object, keep his livelihood and have the decision reviewed by someone independent of the factory manager?
 
-**But working together requires discipline.** Yes. A supervisor stopping a dangerous machine needn’t call a meeting. That authority is granted for a specific purpose and lasts only as long as the danger does. The supervisor must explain the action. Workers have the right to report a mistake the supervisor made. An order to conceal an accident exceeds that authority. [Responsibility and obedience](/en/modules/8-politics/).
+**What about discipline?** A supervisor can stop an unsafe machine at once. The supervisor owes an explanation, and a worker can point out a mistake. Can the supervisor also order everyone to keep quiet about the accident? [That goes beyond the authority entrusted to them](/en/modules/8-politics/).
 
 Suppose the supervisor hears complaints on Tuesdays at ten. The worker is at the machine then and would lose a bonus for stepping away. Let’s keep the right to complain and give the worker paid time to do so, someone to take over at the machine and a way to raise the issue without going through the supervisor. Only then can we find out how satisfied everyone really is.
 
@@ -128,7 +128,7 @@ Imagine a country that built a powerful industrial base in ten years using force
 - What other options were available then? How much time and effort would they have taken?
 - Even if a goal can only be achieved by coercion, does that give anyone the right to enslave people?
 
-Success alone does not prove there was no other way. If there really is no other way to reach the goal, we need to reconsider the goal itself. Producing steel faster tells us nothing about whether an engineer will dare to report a dangerous crack in a bridge.
+The steel is real. What shows that coercion was necessary? If a goal requires enslavement, we must reconsider the goal. As for the bridge, I have a question for the engineer. Is it safe to speak up about a crack in the pier?
 
 The question still arises in times of peace and plenty. Even if machines someday produce enough for everyone, there will still be one quiet bay, several people wishing to live there and the right of future residents to see it untouched. [Economics](/en/modules/7-economy/) keeps bringing us back to the same question. Who should decide, and whom should we hear out?
 
@@ -156,7 +156,7 @@ In the Analects ([13.23](https://warwick.ac.uk/fac/arts/classics/intranets/stude
 
 A Practitioner has no right to give orders but can mentor newcomers and has priority at retreats. Suppose only Practitioners explain the rules in our community. A mother raising children alone cannot get away for the two days required to become a Practitioner. Who will hear her interpretation?
 
-The council can revoke a Practitioner’s status if they turn respect into power. But who will dare complain if everyone on the council studied under that mentor? Complaints need an independent hearing. We need to cover the cost of childcare during meetings and give everyone the right to discuss the rules, whether or not they wear a spiral. If decisions still require the mentor’s blessing, the mentor has power.
+If the council depends on the mentor, [someone independent outside the council must hear the complaint](/en/modules/0-canon/#canon-voice). By then the mother has already gone unheard. What can we do before the meeting? Pay for childcare and give her the floor without requiring a badge. Afterwards, check whether she had a real chance to change the decision over the mentor’s objections.
 
 </details>
 
@@ -166,7 +166,7 @@ Even the language of our arguments changes over a century. How can we choose for
 
 **Today’s children need food too.** Closing the only factory and leaving the town to bear the entire cost of cleaning up the river would suit those downstream. A cleanup plan must provide families with income during the transition, name someone responsible and involve both sides in testing the water. If delay risks irreversible harm, dangerous work must stop at once. Help for families is then equally urgent.
 
-The Canon asks us to look a century ahead. For the coming month, we need names, money and deadlines. No forecast for the next hundred years relieves us of the duty to check the results in a month’s time.
+The river sets us two deadlines. [Look ahead at least 100 years](/en/modules/0-canon/#canon-future) to ask what might linger in the sediment. Who will take samples a month from now, who will pay, and what findings would make us change course?
 
 <details class="objection" id="objection-9">
 <summary>Without the factory, these children would never be born. Whom do we harm by building it?</summary>
@@ -181,7 +181,7 @@ We owe safe drinking water to whoever will live here. To reach that conclusion w
 
 An infant cannot object yet. An unconscious person cannot tell us what they want. These are reasons for special care. Otherwise the strong could silence people and then cite their silence. We look for any wishes the person expressed earlier, involve those close to them and check whether anyone acting on their behalf is making decisions for personal gain.
 
-Given time, a woman can indicate one of two cards with her eyes. Her son usually answers for her before she has a chance. Let’s wait, swap the cards around and check what her gaze means. If her answer differs from what he wants, that is no reason to keep asking until he likes the result.
+A woman can [answer with her eyes](/en/modules/0-canon/#canon-awareness) by looking at one of two cards. Her son answers faster. Give her time, swap the cards and check what her gaze means. Would we check her answer as diligently if it matched her son’s wishes?
 
 What about an animal capable of suffering? Speaking our language would be an arbitrary condition for compassion. There are grounds to reduce animal suffering even where the scope of animal rights remains disputed.
 
@@ -193,16 +193,16 @@ In the last book of the [Iliad](https://classics.mit.edu/Homer/iliad.24.xxiv.htm
 
 Recognising the humanity of someone who did harm, forgiving them, trusting them again and restoring their authority are four different decisions. The person harmed can decline a meeting. Others still have a duty to stop the harm and establish what happened. An honest admission of wrongdoing can be the first step towards making amends. It doesn’t, by itself, make a dangerous person safe.
 
-**Is there a way back?** A person can live differently, accept responsibility, make amends and help where it is safe and welcome. They have no right to demand contact with the person they harmed or to reclaim their former place in the community. [Resolving conflict](/en/modules/5-conflicts/).
+**What does forgiveness change?** Once a breach of a prohibition is established, [expulsion from the community](/en/modules/5-conflicts/) takes effect immediately. Forgiveness cannot reverse it. A refusal to forgive cannot take away the right to appeal. If the person harmed wants no further contact, an intermediary can arrange restitution.
 
 One reading of the southern African idea of [Ubuntu](https://www.scielo.org.za/j/ahrlj/a/zR3yDrPFqgrbKPqfSXpgyFw/?lang=en) sees our relationships as part of who we become. There is a trap here. Neighbours who demand that the person who was hurt return to the circle for the sake of unity are themselves breaking the bond. Sometimes the first thing a community can do after a quarrel is to bring dinner to someone who wants no company that day and then leave.
 
 <details class="objection" id="objection-11">
 <summary>What if the people we must report to are the torturers?</summary>
 
-The Canon requires us to refer the case to law enforcement and forbids torture. Module 5, section 9 requires us to report the case as soon as we can do so safely and lawfully. Suppose officers at the only police station we can reach torture detainees. For now there is no safe way to report the case.
+There is credible evidence of an attempt on someone’s life. We must notify law enforcement immediately. But this morning every available way to report it puts a detainee at concrete risk of torture. At noon an independent lawyer finds a safe, lawful way. Can we wait for the evening council meeting?
 
-We act at once to protect the person harmed, preserve evidence and work with an independent lawyer to find a safe, lawful way to report. We record why we had to delay the report and who is responsible for making it. An independent person reassesses the risk whenever circumstances change and at least once a day. We fulfil [the duty to report](/en/modules/0-canon/#canon-report) at the first safe, lawful opportunity. We must also answer for the delay and the risk of further harm.
+No. [Report it at noon](/en/modules/0-canon/#canon-report). That morning we must already protect people, notify the council, preserve evidence and work with the lawyer to find a way. Record the reason for the delay and who is responsible for reporting. Someone independent must reassess the risk whenever circumstances change and at least once a day. That gives no one a day to wait.
 
 </details>
 
@@ -212,7 +212,7 @@ One person expects to meet the dead again. Another is certain their life togethe
 
 [The story of the First Node](/en/modules/1-cosmology/) offers an image of choice in the face of loss. You can take it as a parable, read it together or set it aside. The person grieving is best placed to say whether a particular ritual helps them. To know whether it helps many people, we need [other evidence](/en/modules/scientific-foundations/).
 
-**Is an effort worthwhile if its effects don’t last forever?** The music ends. The time we spent listening together is still full of meaning. We can seek to prolong life and cherish the one evening we have.
+**What will be left when the music stops?** Perhaps nothing. But the person who asked us to play it got to hear a beloved voice. We care about prolonging life and about how this person chose to spend the evening.
 
 <details class="objection" id="objection-12">
 <summary>What if striving to succeed takes us off course?</summary>
@@ -231,7 +231,7 @@ Imagine taking away everything she learnt from other people. Along with her fath
 
 **How, then, can we tell a calling from obedience?** Her father says he loves to hear her sing. If she takes a year off from the choir, will she still have a place at the family table? Will she have time to find out what else interests her? Can she come back without having to make the humiliating admission that her father was right all along?
 
-We often ask people to make up their minds while someone else holds the power to reward or punish them. Sometimes we can begin by changing what we promise. “I’ll help pay for your studies whatever career you choose.” Then we can let the silence last without filling it with advice.
+Her father can go first. “I’ll help pay for your studies, whatever career you choose.” Then he can let the silence stand without filling it with advice.
 
 <details class="objection" id="objection-13">
 <summary>Is it enough for her father to have no objection?</summary>
@@ -250,7 +250,7 @@ A believer may see feeding a guest as a duty that comes from God. For someone el
 
 **What if my family sees refusing to take part in a ritual as a betrayal?** Someone who holds the ritual dear can tell me why my refusal hurts. I have the right to explain what taking part would cost me. Being close gives us grounds to ask a great deal of one another. Once saying no could cost someone their home, a request becomes an order.
 
-One person may find a lifetime of meaning in the image of the Spiral. Another may take away just one thought about hospitality. Both have an equal right to sit at this table. Any faith, including faith in progress, becomes dangerous in the hands of someone who controls another person’s share of the food.
+That goes for us, too. If the person serving food asks, “Are you with us?”, can a hungry guest say no and [still get a meal](/en/modules/0-canon/#canon-access)?
 
 Things get harder when the village has just one hall and two families need it for a funeral at the same hour. We’ll have to divide up the time or find another space. Someone will have to wait. Let’s agree on a procedure before we know whose family will arrive first. Even if everyone agreed on the rules, we may still owe an apology to those who had to wait.
 
@@ -269,7 +269,7 @@ An honest test starts with an awkward question. If the people who like our meeti
 
 If dropping a prohibition would change the Spiral itself, can we seriously debate that prohibition? What distinguishes it from dogma? Calling something an axiom proves nothing.
 
-Take the argument in Chapter 4. An alliance of traffickers refutes one justification for the ban on enslavement. We give up that argument. The pledge never to enslave stands. If even our reasons were above criticism, that would be dogma. We can challenge the rule itself too. If we ever abandon it, we must admit that we have founded a different community. Our commitment to the prohibition defines the boundaries of the Spiral. It does not guarantee that our views are true.
+In Chapter 4 the traffickers defeated our argument from the benefits of cooperation. We had to drop the argument. Now question the rule itself. Suppose an assembly unanimously allowed debt bondage. Who at the table spoke for the future debtor? We could keep the name of the Spiral and break the promise that brought us together. The name cannot prove us right. The promise itself is open to criticism.
 
 </details>
 
@@ -281,7 +281,7 @@ Suppose the baker fought for that hour and won it. He made it to the concert. Hi
 
 What did that hour produce? Perhaps the girl grew braver. Even if she never steps on a stage again, being there together already meant something. Music, play, friendship and rest are precious even when nothing comes of them.
 
-**Who stayed by the oven? Who will put the children to bed?** A tired person needs rest even if they will never be able to cover for anyone else. The work should be shared among those able to do it, starting with those who already control other people’s time.
+**Who stayed by the oven?** If the woman covering his shift now gets home late to her children, the free hour has merely changed hands. How can we [share the work](/en/modules/14-production/) so that even someone who can never cover a shift gets to rest?
 
 <details class="objection" id="objection-16">
 <summary>Who can tell the oven “That’s enough”?</summary>
@@ -305,7 +305,7 @@ Another time we may manage more. In your own words, name one thing you’re will
 <details class="objection" id="objection-17">
 <summary>What if the Spiral wins a majority in parliament?</summary>
 
-The Canon forbids turning the Spiral into a state ideology. Under the proposal in Module 13, the government must explain how it takes each of the four principles into account. Citizens face no penalty for declining to follow them. Yet we all share one budget. In the spirit of John Rawls’s political liberalism, how do we justify exercising power over citizens who reject our teachings?
+Under the proposal in [Module 13](/en/modules/13-platform/), the government explains how it took the four principles into account. The Canon forbids imposing the Spiral. Suppose I face no penalty for dissent. I still pay taxes. Taking a cue from John Rawls, I ask how the government can justify that spending to me if I don’t share its faith in Flourishing.
 
 Module 13 proposes spending at least a tenth of the budget on long-term projects. Why that much if the hospital is closing a ward today? We need to show what each allocation would achieve and who would bear the cost. If we cannot justify the threshold to our fellow citizens, we must [revise or reject the proposal](/en/modules/0-canon/#canon-state), even if we have enough votes to pass it.
 
@@ -317,7 +317,7 @@ Module 13 proposes spending at least a tenth of the budget on long-term projects
 
 Next time Grandma asks her grandson if he wants to finish darning the sock. He says he’d rather teach her to send voice messages. She taps the wrong place several times. Now he’s the one tempted to take the phone from her and do it all himself.
 
-The four principles of Flourishing come together in this small act. Learn something difficult yourself. Give the other person a chance to try. Think about what they’ll be able to do when you’re no longer there to help. And notice when you’re in too much of a hurry to hear their answer.
+“Which circle do I tap?” He sits on his hands to resist the temptation. She records her first message herself. “I’ve got it. You can sleep in tomorrow.” He plays it twice.
 
 What if the boy gladly agrees with Grandma every time? A free person has the right to say yes too. One evening he’ll say, “I’m tired today,” and put down the needle. What happens the next day? If he’s still welcome in the kitchen and is free to ask for another lesson himself, we have reason to believe he had a choice the evening before.
 

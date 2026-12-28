@@ -9,9 +9,9 @@ description: "Un traité sur la liberté, l’entraide et le prix du progrès. Q
 
 Je veux décider moi-même comment vivre. L’autre aussi. Que faire si mon choix le gêne ?
 
-Je lui demanderai d’abord ce qui lui arrive. S’il est en danger, je ferai tout ce que je peux pour l’aider. Lui aussi peut me demander de l’aide. Il peut me dire « non ».
+Si quelqu’un est en danger, je lui porte secours aussitôt, dans la mesure de mes moyens. Une fois en sécurité, je lui demande en quoi je l’ai gêné. Parfois, le premier service à rendre, c’est de cesser d’aider.
 
-Aujourd’hui, je vais faire un essai. Avant d’agir à la place de quelqu’un, je lui demanderai s’il veut de l’aide. Ensuite, je lui demanderai si cela lui a facilité la vie. Pas besoin de rejoindre un groupe pour commencer.
+Aujourd’hui, avant de prendre le relais, je demanderai la permission et j’attendrai la réponse. Ensuite, je demanderai si cela a été utile. On peut essayer sans adhérer à quoi que ce soit.
 
 </details>
 
@@ -25,7 +25,7 @@ Peut-être rien. Le garçon était peut-être fatigué, et sa grand-mère si abs
 
 Après la leçon, la grand-mère est tentée de noter chaque soir dans un cahier ce que son petit-fils a appris. Supposons qu’il se mette à choisir uniquement les activités qui lui valent un bon point. Il gagne en habileté et perd en liberté.
 
-Nous appelons progrès ce qui accroît notre capacité réelle à comprendre le monde, à choisir, à prendre soin les uns des autres et à corriger nos erreurs. Mettons cette définition à l’épreuve à chaque fois. Qui peut désormais faire quelque chose qui lui tient à cœur ? Aux dépens de qui ? Qui a le droit d’interrompre la leçon et qu’y perdra-t-il ?
+Se développer, pour nous, c’est devenir plus capable de comprendre, de choisir, de prendre soin et de corriger ses erreurs. À quoi le voit-on ? Quelle chose importante pour lui le garçon sait-il faire seul à présent ? Qu’a coûté la leçon à chacun ? Qui pouvait l’interrompre ?
 
 **À quoi bon progresser ?** Chacun a le droit de répondre qu’il se trouve très bien ici, dans cette cuisine. La liberté de s’arrêter est précieuse, elle aussi. Nous tenons au progrès parce qu’il nous ouvre plusieurs manières de vivre, y compris celle de garder ce que nous aimons déjà. Une personne garde toute sa valeur même quand elle ne produit rien, n’apprend rien et dépend entièrement des soins des autres.
 
@@ -40,9 +40,9 @@ Le garçon cesse de compter ses points réussis et remarque combien sa grand-mè
 
 ## 2. D’où vient le devoir ?
 
-La section 1 du [Canon](/fr/modules/0-canon/) présente deux affirmations côte à côte. Nos actes ont des conséquences. Nous pouvons contribuer à façonner l’avenir. On peut croire à la prédestination tout en pensant que la récolte dépend de notre décision de semer ou non. Nous pouvons aller aux champs ensemble et continuer à débattre du destin.
+Deux personnes amènent de l’eau jusqu’au champ. L’une croit que la récolte est fixée d’avance, l’autre en doute. Toutes deux savent ce qu’il adviendra des semis si on ferme le canal. [Les deux axiomes du Canon](/fr/modules/0-canon/) leur suffisent pour travailler ensemble. Et si l’une coupait l’eau au voisin pour récolter plus de grain ?
 
-Ces deux idées ne suffisent pas à m’imposer le devoir de protéger la vie d’autrui. Un tyran habile sait lui aussi prévoir les conséquences de ses actes. C’est ici que nous faisons un choix moral. **La douleur d’autrui compte pour la personne qui la ressent. Le seul fait que ce ne soit pas moi qui souffre ne me donne aucune raison d’en faire peu de cas.**
+Il sait très bien ce qui va se passer. D’où vient alors le devoir de protéger la vie d’autrui ? Notre choix éthique part d’une idée simple. **La douleur compte pour qui la ressent. De quel droit l’écarter sous prétexte que c’est l’autre qui souffre ?**
 
 **Et si je m’en moque et que je suis le plus fort ?** Le plus fort peut avoir intérêt à se montrer cruel. Assurer à la victime que le mal se retournera forcément contre son auteur serait une bien maigre consolation. Mais si le plus fort exige que nous lui reconnaissions le droit de faire ce pour quoi il nous punirait, nous sommes en droit de lui demander de justifier cette différence. La force explique pourquoi nous avons cédé. Elle ne crée pas de consentement. Quand les arguments restent sans effet, les autres ont encore de bonnes raisons de s’unir pour se protéger.
 
@@ -61,7 +61,7 @@ J’ai promis d’aller chercher ma fille à l’école. Devant le portail, un a
 
 Plus l’autre dépend de moi et plus je peux l’aider, plus mes obligations sont grandes. La parole donnée m’engage davantage encore. Je peux rester avec les deux enfants et appeler à l’aide. Je peux aussi passer le relais à quelqu’un qui accepte de le prendre. Je ne peux pas décider à sa place que son tour est venu.
 
-**Où s’arrête mon devoir ?** Si je ne peux continuer sans manquer à des obligations tout aussi urgentes, je suis en droit de demander qu’on me relaie. Quand une famille, un hôpital ou une communauté ne tient que parce qu’une personne se sacrifie sans relâche, il est temps de répartir autrement le travail. Quand un proche est malade depuis des années, il est plus utile de demander qui viendra jeudi que de louer une fois de plus le dévouement de sa fille.
+**Combien de temps dois-je tenir sans aide ?** Je peux demander la relève tant qu’il me reste des forces. Si une famille, un hôpital ou une communauté repose sur le sacrifice constant d’une personne, il faut répartir le travail autrement. La fille qui prend soin de son père depuis des années a déjà reçu bien des éloges. Qui viendra jeudi ?
 
 Le devoir particulier que j’ai envers un proche ne me donne pas le droit de mentir pour lui. Le Coran ([4:135](https://quran.com/an-nisa/135)) appelle à témoigner avec justice, même contre soi-même ou sa propre famille. Je peux accompagner mon frère à une audience, m’asseoir près de lui et protester si on l’humilie. S’il a fait du mal à quelqu’un, mon affection pour lui ne change rien à ce que j’ai vu.
 
@@ -82,7 +82,7 @@ Les [trois interdits](/fr/modules/2-ethics/) s’imposent au vainqueur comme à 
 
 **Supposons qu’en torturant quelqu’un, on sauve à coup sûr une ville.** Acceptons sans réserve l’hypothèse de cette expérience de pensée. Refuser la torture a alors un prix terrible. Nous refusons malgré tout de donner à un être humain le droit d’en torturer un autre. C’est ici que nous traçons la limite. Quiconque cherche en toute circonstance à maximiser l’utilité totale peut être en désaccord avec nous. Dans une ville bien réelle, une autre question se pose. Qui aura le pouvoir d’ériger une conjecture en certitude, et comment le prisonnier pourra-t-il contester cette affirmation ?
 
-Les [trois interdits du Canon](/fr/modules/0-canon/#canon-limits) couvrent-ils tout ce que nous nous devons les uns aux autres ? Prenons une promesse. J’ai dit à ma voisine que je passerais à sept heures arroser ses fleurs. J’ai changé d’avis sans la prévenir. Je n’ai tué personne. Je n’ai ni torturé ni réduit qui que ce soit en esclavage. Les fleurs ont survécu à la chaleur. Pourquoi lui dois-je des excuses ? Je lui ai donné des raisons de compter sur moi. « Tuer la confiance » exprime ce que peut ressentir une personne trompée. Cette métaphore ne suffit pas à déduire de l’interdiction de tuer le devoir de tenir parole.
+J’ai promis à ma voisine d’arroser ses fleurs à sept heures. Je ne suis pas venu et je ne l’ai pas prévenue. Les fleurs ont survécu à la chaleur. J’ai respecté [les trois interdits](/fr/modules/0-canon/#canon-limits). De quoi m’excuser ? Comme elle comptait sur moi, elle avait décliné une autre offre d’aide. Je l’ai privée de la possibilité de s’organiser autrement. Le devoir de [tenir parole](/fr/modules/0-canon/#canon-duties) a son propre fondement.
 
 <details class="objection" id="objection-4">
 <summary>Et si les oppresseurs coopéraient à merveille ?</summary>
@@ -95,7 +95,7 @@ Si nous parlons de l’entreprise des trafiquants, voilà un contre-exemple. Si 
 
 ## 5. Une barque, deux rives
 
-Une barque ne peut atteindre à temps qu’une seule rive. Cinq personnes attendent d’un côté, une de l’autre. Toutes courent le même danger. Supposons que sur la rive où accoste la barque, tout le monde survive et que sur l’autre, tout le monde meure. Nous choisirions de secourir les cinq. À l’égale dignité de chacun s’ajoute une autre considération. Toutes choses égales par ailleurs, si le sauvetage n’exige pas qu’on tue quelqu’un pour en sauver d’autres, nous cherchons à limiter le nombre de morts.
+La barque n’atteindra qu’une rive à temps. Cinq personnes attendent d’un côté, une de l’autre. Le danger est le même pour tous. Seuls ceux que nous rejoindrons survivront. À dignité égale, chacun a autant de raisons de demander secours. Comment répondre à six demandes identiques ? Toutes choses égales par ailleurs, si secourir les uns n’exige de tuer personne, nous choisissons la rive où nous pourrons sauver le plus de vies.
 
 Changeons les données. Les cinq sont à l’abri sur un toit solide et ont le temps d’attendre une autre barque. Le courant emporte déjà la personne seule. Il faut maintenant la secourir en premier. S’il n’y a qu’une personne de chaque côté et aucune raison de privilégier l’une des deux, tirons au sort si le temps le permet.
 
@@ -116,7 +116,7 @@ On pourrait aussi tirer un nom parmi les six et gagner la rive où se trouve cet
 
 Dans son discours sur les quatre libertés, [Roosevelt](https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress) a associé aux libertés d’expression et de culte celle de vivre à l’abri du besoin et celle de vivre à l’abri de la peur. À l’usine, ce lien est facile à vérifier. L’ouvrier peut-il exprimer son désaccord, garder de quoi vivre et obtenir que la décision soit réexaminée par quelqu’un qui ne dépend pas du directeur ?
 
-**Mais travailler ensemble exige de la discipline.** Oui. En cas de danger, le chef d’atelier arrête la machine sans convoquer de réunion. On lui a donné ce pouvoir dans un but précis et pour la durée du danger. Il doit expliquer son geste et l’ouvrier a le droit de signaler toute erreur du chef d’atelier. Ordonner de dissimuler un accident dépasse ses attributions. [Comment distinguer responsabilité et obéissance](/fr/modules/8-politics/).
+**Et la discipline ?** Le chef d’atelier peut arrêter aussitôt une machine dangereuse. Il doit expliquer sa décision et l’ouvrier peut signaler une erreur. Peut-il aussi imposer le silence sur l’accident ? [Personne ne lui a confié ce pouvoir](/fr/modules/8-politics/).
 
 Supposons que le chef d’atelier reçoive les réclamations le mardi à dix heures. À cette heure-là, l’ouvrier est à son poste et perdrait sa prime en le quittant. Maintenons son droit de déposer une réclamation et accordons-lui du temps rémunéré pour le faire. Prévoyons un remplaçant à la machine et permettons à l’ouvrier de s’adresser à quelqu’un d’autre sans passer par le chef d’atelier. Alors seulement, nous pourrons savoir si tout le monde est aussi satisfait qu’il y paraît.
 
@@ -128,7 +128,7 @@ Imaginons un pays qui, en dix ans, s’est doté d’une industrie puissante en 
 - Quelles autres voies s’offraient alors à ce pays ? Combien de temps et d’efforts auraient-elles exigés ?
 - Même si la contrainte était le seul moyen d’atteindre un objectif, cela donnerait-il à quiconque le droit de réduire des gens en esclavage ?
 
-La réussite ne prouve pas à elle seule qu’il n’existait aucune autre voie. Si vraiment aucune autre voie ne mène au but choisi, c’est le but qu’il faut reconsidérer. On peut produire de l’acier toujours plus vite sans qu’un ingénieur ose pour autant signaler une fissure dangereuse dans un pont.
+L’acier est bien là. Qu’est-ce qui prouve que la contrainte était nécessaire ? Si l’objectif exige d’asservir des gens, il faut revoir cet objectif. Quant au pont, je demande à l’ingénieur s’il peut signaler sans crainte une fissure dans la pile.
 
 La question se pose aussi en temps de paix et d’abondance. Quand bien même les machines produiraient un jour assez de biens pour tout le monde, il resterait une seule baie paisible, plusieurs personnes désireuses d’y vivre et le droit des futurs habitants de la découvrir intacte. L’[économie](/fr/modules/7-economy/) nous ramène toujours à la question de savoir qui décide et qui a voix au chapitre.
 
@@ -156,7 +156,7 @@ Dans les *Entretiens* de Confucius ([13.23](https://warwick.ac.uk/fac/arts/class
 
 Un Pratiquant n’a pas le droit de donner des ordres. Il peut toutefois servir de mentor aux nouveaux venus et il a priorité pour les retraites. Imaginons que seuls les Pratiquants expliquent les règles dans notre communauté. Une mère qui élève seule ses enfants ne peut pas s’absenter les deux jours nécessaires pour accéder à ce niveau. Qui entendra son interprétation ?
 
-Le conseil de la communauté peut retirer son statut à un Pratiquant qui transforme le respect qu’il inspire en pouvoir. Mais qui osera se plaindre si tous les membres du conseil sont ses élèves ? Il faut un examen indépendant des plaintes, une prise en charge des frais de garde pendant les réunions et le droit de discuter des règles sans porter d’insigne. Si toute décision exige encore l’aval du mentor, il détient un pouvoir.
+Si le conseil dépend du mentor, [la plainte doit être examinée hors du conseil, en toute indépendance](/fr/modules/0-canon/#canon-voice). Mais la mère a déjà été privée de parole. Que faire avant la réunion ? Payer la garde de ses enfants et lui donner la parole sans exiger d’insigne. Puis vérifier si elle a pu peser sur la décision malgré l’opposition du mentor.
 
 </details>
 
@@ -166,7 +166,7 @@ En un siècle, même la langue dans laquelle nous débattons change. Comment cho
 
 **Les enfants d’aujourd’hui ont besoin de manger, eux aussi.** Les habitants en aval pourraient trouver commode de fermer l’unique usine et de laisser la commune payer seule la dépollution de la rivière. Le plan de dépollution doit prévoir un revenu pour les familles pendant la transition, désigner un responsable des travaux et associer les deux parties au contrôle de la qualité de l’eau. Si attendre risque de causer des dégâts irréversibles, il faut arrêter immédiatement les travaux dangereux. Aider les familles devient alors tout aussi urgent.
 
-Le siècle dont parle le Canon indique jusqu’où doit porter notre regard. Pour le mois qui vient, il faut déjà des noms, des fonds et des échéances. Aucune prévision à cent ans ne nous dispense de vérifier dans un mois où nous en sommes.
+Deux échéances comptent pour la rivière. [Portons le regard au moins 100 ans en avant](/fr/modules/0-canon/#canon-future) pour nous demander ce qui restera dans les sédiments. Qui fera les prélèvements dans un mois, qui les paiera et quel résultat nous obligera à revoir le projet ?
 
 <details class="objection" id="objection-9">
 <summary>À qui faisons-nous du tort si, sans l’usine, ces enfants ne voient jamais le jour ?</summary>
@@ -181,7 +181,7 @@ Nous devons laisser de l’eau potable à quiconque vivra ici. Pour parvenir à 
 
 Un nourrisson ne peut pas encore protester. Une personne inconsciente ne peut pas dire ce qu’elle veut. Voilà deux raisons de redoubler d’attention. Sinon, il suffirait au plus fort de priver quelqu’un de la parole pour ensuite invoquer son silence. Nous cherchons à savoir ce que la personne avait souhaité auparavant, nous consultons ses proches et nous vérifions que son représentant ne décide pas de son sort pour en tirer un avantage personnel.
 
-Après une longue pause, une femme parvient à désigner du regard l’une des deux cartes devant elle. D’habitude, son fils répond à sa place avant qu’elle n’en ait le temps. Laissons-lui le temps de répondre, intervertissons les cartes et vérifions ce qu’elle indique du regard. Si sa réponse va à l’encontre du souhait de son fils, ce n’est pas une raison pour répéter la question jusqu’à obtenir la réponse que son fils attend.
+Une femme peut [répondre du regard](/fr/modules/0-canon/#canon-awareness) en choisissant entre deux cartes. Son fils répond plus vite. Laissons-lui le temps, intervertissons les cartes et vérifions le sens de son regard. Mettrions-nous autant de soin à vérifier sa réponse si elle correspondait au souhait du fils ?
 
 Et l’animal capable de souffrir ? Il serait arbitraire d’exiger qu’il parle notre langue pour mériter notre compassion. Même si nous ne nous accordons pas sur l’étendue des droits des animaux, nous avons de bonnes raisons de réduire leurs souffrances.
 
@@ -193,16 +193,16 @@ Au dernier chant de l’[Iliade](https://classics.mit.edu/Homer/iliad.24.xxiv.ht
 
 Reconnaître en celui qui a fait du mal un être humain, lui pardonner, lui faire de nouveau confiance et lui rendre les pouvoirs qui lui avaient été confiés sont quatre décisions distinctes. La personne qui a subi le tort peut refuser toute rencontre. Les autres ont toujours le devoir de faire cesser les agissements en cause et d’établir les faits. Reconnaître sincèrement sa faute peut être un premier pas vers la réparation. Cela ne suffit pas à écarter le danger que l’on représente pour autrui.
 
-**Reste-t-il alors un chemin de retour ?** On peut vivre autrement, assumer ses responsabilités, réparer les torts causés et apporter son aide là où elle est souhaitée et ne met personne en danger. On ne peut exiger ni de reprendre contact avec la personne lésée ni de retrouver sa place dans la communauté. [Comment résoudre un conflit](/fr/modules/5-conflicts/).
+**Que change le pardon ?** Dès qu’une infraction à un interdit est établie, [l’exclusion de la communauté](/fr/modules/5-conflicts/) prend effet. Le pardon ne l’annule pas. Le refus de pardonner ne prive personne du droit de recours. Si la victime ne souhaite plus de rencontre, la réparation peut passer par un tiers.
 
 Selon une interprétation de l’idée sud-africaine d’[Ubuntu](https://www.scielo.org.za/j/ahrlj/a/zR3yDrPFqgrbKPqfSXpgyFw/?lang=en), nos liens avec les autres façonnent en partie ce que nous devenons. Il est facile de se méprendre. Les voisins qui, au nom de l’unité, exigent de la personne blessée qu’elle revienne dans le cercle rompent eux-mêmes le lien qui les unit à elle. Parfois, après une dispute, le premier geste de la communauté consiste à apporter un dîner à la personne qui ne veut voir personne ce soir-là, puis à repartir.
 
 <details class="objection" id="objection-11">
 <summary>Et si ceux qui doivent recevoir le signalement torturent les détenus ?</summary>
 
-Le Canon impose de transmettre l’affaire aux forces de l’ordre et interdit la torture. La section 9 du module 5 exige un signalement dès qu’une voie sûre et légale est disponible. Supposons que le seul service accessible torture les détenus et qu’aucune voie sûre ne soit disponible dans l’immédiat.
+Des informations fiables font état d’une tentative de meurtre. Il faut avertir les forces de l’ordre immédiatement. Or, ce matin, toute démarche possible expose un détenu à un risque concret de torture. À midi, une juriste indépendante trouve une voie sûre et légale. Peut-on attendre la réunion du conseil ce soir ?
 
-Nous protégeons immédiatement la victime, conservons les preuves et cherchons avec un avocat indépendant une voie sûre et légale. Nous précisons par écrit pourquoi il a fallu différer le signalement et qui doit s’en charger. Une personne indépendante réévalue le risque à chaque changement de circonstances et au moins une fois par période de vingt-quatre heures. Nous remplissons [l’obligation de signalement](/fr/modules/0-canon/#canon-report) dès la première occasion sûre et légale. Nous devons aussi répondre du retard et du risque de nouveaux préjudices.
+Non. [Le signalement se fait à midi](/fr/modules/0-canon/#canon-report). Dès le matin, il faut protéger les personnes, avertir le conseil, conserver les preuves et chercher une solution avec la juriste. On consigne le motif du retard et le nom de la personne chargée du signalement. Un tiers indépendant doit réévaluer le risque à chaque changement de situation et au moins une fois par jour. Personne n’a pour autant le droit d’attendre un jour.
 
 </details>
 
@@ -212,7 +212,7 @@ L’un s’attend à retrouver les morts. L’autre est convaincu que la vie qu�
 
 [L’histoire du Premier Nœud](/fr/modules/1-cosmology/) donne une image du choix face à la perte. On peut y voir une parabole, la lire ensemble ou la laisser de côté. C’est d’abord à la personne en deuil de dire si un rite l’aide. Pour savoir si ce rite aide beaucoup de monde, il faut [d’autres éléments de preuve](/fr/modules/scientific-foundations/).
 
-**Un effort qui a une fin peut-il avoir un sens ?** La musique s’arrête. Le temps passé à l’écouter ensemble ne perd rien de son sens pour autant. Nous pouvons chercher à prolonger la vie et, dans le même temps, tenir à cette unique soirée dont nous disposons.
+**Que restera-t-il quand la musique se taira ?** Peut-être rien. Mais la personne qui l’avait demandée aura entendu une voix aimée. Prolonger la vie nous importe, tout comme le choix de cette personne pour sa soirée.
 
 <details class="objection" id="objection-12">
 <summary>Et si le désir même de réussir nous égarait ?</summary>
@@ -231,7 +231,7 @@ Imaginons qu’on lui enlève tout ce que les autres lui ont appris. Avec les at
 
 **À quoi distingue-t-on alors la vocation de l’obéissance ?** Son père dit qu’il aime l’entendre chanter. Si elle quitte la chorale pendant un an, aura-t-elle toujours sa place à la table familiale ? Aura-t-elle le temps de découvrir ce qui l’intéresse d’autre ? Pourra-t-elle revenir sans subir l’humiliation de devoir reconnaître que son père avait raison sur toute la ligne ?
 
-On demande souvent à quelqu’un de se décider alors que d’autres ont le pouvoir de le récompenser ou de le punir. Parfois, on peut commencer par revoir sa propre promesse. « Je t’aiderai à payer tes études, quel que soit le métier que tu choisiras. » Reste ensuite à laisser durer le silence sans le remplir de conseils.
+Le père peut faire le premier pas. « Je t’aiderai à payer tes études, quel que soit le métier que tu choisiras. » Puis laisser durer le silence sans le combler de conseils.
 
 <details class="objection" id="objection-13">
 <summary>Suffit-il que le père ne s’y oppose pas ?</summary>
@@ -250,7 +250,7 @@ Pour un croyant, le devoir de nourrir son invité peut venir de Dieu. Pour un au
 
 **Et si, dans ma famille, refuser un rite passe pour une trahison ?** La personne à qui ce rite tient à cœur peut me dire pourquoi mon refus la blesse. J’ai le droit de lui expliquer ce qu’il m’en coûte de participer. On peut demander beaucoup à ses proches. Dès qu’un refus peut faire perdre à quelqu’un son toit, la demande devient un ordre.
 
-Certains trouveront dans l’image de la Spirale de quoi donner un sens à toute leur vie. D’autres n’en retiendront qu’une idée sur l’hospitalité. Tous ont le même droit de s’asseoir à cette table. Toute foi, y compris la foi dans le progrès, devient dangereuse entre les mains de qui dispose de la part d’autrui.
+Cela vaut aussi pour nous. Si la personne qui sert demande « Tu es des nôtres ? », celui qui a faim peut-il dire non et [recevoir sa part](/fr/modules/0-canon/#canon-access) ?
 
 La situation se complique quand le village n’a qu’une salle et que deux familles souhaitent faire leurs adieux à la même heure. Il faudra se partager le temps ou chercher un autre lieu. Quelqu’un devra attendre. Convenons des règles avant de savoir quelle famille se présentera la première. Même si tous les ont acceptées, il se peut que nous devions des excuses à ceux qui ont attendu.
 
@@ -269,7 +269,7 @@ Pour vérifier honnêtement une idée, il faut se poser une question gênante. S
 
 Si renoncer à un interdit change la nature même de la Spirale, peut-on vraiment débattre de cet interdit ? En quoi se distingue-t-il alors d’un dogme ? Le mot « axiome » ne prouve rien à lui seul.
 
-Reprenons le raisonnement du quatrième chapitre. L’entente entre trafiquants d’êtres humains réfute l’un des arguments avancés pour justifier l’interdiction de l’esclavage. Nous renonçons à cet argument. L’engagement de ne réduire personne en esclavage demeure. Si nous allions jusqu’à interdire la critique de nos arguments, on aurait affaire à un dogme. La règle elle-même peut être contestée. Si un jour nous y renonçons, il faudra reconnaître honnêtement que nous avons fondé une autre communauté. La fidélité à cet interdit délimite les contours de la Spirale. Elle ne garantit pas la vérité de ses convictions.
+Au chapitre 4, les trafiquants d’êtres humains ont réfuté notre argument sur les avantages de la coopération. Il a fallu abandonner cet argument. Interrogeons la règle elle-même. Imaginons qu’une assemblée autorise à l’unanimité la servitude pour dettes. Qui, autour de la table, a parlé au nom du futur débiteur ? Nous pourrions garder le nom de la Spirale et trahir la promesse qui nous a réunis. Ce nom ne nous donne pas raison. La promesse aussi peut être critiquée.
 
 </details>
 
@@ -281,7 +281,7 @@ Supposons que le boulanger se soit battu pour cette heure et l’ait obtenue. Il
 
 Qu’a produit cette heure ? La petite a peut-être pris de l’assurance. Même si elle ne remonte jamais sur scène, ce moment partagé a déjà un sens. La musique, le jeu, l’amitié et le repos nous sont chers même quand il n’en découle rien d’autre.
 
-**Qui est resté près du four ? Qui couchera les enfants ?** Une personne épuisée a besoin de repos même si elle ne pourra jamais prendre la relève. Le travail doit être réparti entre ceux qui en sont capables, à commencer par ceux qui disposent déjà du temps des autres.
+**Qui est resté près du four ?** Si sa remplaçante rentre en retard auprès de ses enfants, l’heure libre a simplement changé de mains. Comment [répartir le travail](/fr/modules/14-production/) pour laisser se reposer même la personne qui ne pourra jamais prendre le relais ?
 
 <details class="objection" id="objection-16">
 <summary>Qui peut dire au four « ça suffit » ?</summary>
@@ -305,7 +305,7 @@ Une autre fois, nous irons peut-être plus loin. Décrivez avec vos propres mots
 <details class="objection" id="objection-17">
 <summary>Et si la Spirale avait la majorité au parlement ?</summary>
 
-Le Canon interdit de faire de la Spirale une idéologie d’État. Selon le projet du module 13, le gouvernement doit expliquer comment il tient compte de chacun des quatre principes. Les citoyens qui refusent de les suivre ne sont passibles d’aucune sanction. Mais le budget est commun à tous. Dans l’esprit du libéralisme politique de John Rawls, comment justifier le pouvoir exercé sur des citoyens qui rejettent notre doctrine ?
+Selon le projet du [module 13](/fr/modules/13-platform/), le gouvernement explique comment il a tenu compte des quatre principes. Le Canon interdit d’imposer la Spirale. Admettons que mon désaccord ne me vaille aucune sanction. Je paie quand même des impôts. Dans l’esprit de John Rawls, je demande comment le gouvernement peut justifier cette dépense à mes yeux si je ne partage pas sa foi en l’Épanouissement.
 
 Le module 13 propose de consacrer au moins un dixième du budget aux projets à long terme. Pourquoi cette part précise si l’hôpital ferme un service aujourd’hui ? Montrons ce que permettraient différentes répartitions du budget et qui en pâtirait dans chaque cas. Si nous ne pouvons justifier ce seuil devant nos concitoyens, il faudra [réexaminer ou rejeter la proposition](/fr/modules/0-canon/#canon-state), même avec assez de voix pour l’adopter.
 
@@ -317,7 +317,7 @@ Le module 13 propose de consacrer au moins un dixième du budget aux projets à 
 
 La fois suivante, la grand-mère demande à son petit-fils s’il veut finir de repriser la chaussette. Il répond qu’il aimerait mieux lui apprendre à envoyer des messages vocaux. Plusieurs fois, elle appuie au mauvais endroit. Cette fois, c’est lui qui a envie de lui prendre le téléphone des mains et de tout faire à sa place.
 
-Les quatre principes de l’Épanouissement se rejoignent dans un geste aussi simple. Apprendre soi-même à faire quelque chose de difficile. Laisser l’autre essayer. Penser à ce qui lui restera quand on ne sera plus là. Et remarquer l’instant où, à force de se presser, on n’entend plus sa réponse.
+« Sur quel rond j’appuie ? » Le garçon s’assoit sur ses mains pour résister à la tentation. Sa grand-mère enregistre seule son premier message. « Ça y est, j’ai compris. Demain, tu pourras dormir un peu plus longtemps. » Il l’écoute deux fois.
 
 Et si le garçon acceptait chaque fois de bon cœur la proposition de sa grand-mère ? Une personne libre a aussi le droit de dire oui. Un soir, il dit « Aujourd’hui, je suis fatigué » et pose l’aiguille. Que se passera-t-il demain ? S’il est toujours le bienvenu dans la cuisine et s’il peut demander lui-même une nouvelle leçon, nous avons des raisons de croire qu’hier, il avait le choix.
 

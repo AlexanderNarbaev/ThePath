@@ -3,13 +3,14 @@ module_number: 99
 title: "Scientific and Philosophical Foundations"
 subtitle: "What we can test and where ethical judgment begins"
 lang: en
+version: "3.0"
 ---
 
 ## What we can test
 
 Can you finish a chapter without losing your place if you turn off notifications? You can try it and see. Whether to spend the evening reading when a friend is waiting for your call is a choice only you can make.
 
-The Canon starts from two axioms. Our actions have real consequences. The future is open and depends on our decisions. The second does not follow from the first. In practice, accepting the second means committing to consider what our choices will change. We can disagree about predestination and still decide together when to sow. No one has to renounce a faith or a philosophical conviction to do that. Preserving and multiplying consciousness is one of the Spiral’s four principles. Experience can tell us whether a practice helps us live by that choice. If it gets in the way, it is worth revising.
+[The two axioms of the Canon](/en/modules/0-canon/#canon-choice) invite us to ask what our choices change, even if we disagree about predestination. Observing attention cannot establish a duty to protect it. Once we accept that principle, we can test whether an exercise helps and drop it if it gets in the way.
 
 ## 1. The second law of thermodynamics and negentropy
 
@@ -31,7 +32,7 @@ Try one of the Digital Shield practices over a few evenings.
 
 Studies of attention practices call for similar care. In 2011, Britta Hölzel, Sara Lazar and colleagues reported increased gray matter concentration in the left hippocampus after an eight-week mindfulness course. In 2022, Tammi Kral and colleagues pooled two randomized trials with 218 participants. After the course they found no statistically significant differences in structural brain changes between participants taking the course and the control groups.
 
-These findings give us no basis for promising specific changes in brain structure after eight weeks. To find out whether reading feels easier, pay attention to what happens when you read.
+Three questions matter here. Did I find it easier to read? Did the exercise make the difference? Did my brain structure change? One evening’s notes help with the first. For the second, compare similar evenings with different settings. The third takes other measurements. The evidence does not warrant promising a particular change in eight weeks.
 
 ## 3. Evolutionary ethics and cooperation
 
@@ -45,7 +46,7 @@ In a single round of the prisoner's dilemma, each player stands to gain by defec
 
 Tit for Tat won the tournaments Robert Axelrod describes in *The Evolution of Cooperation* (1984). The player cooperates first, then copies the other player's previous move. Success depends on the rules and on who else plays. A single mistake can leave two players using this strategy trading reprisals for rounds on end.
 
-A player may count on a partner forgiving a betrayal. A person threatened with violence may comply. Even human traffickers can cooperate with one another for years. Watching what people do cannot tell us what they have a right to do. The prohibitions in Section 2 of the Canon express an ethical choice. Torture and enslavement are forbidden without exception. The only exception to the ban on intentional killing is to protect your own life or someone else’s from a direct, imminent and proven threat. Any use of lethal force must be reviewed publicly afterwards.
+A payoff table can show the earnings of two human traffickers. Where does the captive’s refusal go? If the captive has no move, their mutual gain tells us nothing about consent. [An objection in the treatise](/en/treatise/#objection-4) exposes the model’s limit. [The three prohibitions](/en/modules/0-canon/#canon-limits) express our moral choice.
 
 ## 4. Systems thinking and long-term planning
 
@@ -73,5 +74,3 @@ Nick Bostrom and Toby Ord have written about risks to humanity's future. Ord exp
 **Immanuel Kant.** One formulation of the categorical imperative requires us to treat people as ends in themselves and forbids using them merely as means. Compare this with the Canon's third prohibition. Lying to a volunteer about the purpose of a fundraiser uses that person even if they're free to leave at any time.
 
 **Confucius.** In the *Analects* (13.23), Confucius distinguishes harmony from uniformity. In a Reconciliation Circle, two people can agree on how to repair the harm and still remember the day of the argument differently.
-
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

@@ -3,20 +3,12 @@ module_number: 4
 title: Résilience et antifragilité
 subtitle: Plans de crise et vie de la communauté sous un régime répressif
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
 Ce matin, la connexion à Internet a été coupée. Ce soir, vous deviez apporter des courses à vos voisins, mais les adresses et la liste des chauffeurs sont restées dans la messagerie du groupe. Qui pouvez-vous appeler ?
 
-Commencez par une panne de ce genre. Avez-vous un autre moyen de communiquer ? Qui peut remplacer le coordinateur ? Pour vous entraîner, il suffit d’en discuter autour d’une table.
-
-### Modules connexes
-- Module 0 (Canon) — axiomes, interdits, principes et section « La Spirale et l’État ».
-- Module 3 (Pratiques et rituels) — cercles de réconciliation, Assemblées de la raison.
-- Module 5 (Résolution des conflits) — médiation, arbitrage.
-- Module 7 (Économie) — fonds d’entraide, stocks de réserve.
-- Module 8 (Politique et gouvernance) — sociocratie, décentralisation.
-- Module 9 (Psychologie et santé) — épuisement professionnel, soutien psychologique.
+Simulez un appel autour de la table. Qui répond si le coordinateur est indisponible ? Vérifiez qui reste injoignable et comment savoir si les courses sont arrivées.
 
 ## Section 1. L’antifragilité comme philosophie de la société civile
 
@@ -34,7 +26,7 @@ Vérifiez à l’avance de quoi d’autre vous dépendez. Qui d’autre a la cl�
 
 ### 1.2. Les limites de l’entraide citoyenne
 
-Chacun décide de l’aide qu’il peut offrir. La Spirale ne constitue aucun groupe armé. La défense de soi s’exerce dans les limites fixées par la loi et le Canon.
+N’offrez que l’aide que vous choisissez librement d’apporter. Les communautés ne forment pas de groupes armés. La défense de la vie est soumise à la loi et [aux conditions du Canon](/fr/modules/0-canon/#canon-life).
 
 ## Section 2. Évaluation des risques et plan de crise communautaire
 
@@ -54,7 +46,7 @@ Les chiffres ci-dessous sont des exemples. Ils peuvent varier selon le quartier.
 | Pression politique ou menace d’interdiction | 3 | 5 | 15 | Confirmer les coordonnées d’un avocat |
 | Coordinateur indisponible | 3 | 4 | 12 | Convenir d’un remplacement |
 
-Pour toute note supérieure à 10, rédigez un plan. Examinez les menaces pour la vie quelle que soit la note. Pour chaque mesure, précisez qui l’appliquera, qui pourra remplacer cette personne et quand vous testerez le plan.
+Au-dessus de 10, rédigez un plan. L’incendie et l’inondation obtiennent ici exactement 10. Examinez-les tout de même. Dès qu’une vie est en jeu, le score importe peu. Pour chaque action, notez le responsable, son remplaçant et la date de vérification.
 
 ### 2.2. Canaux de communication de secours
 
@@ -85,7 +77,7 @@ Renouvelez tous les six mois l’eau que vous avez mise en réserve vous-même. 
 
 ## Section 3. Exercices
 
-Une ou deux fois par an, choisissez un scénario et discutez de ce que chaque personne pourrait faire. La participation est volontaire. Dites à tout le monde à l’avance que c’est un exercice. Ne mettez pas en scène la violence.
+Travaillez sur un scénario une ou deux fois par an. Un exercice peut inclure l’un des tests semestriels de communication de la section 2.2. Même si vous ne faites qu’un exercice, maintenez les deux tests. La participation est libre. Prévenez tout le monde à l’avance et ne simulez aucune violence.
 
 ### 3.1. Scénarios
 
@@ -121,7 +113,7 @@ Si seul le coordinateur sait payer le loyer, il devra répondre au téléphone m
 | Administrateur technique | 2 ans | 3 mois |
 | Gestionnaire de fonds | 1 an | 6 mois |
 
-Si la tâche est particulièrement éprouvante, passez le relais au bout de 6 à 12 mois, même si la fonction est normalement exercée plus longtemps. Pour les mandats électifs, respectez les statuts.
+Nous recommandons un mandat d’un an au maximum pour la coordination de toute la communauté. Le groupe de voisins change de coordinateur tous les six mois (section 7.3), le [cercle d’entraide](/fr/modules/9-psychology/) tous les trois mois. Pour les tâches très éprouvantes, passez le relais après 6 à 12 mois si le mandat est plus long. Respectez les statuts pour les postes électifs.
 
 ### 4.3. Comment passer le relais
 
@@ -187,9 +179,9 @@ Cette section concerne les situations où l’État commence à voir dans la com
 
 ### 6.3. Éthique de la résistance
 
-Selon la Spirale, un État qui viole systématiquement les interdits du Canon perd sa légitimité éthique. Les interdits restent en vigueur. Parmi les moyens d’action non violents figurent la défense juridique, le témoignage public et la désobéissance civile. Chacun décide des risques qu’il est prêt à prendre.
+Une autorité qui enfreint systématiquement les interdits [perd le droit moral d’exiger l’obéissance](/fr/modules/0-canon/#canon-state). Chacun peut défendre ses droits en justice, témoigner en public ou choisir la désobéissance civile pacifique. Nul ne décide à la place d’autrui des risques à prendre.
 
-Chacun décide de témoigner ou non en public. En cas de violation ou de tentative de violation de l’un des trois interdits, protégez les personnes et prévenez les forces de l’ordre sans délai. N’attendez pas un vote. Si toutes les voies de signalement disponibles exposent à un risque concret de torture ou de représailles violentes, assurez immédiatement la protection des personnes, préservez les preuves et cherchez avec un avocat indépendant une voie sûre et légale. Faites le signalement dès la première occasion qui remplit ces conditions. La section 9.3 du module 5 précise comment consigner le motif du retard, désigner un responsable et faire réévaluer le risque par une personne indépendante au moins toutes les 24 heures et à chaque changement de situation.
+En cas d’indices fiables de violation ou de tentative de violation d’un interdit, [protégez les personnes et signalez les faits](/fr/modules/0-canon/#canon-report) immédiatement, sans attendre le vote. Alertez en même temps les forces de l’ordre et le conseil. Si toutes les voies exposent à un risque concret de torture ou de représailles violentes, assurez la protection immédiate, préservez les preuves et cherchez une voie sûre et légale avec un avocat indépendant. Notez le motif du retard et le nom du responsable. Une personne indépendante des parties réévalue le risque au moins toutes les 24 heures et à chaque changement de situation. Signalez les faits dès la première occasion sûre et légale selon la [section 9.3 du module 5](/fr/modules/5-conflicts/).
 
 ## Section 7. L’entraide civique en situation d’urgence
 
@@ -224,12 +216,12 @@ Traitez chaque problème au niveau le plus proche qui dispose des pouvoirs et de
 
 ## Section 9. La communauté est-elle prête ?
 
-Examinez ces éléments avec votre communauté une fois par an.
+Une fois par an, parcourez la liste ensemble. Pour chaque « non », notez la prochaine étape, le responsable et la date de vérification.
 
 - [ ] Une évaluation des risques a été effectuée et des priorités ont été établies.
 - [ ] Il existe au moins 2 canaux de communication indépendants (dont un décentralisé).
 - [ ] Des réserves personnelles et communautaires pour 2 semaines ont été créées.
-- [ ] Au moins un atelier a été organisé au cours des 12 derniers mois.
+- [ ] Au cours des 12 derniers mois, nous avons organisé au moins un exercice et deux tests de communication à six mois d’intervalle.
 - [ ] Un calendrier de rotation des rôles a été approuvé.
 - [ ] Un exercice de sécurité numérique a été mené.
 - [ ] Des copies numériques et papier des documents essentiels existent.
@@ -240,7 +232,7 @@ Examinez ces éléments avec votre communauté une fois par an.
 
 ### 1. « Combien de temps consacrer à la préparation ? »
 
-Choisissez une perturbation probable et un scénario avec des conséquences graves. Testez vos plans et fixez une date pour les examiner. Si l’inquiétude vous tient éveillé ou vous empêche de vivre votre vie quotidienne, parlez-en à un professionnel (Module 9).
+Prévoyez 85 à 100 minutes pour les trois premières étapes et du temps pour modifier le plan. Commencez par une panne probable et un événement rare mais grave. Si l’inquiétude perturbe le sommeil ou le quotidien, parlez-en à un professionnel ([module 9](/fr/modules/9-psychology/)).
 
 ### 2. « Que faire si l’État interdit les communautés de la Spirale ? »
 
@@ -257,5 +249,3 @@ Aidez cette personne à joindre un avocat. Demandez à ses proches qui peut aujo
 ### 5. « Pourquoi les réserves communautaires sont-elles nécessaires si les services de secours de l’État existent ? »
 
 Si la route est bloquée, les livraisons d’eau peuvent être retardées. Pendant que les équipes d’urgence s’occupent de l’évacuation, les voisins qui sont déjà en sécurité peuvent partager leurs provisions.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

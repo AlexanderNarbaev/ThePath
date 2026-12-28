@@ -3,22 +3,14 @@ module_number: 8
 title: Política e governança
 subtitle: Sociocracia, assembleias cidadãs e Conselho do Futuro
 lang: pt
-version: '1.1'
+version: "3.0"
 ---
 
 ## Quem decide?
 
-O círculo da oficina pode escolher a tinta da cerca. Se a pintura consumir a reserva anual da comunidade, a questão vai para a assembleia geral. O limite da autoridade do círculo está no ponto em que sua decisão passa a criar obrigações para outras pessoas.
+O círculo da oficina pode escolher a tinta da cerca. Pode usar o dinheiro reservado para enchentes? Confiram primeiro suas atribuições. A assembleia geral decide sobre gastos acima do limite. Mudar o destino de uma reserva exige nova decisão.
 
 A Espiral propõe procedimentos diferentes para a comunidade e para o Estado. Os participantes de um círculo examinam as objeções, a assembleia cidadã vota e o parlamento responde pela lei que aprova. O modelo de Estado Ético pressupõe o apoio voluntário dos cidadãos. O Estado não pode impor a doutrina da Espiral. Deve justificar publicamente suas decisões também perante quem rejeita essa doutrina.
-
-### Módulos relacionados
-
-- Módulo 0 (Cânone) - axiomas, proibições, princípios, a seção "Espiral e o Estado".
-- Módulo 3 (Práticas) - Reuniões da Razão, o Ritual Cívico.
-- Módulo 4 (Resiliência) - rotação de funções, planos de crise.
-- Módulo 5 (Conflitos) - arbitragem, Círculos de Reconciliação, o procedimento de exclusão.
-- Módulo 7 (Economia) - orçamento participativo, fundos soberanos.
 
 ## Seção 1. Princípios de organização política
 
@@ -29,13 +21,13 @@ A Espiral propõe procedimentos diferentes para a comunidade e para o Estado. Os
 | Transparência | As decisões e as despesas são públicas. As informações pessoais permanecem privadas | As pessoas podem verificar para onde foi o dinheiro |
 | Rotação | Os conselheiros comunitários servem por um a dois anos sem reeleição imediata | Outros ganham experiência |
 | Direito de sair | Qualquer um pode sair sem penalidade | Ninguém pode ameaçar punição por sair |
-| **Núcleo de consenso** | Os princípios fundamentais (módulo 0) não podem ser alterados localmente. Todo o resto admite adaptações | Estabilidade dos valores e flexibilidade local |
+| [Limites das decisões](/pt/modules/0-canon/#canon-majority) | As regras e suas razões podem ser discutidas | Uma votação local não altera o Cânone nem retira a proteção de ninguém |
 
 ## Seção 2. Sociocracia na comunidade, círculos, consentimento e ligação dupla
 
-Na sociocracia, cada círculo tem tarefas próprias. Os participantes procuram uma solução à qual ninguém tenha objeções fundamentadas.
+Na sociocracia, cada círculo cuida de suas tarefas e examina objeções fundamentadas. A assembleia geral é o círculo de base.
 
-- A assembleia geral (círculo de base) reúne todos os membros de pleno direito da comunidade. Ela aprova o estatuto e define objetivos comuns. Cada Seguidor ou Praticante com direito a voto tem um voto. O título não confere poder. Após a análise do caso, o direito a voto pode ser suspenso temporariamente (módulo 2, seção 8). Todos mantêm o direito de ser ouvidos, de se defender e de recorrer. Convidados e Simpatizantes podem falar nos encontros abertos. Uma discussão na Reunião da Razão, por si só, não altera o estatuto.
+- A assembleia geral reúne os membros de pleno direito, define objetivos e aprova o estatuto (seção 9). Convidados e Simpatizantes podem falar nos encontros abertos. Discutir na [Reunião da Razão](/pt/modules/3-practices/) não basta para alterar o estatuto.
 - Os círculos operacionais cuidam de atividades específicas, como o jardim ou a oficina.
 - O círculo de mentores apoia os membros e cuida da qualidade da prática.
 - O círculo de coordenadores ajuda os grupos a trabalharem juntos.
@@ -109,11 +101,7 @@ Ao fechar um ramal ferroviário deficitário, o governo economizará já neste a
 
 ## Seção 5. A subsidiariedade como princípio constitucional
 
-A proposta de constituição do Estado Ético consagra a subsidiariedade.
-
 Exemplo de artigo constitucional. “Cidadãos, famílias e comunidades resolvem por conta própria as questões ao seu alcance. O município, a região ou o Estado só intervêm quando a questão não pode ser resolvida no nível inferior e apenas na medida necessária.”
-
-**Exemplos de distribuição de poderes:**
 
 | Nível | Poderes |
 |-------|--------|
@@ -136,11 +124,11 @@ Os membros da Espiral podem se filiar a partidos e se eleger para cargos públic
 
 ## Seção 7. Quando uma comunidade se divide
 
-Uma cisão ocorre quando as divergências se tornam tão profundas e irreconciliáveis que dois ou mais grupos já não conseguem cooperar dentro da mesma estrutura. É um processo doloroso, às vezes necessário.
+Cada pessoa pode [sair de imediato](/pt/modules/0-canon/#canon-join). O procedimento se aplica quando dois ou mais grupos já não conseguem trabalhar juntos e precisam repartir bens e obrigações.
 
 ### 7.1. Maneiras de evitar uma divisão
 
-Enquanto as partes estiverem dispostas a negociar, a comunidade oferece as seguintes opções. Qualquer pessoa pode sair a qualquer momento.
+Estes passos pressupõem que as partes aceitem negociar.
 
 1. Convide todos os grupos para Círculos de Reconciliação voluntários, de acordo com as regras do Módulo 5.
 2. Convide um mediador externo de outra comunidade ou um facilitador profissional.
@@ -148,19 +136,17 @@ Enquanto as partes estiverem dispostas a negociar, a comunidade oferece as segui
 
 ### 7.2. Quando a cisão é inevitável
 
-Quando todas as medidas se esgotam e a convivência se torna impossível, aplica-se o seguinte procedimento.
-
 1. **Iniciativa.** Um dos grupos comunica formalmente ao conselho sua intenção de sair da comunidade.
 2. **Negociação da partilha.** Os grupos dividem fundos e bens na proporção do número de membros e das contribuições. Negociam à parte o acesso aos arquivos, respeitando a proteção dos dados (módulo 6). Sem acordo, recorrem a um árbitro externo.
 3. **Proteção dos direitos.** Até o fim da partilha, todos mantêm o acesso aos recursos comuns, respeitadas as medidas de segurança do módulo 5. Cada pessoa escolhe livremente. A cisão não justifica nenhuma expulsão.
 4. Os representantes das partes assinam o acordo. Se um árbitro participou, ele também assina.
-5. **Novas comunidades.** Formam-se duas ou mais comunidades independentes. Todas podem se chamar comunidades da Espiral desde que respeitem o Cânone.
+5. **Novas comunidades.** Formam-se duas ou mais comunidades independentes. Cada uma que respeite o Cânone continua na rede e pode se chamar comunidade da Espiral.
 
 ### 7.3. Os limites éticos
 
 - O uso de violência, ameaças ou chantagem durante uma divisão é proibido.
 - A destruição de propriedade comum ou recursos digitais é proibida.
-- Reconhecimento mútuo: uma divisão não é guerra, mas uma separação de caminhos. Ambas as comunidades permanecem parte da rede da Espiral se observarem o Cânone.
+- A comunidade que viola as proibições perde o reconhecimento. Avalia-se [a responsabilidade individual](/pt/modules/0-canon/#canon-judgment) com direito à defesa.
 
 ## Seção 8. Rede descentralizada de comunidades
 
@@ -168,20 +154,23 @@ As comunidades escolhem os seus parceiros. As decisões de um grupo não podem v
 
 - Um conselho temporário da rede coordena uma iniciativa específica, como a ajuda após uma enchente. Quando o trabalho termina, o conselho é dissolvido.
 - Qualquer pessoa pode contribuir com um modelo ou estudo de caso para a base de conhecimento compartilhada. Os membros revisam os envios juntos.
-- Em uma conferência anual, as comunidades comparam experiências e discutem revisões de documentos fora do núcleo do Cânone.
+- Na conferência anual, as comunidades discutem experiências, regras contestadas e suas razões. É possível corrigir um argumento equivocado e cumprir a promessa.
 - As comunidades contribuem voluntariamente para os fundos conjuntos. Cada doador pode inspecionar as contas.
 
 ## Seção 9. O conselho da comunidade e a assembleia geral
 
-A assembleia geral costuma se reunir uma vez por mês. Um terço dos participantes pode exigir uma reunião extraordinária. Para alterar o estatuto, é preciso um quórum de dois terços dos membros. A assembleia admite novos membros, aprova o orçamento e os gastos acima do limite estabelecido e decide sobre cisões e fusões. Elege o conselho e pode destituir qualquer conselheiro.
+A assembleia geral costuma reunir-se mensalmente. Um terço dos participantes pode exigir uma reunião extraordinária. A assembleia admite membros, aprova o orçamento e os gastos acima do limite, decide sobre cisões e fusões, elege o conselho e pode destituir qualquer conselheiro.
 
-O conselho tem de 3 a 5 membros. Os mandatos duram de 1 a 2 anos e são proibidos dois mandatos consecutivos. Entre as assembleias, o conselho administra o orçamento dentro dos limites aprovados, representa a comunidade e convoca reuniões. Em emergências, age de imediato e depois presta contas. O conselho não pode mudar as decisões da assembleia. A assembleia pode anular decisões do conselho.
+Para alterar o estatuto, o quórum é de dois terços dos membros. Cada Seguidor ou Praticante com direito a voto tem [um voto](/pt/modules/0-canon/#canon-voice). O título não confere poder. Após a análise do caso, o direito a voto pode ser suspenso temporariamente (módulo 2, seção 8). Todos mantêm o direito de ser ouvidos, de se defender e de recorrer.
+
+O conselho de 3 a 5 membros é eleito por 1 a 2 anos, sem mandatos consecutivos. Convoca assembleias, representa a comunidade e administra o orçamento aprovado. Nas emergências, age de imediato e depois presta contas. Definam antes o [limite dos gastos urgentes](/pt/modules/7-economy/). A assembleia pode anular decisões do conselho. O conselho não pode alterar as decisões da assembleia.
 
 Para exclusões e recursos, aplica-se o procedimento específico da seção 8 do módulo 5.
 
 ## Seção 10. Lista de verificação para implantar o modelo político
 
 Para uma nova comunidade:
+
 - [ ] Foi aprovado um estatuto baseado na sociocracia.
 - [ ] Foram formados os círculos de base, operacionais e de mentores.
 - [ ] O conselho foi eleito sem que ninguém indicasse a si mesmo.
@@ -190,6 +179,7 @@ Para uma nova comunidade:
 - [ ] Procedimento de divisão estabelecido.
 
 Referências para um país que pretende adotar o modelo de Estado Ético
+
 - [ ] A Constituição consagra o princípio da subsidiariedade.
 - [ ] Quarto poder ético (Conselho do Futuro) criado, com autoridade de veto.
 - [ ] As assembleias cidadãs funcionam como instituição permanente.
@@ -204,7 +194,7 @@ A reunião vai se arrastar se a pauta incluir tanto o estatuto quanto a cor da c
 
 ### 2. “Quem fiscaliza o Conselho do Futuro?”
 
-Os cidadãos não elegem o Conselho diretamente. O parlamento elege seus membros com a aprovação de uma assembleia cidadã. O Conselho publica os motivos de suas decisões. Os cidadãos podem contestar as decisões do Conselho e da maioria e obter uma revisão independente. Há procedimentos próprios para derrubar um veto e destituir um conselheiro (seções 4.3 e 4.4).
+O Conselho publica seus motivos. Os cidadãos podem contestar decisões do Conselho ou da maioria e obter revisão independente. Não precisam de dois terços dos votos do parlamento. Essa maioria serve para derrubar um veto (seção 4.3). Um tribunal decide a destituição (4.4).
 
 ### 3. “Como evitar que populistas assumam o controle das assembleias cidadãs?”
 
@@ -213,5 +203,3 @@ O sorteio não pode evitar a pressão durante as deliberações. Verifique quem 
 ### 4. "E se a maioria dos cidadãos não quiser o Estado Ético?"
 
 Respeite a recusa. Os cidadãos podem apoiar um projeto municipal e rejeitar a ideia do Conselho do Futuro. Cada etapa das reformas do módulo 13 exige uma decisão separada.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

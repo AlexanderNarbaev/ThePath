@@ -211,3 +211,51 @@ test('Переводы сохраняют условия обещания и ч�
     }
   }
 });
+
+test('У всех модулей и приложений общая редакция и действующие ссылки на Канон', () => {
+  for (const lang of Object.keys(choice)) {
+    const dir = 'modules/' + lang + '/';
+    const canon = read(dir + '0-canon.md');
+    const files = list(dir);
+    assert.equal(files.length, 17);
+    for (const file of files) {
+      const source = read(dir + file);
+      assert.match(source.split('---\n')[1], /^version: "3\.0"$/m, dir + file);
+      if (file === '0-canon.md') continue;
+      const links = [...source.matchAll(/\/modules\/0-canon\/#(canon-[a-z-]+)/g)];
+      assert.ok(links.length, dir + file);
+      for (const [, id] of links) assert.ok(canon.includes('id="' + id + '"'), dir + file + '#' + id);
+    }
+    const library = read(dir + '12-library.md');
+    assert.equal(library.match(/^- /gm)?.length, 95, lang);
+    const practices = read(dir + '3-practices.md');
+    assert.equal(practices.match(/id="fast-schedule"/g)?.length, 1, lang);
+    assert.ok(practices.includes('](#fast-schedule)'), lang);
+  }
+});
+
+test('Документация и русские модули 1–14 совпадают с точностью до путей', () => {
+  for (let n = 1; n <= 14; n++) {
+    const file = list('modules/ru').find(f => f.startsWith(n + '-'));
+    const source = read('modules/ru/' + file).split('---\n').slice(2).join('---\n').trim()
+      .replaceAll('/ru/treatise/', '../web/src/content/pages/ru/treatise.md')
+      .replace(/\/ru\/modules\/(\d+)-[a-z-]+\//g, 'Module_$1.md');
+    const doc = read('../../../docs/Module_' + n + '.md').split('\n').slice(2).join('\n').trim();
+    assert.equal(doc, source, file);
+  }
+});
+
+test('Случаи из трактата ведут к условиям выбора и применимым процедурам', () => {
+  for (const lang of Object.keys(choice)) {
+    const chapters = read('pages/' + lang + '/treatise.md').split(/^## /m);
+    const refs = {
+      4: '0-canon/#canon-duties', 8: '0-canon/#canon-voice', 9: '0-canon/#canon-future',
+      10: '0-canon/#canon-awareness', 11: '5-conflicts/', 14: '0-canon/#canon-access',
+      16: '14-production/', 17: '13-platform/',
+    };
+    for (const [n, target] of Object.entries(refs)) {
+      assert.ok(chapters[n].includes('](/' + lang + '/modules/' + target + ')'), lang + '/' + n);
+    }
+    assert.ok(chapters[9].includes('100'), lang);
+  }
+});

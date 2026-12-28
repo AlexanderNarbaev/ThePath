@@ -3,22 +3,14 @@ module_number: 8
 title: "Politics and Governance"
 subtitle: "Sociocracy, Citizens' Assemblies, Council of the Future"
 lang: en
-version: "1.1"
+version: "3.0"
 ---
 
 ## Who gets to decide?
 
-The workshop circle can choose a paint colour for the fence. If painting it would use up the community's annual reserve, the general assembly decides. What matters is who else the decision would bind.
+The workshop circle can choose the paint for its fence. Can it spend money set aside for a flood? Check its mandate first. The general assembly decides on spending above the limit. Earmarked reserves cannot be diverted without a new decision.
 
 The Spiral proposes different procedures for communities and governments. A circle works through objections, a citizens' assembly votes, and parliament answers for the laws it passes. The Ethical State model depends on public consent. The state may not impose the Spiral’s teachings. It must publicly justify its decisions to everyone, including those who reject the Spiral.
-
-### Related modules
-
-- Module 0 (Canon) - axioms, prohibitions, principles, the "Spiral and the State" section.
-- Module 3 (Practices) - Gatherings of Reason, the Civic Ritual.
-- Module 4 (Resilience) - role rotation, crisis plans.
-- Module 5 (Conflicts) - arbitration, Reconciliation Circles, the exclusion procedure.
-- Module 7 (Economy) - participatory budgeting, sovereign funds.
 
 ## Section 1. Principles of governance
 
@@ -29,13 +21,13 @@ The Spiral proposes different procedures for communities and governments. A circ
 | Transparency | Decisions and spending are public. Personal information stays private | People can check where the money went |
 | Rotation | Community councillors serve for one to two years without immediate re-election | Others gain experience |
 | Right to leave | Anyone may leave without penalty | Nobody can threaten punishment for leaving |
-| Shared core | Local groups may adapt everything except the principles in Module 0 | Common values leave room for local choices |
+| [Limits on decisions](/en/modules/0-canon/#canon-majority) | Both rules and the arguments for them are open to debate | A local vote cannot amend the Canon or strip anyone of protection |
 
 ## Section 2. Sociocracy in the community
 
-Each sociocratic circle has a defined remit. Members look for a decision that nobody has a reasoned objection to.
+In sociocracy each circle handles its own tasks and considers reasoned objections. The general assembly is the base circle.
 
-- The general assembly (base circle) consists of all full members. It approves the charter and sets common goals. Each Follower and Practitioner eligible to vote has one vote. Status confers no authority. Voting rights may be suspended temporarily after a hearing (Module 2, Section 8). Everyone retains the right to be heard, defend themselves and appeal. Guests and Sympathizers may speak at open meetings. Discussion at a Gathering of Reason alone cannot amend the charter.
+- The general assembly brings full members together to set goals and approve the charter (Section 9). Guests and Sympathizers may speak at open meetings. A discussion at a [Gathering of Reason](/en/modules/3-practices/) alone cannot amend the charter.
 - Operational circles run projects such as the garden or workshop.
 - The mentors' circle supports members and looks after the quality of practice.
 - The coordinators' circle helps groups work together.
@@ -109,11 +101,7 @@ Closing a railway line that runs at a loss could save money this year. The Counc
 
 ## Section 5. Subsidiarity in the constitution
 
-The proposed constitution of the Ethical State enshrines subsidiarity.
-
 A proposed constitutional clause reads, "Individuals, families and communities decide matters they can handle themselves. A municipality, region or state intervenes only where the level below it cannot act effectively and only to the extent necessary."
-
-**Examples of the distribution of powers:**
 
 | Level | Powers |
 |-------|--------|
@@ -136,11 +124,11 @@ The Spiral does not field candidates, take part in campaigns or endorse parties.
 
 ## Section 7. When a community splits
 
-A split is a deep, irreconcilable division within a community, when two or more factions can no longer cooperate within a single structure. This is a painful but sometimes necessary process.
+An individual may [leave immediately](/en/modules/0-canon/#canon-join). This procedure applies when two or more groups can no longer work together and must divide assets and obligations.
 
 ### 7.1. Ways to prevent a split
 
-While the parties are willing to negotiate, the community offers the following options. Anyone may leave at any time.
+Take these steps while the parties are willing to negotiate.
 
 1. Invite all groups to voluntary Reconciliation Circles under the rules in Module 5.
 2.  Invite an external mediator (from another community or a professional facilitator).
@@ -148,19 +136,17 @@ While the parties are willing to negotiate, the community offers the following o
 
 ### 7.2. If a split is inevitable
 
-If all measures have been exhausted and the factions can no longer coexist, the following procedure applies:
-
 1. **Initiation:** one faction formally notifies the community council of its intention to withdraw from the community.
 2. **Negotiating the division of assets.** The groups divide funds and property in proportion to membership and contributions. They agree separately on access to archives under the privacy rules in Module 6. If talks fail, they invite an outside arbitrator.
 3. **Protect rights.** Everyone retains access to shared resources until the split is complete, subject to the safety measures in Module 5. Each person chooses freely. The split is never grounds for expulsion.
 4. The parties' representatives sign the agreement. If an arbitrator took part, they sign too.
-5. **New communities:** after the split, two (or more) independent communities are formed. Both retain the right to be called Spiral communities, provided they observe the Canon.
+5. **New communities.** Two or more independent communities form. Each that observes the Canon stays in the network and may call itself a Spiral community.
 
 ### 7.3. Ethical limits
 
 - The use of violence, threats, or blackmail during a split is prohibited.
 - The destruction of common property or digital resources is prohibited.
-- Mutual recognition: a split is not war, but a parting of ways. Both communities remain part of the Spiral network if they observe the Canon.
+- A community that violates the prohibitions loses recognition. [Each person’s responsibility](/en/modules/0-canon/#canon-judgment) is assessed separately, with the right to a defense.
 
 ## Section 8. A decentralised network of communities
 
@@ -168,20 +154,23 @@ Communities choose their partners. One group's decisions cannot bind the rest.
 
 - A temporary network council coordinates a specific project such as flood relief. It disbands when the work ends.
 - Anyone can contribute a template or case study to the shared knowledge base. Members review submissions together.
-- At an annual conference, communities compare experiences and discuss revisions to documents outside the core of the Canon.
+- At the annual conference communities discuss experience, disputed rules and their grounds. They can correct a flawed argument and keep the promise.
 - Communities contribute voluntarily to joint funds. Each donor can inspect the accounts.
 
 ## Section 9. The community council and the general assembly
 
-The general assembly normally meets monthly. One third of the membership can call an extraordinary meeting. Charter changes require a quorum of two thirds of all members. The assembly admits new members, approves the budget and spending above the agreed limit, and decides on splits and mergers. It elects the council and can recall any councillor.
+The general assembly normally meets monthly. One third of participants may call for an extraordinary meeting. It admits members, approves budgets and spending above the limit, decides on splits and mergers, elects the council and may recall any council member.
 
-The council has three to five members. Each serves for one to two years, with no consecutive terms. Between meetings the council manages the approved budget, represents the community and convenes meetings. In emergencies it acts immediately and reports afterwards. The council cannot change assembly decisions. The assembly can overturn council decisions.
+Amending the charter requires a quorum of two thirds of the membership. Each eligible Follower and Practitioner has [one vote](/en/modules/0-canon/#canon-voice). Status gives no authority. Voting rights can be suspended temporarily after a hearing (Module 2, Section 8). Everyone retains the right to be heard, defend themselves and appeal.
+
+The council has 3–5 members elected for 1–2 years, with no consecutive terms. It convenes meetings, represents the community and manages the approved budget. In emergencies it acts immediately and reports afterwards. Set an [emergency spending limit](/en/modules/7-economy/) in advance. The assembly can overrule the council. The council cannot alter an assembly decision.
 
 Exclusions and appeals follow the special procedure in Module 5, Section 8.
 
 ## Section 10. Governance checklist
 
 For a new community:
+
 - [ ] Charter based on sociocracy approved.
 - [ ] Circles formed (base, operational, mentors').
 - [ ] Members have elected the council without self-nominations.
@@ -190,6 +179,7 @@ For a new community:
 - [ ] Split procedure established.
 
 Proposed goals for a country considering the Ethical State model
+
 - [ ] Principle of subsidiarity constitutionally entrenched.
 - [ ] Fourth ethical power (Council of the Future) created, with veto authority.
 - [ ] Citizens' assemblies operating as a permanent institution.
@@ -204,7 +194,7 @@ A meeting can drag on if the agenda covers both the charter and the colour of th
 
 ### 2. "Who holds the Council of the Future accountable?"
 
-Citizens do not elect the Council directly. Parliament elects its members with a citizens’ assembly’s approval. The Council publishes its reasons. Citizens can challenge decisions by the Council or a majority and obtain an independent review. Separate procedures govern veto overrides and the removal of Council members (Sections 4.3 and 4.4).
+The Council publishes its reasons. Citizens can challenge a decision by the Council or a majority and obtain independent review. They need no two-thirds vote in parliament. That threshold applies to overriding a veto (Section 4.3). A tribunal decides on removal (4.4).
 
 ### 3. "How do you prevent citizens' assemblies from being hijacked by populists?"
 
@@ -213,5 +203,3 @@ Drawing lots cannot prevent pressure during deliberations. Check who chose the e
 ### 4. "What if the majority of citizens do not want the Ethical State?"
 
 Respect that choice. Residents may support a municipal project and reject the Council of the Future. Each stage of reform in Module 13 requires a separate decision.
-
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

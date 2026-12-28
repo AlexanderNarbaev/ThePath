@@ -3,26 +3,18 @@ module_number: 7
 title: "Economy"
 subtitle: "Cooperatives and long-term sovereign wealth funds"
 lang: en
-version: "1.1"
+version: "3.0"
 ---
 
 ## Spending shared funds
 
 A family needs an interest-free loan to repair flood damage. The workshop wants a new machine. At the assembly, members discover that both requests draw on the same reserve.
 
-It's easier to settle this before collecting money. Record what people are contributing towards, who can authorise spending and where members can inspect the accounts. Community contributions are voluntary. A member's say in decisions doesn't depend on the size of their contribution.
-
-### Related modules
-
-- Module 0 (Canon) - axioms, prohibitions, principles.
-- Module 4 (Resilience) - crisis plans, reserve stocks.
-- Module 8 (Politics) - sociocracy, citizens' assemblies, decision-making.
-- Module 11 (Global Synthesis) - Ubuntu, Two‑Eyed Seeing, the economy for the common good.
-- Module 13 (Civilisational Platform) - economy at the scale of the state.
+Before collecting money, separate [emergency reserves](/en/modules/4-resilience/), loans and grants. The family should know who can approve a loan and the workshop who decides on a grant and where to find the accounts. Contributions are voluntary and cannot buy [extra votes](/en/modules/0-canon/#canon-voice).
 
 ## Section 1. Three economic sectors
 
-In the Spiral's model, all three forms of economic activity could coexist on a single street.
+One street can have a library, a cooperative bakery and a private shop. What is shared in each case, and who decides? Ubuntu and Two-Eyed Seeing offer different perspectives on [the common good](/en/modules/11-synthesis/).
 
 | Sector | What It Includes | Form of Ownership | Examples |
 |--------|------------------|-------------------|----------|
@@ -36,9 +28,9 @@ The Spiral welcomes private enterprise and profit provided businesses avoid expl
 
 ### 2.1. Why cooperatives?
 
-In the proposed worker cooperative, workers run the business themselves.
+What changes for workers who buy a share?
 
-- Each worker owns a share of the business.
+- In this model workers jointly own and run the business.
 - Profit is distributed according to labour and participation, not solely according to capital.
 - Each person gets one vote at the general assembly, regardless of the size of their stake.
 - The enterprise cannot be sold to outside investors without the workers' consent.
@@ -61,7 +53,7 @@ The rates and time limits are illustrative.
 | **Property tax exemption** | For production cooperatives for the first 3-5 years of operation. |
 | **Simplified registration and reporting** | Reducing bureaucratic burden on small cooperatives. |
 | **Grants and interest-free loans** | For start-up and expansion, through government or community funds. |
-| **Advantage in public procurement** | All else being equal, priority for goods and services from cooperatives. |
+| **Advantage in public procurement** | A cooperative may have priority when bids are otherwise equal. [The same checks](/en/modules/14-production/) on fair pay and worker participation in management apply to all suppliers. |
 
 Before adopting an incentive, estimate its cost to the public budget and check whether small enterprises can meet the conditions.
 
@@ -93,17 +85,13 @@ Communities set aside money for water, food, medicines and backup power. A sover
 
 ## Section 4. Participatory budgeting
 
-Participatory budgeting lets residents decide how to spend part of a shared budget. The Spiral suggests a target of 10–20% at community, municipal or national level. This share concerns who decides. Module 13 asks how much to spend on long-term projects. If residents choose to restore a river, the same expense can count towards both shares. You can’t simply add the percentages together.
+Residents can allocate part of a community, municipal or national budget. The Spiral suggests 10–20%. That share concerns who decides. [Module 13](/en/modules/13-platform/) asks how much to invest in the future. A river restoration chosen by residents counts toward both shares. Count the expenditure only once.
 
-A national process might work as follows.
-
-1. Legislators set the share of the budget residents will control.
+1. In the proposed national procedure, lawmakers set the share residents control.
 2. Residents submit proposals online or in person.
-3. Specialists check the feasibility of each project.
+3. Specialists check feasibility. Cost estimates and arguments for and against each project are published before the vote.
 4. Residents choose projects by secret ballot, on paper or electronically.
-5. Citizens’ assemblies monitor delivery.
-
-Before the vote, publish cost estimates and the arguments for and against each project. Afterwards, explain how to challenge the decision and report actual spending and completion dates. If the promised park never opens, residents deserve an explanation.
+5. [Citizens’ assemblies](/en/modules/8-politics/) monitor progress. Residents receive spending reports, deadlines and appeal instructions. If the promised park never opens, they deserve an explanation.
 
 ## Section 5. Moving to a 30-hour working week
 
@@ -169,7 +157,7 @@ Several cooperatives can share a large order. Agree who takes responsibility for
 
 ### 3. "Sovereign funds - isn't this too much like state capitalism?"
 
-Political control remains a risk. Check who appoints trustees, whether the government can withdraw capital and where to find the independent audit. Section 3.1 proposes safeguards.
+Test the safeguards in Section 3.1 against one disputed payment. Who appointed the trustees? Could the government withdraw capital? Where did the independent auditor account for it?
 
 ### 4. "What about cryptocurrencies and decentralised finance?"
 
@@ -178,5 +166,3 @@ A shared fund depends on accountability and members' consent. Who controls the m
 ### 5. "Participatory budgeting - how do you convince a state to introduce it?"
 
 Porto Alegre, Brazil, began experimenting with its city budget in 1989. Ask your municipality to start with a small share, perhaps 5%. Explain how to propose a project offline. After a year, compare participation across neighbourhoods and show which selected projects reached completion.
-
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

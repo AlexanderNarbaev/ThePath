@@ -3,25 +3,14 @@ lang: de
 module_number: 13
 title: Zivilisationsplattform
 subtitle: Modell des Ethischen Staates
-version: '1.1'
+version: "3.0"
 ---
 
 ## Wie lässt sich Macht begrenzen?
 
-Stell dir vor, das Parlament hat ein Veto des Zukunftsrats mit Zweidrittelmehrheit überstimmt. Kann es auf diesem Weg die Todesstrafe wieder einführen? Im Modell der Spirale wäre ein solches Gesetz nach wie vor verfassungswidrig. Eine Abstimmung kann die Einschätzung des Rats infrage stellen. Das erste Verbot kann sie nicht aufheben.
+Das Parlament überstimmt ein Veto des Zukunftsrats mit Zweidrittelmehrheit und begründet dies öffentlich. Kann es so die Todesstrafe wiedereinführen? Nein. Es darf der Einschätzung des Rats widersprechen. Ein verfassungsrechtliches Verbot darf [auch eine Mehrheit](/de/modules/0-canon/#canon-majority) nicht aufheben.
 
 Mit dem Ethischen Staat ist hier und im Folgenden ein Entwurf für die Ausübung staatlicher Macht gemeint. Die vorgeschlagenen Verfassungsartikel, Fristen und Garantien beschreiben diesen Entwurf. Das geltende Recht eines Landes kann erheblich davon abweichen.
-
-### Verwandte Module
-
-- Modul 0 (Kanon) – Axiome, Verbote, Prinzipien und der Abschnitt „Die Spirale und der Staat“.
-- Modul 2 (Ethik) – Ethik im Umgang mit Macht und Gewalt, das Dilemma der „schmutzigen Hände“, Streitfragen.
-- Modul 4 (Resilienz) - Antifragilität, die Gemeinschaft unter einem repressiven Staat.
-- Modul 5 (Konflikte) – Versöhnungskreise und Zusammenarbeit mit der Justiz.
-- Modul 6 (Technologie) - KI im militärischen Bereich, digitale Souveränität.
-- Modul 7 (Wirtschaft) – Staatsfonds, Genossenschaften und die 30-Stunden-Woche.
-- Modul 8 (Politik) – Soziokratie, Bürgerversammlungen, die vierte Gewalt und der Umgang mit einer Spaltung.
-- Modul 11 (Globale Synthese) - Rat der Zivilisationen bei der UNO, Protokolle für den zwischenstaatlichen Dialog.
 
 ## Abschnitt 1. Was ist der Ethische Staat?
 
@@ -37,7 +26,7 @@ In diesem Modell übernimmt der Staat fünf Verpflichtungen.
 
 ### 2.1. Drei Verbote in der Verfassung
 
-Selbst ein Volksentscheid kann die folgenden Bestimmungen nicht ändern. Mit ihrer Aufhebung würde der Ethische Staat als solcher aufhören zu bestehen.
+Eine Aufhebung dieser Verbote wäre selbst per Volksentscheid das Ende des Ethischen Staates.
 
 1. **Verbot vorsätzlicher Tötung.** „Niemandem darf vorsätzlich das Leben genommen werden. Die einzige Ausnahme ist die Abwehr einer direkten, unmittelbar bevorstehenden und nachgewiesenen Gefahr für das eigene Leben oder das eines anderen Menschen. Nach jedem Einsatz tödlicher Gewalt muss unabhängig und öffentlich geprüft werden, ob eine solche Gefahr bestand. Die Todesstrafe ist verboten. Der Staat nimmt keine außergerichtlichen Tötungen vor und gibt sie auch nicht in Auftrag.“
 2. **Folterverbot.** „Folter und unmenschliche oder erniedrigende Behandlung sind unter allen Umständen verboten, auch im Krieg und im Ausnahmezustand. Unter Folter erzwungene Aussagen dürfen nicht als Beweismittel verwendet werden. Einzige Ausnahme ist ihre Verwendung gegen eine der Folter beschuldigte Person zum Nachweis, dass die Aussage getätigt wurde.“
@@ -49,42 +38,40 @@ Der Entwurf stuft jeden Verstoß eines Amtsträgers gegen eines dieser drei Verb
 
 Die Regierung muss erklären, wie sie jedes Prinzip berücksichtigt hat und warum sie die jeweilige Maßnahme wählt. Auch wer die Spirale ablehnt, muss die Gründe prüfen können. Der Staat darf weder die Lehre aufzwingen noch Menschen dafür bestrafen, dass sie diesen Leitlinien nicht folgen.
 
-- **Entwickle dich weiter.** Der Staat garantiert Zugang zu Bildung, Gesundheitsversorgung und kultureller Entfaltung.
-- **Schaffe etwas und hilf anderen.** Die Gesetzgebung fördert ehrenamtliche Arbeit, Genossenschaften und soziales Unternehmertum.
-- **Denk weit voraus.** Jedes Gesetz und jeder Haushalt berücksichtigt die Interessen künftiger Generationen.
-- **Bewahre und erweitere das Bewusstsein.** Der Staat schützt die Bürger vor manipulativen digitalen Technologien, fördert digitale Hygiene und schränkt schädliche Algorithmen ein.
+- **[Entwickle dich weiter](/de/modules/0-canon/#canon-develop).** Der Staat garantiert Zugang zu Bildung, Gesundheitsversorgung und kultureller Entfaltung.
+- **[Schaffe etwas und hilf anderen](/de/modules/0-canon/#canon-help).** Die Gesetzgebung fördert ehrenamtliche Arbeit, Genossenschaften und soziales Unternehmertum.
+- **[Denk weit voraus](/de/modules/0-canon/#canon-future).** Jedes Gesetz und jeder Haushalt berücksichtigt die Interessen künftiger Generationen.
+- **[Bewahre und erweitere das Bewusstsein](/de/modules/0-canon/#canon-awareness).** Der Staat schützt die Bürger vor manipulativen digitalen Technologien, fördert digitale Hygiene und schränkt schädliche Algorithmen ein.
 
 ## Abschnitt 3. Der Zukunftsrat als vierte, ethische Gewalt
 
-Die Verfassung verankert den Zukunftsrat als ständige Einrichtung und begrenzt seine Befugnisse. Seine Arbeitsweise beschreibt Modul 8, Abschnitt 4.
+Die Verfassung sichert den Fortbestand des Rats. Drei Fragen klären die Grenzen [seiner Befugnisse](/de/modules/8-politics/) (Modul 8, Abschnitt 4).
 
-- Dem Rat gehören 21 Fachleute an. Die Amtszeit beträgt einmalig 12 Jahre. Alle vier Jahre wechselt ein Drittel der Mitglieder.
-- Universitäten, Akademien und zivilgesellschaftliche Organisationen nominieren Kandidaten. Das Parlament wählt sie mit Zustimmung einer Bürgerversammlung.
-- Die Verfassung reserviert einen Teil des Haushalts für den Rat. Nur ein unabhängiges Gericht kann ein Mitglied vor Ablauf seiner Amtszeit entlassen, und nur bei nachgewiesener Gesetzesverletzung.
-- Der Rat darf sein Veto gegen einen Gesetzentwurf einlegen, der gegen eines der drei Verbote verstößt, den Fortbestand der Menschheit bedroht oder künftigen Generationen unumkehrbaren Schaden zufügt. Um das Veto zu überstimmen, braucht das Parlament eine Zweidrittelmehrheit und eine öffentliche Begründung. Bürger können sowohl Mehrheitsbeschlüsse als auch Entscheidungen des Rats anfechten und unabhängig überprüfen lassen.
-- Im Jahresbericht „Wie steht es um die Zukunft?“ bewertet der Rat die Folgen von Entscheidungen für die nächsten 50, 100 und 500 Jahre. Zu den Themen gehören Klima, KI, Erschließung des Weltraums und Gentechnik.
+- **Wer bestellt die Mitglieder und wer darf sie abberufen?** Universitäten, Akademien und zivilgesellschaftliche Organisationen nominieren Kandidaten. Das Parlament wählt sie mit Zustimmung einer Bürgerversammlung. Dem Rat gehören 21 Fachleute an. Die Amtszeit beträgt einmalig 12 Jahre. Alle vier Jahre wechselt ein Drittel der Mitglieder. Die Verfassung reserviert einen Teil des Haushalts für den Rat. Nur ein unabhängiges Gericht kann ein Mitglied vor Ablauf seiner Amtszeit entlassen, und nur bei nachgewiesener Gesetzesverletzung.
+- **Wer kann widersprechen?** Der Rat darf sein Veto gegen einen Gesetzentwurf einlegen, der gegen eines der drei Verbote verstößt, den Fortbestand der Menschheit bedroht oder künftigen Generationen unumkehrbaren Schaden zufügt. Um das Veto zu überstimmen, braucht das Parlament eine Zweidrittelmehrheit und eine öffentliche Begründung. Bürger können sowohl Mehrheitsbeschlüsse als auch Entscheidungen des Rats anfechten und unabhängig überprüfen lassen.
+- **Was lässt sich nach einem Jahr überprüfen?** Im Jahresbericht „Wie steht es um die Zukunft?“ bewertet der Rat die Folgen von Entscheidungen für die nächsten 50, 100 und 500 Jahre. Zu den Themen gehören Klima, KI, Erschließung des Weltraums und Gentechnik.
 
 ## Abschnitt 4. Langfristige Planung als Verfassungspflicht
 
-Der Staat sichert die Unabhängigkeit der Fonds aus Modul 7. Die Kuratorien verwalten das Geld. Der Plan setzt Termine für 50 Jahre. Die Folgen werden für mindestens 100 Jahre abgeschätzt.
+Der Plan setzt die Termine für 50 Jahre. Die [Folgenabschätzung](/de/modules/0-canon/#canon-future) reicht mindestens 100 Jahre voraus. Was lässt sich ändern, was bindet unseren Nachkommen die Hände?
 
 - Der Staat muss eine „Entwicklungsstrategie für 50 Jahre“ beschließen und alle 5 Jahre aktualisieren.
 - Für „Investitionen in die Zukunft“ schlagen wir mindestens 10 % des Haushalts vor. Es geht um langfristige Vorhaben für Klima, Raumfahrt, Wissenschaft und den Erhalt genetischer Ressourcen. Vergleichen wir die Alternativen öffentlich. Was bringt der jeweilige Anteil und woran müssten wir heute sparen? Lässt sich die Untergrenze vor den Bürgern nicht begründen, müssen wir sie ändern oder verwerfen. Über welchen Anteil die Einwohner selbst entscheiden, ist eine eigene Frage (Modul 7).
-- Unabhängige Fonds für Klima, Raumfahrt und genetische Vielfalt arbeiten langfristig. Die Regierung darf ihnen keine Mittel für laufende Ausgaben entnehmen.
+- Der Staat sichert die Unabhängigkeit der [Fonds für Klima, Raumfahrt und genetische Vielfalt](/de/modules/7-economy/). Die Kuratorien verwalten das Geld. Die Regierung darf es nicht für laufende Kosten entnehmen.
 - Jede wichtige staatliche Entscheidung geht mit einer „Folgenabschätzung für künftige Generationen“ einher. Sie erweitert die Umweltverträglichkeitsprüfung auf sämtliche Formen langfristiger Schäden.
 
 ## Abschnitt 5. Ethische Grenzen von Verteidigung und Sicherheit
 
 ### 5.1. Aufgaben der Streitkräfte und der Polizei
 
-Die drei Verbote gelten auch im Dienst.
-
 **Aufgaben der Streitkräfte**
+
 - Verteidigung der Souveränität und territorialen Integrität.
 - Friedenseinsätze mit Mandat der Vereinten Nationen oder einer vergleichbaren legitimen internationalen Organisation.
 - Hilfe in Notfällen im In- und Ausland.
 
 **Aufgaben der Polizei**
+
 - Straftaten verhindern und unterbinden.
 - Schutz des Lebens und des Eigentums der Bürger.
 - Aufrechterhaltung der öffentlichen Ordnung.
@@ -96,7 +83,7 @@ Der Staat lehnt in diesem Modell Angriffskriege ab. Er zieht militärische Gewal
 1. Selbstverteidigung als Reaktion auf einen bewaffneten Angriff.
 2. Verhinderung von Völkermord oder Massenmord unter einem Mandat des UN-Sicherheitsrates, das den Einsatz von Gewalt erlaubt.
 
-Auch mit Mandat ist jeder Einsatz tödlicher Gewalt einzeln am Kanon zu messen. Bestand eine direkte, unmittelbar bevorstehende und nachgewiesene Gefahr für das Leben? Anschließend ist eine unabhängige öffentliche Überprüfung Pflicht.
+Das Mandat betrifft die Zulässigkeit des Einsatzes. Jeder einzelne Einsatz tödlicher Gewalt ist anhand der [Bedingungen zum Schutz von Leben](/de/modules/0-canon/#canon-life) aus Abschnitt 2.1 unabhängig zu prüfen. Veröffentlicht die Ergebnisse ohne Angaben, die Menschen gefährden könnten.
 
 ### 5.3. Vollständiges Verbot autonomer tödlicher Waffensysteme (LAWS)
 
@@ -114,7 +101,7 @@ Der Entwurf sieht für eine solche Verweigerung Schutz vor strafrechtlicher und 
 
 Der Staat sichert seine Grenzen und erkennt das Selbstbestimmungsrecht der Völker an. Souveränität rechtfertigt keinen Verstoß gegen die drei Verbote. Andere Länder dürfen solche Verstöße öffentlich verurteilen und auf rechtmäßige Sanktionen hinwirken.
 
-In der Grenzpolitik hat der Staat weitere Pflichten.
+Beim Grenzschutz bleibt der Staat den Menschen verpflichtet.
 
 - Er sichert seinen Bürgern ein Leben in Würde und achtet ihre Rechte.
 - Er schottet die Menschen weder von der Außenwelt noch von Informationen ab.
@@ -140,7 +127,7 @@ Die Spirale lehnt jede gewaltsame Machtübernahme ab. Die Zeiträume in der Tabe
 - Gemeinschaften nehmen keine staatlichen Mittel an, die sie in Abhängigkeit bringen.
 - Beschäftigte im öffentlichen Dienst handeln im Rahmen ihrer Amtsbefugnisse. Die Mitgliedschaft in einer Gemeinschaft verleiht ihnen keine besonderen Befugnisse.
 
-Gemeinschaften dürfen die Staatsmacht kritisieren und bei systematischen Verstößen gegen die Verbote die Zusammenarbeit mit ihr beenden. Die Symbole der Spirale dürfen nicht zur Rechtfertigung von Repression oder Aggression dienen.
+Eine Regierung, die systematisch gegen die Verbote verstößt, verliert das moralische Recht, Gehorsam zu verlangen. Gemeinschaften dürfen sie kritisieren und die Zusammenarbeit beenden. Die Spirale verteidigt das [Recht auf friedlichen Widerstand](/de/modules/0-canon/#canon-state). Ihre Symbole dürfen niemals Repression oder Aggression rechtfertigen.
 
 ## Häufig gestellte Fragen (FAQ)
 
@@ -159,5 +146,3 @@ Im Entwurf können Regionen ihre Schulen und ihre Selbstverwaltung unterschiedli
 ### 4. „Wie gehen wir mit amtierenden Politikern um, die gegen die Verbote verstoßen?“
 
 In diesem Modell entbindet ein Amt niemanden von der Verantwortung. Der Zukunftsrat kann Anhörungen einleiten. Über die Schuld entscheidet ein unabhängiges Gericht. Wo dieser Schutz fehlt, sind unabhängige Medien und zivilgesellschaftliche Organisationen besonders wichtig. Wer Verstöße öffentlich macht, muss die Risiken für Betroffene und Zeugen bedenken.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

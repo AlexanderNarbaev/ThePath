@@ -3,20 +3,12 @@ lang: pt
 module_number: 10
 title: Educação e mentoria
 subtitle: Pedagogia do diálogo e formação de mentores
-version: '1.1'
+version: "3.0"
 ---
 
 ## Quando um aluno discorda
 
 Um adolescente discorda do mentor e encontra um erro no exemplo que ele deu. Se perder pontos por isso, provavelmente guardará para si a próxima pergunta. Na Espiral, o mentor precisa saber parar, examinar o exemplo com o grupo e, se for o caso, mudar de ideia.
-
-### Módulos relacionados
-
-- Módulo 0 (O Cânone) - axiomas, proibições, princípios, seção "A Espiral e o Estado".
-- Módulo 2 (Ética) - a ética do poder, código de honra, o dilema das mãos sujas.
-- Módulo 3 (Práticas) - o ritual de chegada à idade adulta.
-- Módulo 5 (Conflitos) — Círculos de Reconciliação e como ensinar crianças a resolver conflitos sem violência.
-- Módulo 9 (Psicologia) — características de cada idade, prevenção do esgotamento e trauma moral.
 
 ## Seção 1. A pedagogia da libertação de Paulo Freire na Espiral
 
@@ -37,27 +29,35 @@ Observe se o aluno distingue fatos de suposições, percebe as consequências pa
 São dois encontros por semana, de 2 a 3 horas cada, num total de 16 a 24 horas. Na maior parte do tempo, os participantes encenam situações e exercitam a condução das aulas. Os módulos do curso têm numeração própria, diferente da numeração dos módulos da Espiral.
 
 ### Módulo 1. Filosofia e ética da Espiral (semana 1)
+
 Estudo aprofundado dos axiomas, das proibições, dos princípios e da relação com o Estado no módulo 0. Análise de casos. Um aluno acredita na predestinação e ainda assim decide quando semear. O que mudaria se ele semeasse uma semana depois? É possível avaliar como ele considera as consequências da escolha sem exigir que renuncie às suas convicções.
 
 ### Módulo 2. Facilitação do diálogo e escuta ativa (semana 1)
-Princípios da comunicação não violenta (Rosenberg). Encenação de uma “Conversa difícil”.
+
+Encenem uma conversa difícil com base na comunicação não violenta de Rosenberg. No lugar de “Você está me humilhando”, experimentem “Quando você lê o bilhete em voz alta, fico com medo. Preciso que isso fique entre nós. Pode me devolver o bilhete?”. O aluno poderia pedir isso em particular?
 
 ### Módulo 3. Sociocracia e tomada de decisão (semana 2)
-Conduza uma reunião do círculo. Distribua o tempo, ouça as objeções e registre a decisão.
+
+Decidam em círculo como tratar bilhetes pessoais. Dividam o tempo de fala. Peçam uma objeção e anotem o que mudou na decisão depois de ouvi-la.
 
 ### Módulo 4. Resolução de conflitos e Círculos de Reconciliação (semana 2)
-Roteiro completo de um Círculo de Reconciliação (módulo 5). Simulação com papéis definidos. Código de conduta do facilitador.
+
+Roteiro completo de um Círculo de Reconciliação (módulo 5). Simulação com papéis definidos. Código de conduta do facilitador. Repitam o início. O aluno se recusa a se reunir com o professor. Interrompam o encontro. Como devolver o bilhete e ajudar o aluno sem reunir as partes?
 
 ### Módulo 5. Apoio psicológico e prevenção do burnout (semana 3)
-Sinais de esgotamento, técnicas de escuta ativa em situações de crise, Círculo de Empatia (Módulo 9).
+
+Simulem um Círculo de Empatia (módulo 9) para praticar a escuta ativa de uma pessoa em crise. Que sinais de esgotamento vocês perceberiam?
 
 ### Módulo 6. Ensinar crianças e adolescentes (semana 3)
+
 Características de cada faixa etária. Os princípios da Espiral por meio de contos, jogos e diálogos. Preparação de aulas.
 
 ### Módulo 7. Pedagogia do diálogo na prática (semana 4)
-Como estruturar um curso em que os próprios participantes formulam as perguntas. Avaliação sem notas. Cada participante conduz um breve seminário.
+
+Criem um curso em que o grupo formule as próprias perguntas. Cada participante conduz um breve seminário e pratica como dar retorno sem atribuir notas.
 
 ### Módulo 8. Avaliação prática e certificação (semana 4)
+
 Na entrevista, cada participante explica seu plano de aula e, em seguida, lidera um círculo de prática ou seminário. Aqueles que passam recebem o certificado básico.
 
 ## Seção 3. Especialização em mentoria no serviço público (Forças Armadas, polícia e serviços de emergência)
@@ -91,9 +91,11 @@ Mesmo quando o comando propõe o encontro, qualquer profissional pode recusar. O
 ## Seção 4. Programas para crianças e adolescentes
 
 ### 4.1. De 5 a 8 anos (contos, desenhos para colorir e regras simples)
+
 Conte a história do Primeiro Nó. Um ouriço numa toca quentinha ouve o sono chamar. “Durma, dissolva-se, nada vai doer.” Ele escolhe sair, pequeno e cheio de espinhos, mas ainda ele mesmo. Pergunte às crianças quando o ouriço sentiu medo e o que o ajudou a se decidir. Convide cada uma a desenhar sua própria espiral e escolher uma regra para a semana, como “Peço licença antes de pegar algo que é de outra pessoa”. Reserve no máximo 30 minutos para o encontro. Se as crianças acharem que o ouriço precisa dormir, deixem a história terminar assim.
 
 ### 4.2. De 9 a 12 anos (quadrinhos, histórias de heróis e primeiros dilemas éticos)
+
 As crianças desenham uma história em quadrinhos sobre o Primeiro Nó e as Forças da Degradação ou contam histórias sobre mediadores escolares. Para a brincadeira, proponha um dilema. Você encontrou uma carteira e não há ninguém por perto. O que vai fazer e por quê? Ouça respostas diferentes. Depois, vocês podem simular um breve Círculo sobre uma briga fictícia. Um adulto cuida para que as regras sejam respeitadas e interrompe a brincadeira se alguém se sentir desconfortável.
 
 ### 4.3. De 13 a 17 anos (conversas sobre temas difíceis, dilemas éticos e curso opcional)
@@ -102,13 +104,7 @@ Aos adolescentes, ofereça debates e projetos avulsos ou uma série de encontros
 
 #### Fundamentos da Espiral, uma disciplina eletiva para escolas e universidades
 
-A participação é voluntária. O curso é laico e pode ser oferecido em um grupo de estudos ou nas aulas de estudos sociais, ética e filosofia.
-
-**Objetivos do curso:**
-
-- Familiarizar os alunos com princípios éticos universais (as Três Proibições, os Quatro Princípios do Florescimento).
-- Desenvolver habilidades de pensamento crítico, argumentação e diálogo.
-- Compreender as consequências de longo prazo das decisões pessoais e coletivas.
+A participação é voluntária. O curso é laico e pode ser oferecido em um grupo de estudos ou nas aulas de estudos sociais, ética e filosofia. Ao fim do curso, o aluno poderá questionar uma decisão, explicar sua objeção, resumir a resposta da outra parte e indicar quem sentirá os efeitos a longo prazo. Também poderá questionar as três proibições e os quatro princípios da Espiral.
 
 **Estrutura do curso (12 aulas de 1 hora cada):**
 
@@ -127,12 +123,7 @@ A participação é voluntária. O curso é laico e pode ser oferecido em um gru
 | 11 | O futuro a longo prazo: espaço, ecologia, gerações. | Ensaio "Carta a um Bisneto em 2126" |
 | 12 | Lição final: meu código ético pessoal. | Apresentação e discussão |
 
-**Princípios de ensino:**
-
-- Sem propaganda. O curso não incentiva os alunos a entrar nas comunidades da Espiral.
-- Respeito às diferentes visões de mundo. O aluno tem o direito de concordar com o conteúdo ou de discordar dele.
-- Participação voluntária nas discussões. Ninguém é obrigado a falar.
-- A avaliação se limita à autoavaliação e aos comentários de retorno, sem coerção.
+Não use o curso para recrutar membros. O aluno pode ficar em silêncio. Ofereça autoavaliação e comentários sem notas.
 
 ### 4.4. O rito de passagem para a vida adulta como ato cívico voluntário
 
@@ -209,7 +200,7 @@ Para uma comunidade de qualquer tamanho:
 
 ### 1. “Como ensinar às crianças as ideias da Espiral sem impô-las?”
 
-Convide a criança a inventar outro final para a história do ouriço. Se o ouriço ficar na toca, pergunte do que ela o protege. Deixe a criança manter esse final.
+Troquem de papéis. Deixe a criança explicar de que a toca protege o ouriço. Reconte a versão dela e pergunte o que faltou. Quem fez a última mudança na história?
 
 ### 2. "E se a escola proibir a menção da Espiral?"
 
@@ -221,6 +212,8 @@ Observe o que acontece depois de uma recusa. Se o aluno deixar de ser convidado 
 
 ### 4. "Os mentores devem ser certificados, e isso não criará uma hierarquia?"
 
-O círculo de mentores responde pelo trabalho de seus integrantes. Indiquem aos alunos uma pessoa independente a quem possam recorrer diretamente, sobretudo se todo o círculo depender do mentor. Ninguém analisa uma queixa sobre a própria conduta. Quem apresenta uma queixa não pode perder por isso o acesso às aulas ou à ajuda. As queixas sobre a condução de um Círculo de Reconciliação seguem as regras do módulo 5.
+O que se avalia é a capacidade de ensinar (§ 5.3). O professor tem um certificado e a aluna não. Ela vê no quadro um nome que veio de uma anotação confidencial. Qual opinião pesa mais? Apaguem o nome na hora. Mesmo quem acaba de chegar pode apontar um erro.
 
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*
+### 5. E se a queixa for contra o próprio mentor?
+
+O círculo de mentores responde pelo trabalho de seus integrantes. [Indiquem aos alunos uma pessoa independente a quem possam recorrer diretamente, sobretudo se todo o círculo depender do mentor](/pt/modules/0-canon/#canon-voice). Ninguém analisa uma queixa sobre a própria conduta. Quem apresenta uma queixa não pode perder por isso o acesso às aulas ou à ajuda. As queixas sobre a condução de um Círculo de Reconciliação seguem as regras do módulo 5.

@@ -3,13 +3,14 @@ module_number: 99
 title: Wissenschaftliche und philosophische Grundlagen
 subtitle: Was sich überprüfen lässt und wo die ethische Entscheidung beginnt
 lang: de
+version: "3.0"
 ---
 
 ## Was lässt sich überprüfen?
 
 Kannst du ein Kapitel ohne Ablenkung zu Ende lesen, wenn du die Benachrichtigungen ausschaltest? Probier es selbst aus. Ob du den Abend überhaupt mit Lesen verbringen möchtest, wenn ein Freund auf deinen Anruf wartet, musst du selbst entscheiden.
 
-Der Kanon geht von zwei Axiomen aus. Unser Handeln hat reale Folgen. Die Zukunft ist offen und hängt von unseren Entscheidungen ab. Das zweite Axiom folgt nicht aus dem ersten. Wer das zweite in der Praxis annimmt, verpflichtet sich, die Auswirkungen der eigenen Wahl zu bedenken. Wir können über Vorherbestimmung streiten und doch gemeinsam entscheiden, wann wir säen. Dafür muss niemand seinen Glauben oder seine philosophischen Überzeugungen aufgeben. Das Bewusstsein zu bewahren und zu erweitern gehört zu den vier Prinzipien der Spirale. Die Erfahrung zeigt, ob eine Übung uns hilft, nach diesem Prinzip zu leben. Steht sie uns im Weg, sollten wir sie überdenken.
+[Die beiden Axiome des Kanons](/de/modules/0-canon/#canon-choice) regen dazu an, nach den Folgen unserer Entscheidungen zu fragen, auch wenn wir über Vorbestimmung streiten. Aus Beobachtungen zur Aufmerksamkeit folgt noch keine Pflicht, sie zu schützen. Wer diesen Grundsatz teilt, kann prüfen, ob eine Übung hilft, und sie weglassen, wenn sie stört.
 
 ## 1. Der zweite Hauptsatz der Thermodynamik und Negentropie
 
@@ -31,7 +32,7 @@ Eine Übung aus dem „digitalen Schild“ kannst du an ein paar Abenden ausprob
 
 Ähnliche Sorgfalt lohnt sich bei Studien zu Aufmerksamkeitsübungen. Britta Hölzel, Sara Lazar und ihr Team berichteten 2011 nach einem achtwöchigen Achtsamkeitskurs über eine höhere Konzentration grauer Substanz im linken Hippocampus. 2022 führten Tammi Kral und ihr Team Daten aus zwei randomisierten Studien mit insgesamt 218 Teilnehmern zusammen. Nach einem solchen Kurs fanden sie bei den Veränderungen der Hirnstruktur keine statistisch signifikanten Unterschiede gegenüber den Kontrollgruppen.
 
-Es gibt keine Grundlage dafür, nach acht Wochen ganz bestimmte Veränderungen im Gehirn zu versprechen. Ob dir das Lesen leichter fällt, kannst du daran beurteilen, wie du liest.
+Drei Fragen sind zu unterscheiden. Fiel mir das Lesen leichter? Lag es an der Übung? Hat sich meine Gehirnstruktur verändert? Die Notizen eines Abends helfen bei der ersten Frage. Für die zweite vergleiche ähnliche Abende mit unterschiedlichen Einstellungen. Die dritte verlangt andere Messungen. Für das Versprechen einer bestimmten Veränderung in acht Wochen fehlt die Grundlage.
 
 ## 3. Evolutionäre Ethik und Kooperation
 
@@ -45,7 +46,7 @@ In einer einzelnen Runde des Gefangenendilemmas ist es für den Spieler vorteilh
 
 Bei den Turnieren, die Robert Axelrod in „Die Evolution der Kooperation“ (1984) beschreibt, siegte die Strategie Tit for Tat. In der ersten Runde kooperiert der Spieler, danach wiederholt er den jeweils letzten Zug seines Partners. Der Erfolg hängt von den Spielregeln und den Mitspielern ab. Macht einer versehentlich einen Fehler, können zwei solche Spieler einander lange Gleiches mit Gleichem vergelten.
 
-Ein Spieler kann darauf setzen, dass sein Gegenüber ihm einen Betrug verzeiht. Ein Mensch, dem Gewalt angedroht wird, kann sich fügen. Selbst Menschenhändler können jahrelang zusammenarbeiten. Aus der Beobachtung, wie Menschen handeln, lässt sich nicht ableiten, was sie tun dürfen. Die Verbote in Abschnitt 2 des Kanons beruhen auf einer ethischen Entscheidung. Folter und Versklavung sind ausnahmslos verboten. Eine vorsätzliche Tötung ist nur zulässig, um das eigene Leben oder das eines anderen vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Bedrohung zu schützen. Jeder Einsatz tödlicher Gewalt muss anschließend öffentlich überprüft werden.
+In die Auszahlungsmatrix passen die Gewinne zweier Menschenhändler. Wo steht das Nein des Gefangenen? Hat er keinen Zug, sagt ihr beiderseitiger Vorteil nichts über seine Zustimmung aus. [Ein Einwand im Traktat](/de/treatise/#objection-4) zeigt die Grenze des Modells. [Die drei Verbote](/de/modules/0-canon/#canon-limits) drücken unsere ethische Entscheidung aus.
 
 ## 4. Systemdenken und langfristige Planung
 
@@ -73,5 +74,3 @@ Nick Bostrom und Toby Ord schreiben über Risiken für die Zukunft der Menschhei
 **Immanuel Kant.** Eine Formulierung des kategorischen Imperativs verlangt, den Menschen als Zweck zu achten, und verbietet, ihn ausschließlich als Mittel zu benutzen. Vergleiche das mit dem dritten Verbot des Kanons. Wer einen Helfer über den Zweck einer Spendensammlung täuscht, benutzt ihn bereits, auch wenn der Helfer jederzeit gehen kann.
 
 **Konfuzius.** In den Analekten (13.23) unterscheidet Konfuzius Harmonie von Gleichförmigkeit. In einem Versöhnungskreis können sich zwei Menschen darauf einigen, wie sie den Schaden wiedergutmachen können, und sich dennoch unterschiedlich an den Tag des Streits erinnern.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

@@ -3,13 +3,14 @@ module_number: 99
 title: Fondements scientifiques et philosophiques
 subtitle: Ce qu’on peut vérifier et où commence le choix éthique
 lang: fr
+version: "3.0"
 ---
 
 ## Ce qu’on peut vérifier
 
 Si vous désactivez les notifications, parviendrez-vous à finir un chapitre sans vous laisser distraire ? Faites l’essai. Mais à vous de décider s’il vaut la peine de consacrer la soirée à la lecture quand un ami attend votre appel.
 
-Le Canon part de deux axiomes. Nos actes ont des conséquences réelles. L’avenir est ouvert et dépend de nos décisions. Le second axiome ne découle pas du premier. En pratique, l’accepter, c’est s’engager à tenir compte de ce que nos choix vont changer. Nous pouvons être en désaccord sur la prédestination et décider ensemble quand semer. Personne n’a pour cela à renier sa foi ou ses convictions philosophiques. Préserver et multiplier la conscience est l’un des quatre principes de la Spirale. L’expérience permet de juger si un exercice nous aide à vivre en accord avec ce choix. S’il nous en empêche, mieux vaut le revoir.
+[Les deux axiomes du Canon](/fr/modules/0-canon/#canon-choice) invitent à se demander ce que nos choix changent, même si nous divergeons sur la prédestination. Observer le fonctionnement de l’attention ne suffit pas à fonder le devoir de la préserver. Une fois ce principe adopté, on peut vérifier si un exercice aide et l’abandonner s’il gêne.
 
 ## 1. Le deuxième principe de la thermodynamique et la néguentropie
 
@@ -31,7 +32,7 @@ Quelques soirées suffisent pour mettre à l’essai l’une des pratiques du «
 
 Les recherches sur les exercices d’attention méritent la même vigilance. En 2011, Britta Hölzel, Sara Lazar et leurs collègues ont fait état d’une augmentation de la concentration de matière grise dans l’hippocampe gauche après huit semaines de pratique de la pleine conscience. En 2022, Tammi Kral et ses collègues ont regroupé les données de deux études randomisées réunissant 218 participants. Au terme d’un programme du même type, ils n’ont relevé aucune différence statistiquement significative entre les groupes ayant suivi le programme et les groupes témoins quant à l’évolution de la structure du cerveau.
 
-Rien ne permet de promettre que le cerveau se modifiera d’une manière précise en huit semaines. Pour savoir si vous lisez plus facilement, observez comment vous lisez.
+Trois questions se posent. Ai-je lu plus facilement ? Est-ce grâce à l’exercice ? La structure de mon cerveau a-t-elle changé ? Les notes d’un soir éclairent la première. Pour la deuxième, comparez plusieurs soirées semblables en variant les réglages. La troisième exige d’autres mesures. Rien ne permet de promettre un changement précis en huit semaines.
 
 ## 3. Éthique évolutionniste et coopération
 
@@ -45,7 +46,7 @@ Dans le dilemme du prisonnier, si la partie se joue en un seul tour, chaque joue
 
 La stratégie « Tit for Tat » (« donnant-donnant ») a remporté les tournois que Robert Axelrod décrit dans *The Evolution of Cooperation* (1984). Le joueur coopère au premier tour, puis reproduit le coup précédent de son partenaire. Le résultat dépend des règles du jeu et des participants. Si l’un d’eux se trompe par inadvertance, deux joueurs qui suivent cette stratégie peuvent se rendre la pareille pendant de nombreux tours.
 
-Un joueur peut compter sur le pardon de son partenaire après l’avoir trompé. Une personne menacée de violences peut se soumettre. Même des trafiquants d’êtres humains peuvent coopérer pendant des années. Observer ce que font les gens ne suffit pas à dire ce qu’ils ont le droit de faire. Les interdits de la section 2 du Canon expriment un choix éthique. La torture et la réduction en esclavage sont interdites sans exception. On ne peut tuer intentionnellement que pour protéger sa vie ou celle d’autrui face à une menace directe, imminente et avérée. Tout recours à la force létale doit ensuite faire l’objet d’un examen public.
+On peut inscrire les gains de deux trafiquants d’êtres humains dans une matrice. Où inscrire le refus du captif ? Si celui-ci ne peut jouer aucun coup, leur bénéfice mutuel ne dit rien de son consentement. [Une objection du traité](/fr/treatise/#objection-4) montre la limite du modèle. [Les trois interdits](/fr/modules/0-canon/#canon-limits) expriment notre choix moral.
 
 ## 4. Pensée systémique et planification à long terme
 
@@ -73,5 +74,3 @@ Nick Bostrom et Toby Ord écrivent sur les risques qui pèsent sur l’avenir de
 **Emmanuel Kant.** L’une des formulations de l’impératif catégorique exige de voir en chaque personne une fin en soi et interdit de la traiter uniquement comme un moyen. Comparez cette idée au troisième interdit du Canon. Tromper un bénévole sur le but d’une collecte de fonds, c’est déjà se servir de lui, même s’il est libre de partir à tout moment.
 
 **Confucius.** Dans les *Entretiens* (13.23), Confucius distingue l’harmonie de l’uniformité. Au sein d’un cercle de réconciliation, deux personnes peuvent s’entendre sur la façon de réparer le tort causé et garder des souvenirs différents du jour de la dispute.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

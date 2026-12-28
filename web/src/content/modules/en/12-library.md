@@ -3,14 +3,14 @@ lang: en
 module_number: 12
 title: "Library of the Spiral"
 subtitle: "Annotated Bibliography"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Where to start
 
-For a discussion of who runs the workshop, try Elinor Ostrom's *Governing the Commons*. For a debate on how far a majority can decide for everyone, try Tocqueville. Both are in Section 2.
+Everyone shares one machine. A majority votes to close the workshop at six. Two members finish their shifts elsewhere at seven. What, exactly, do they still own on equal terms? Read Ostrom on the commons alongside Tocqueville on majority rule (section 2). Compare their arguments with [the limits of majority rule](/en/modules/0-canon/#canon-majority) in the Canon.
 
-These authors disagree with one another and with the Spiral. Module numbers at the end of each entry suggest topics for discussion. Section 20 offers three reading paths.
+These authors disagree with one another and with the Spiral. The numbers after each entry refer to modules. Section 20 offers three reading paths.
 
 **How to test a powerful argument**
 
@@ -50,7 +50,7 @@ In Suvorov’s The Science of Victory, consider the importance of understanding 
 
 - **Jürgen Habermas. Between Facts and Norms**. Discursive theory of law and democracy. The justification for citizens' assemblies and deliberative democracy. *Modules 8, 11.*
 
-- **Elinor Ostrom. Governing the Commons: The Evolution of Institutions for Collective Action**. How communities can independently manage common resources without privatization and state control. *Modules 7, 8.*
+- **Elinor Ostrom. Governing the Commons: The Evolution of Institutions for Collective Action**. How do people who share a resource set their own rules for access? Who gets the workshop key? *Modules 7, 8.*
 
 - **Gabriel Almond, Sidney Verba. The Civic Culture**. A study of political attitudes and values that contribute to stable democracy. *Modules 8, 10.*
 
@@ -118,7 +118,7 @@ In Suvorov’s The Science of Victory, consider the importance of understanding 
 
 ## Section 8. Cooperation, sociocracy and self-government
 
-- **Robert Axelrod. The Evolution of Cooperation**. A classic of game theory: how cooperation emerges in the iterated prisoner's dilemma. *Module 8.*
+- **Robert Axelrod. The Evolution of Cooperation**. How does cooperation emerge in the iterated prisoner’s dilemma? Test the [counterexample in Chapter 4](/en/treatise/#objection-4). Who suffers when oppressors cooperate? *Module 8.*
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. How a group reaches consent when it has resolved reasoned objections. *Module 8.*
 
@@ -250,13 +250,13 @@ In Suvorov’s The Science of Victory, consider the importance of understanding 
 
 ## Section 20. Three reading paths
 
-**Core reading in a month.** Set aside a week for each book. Start with Aristotle's *Nicomachean Ethics*, then read Frankl's *Man's Search for Meaning*. Spend the last two weeks on Ostrom's *Governing the Commons* and Axelrod's *The Evolution of Cooperation*.
+**Four weeks on cooperation.** Take one book a week. Read Aristotle’s *Nicomachean Ethics* and Frankl’s *Man’s Search for Meaning* with a question in mind. What can I still do when circumstances are hard? Return to the workshop with Ostrom’s *Governing the Commons* and Axelrod’s *The Evolution of Cooperation*. What could swapping shifts fix, and what would it leave unresolved?
 
-**For mentors.** Read Rosenberg on communication, Zehr on restorative justice and van der Kolk on trauma. Finish with Freire's *Pedagogy of the Oppressed*. After each book, bring a fictional case to a Gathering of Reason for discussion.
+**For mentors.** Read Rosenberg on communication, Zehr on restorative justice and van der Kolk on trauma. Finish with Freire's *Pedagogy of the Oppressed*. After each book, bring a fictional case to a Gathering of Reason for discussion. Try [the case of the private note](/en/modules/10-education/). Who decides whether the student meets the teacher?
 
-**For public officials.** Start with Walzer on limits to force and Rawls on justice. Then compare Arendt's account of the abuse of power with Ostrom's study of self-government.
+**For public officials.** Start with Walzer on limits to force and Rawls on justice. Then compare Arendt's account of the abuse of power with Ostrom's study of self-government. Who can stop an order from being carried out? Compare your answer with [section 8 of the Canon](/en/modules/0-canon/#canon-state).
 
-Bring one idea you disagree with to the meeting, along with the page where others can find it.
+Bring a page you disagree with. Ask someone to defend the author’s argument. Swap roles, then write down what each of you now wants the rule about the key to cover.
 
 ## Frequently Asked Questions
 
@@ -271,5 +271,3 @@ Pick one question from your work. For a discussion of the consequences of data c
 ### 3. "Are non-Western thinkers represented?"
 
 Sections 12-16 cover Indigenous knowledge and authors from Africa, Asia, Russia and Latin America. Try reading Sen alongside Tutu. How does each understand justice after harm?
-
-*This document is part of the Spiral of Consciousness. Please link to the full set of modules when you share it.*

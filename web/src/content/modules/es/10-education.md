@@ -3,20 +3,12 @@ lang: es
 module_number: 10
 title: "Educación y mentoría"
 subtitle: "Pedagogía del diálogo y formación de mentores"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Cuando un alumno no está de acuerdo
 
 Un adolescente discute con su mentor y encuentra un error en el ejemplo que acaba de dar. Si por eso le bajan la nota, es probable que la próxima vez se guarde la pregunta. En la Espiral, quien enseña tiene que saber detenerse, revisar el ejemplo con el grupo y, si hace falta, cambiar de opinión.
-
-### Módulos relacionados
-
-- Módulo 0, «Canon de la Espiral». Los axiomas, las prohibiciones, los principios y la sección «La Espiral y el Estado».
-- Módulo 2, «Ética y virtudes». La ética del poder, el código de honor y el dilema de las manos sucias.
-- Módulo 3, «Prácticas y rituales». El rito de paso a la edad adulta.
-- Módulo 5, «Resolución de conflictos». Los Círculos de reconciliación y cómo enseñar a resolver disputas sin violencia.
-- Módulo 9, «Psicología y salud». Las necesidades de cada edad, la prevención del agotamiento y la lesión moral.
 
 ## 1. La pedagogía de la liberación de Paulo Freire en la Espiral
 
@@ -42,19 +34,19 @@ Estudia a fondo el módulo 0. Examina casos concretos a la luz de los axiomas, l
 
 ### Unidad 2. Cómo guiar un diálogo y escuchar activamente (semana 1)
 
-Conoce los principios de la comunicación no violenta de Marshall Rosenberg y ponlos en práctica en el juego de roles «Una conversación difícil».
+Ensayen una conversación difícil con la comunicación no violenta de Rosenberg. En lugar de «Me humilla», prueben «Cuando lee mi nota en voz alta, siento miedo. Necesito intimidad. Por favor, devuélvamela». ¿Se lo podría pedir en privado?
 
 ### Unidad 3. Sociocracia y toma de decisiones (semana 2)
 
-Practica cómo dirigir una reunión de un círculo. Distribuye el tiempo, escucha las objeciones y deja constancia de la decisión por escrito.
+Decidan en círculo qué hacer con las notas privadas. Repartan el tiempo, pidan una objeción y anoten cómo cambió la decisión al escucharla.
 
 ### Unidad 4. Resolución de conflictos y Círculos de reconciliación (semana 2)
 
-Ensaya en grupo todas las fases de un Círculo de reconciliación según el módulo 5. Revisa el código de conducta de quien facilita la reunión.
+Ensaya en grupo todas las fases de un Círculo de reconciliación según el módulo 5. Revisa el código de conducta de quien facilita la reunión. Repitan el comienzo. El alumno no quiere reunirse con el profesor. Detengan la reunión. ¿Cómo devolverle la nota y ayudarlo sin reunir a las partes?
 
 ### Unidad 5. Apoyo psicológico y prevención del agotamiento (semana 3)
 
-Aprende a reconocer señales de agotamiento. Practica la escucha activa en una crisis y participa en un Círculo de empatía (módulo 9).
+Practica la escucha activa de una persona en crisis en un ensayo del Círculo de empatía (módulo 9). ¿Qué señales de agotamiento reconocerías?
 
 ### Unidad 6. Educación de niños y adolescentes (semana 3)
 
@@ -62,7 +54,7 @@ Prepara actividades acordes con la edad del grupo. Usa cuentos, juegos y convers
 
 ### Unidad 7. La pedagogía del diálogo en la práctica (semana 4)
 
-Diseña un curso en el que los participantes formulen sus propias preguntas. Ensaya cómo evaluar sin poner notas. Cada participante dirige un breve seminario.
+Diseña un curso donde el grupo formule sus propias preguntas. Cada participante dirige un breve seminario y ensaya cómo dar su opinión sin poner notas.
 
 ### Unidad 8. Evaluación final y certificación (semana 4)
 
@@ -100,15 +92,11 @@ Cualquiera puede rechazar la invitación, incluso si la iniciativa parte de los 
 
 ### 4.1. De 5 a 8 años. Cuentos, dibujos y reglas sencillas
 
-Empieza con un cuento inspirado en el mito del Primer Nodo. Un erizo está calentito en su madriguera. Oye la voz del sueño que le susurra «Duérmete, déjate llevar y ya nada te dolerá». El erizo decide salir. Es pequeño, tiene púas y sigue siendo él mismo. Si los niños creen que el erizo necesita dormir, deja que el cuento termine así.
-
-Después del cuento, pregunta a los niños cuándo sintió miedo el erizo y qué le ayudó a decidir. Invítalos a dibujar su propia espiral y a elegir una regla para la semana, como «Pido permiso antes de tomar algo ajeno». Reserva un máximo de 30 minutos para la actividad.
+Empieza con un cuento inspirado en el mito del Primer Nodo. Un erizo está calentito en su madriguera. Oye la voz del sueño que le susurra «Duérmete, déjate llevar y ya nada te dolerá». El erizo decide salir. Es pequeño, tiene púas y sigue siendo él mismo. Si los niños creen que el erizo necesita dormir, deja que el cuento termine así. Después del cuento, pregunta a los niños cuándo sintió miedo el erizo y qué le ayudó a decidir. Invítalos a dibujar su propia espiral y a elegir una regla para la semana, como «Pido permiso antes de tomar algo ajeno». Reserva un máximo de 30 minutos para la actividad.
 
 ### 4.2. De 9 a 12 años. Historietas, héroes y primeros dilemas
 
-Los niños pueden dibujar una historieta sobre el Primer Nodo y las fuerzas de degradación o hablar de los mediadores de su escuela. Plantea un dilema en forma de juego. «Encuentras una cartera y no hay nadie cerca. ¿Qué haces? ¿Por qué?» Escucha las distintas respuestas.
-
-Después pueden ensayar un breve Círculo de reconciliación a partir de una pelea inventada. El adulto vela por el cumplimiento de las reglas y detiene la actividad si alguien se siente incómodo.
+Los niños pueden dibujar una historieta sobre el Primer Nodo y las fuerzas de degradación o hablar de los mediadores de su escuela. Plantea un dilema en forma de juego. «Encuentras una cartera y no hay nadie cerca. ¿Qué haces? ¿Por qué?» Escucha las distintas respuestas. Después pueden ensayar un breve Círculo de reconciliación a partir de una pelea inventada. El adulto vela por el cumplimiento de las reglas y detiene la actividad si alguien se siente incómodo.
 
 ### 4.3. De 13 a 17 años. Conversaciones difíciles y dilemas éticos
 
@@ -116,13 +104,7 @@ Propón a los adolescentes debates o proyectos independientes, o bien un ciclo d
 
 #### Curso optativo «Fundamentos de la Espiral» para escuelas y universidades
 
-El curso es laico y la participación es voluntaria. Puede formar parte de las clases de ciencias sociales, ética o filosofía, o impartirse como actividad independiente.
-
-Sus objetivos son los siguientes.
-
-- Presentar las tres prohibiciones y los cuatro principios del florecimiento como una propuesta de ética universal.
-- Desarrollar el pensamiento crítico y la capacidad de argumentar y dialogar.
-- Aprender a reconocer las consecuencias a largo plazo de las decisiones personales y colectivas.
+El curso es laico y la participación es voluntaria. Puede formar parte de las clases de ciencias sociales, ética o filosofía, o impartirse como actividad independiente. Al terminar, el alumnado podrá cuestionar una decisión, explicar su objeción, resumir la respuesta contraria y señalar quién vivirá con los efectos a largo plazo. También podrá cuestionar las tres prohibiciones y los cuatro principios de la Espiral.
 
 El curso comprende 12 sesiones de una hora.
 
@@ -141,12 +123,7 @@ El curso comprende 12 sesiones de una hora.
 | 11 | El futuro a largo plazo. El espacio, la ecología y las próximas generaciones. | Ensayo «Carta a mi bisnieto en 2126». |
 | 12 | Mi código ético personal. | Presentación y debate de cierre. |
 
-Al impartir el curso, respeta estas reglas.
-
-- No hagas propaganda ni invites a los estudiantes a ingresar en una comunidad de la Espiral.
-- Respeta sus convicciones. Cada persona puede aceptar o cuestionar lo que se presenta.
-- Nadie tiene la obligación de hablar en clase.
-- La evaluación se limita a la autoevaluación y al intercambio voluntario de comentarios.
+El curso no sirve para captar miembros. Se puede guardar silencio. Ofrece autoevaluación y comentarios sin notas.
 
 ### 4.4. El paso a la edad adulta como acto cívico voluntario
 
@@ -203,8 +180,6 @@ Puedes usarla en una comunidad de cualquier tamaño.
 
 ### 7.2. Modelo de certificado de mentor
 
-Incluye estos datos en el documento.
-
 - Nombre del mentor, programa, número de horas y especialización, si la hay.
 - Fecha de expedición y plazo de validez de dos años.
 - Habilidades demostradas. Incluye la autorización para dirigir círculos de forma autónoma solo cuando el consejo de la comunidad la haya concedido.
@@ -225,7 +200,7 @@ Incluye estos datos en el documento.
 
 ### 1. ¿Cómo enseñar la Espiral a los niños sin imponérsela?
 
-Propón a un niño que invente otro final para el cuento del erizo. Si piensa que el erizo debió quedarse en la madriguera, pregúntale de qué lo protege. Deja que conserve su propio final.
+Intercambien los papeles. Deja que el niño explique de qué protege la madriguera al erizo. Cuenta su versión y pregúntale qué se te escapó. ¿Quién hizo el último cambio?
 
 ### 2. ¿Qué hago si la escuela prohíbe mencionar la Espiral?
 
@@ -237,6 +212,8 @@ Fíjate en lo que ocurre cuando un alumno dice que no. Si dejan de invitarlo a o
 
 ### 4. ¿Hace falta certificar a los mentores? ¿Se crea así una jerarquía?
 
-El círculo de mentores responde del trabajo de sus integrantes. Indica al alumnado a qué persona independiente puede acudir directamente, sobre todo si todo el círculo depende del mentor. Nadie examina una queja sobre su propia conducta. Presentar una queja no puede costarle a nadie el acceso a las clases ni a la ayuda. Las quejas sobre la conducción de un Círculo de reconciliación se tramitan según las reglas del módulo 5.
+Lo que hay que evaluar es la capacidad de enseñar (§ 5.3). El profesor tiene un certificado y la alumna no. Ella ve en la pizarra un nombre tomado de una nota confidencial. ¿Qué opinión pesa más? Borren el nombre de inmediato. Hasta quien viene por primera vez puede señalar un error.
 
-*Este documento forma parte de la Espiral de la Conciencia. Cuando lo compartas, incluye un enlace al conjunto completo de módulos.*
+### 5. ¿Y si la queja se refiere al propio mentor?
+
+El círculo de mentores responde del trabajo de sus integrantes. [Indica al alumnado a qué persona independiente puede acudir directamente, sobre todo si todo el círculo depende del mentor](/es/modules/0-canon/#canon-voice). Nadie examina una queja sobre su propia conducta. Presentar una queja no puede costarle a nadie el acceso a las clases ni a la ayuda. Las quejas sobre la conducción de un Círculo de reconciliación se tramitan según las reglas del módulo 5.

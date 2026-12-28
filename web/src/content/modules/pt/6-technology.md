@@ -3,18 +3,14 @@ module_number: 6
 title: Tecnologia e ética
 subtitle: IA, soberania digital e biohacking
 lang: pt
-version: '1.1'
+version: "3.0"
 ---
 
 ## Quem responde por um erro?
 
 O sistema negou um pedido de benefício. O cadastro ainda mostra um dado antigo sobre a renda, e só é possível corrigi-lo pelo mesmo aplicativo. Quem fez o pedido precisa falar com alguém que possa conferir os documentos e anular a recusa.
 
-A Espiral propõe três perguntas antes de colocar qualquer tecnologia em uso.
-
-1. Como ela ajuda a preservar e ampliar a consciência?
-2. Ela viola alguma das três proibições?
-3. A pessoa ainda pode escolher, contestar uma decisão e recusar?
+Antes de lançar o sistema, percorram com o solicitante o caminho da recusa até a correção. As [três proibições](/pt/modules/0-canon/#canon-limits) definem os limites. A pessoa sabe como recusar a análise automatizada e contestar a decisão?
 
 ## Seção 1. Princípios gerais da ética da Espiral para a tecnologia
 
@@ -47,7 +43,7 @@ As tecnologias que afetam os direitos e as liberdades dos cidadãos devem estar 
 | IA restrita | Um sistema resolve uma tarefa específica | Como os erros afetam as pessoas |
 | Inteligência artificial geral (AGI) | Capacidade de resolver uma grande variedade de tarefas | Até onde vai a autoridade do sistema e quem pode interrompê-lo |
 
-A variedade de habilidades, por si só, nada prova sobre a capacidade de sentir dor ou de ter consciência de si.
+Saber ler um documento não dá autoridade para negar um benefício.
 
 ### 2.2. Requisitos para qualquer sistema de IA
 
@@ -68,7 +64,7 @@ A variedade de habilidades, por si só, nada prova sobre a capacidade de sentir 
 
 ### 2.4. Pontuação social e previsão de infrações
 
-- **Atribuir pontos por lealdade é inadmissível.** Sistemas que dão notas de lealdade e confiabilidade são uma forma de escravização. A pessoa passa a ser controlada por um algoritmo.
+- A Espiral rejeita notas de lealdade e confiabilidade. Se o acesso a alimentos depender da nota, restabeleçam esse acesso de imediato e apurem quem a usa para impor obediência.
 - A previsão do risco de uma infração, por si só, não justifica restringir a liberdade de alguém.
 
 ## Seção 3. Soberania digital e proteção de dados
@@ -89,7 +85,7 @@ A Espiral reconhece os três níveis. A soberania do Estado não pode suprimir a
 
 ### 3.3. Direitos digitais que a Espiral defende
 
-São exigências éticas do projeto. A extensão dos direitos e as formas de defendê-los dependem das leis de cada país.
+Estas orientações tratam da coleta habitual de dados. Um pedido de exclusão não anula o dever de preservar provas de uma violação e [comunicá-la com segurança](/pt/modules/0-canon/#canon-report). Os direitos e recursos legais variam conforme o país.
 
 | Direito | Descrição |
 |-------|-------------|
@@ -97,7 +93,7 @@ São exigências éticas do projeto. A extensão dos direitos e as formas de def
 | **Direito de ser esquecido** | A possibilidade de exigir a eliminação de dados pessoais de sistemas públicos e privados. |
 | **Direito à portabilidade** | Receber os próprios dados em formato legível por máquina e transferi-los a outro operador. |
 | **Direito de recusar a biometria** | Ninguém pode ser obrigado a entregar dados biométricos. A recusa não deve implicar a perda de direitos. |
-| **Proibição da vigilância total** | A coleta de dados em massa sem distinção viola a terceira proibição. Uma ordem judicial para um caso específico não autoriza vigiar toda a população. |
+| **Proibição da vigilância total** | A Espiral rejeita a coleta indiscriminada de dados em massa. Uma ordem judicial para um caso específico não autoriza vigiar toda a população. |
 | **Direito à criptografia** | Os cidadãos devem contar, por padrão, com criptografia robusta de ponta a ponta em suas comunicações. |
 
 ### 3.4. O colonialismo digital
@@ -133,7 +129,7 @@ Estes são limites éticos. Os pacientes tomam decisões de tratamento com médi
 
 ### 4.4. Diferenças culturais e o direito de recusar
 
-A maneira de encarar intervenções no corpo varia entre culturas. A Espiral não impõe um padrão único. Nenhum membro da comunidade pode sofrer discriminação por recusar o biohacking por motivos religiosos ou culturais.
+Há quem recuse uma intervenção por motivos religiosos ou culturais. Outros simplesmente não a querem. Ninguém precisa justificar a recusa nem pode sofrer discriminação por ela.
 
 ## Seção 5. Lista de verificação para a certificação ética de sistemas de IA
 
@@ -142,9 +138,9 @@ A Espiral propõe uma avaliação ética independente da IA na administração p
 | Nº | Critério | Condição para a implantação |
 |---|-----------|----------------------|
 | 1 | O uso proposto exclui a possibilidade de violar qualquer uma das três proibições? | Obrigatório |
-| 2 | O desenvolvedor pode explicar como o sistema chegou a uma decisão específica? | Obrigatório |
-| 3 | Um ser humano tem a capacidade de parar ou reverter a decisão do sistema? | Obrigatório |
-| 4 | Está identificada a pessoa física ou jurídica que responde pelos erros do sistema? | Obrigatório |
+| 2 | O desenvolvedor consegue explicar uma decisão concreta à pessoa afetada e mostrar quais dados influenciaram a decisão? | Obrigatório |
+| 3 | No teste, a pessoa responsável conseguiu suspender, corrigir e anular uma decisão antes que houvesse consequências irreversíveis? | Obrigatório |
+| 4 | Está claro quem responde pelo erro e a quem a pessoa prejudicada pode pedir reparação? | Obrigatório |
 | 5 | Os desenvolvedores eliminaram os vieses identificados em relação a raça, sexo, idade e outras características e confirmaram o resultado em novos testes? | Obrigatório |
 | 6 | Os dados de treinamento foram coletados com consentimento informado? | Obrigatório |
 | 7 | O sistema recolhe apenas os dados pessoais necessários? | Obrigatório |
@@ -156,16 +152,13 @@ Para colocar o sistema em uso, é preciso comprovar a resposta “sim” a cada 
 
 ## Seção 6 - Módulos relacionados
 
-- Módulo 0 (Cânone) — três proibições, princípios e relação com o Estado.
-- Módulo 2 (Ética) — ética do poder e do uso da força, ordens criminosas.
-- Módulo 4 (Resiliência) - o protocolo "Fortaleza Digital", segurança digital comunitária.
-- Módulo 11 (Síntese Global) - colonialismo digital, soberania de dados indígenas.
+[Consciência e sofrimento](/pt/modules/0-canon/#canon-care) · [Ordens criminosas](/pt/modules/2-ethics/) · [Proteção dos dados da comunidade](/pt/modules/4-resilience/) · [Soberania digital dos povos](/pt/modules/11-synthesis/)
 
 ## Perguntas mais frequentes
 
 ### 1. "E se uma IA se tornar um nó consciente? Devemos conceder-lhe direitos?"
 
-O Cânone chama o ser humano de “nó consciente”. Não oferece um teste para avaliar a consciência de uma máquina. Se surgirem razões convincentes para acreditar que um sistema pode sofrer, será preciso discutir separadamente como protegê-lo. A capacidade de falar de modo convincente, por si só, não resolve a questão.
+Se houver bons motivos para supor que uma máquina sofre, teremos de discutir como protegê-la. O [Cânone](/pt/modules/0-canon/#canon-choice) chama o ser humano de nó. Nem a fala fluente nem uma lista de habilidades comprovam a consciência.
 
 ### 2. "Como uma pessoa comum pode proteger sua soberania digital hoje?"
 
@@ -173,7 +166,7 @@ Comece com um app. Revise suas permissões e desligue a coleta de dados desneces
 
 ### 3. "Recusar armas autônomas não levará a uma desvantagem militar?"
 
-Uma proibição poderia limitar as opções de defesa de um país. A Espiral aceita esse custo porque uma morte injusta não pode ser desfeita. O tratado proposto na Seção 2.3 estenderia a restrição a todas as partes.
+Sim, renunciar a armas letais autônomas pode limitar a defesa. É possível recuperar um pagamento indevido, mas não uma vida. Por isso o tratado da seção 2.3 precisa envolver todas as partes.
 
 ### 4. "Onde está a linha entre biohacking e experimentação antiética?"
 
@@ -182,5 +175,3 @@ Imagine que um empregador ofereça um implante “opcional”, mas impeça de tr
 ### 5. "Como aplicar o Princípio das Sete Gerações às decisões tecnológicas?"
 
 Anote o que restará quando o projeto terminar, quem herdará os custos e se será possível rever a decisão. Por exemplo, ao planejar um arquivo de dados genéticos, discuta de antemão com os participantes quem poderá decidir o destino das amostras daqui a décadas. Compare as alternativas, inclusive a de não coletar dados.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

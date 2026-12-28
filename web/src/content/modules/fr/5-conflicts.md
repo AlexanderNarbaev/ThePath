@@ -3,19 +3,12 @@ module_number: 5
 title: Résolution des conflits
 subtitle: Cercles de réconciliation, médiation, arbitrage
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
 Un membre de la communauté emprunte un outil et le rend cassé. Sa propriétaire doit finir son travail pour vendredi. Qui paiera la réparation ? Où trouver un outil de remplacement pour ces trois jours ? Un cercle de réconciliation peut commencer par cette conversation.
 
-Si des personnes sont en danger, veillez d’abord à leur sécurité et appelez les secours. Ne retardez pas cet appel pour mener un examen interne.
-
-### Modules connexes
-
-- Module 0 (Canon) — axiomes, interdits, principes et section « La Spirale et l’État ».
-- Module 2 (Éthique) — échelle des conséquences. Module 3 (Pratiques) — organisation d’une rencontre.
-- Module 4 (Résilience) — plans de crise, la communauté sous un État répressif.
-- Module 9 (Psychologie) — soutien en cas de traumatisme ou d’épuisement, attention aux différences culturelles.
+En cas de danger immédiat, protégez les personnes et appelez les secours. En cas de violation ou de tentative de violation d’un interdit, appliquez aussitôt la section 9. La rencontre peut attendre. [La protection et le signalement](/fr/modules/0-canon/#canon-report) sont urgents.
 
 ## Section 1. La philosophie de la justice réparatrice
 
@@ -38,15 +31,9 @@ Les règles du cercle sont publiques. Les parties conviennent à l’avance de q
 
 ### 2.1. Cas appropriés
 
-Un cercle peut aider à résoudre des différends mineurs ou modérés entre les membres.
+Un cercle peut traiter des dégâts matériels, de petits vols, d’offenses, de commérages, de promesses non tenues, de désaccords dans une équipe ou de manquements aux statuts qui n’enfreignent aucun interdit.
 
-- Remarques blessantes, calomnies et commérages.
-- Petit vol ou dommages matériels.
-- Engagements non tenus.
-- Manquements aux statuts de la communauté sans violation des interdits absolus.
-- Désaccords dans les groupes de travail.
-
-Même dans un litige qui ne porte que sur des objets, vérifiez d’abord que les deux parties peuvent librement refuser la rencontre.
+[La calomnie relève du niveau 3](/fr/modules/2-ethics/). Le cercle peut aider à réparer le préjudice, sans décider de l’appartenance à la communauté. Même pour un objet, vérifiez que chacun peut refuser librement la rencontre.
 
 ### 2.2. Situations qui exigent d’autres mesures
 
@@ -103,12 +90,12 @@ Avant le cercle commun, l’animateur s’entretient séparément avec chaque pa
 - Demander à la personne lésée « Qu’est-ce qui vous aiderait maintenant ? »
 - Demander à l’auteur du tort « Êtes-vous prêt à reconnaître le tort causé et à le réparer ? »
 
-N’organisez la rencontre qu’après avoir obtenu l’accord explicite des deux parties.
+Terminez chaque entretien en demandant « Que se passerait-il si vous refusiez la rencontre ? » Le cercle exige le consentement libre et explicite des deux parties.
 
 ### 4.3. Espace et symboles
 
 - **Lieu.** Dans une pièce accueillante, disposez les chaises en cercle, sans table pour faire obstacle.
-- **Au centre du cercle.** Une bougie, symbole de vérité et d’attention, ou un objet qui a du sens pour les participants.
+- Si tout le monde le souhaite, choisissez un symbole, par exemple une bougie ou un objet souvenir.
 - **Objet de parole.** Bâton, pierre ou peluche, il passe de main en main ou à la demande. Seule la personne qui le tient prend la parole.
 
 ## Section 5. Le cercle de réconciliation commun, étape par étape
@@ -116,6 +103,7 @@ N’organisez la rencontre qu’après avoir obtenu l’accord explicite des deu
 **Comptez 95 à 125 minutes pour les sept étapes et jusqu’à deux heures et demie avec les pauses.** Interrompez la rencontre si la sécurité n’est plus assurée.
 
 ### 5.1. Ouverture (10 minutes)
+
 - L’animateur accueille les participants et allume la bougie si elle a été choisie comme symbole de la rencontre.
 - Il rappelle comment demander une pause ou quitter le cercle, qui aura accès au texte de l’accord et dans quels cas les faits devront être signalés. Chacun parle à son tour.
 
@@ -138,6 +126,7 @@ N’organisez la rencontre qu’après avoir obtenu l’accord explicite des deu
 - L’animateur propose aux parties de s’adresser directement l’une à l’autre. Il peut demander « Que souhaitez-vous dire maintenant à la personne qui vous a fait du tort ? » ou « Que souhaitez-vous dire à la victime ? »
 
 ### 5.6. Recherche d’un accord (20 à 30 minutes)
+
 - Les parties proposent des moyens de réparer le préjudice. Pour chaque action, elles précisent qui s’en charge, dans quel délai et comment en vérifier l’exécution.
 - Pour l’outil cassé, on pourrait écrire « Je vous apporterai un outil de remplacement aujourd’hui avant 18 heures et je réglerai vendredi la facture des réparations. »
 - L’animateur lit les engagements à voix haute et demande à chacun s’il pourra tenir ses promesses.
@@ -196,16 +185,16 @@ L’exclusion met fin à l’adhésion et aux droits qui y sont liés. Déposer 
 
 ### 8.2. Procédure accélérée en cas de violation d’un interdit
 
-1. Dès que vous disposez d’informations fiables sur une violation ou une tentative de violation d’un interdit, protégez les personnes et prévenez aussitôt les forces de l’ordre selon la section 9. Informez le conseil en même temps. N’attendez pas le vote.
+1. En cas d’indices fiables de violation ou de tentative, agissez immédiatement selon la section 9.1. N’attendez ni la réunion du conseil ni un vote.
 2. Le conseil, composé de 3 à 5 membres, se réunit dans les 24 heures suivant la réception du signalement. Il examine les preuves et entend la personne visée par la plainte. Même si les preuves sont claires ou si la personne reconnaît les faits, au moins deux tiers des membres du conseil doivent confirmer qu’un interdit a été enfreint.
 3. Si des doutes subsistent ou si une récusation empêche le conseil de décider, l’assemblée générale se réunit dans les trois jours qui suivent la réunion du conseil. Elle entend les témoignages et les arguments de la défense. Au moins deux tiers des membres présents ayant le droit de voter sur cette affaire doivent confirmer la violation.
 4. Aux deux étapes, le membre peut choisir une personne de la communauté pour le défendre. Il peut contester la décision devant l’assemblée citoyenne, si elle existe, ou recourir à un arbitrage extérieur.
 
-En attendant la vérification des faits, on peut prévoir des horaires séparés et limiter temporairement l’accès au lieu où le danger s’est manifesté. Fixez une échéance et désignez la personne chargée du réexamen. Ni l’auteur de la plainte ni les parties au litige ne décident de l’issue de l’affaire.
+Pendant la vérification, vous pouvez décaler les horaires et limiter temporairement l’accès à la zone de danger. Notez la durée et le nom de la personne chargée du réexamen. Informez le membre des faits reprochés. Ni le plaignant ni les parties ne tranchent le litige.
 
 Les deux tiers des voix servent à établir la violation. Une fois les faits confirmés, l’exclusion prend immédiatement effet, sans second vote sur les mérites du membre. Si les preuves sont insuffisantes, précisez par écrit ce qui n’a pu être établi. En cas d’annulation d’une décision erronée, rétablissez les droits de la personne et faites rectifier le dossier auprès de tous ceux qui ont reçu le premier avis.
 
-Aux niveaux 3 et 4, une majorité des deux tiers est requise. Les statuts fixent le quorum. La règle de récusation vaut aux deux niveaux.
+Aux niveaux 3 et 4, la récusation et le seuil des deux tiers s’appliquent. Un conseil de quatre membres exige trois voix. Si six personnes présentes à l’assemblée peuvent voter sur l’affaire, il faut quatre voix. Les statuts fixent le quorum.
 
 ### 8.3. Procédure d’exclusion pour d’autres motifs
 
@@ -216,11 +205,11 @@ Aux niveaux 3 et 4, une majorité des deux tiers est requise. Les statuts fixent
 
 ## Section 9. Relations avec la justice de l’État
 
-Le Canon reconnaît à l’État le droit de recourir à la contrainte légale dans les limites des trois interdits. La communauté n’établit pas la culpabilité pénale et n’entrave pas le cours de la justice.
+La culpabilité pénale relève du tribunal. La communauté ne fait pas obstacle à la justice. [Les trois interdits s’imposent aussi à l’État](/fr/modules/0-canon/#canon-state).
 
 ### 9.1. Quand signaler les faits
 
-- En cas de danger immédiat, appelez les secours. Si quelqu’un enfreint ou tente d’enfreindre l’un des trois interdits, protégez les personnes et signalez aussitôt les faits aux forces de l’ordre. N’attendez pas le vote. Si les autorités elles-mêmes représentent une menace, suivez la section 9.3.
+- En cas de danger immédiat, appelez les secours. En cas d’indices fiables de violation ou de tentative de violation d’un interdit, protégez aussitôt les personnes et prévenez en même temps les forces de l’ordre et le conseil. N’attendez pas le vote. Si le signalement lui-même présente un danger, suivez la section 9.3.
 - Le premier point vaut aussi pour les violences sexuelles qui constituent une violation ou une tentative de violation d’un interdit. Dans les autres cas, demandez à un juriste local qui est légalement tenu de signaler quoi. Si le signalement est obligatoire, expliquez-le à la personne lésée et aidez-la à obtenir une protection. En l’absence d’obligation, la décision lui appartient.
 - Ne subordonnez jamais votre aide à l’acceptation d’une rencontre ou au dépôt d’une plainte à la police.
 
@@ -262,7 +251,7 @@ En cas de conflit ancien entre deux communautés, une rencontre commune n’a li
 - [ ] J’ai vérifié s’il existait un déséquilibre de pouvoir entre les parties et invité un médiateur extérieur si nécessaire.
 - [ ] Les entretiens préalables m’ont permis de vérifier que chaque partie participe librement.
 - [ ] J’ai offert des cercles de soutien distincts aux deux parties.
-- [ ] La salle est prête (chaises en cercle, bougie, objet de parole, modèle de procès-verbal).
+- [ ] Les chaises sont en cercle. L’objet de parole et le formulaire d’accord sont prêts. La bougie est facultative.
 - [ ] Je connais le plan d’action si les parties refusent de continuer.
 - [ ] J’ai les contacts d’un avocat et d’un psychologue en cas de situations d’urgence.
 - [ ] Je m’engage à respecter le code de conduite de l’animateur.
@@ -282,7 +271,7 @@ En cas de conflit ancien entre deux communautés, une rencontre commune n’a li
 
 Les candidats doivent participer à la vie de la communauté depuis au moins un an, avoir la recommandation d’un mentor et n’avoir fait l’objet d’aucune sanction disciplinaire de niveau supérieur à 1 au cours des deux dernières années.
 
-La formation comprend au minimum 8 heures de théorie et de pratique.
+La formation dure au moins 8 heures et comprend des exercices. Elle est suivie d’une mise en pratique dans trois cercles.
 
 - Philosophie de la justice réparatrice et limites de la méthode, dont les tâches qui n’incombent pas au cercle.
 - Code de conduite de l’animateur et étude de cas réels.
@@ -337,7 +326,7 @@ Une fois la décision des autorités rendue, le voisin a accepté un entretien s
 
 ### 1. « Que faire si l’auteur du tort refuse de participer au cercle de réconciliation ? »
 
-Acceptez le refus. Demandez à la personne lésée de quelle aide elle a besoin maintenant. Si le litige porte sur les statuts, examinez-le séparément. En cas de menace ou d’infraction pénale, suivez la section 9.
+Acceptez le refus. Demandez à la propriétaire de l’outil « Est-ce que cela vous aiderait si on vous en apportait un autre aujourd’hui ? » Traitez les questions de statuts à part. En cas de menace ou d’infraction pénale, suivez la section 9.
 
 ### 2. « Un cercle de réconciliation peut-il remplacer un tribunal ? »
 
@@ -349,10 +338,8 @@ Annulez la rencontre commune. Proposez un soutien séparé (section 3). Même po
 
 ### 4. « Et si la décision du cercle semble injuste à l’une des parties ? »
 
-Indiquez dans votre plainte qui a exercé des pressions, quelles informations ont été dissimulées ou quels nouveaux éléments sont apparus. Vous disposez de 14 jours après la rencontre. Le conseil examine la plainte sous 7 jours (section 7).
+Dans les 14 jours suivant la rencontre, décrivez par écrit les pressions, les informations cachées ou les faits nouveaux. Le délai d’examen est de 7 jours. Si le conseil dépend du mentor, la section 7 impose un examen indépendant.
 
 ### 5. « Comment résoudre les conflits dans une communauté où il y a un déséquilibre de pouvoir (par exemple, un patron et un subordonné) ? »
 
 Demandez à un médiateur extérieur de parler à chacun séparément. Le salarié peut-il refuser sans risquer de perdre son emploi ? S’il redoute les conséquences, n’organisez pas de cercle. Si les deux parties consentent librement, laissez le salarié s’exprimer le premier et consignez les engagements vérifiables de son supérieur.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

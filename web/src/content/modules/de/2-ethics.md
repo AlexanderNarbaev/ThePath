@@ -3,14 +3,14 @@ module_number: 2
 title: Ethik und Tugenden
 subtitle: Ehrenkodex und Ethik im Umgang mit Macht und Gewalt
 lang: de
-version: '1.1'
+version: "3.0"
 ---
 
 ## Abschnitt 1. Verbote und Grundsätze
 
 In der Gemeinschaft hat niemand gegen eines der drei Verbote verstoßen. Doch schon den dritten Monat in Folge übernimmt ein Mitglied für alle anderen den Dienst. Wer bietet an, es abzulösen?
 
-Der Kanon verbietet vorsätzliches Töten, Folter und Versklavung. Die einzige Ausnahme vom ersten Verbot betrifft den Schutz von Leben (Abschnitt 3.1). Die vier Prinzipien des Gedeihens helfen uns, unter den verbleibenden Möglichkeiten zu wählen.
+[Die drei Verbote](/de/modules/0-canon/#canon-limits) begrenzen die zulässigen Mittel. Vorsätzliches Töten ist allein zum Schutz von Leben unter den Bedingungen in Abschnitt 3.1 zulässig. Folter und Versklavung sind ausnahmslos verboten. Die vier Prinzipien des Gedeihens helfen beim Verteilen der Schichten.
 
 | Prinzip | Frage vor der Entscheidung |
 |-----------|----------------------------------|
@@ -19,7 +19,7 @@ Der Kanon verbietet vorsätzliches Töten, Folter und Versklavung. Die einzige A
 | Denk weit voraus | Wer zahlt für den heutigen Vorteil? |
 | Bewahre und erweitere das Bewusstsein | Worauf verwende ich meine Aufmerksamkeit? |
 
-Diese Prinzipien geben Orientierung. Wer einmal eine Übung auslässt, wird deswegen nicht aus der Gemeinschaft ausgeschlossen. Nicht jede Pflichtverletzung verstößt gegen eines der drei Verbote. Eine Lüge kann Vertrauen zerstören, ohne eine vorsätzliche Tötung zu sein. Bei einem Diebstahl klären wir, was entwendet wurde und wie der Schaden wiedergutzumachen ist. Um eine Versklavung festzustellen, müssen wir nachweisen, was der betroffenen Person angetan wurde.
+Ich wollte die Schicht meines Nachbarn übernehmen und kam nicht. Er hatte sich auf mich verlassen und verpasste eine Besprechung. [Was ich ihm schulde](/de/modules/0-canon/#canon-duties), ist konkret. Ich kann mich entschuldigen, eine neue Schicht vereinbaren und fragen, was ich noch wiedergutmachen kann. Nach Abschnitt 8 hat dieser Wortbruch andere Folgen als ein Verstoß gegen ein Verbot.
 
 ## Abschnitt 2. Die vier Prinzipien des Gedeihens in der Praxis
 
@@ -31,9 +31,11 @@ Einen schwierigen Text zu lesen, genug zu schlafen und jemanden ausreden zu lass
 
 Auch ein Garten, den du angelegt hast, ein reparierter Gegenstand oder eine Stunde Unterricht für den Nachbarn zählen. Wenn du die Kraft hast, nimm dir zwei Stunden pro Woche für die Aufgabe eines anderen Menschen. Sag im Voraus, wann du aufhören musst.
 
+<span id="ethics-future" aria-hidden="true"></span>
+
 ### 2.3. Denk weit voraus
 
-Künftige Generationen haben bei der heutigen Versammlung kein Stimmrecht. Schreib vor einer großen Entscheidung in einem Satz auf, was sie deine Enkel kosten wird. Der Kanon schlägt vor, mindestens hundert Jahre vorauszudenken, nach Möglichkeit tausend, zehntausend oder sogar eine Million Jahre. Versuch es mit einer „Saatliste“. Was säst du heute, das einst ohne dich aufgehen wird?
+Welchen Preis zahlen unsere Enkel dafür, dass wir heute sparen? Bei langfristigen Folgen [blicke mindestens 100 Jahre voraus](/de/modules/0-canon/#canon-future). Schreib auf, was sich heute anzufangen lohnt, auch wenn du das Ergebnis nicht mehr erlebst.
 
 ### 2.4. Bewahre und erweitere das Bewusstsein
 
@@ -64,6 +66,7 @@ Die Gemeinschaft hilft bei der Anwaltssuche und organisiert einen Unterstützung
 ### 3.3. Die Ethik des Richters
 
 Wer als Richter die Prinzipien der Spirale teilt, hat drei Pflichten.
+
 - **Unparteiisch urteilen.** Gerechtigkeit hängt weder von der gesellschaftlichen Stellung noch von der Herkunft oder den Überzeugungen des Angeklagten ab.
 - **Die Unschuldsvermutung aufrechterhalten.** Niemand darf bestraft werden, bevor seine Schuld in einem transparenten Verfahren nachgewiesen ist.
 - **Die Strafe angemessen bemessen.** Die Strafe muss der Schwere des Schadens entsprechen. Sie soll der Wiedergutmachung und der Resozialisierung dienen. Vergeltung ist kein Strafzweck.
@@ -79,8 +82,6 @@ Er kann sich in zweierlei Hinsicht irren. Weiß der Festgenommene überhaupt die
 Hier geht es um die ethische Seite von Entscheidungen. Wende dich für medizinische Hilfe an einen Arzt und kläre Rechtsfragen mit einem Juristen in deinem Land.
 
 ### 5.1. Die Todesstrafe
-
-Die Spirale lehnt die Todesstrafe ab.
 
 - Eine Verurteilung allein ist kein Beweis für eine direkte und unmittelbare Bedrohung des Lebens. Die Hinrichtung verletzt das erste Verbot.
 - Gerichte können sich irren. Nach einer Hinrichtung lässt sich dieser Fehler nicht mehr wiedergutmachen.
@@ -119,21 +120,24 @@ Denk an eine Handlung, die eine Person mutig und eine andere leichtsinnig fand. 
 ## Abschnitt 7. Ehrenkodex für drei Zugehörigkeitsstufen
 
 ### Sympathisant
+
 - Ich akzeptiere beide Axiome der Spirale in ihrer praktischen Bedeutung. Mein Handeln hat Folgen und meine Entscheidungen beeinflussen die Zukunft. Die drei Verbote sind für mich persönlich bindend. Niemand darf beim Beitritt den Glauben eines Menschen auf die Probe stellen.
 - Ich bemühe mich, so gut ich kann nach den vier Prinzipien des Gedeihens zu handeln.
 - Wenn ich möchte, schule ich täglich drei Minuten lang meine Aufmerksamkeit.
 - Ich verantworte mein Handeln und verschweige keinen Schaden, um den Ruf der Spirale zu schützen.
 
 ### Anhänger
+
 - Die Verpflichtungen eines Sympathisanten gelten für mich weiter. Die Grundübung bleibt freiwillig.
 - Ich habe die Worte der Entscheidung freiwillig und auf eine mir mögliche Weise zum Ausdruck gebracht. Ich bin mir meiner Verantwortung gegenüber der Gemeinschaft bewusst.
-- Ich übe mich bewusst in den Tugenden und nehme an Versammlungen der Vernunft teil.
-- Ich mache keine leeren Versprechungen und bin stets bemüht, die von mir eingegangenen Verpflichtungen einzuhalten.
+- Ich übe, Mut von Leichtsinn zu unterscheiden. Wenn ich möchte, bespreche ich ein Beispiel in der Versammlung der Vernunft.
+- Ich verspreche nur, was ich leisten kann, und tue mein Bestes, um Wort zu halten. Kann ich eine zugesagte Schicht nicht übernehmen, sage ich sofort Bescheid und helfe, Ersatz zu finden.
 - Ich benutze die Zugehörigkeit zur Spirale nicht für persönlichen Gewinn oder Macht.
 
 ### Praktizierender
+
 - Ich halte die Verpflichtungen ein, die ich als Anhänger übernommen habe. Die vier zusätzlichen Verpflichtungen übernehme ich erst bei der vertieften Aufnahme, die 48 Stunden dauert. Ich kann sie wieder abgeben und Anhänger bleiben.
-- Ich widme der Praxis täglich eine Stunde, faste jeden Monat digital, nehme einmal im Jahr an einem Retreat teil und führe jedes Jahr einen Neuling in die Praxis ein.
+- Ich übe täglich mindestens eine Stunde und faste jeden Monat digital. Jedes Jahr nehme ich an einem Retreat teil und führe mindestens einen Neuling in die Übungen ein.
 - Ich verlange keine besondere Behandlung und lasse meinen Schülern die Freiheit, ihren eigenen Weg zu wählen. Das Zeichen des Praktizierenden gibt mir keine Macht über irgendjemanden.
 
 ## Abschnitt 8. Folgen von Verstößen und Ausschlussverfahren
@@ -148,25 +152,28 @@ Denk an eine Handlung, die eine Person mutig und eine andere leichtsinnig fand. 
 | **3** | Schweres Fehlverhalten, das keines der Verbote des Kanons verletzt | Sabotage gemeinsamer Projekte, Verleumdung | Ausschluss aus den Arbeitsgruppen und Aussetzung des Stimmrechts für ein Jahr. Ein Versöhnungskreis ist mit Zustimmung der Beteiligten möglich |
 | **4** | Verstoß gegen mindestens eines der drei Verbote | Vorsätzliche Tötung außerhalb der Ausnahme in Abschnitt 3.1, Folter, Versklavung | Betroffene schützen und sofort die Strafverfolgungsbehörden nach Modul 5, Abschnitt 9 informieren. Sofortiger Ausschluss nach Bestätigung gemäß Abschnitt 8.2 |
 
-Auf den Stufen 0 bis 3 werden die Maßnahmen nach Prüfung des Einzelfalls gewählt. Niemand darf zu einer Entschuldigung oder Versöhnung gezwungen werden. Ein Beschluss zur Aussetzung des Stimmrechts muss die Dauer angeben. Auf Stufe 2 sind es ein bis drei Monate, auf Stufe 3 ein Jahr. Die Person behält das Recht, gehört zu werden, sich zu verteidigen, Beschwerde einzulegen und die Aussetzung anzufechten.
+Auf den Stufen 0 bis 3 wird die Maßnahme nach Prüfung des Falls gewählt. Entschuldigung und Versöhnung sind freiwillig. Auf Stufe 2 und 3 kann das Stimmrecht ruhen. Nennt im Beschluss die Dauer gemäß Tabelle. Die Person behält das Recht, gehört zu werden, sich zu verteidigen, Beschwerde einzulegen und die Aussetzung anzufechten.
 
 ### 8.2. Verfahren zum Ausschluss aus der Gemeinschaft
 
-Jeder kann den Rat informieren. Bei einem Verstoß gegen ein Verbot oder einem entsprechenden Versuch schütze die Betroffenen und melde den Vorfall sofort nach Modul 5, Abschnitt 9 den Strafverfolgungsbehörden. Warte keine Abstimmung ab. Drohen bei allen verfügbaren Meldewegen konkret Folter oder gewaltsame Vergeltung, gilt Abschnitt 9.3 desselben Moduls.
+Jeder darf den Rat informieren. Bei verlässlichen Hinweisen auf einen Verstoß oder Versuch [schützt sofort die Menschen und informiert zugleich Strafverfolgungsbehörden und Rat](/de/modules/0-canon/#canon-report). Wartet keine Abstimmung ab. Drohen auf allen Meldewegen Folter oder gewaltsame Vergeltung, gilt Modul 5, Abschnitt 9.3.
 
 Bei Verdacht auf einen Verstoß der Stufe 4 tritt der Rat innerhalb von 24 Stunden nach Eingang der Meldung zusammen. Bleiben Zweifel oder verhindert Befangenheit eine Entscheidung, tritt die Mitgliederversammlung innerhalb von drei Tagen nach der Ratssitzung zusammen. Mindestens zwei Drittel der Ratsmitglieder oder zwei Drittel der in diesem Fall stimmberechtigten Anwesenden in der Versammlung müssen bestätigen, dass das betreffende Mitglied das Verbot verletzt hat. Dann tritt der Ausschluss sofort in Kraft. Eine Beschwerde allein beweist keinen Verstoß. Das Mitglied darf sich verteidigen und die Entscheidung anfechten. [Abschnitt 8 von Modul 5](/de/modules/5-conflicts/) erläutert das Verfahren für die Stufen 3 und 4.
 
 ## Abschnitt 9. Ethik für verschiedene Rollen
 
 ### Für den Mentor
+
 **Verboten** ist es, deine Autorität zum eigenen Vorteil einzusetzen, intime Beziehungen zu den dir Anvertrauten einzugehen oder persönliche Dankbarkeit zu verlangen. Erkläre im Voraus, wann du einen Vorfall melden musst (Modul 5, Abschnitt 9). Ansonsten bewahre über alles, was dir anvertraut wird, Stillschweigen, bis die Person dir erlaubt, es weiterzugeben.
 Besprich schwierige Fälle regelmäßig in der Supervision und behalte deine Arbeitsbelastung im Blick (Modul 9).
 
 ### Für den Koordinator der Gemeinschaft
+
 **Verboten** sind undurchsichtige Finanzverwaltung, Vetternwirtschaft und das Ignorieren von Beschwerden.
 Lege der Gemeinschaft vierteljährlich Rechenschaft ab. Übergib die Aufgabe nach einem Jahr einem anderen Mitglied (Modul 4).
 
 ### Für Beschäftigte im öffentlichen Dienst
+
 Verweigere verbrecherische Befehle. Nutze dein Amt nicht für persönliche Zwecke und vertusche keine Verstöße gegen die Verbote. Melde schon einen einzelnen Verstoß oder Versuch sofort nach Modul 5, Abschnitt 9. Bleiben interne Beschwerden unbeantwortet, besprich mit einem Anwalt, ob du die Vorfälle öffentlich machen kannst und welche Risiken das für die Betroffenen birgt.
 
 ## Abschnitt 10. Ethische Entscheidungen und Checkliste zur Selbsteinschätzung
@@ -175,13 +182,13 @@ Verweigere verbrecherische Befehle. Nutze dein Amt nicht für persönliche Zweck
 
 1. **Verbote.** Verstößt die Handlung auch nur gegen eines der Verbote, verzichte darauf.
 2. **Prinzipien.** Welches Prinzip spricht für die Entscheidung? Welches weckt Zweifel?
-3. **Zeithorizont.** Stell dir die Folgen in hundert Jahren vor. Wer trägt die Kosten?
+3. **Zeithorizont.** Wer trägt heute die Kosten? Was bleibt bei langfristigen Folgen in 100 Jahren und darüber hinaus? Wann prüfen wir die ersten Ergebnisse?
 4. **Macht.** Ist jemand von dir abhängig oder willst du Gewalt anwenden, lies Abschnitt 3 noch einmal.
 5. **Pause und Rat.** Wenn es die Zeit erlaubt, verschiebe die Entscheidung um einen Tag und besprich sie mit einem Mentor. Notiere Datum, Entscheidung und Hauptgrund in einer Zeile. Verzögere keine dringende Hilfe.
 
 ### 10.2. Wöchentliche Selbsteinschätzung
 
-Kreuze einmal in der Woche, etwa am Sonntagabend, alle Punkte an, die du erfüllen konntest.
+Wenn du möchtest, prüfe jede Woche eine Entscheidung. Was hast du getan? Was hätte ein Betroffener bemerkt? Die Antworten darfst du für dich behalten.
 
 - [ ] Ich habe alle drei Verbote eingehalten.
 - [ ] Ich habe etwas gelernt.
@@ -195,17 +202,11 @@ Nimm dir eine Sache für die nächste Woche vor. Ein Verstoß gegen ein Verbot e
 
 ## Abschnitt 11. Verweise auf andere Module
 
-- **Modul 0 (Kanon)** — Grundlegende Verbote und Prinzipien (vor diesem Modul zu lesen).
-- **Modul 3 (Praxis)** — wie man Tugenden durch Rituale trainiert.
-- **Modul 5 (Konflikte)** — Lösung ethischer Streitigkeiten durch Versöhnungskreise.
-- **Modul 7 (Wirtschaft und Finanzen)** — Ethik in den Wirtschaftsbeziehungen.
-- **Modul 9 (Psychologie)** — Arbeit mit Schuldgefühlen, Gewissen, Vergebung.
-- **Modul 10 (Bildung und Erziehung)** — wie man Kindern und Erwachsenen Ethik beibringt.
-- **Modul 11 (Globale Synthese)** — kulturelle Unterschiede in der Ethik (Ubuntu, Konfuzianismus).
+Bei Streit um Schichten fragt, [wer etwas zugesagt hat](/de/modules/0-canon/#canon-duties). Wird das Einspringen zur Regel, [prüft die Belastung](/de/modules/9-psychology/). Ist ein Schaden entstanden, [besprecht die Wiedergutmachung](/de/modules/5-conflicts/). Klärt [Bezahlung und Hilfe aus dem gemeinsamen Fonds](/de/modules/7-economy/) gesondert.
 
 ## Abschnitt 12. Kurzanleitung für Streitfälle
 
-Wenn die Zeit knapp ist, schließe zuerst alle Handlungen aus, die gegen die Verbote verstoßen. Prüfe, wie weit deine Befugnisse reichen, wäge die Folgen ab und handle. Schreib deine Gründe auf, sobald du Zeit hast. Auf einer Versammlung der Vernunft könnt ihr die Streitfragen aus Abschnitt 5 besprechen. Eine lokale Abstimmung kann den Kanon nicht ändern.
+Die Ablösung fehlt, draußen warten Menschen. Prüft, ob jemand in Gefahr ist. Schließt verbotene Handlungen aus. Was dürft ihr jetzt tun, wem hilft es? Macht keine Zusage für Abwesende. Haltet Entscheidung und Gründe fest, sobald ihr Zeit habt. Die Fälle aus Abschnitt 5 könnt ihr in der Versammlung der Vernunft besprechen. [Eine Mehrheit kann kein Verbot aufheben](/de/modules/0-canon/#canon-majority).
 
 ## Häufige Fragen und Fälle aus der Praxis
 
@@ -231,6 +232,4 @@ Hör sofort auf, Schaden anzurichten, schütze die Betroffenen und melde den Vor
 
 ### 6. „Muss ich es melden, wenn ein anderes Mitglied der Gemeinschaft gegen die Verbote verstößt?“
 
-Ja. Schütze die Betroffenen und melde den Vorfall sofort den Strafverfolgungsbehörden nach Modul 5, Abschnitt 9. Informiere zugleich den Rat nach Abschnitt 8. Du musst dich dafür nicht persönlich mit der Person treffen, über die du dich beschwerst.
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*
+Ja, nach Abschnitt 8.2. Du musst die Person, über die du dich beschwerst, nicht treffen.

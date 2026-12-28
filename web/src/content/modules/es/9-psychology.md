@@ -3,29 +3,20 @@ lang: es
 module_number: 9
 title: "Psicología y salud"
 subtitle: "Cómo prevenir el agotamiento y abordar el trauma colectivo"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Cómo ofrecer ayuda
 
-«Puedo cubrir tu turno el sábado. ¿Te serviría?». Una propuesta así permite decir que no sin tener que explicar el motivo. Tal vez la persona prefiera que te quedes un rato a su lado.
+«Puedo cubrir tu turno el sábado. ¿Te ayudaría?» Dale tiempo para responder. Puede decir que no sin dar explicaciones. Tal vez solo te pida que te sientes a su lado.
 
-Todas las prácticas de este módulo son voluntarias. La comunidad puede ayudar a buscar atención médica o psicológica y cubrir los gastos con el fondo de ayuda mutua. Si hay peligro inmediato para la vida de alguien, llama a los servicios de emergencia locales.
-
-### Otros módulos
-
-- El módulo 0 (Canon) presenta los axiomas, las prohibiciones, los principios y la relación con el Estado.
-- El módulo 2 aborda la ética del poder y del uso de la fuerza, y cómo tratar el sentimiento de culpa.
-- El módulo 3 explica el silencio apofático y las actividades en contacto con la tierra.
-- El módulo 4 trata la rotación de funciones y la vida comunitaria bajo la represión.
-- El módulo 5 explica los círculos de reconciliación y el apoyo a quienes han sufrido un trauma.
-- El módulo 11 aborda la sensibilidad cultural y el ubuntu.
+Si una vida corre peligro inmediato, llama a emergencias locales. [También se ayuda a quien no ingresa en la comunidad](/es/modules/0-canon/#canon-access). Los ejercicios son voluntarios. La comunidad puede ayudar a buscar un médico o psicoterapeuta y pagar la consulta con el fondo de ayuda mutua.
 
 ## 1. Cómo describimos el bienestar
 
 ### 1.1. El modelo PERMA de Martin Seligman
 
-Seligman distingue cinco aspectos del bienestar. La tabla propone ejemplos para la comunidad.
+Seligman describe cinco aspectos del bienestar. Pregunta qué echa de menos la persona. Una quiere aprender algo, otra volver a ver a sus amistades.
 
 | Aspecto | Qué significa | Ejemplo en la comunidad |
 |---|---|---|
@@ -33,7 +24,7 @@ Seligman distingue cinco aspectos del bienestar. La tabla propone ejemplos para 
 | E. Implicación | Concentrarse tanto en una actividad que se pierde la noción del tiempo | Ejercicios de atención, retiros |
 | R. Relaciones | Vínculos y apoyo | Círculos de empatía, Asamblea de la Razón, cuidados Ubuntu |
 | M. Sentido | Sentirse parte de algo más amplio | Mito del Primer Nodo, proyectos compartidos, servicio |
-| A. Logro | Percibir lo que se ha aprendido y avanzado | Grados de pertenencia y mentoría |
+| A. Logro | Percibir lo que se ha aprendido y avanzado | Dirigir una primera reunión por cuenta propia y enseñar a otra persona a hacerlo |
 
 ### 1.2. Crecimiento postraumático
 
@@ -51,11 +42,11 @@ La Organización Mundial de la Salud vincula el desgaste profesional con el estr
 - Se distancia del trabajo o siente cada vez más rechazo hacia quienes atiende.
 - Las tareas conocidas le cuestan más y la calidad de su trabajo disminuye.
 
-Estas señales por sí solas no permiten diagnosticar nada. Pregunta qué le gustaría cambiar en el reparto de tareas.
+Estas señales no bastan para un diagnóstico. Pregunta «¿Qué parte del turno te agota más? ¿Qué podría asumir otra persona desde ahora?».
 
 ### 2.2. Un ejemplo para distribuir la carga
 
-Los plazos sirven para organizar sustituciones. Nadie sabe de antemano cuánto tardará la persona en recuperarse.
+Aceptar el sábado significa cubrir un solo turno. Pregunta de nuevo antes de incluir a alguien en el horario siguiente. Los plazos sirven para planear los relevos. No predicen la recuperación.
 
 | Etapa | Qué puedes hacer | Plazo orientativo |
 |---|---|---|
@@ -65,7 +56,7 @@ Los plazos sirven para organizar sustituciones. Nadie sabe de antemano cuánto t
 
 ### 2.3. Prevención en la comunidad
 
-- Rota las funciones exigentes al menos una vez al año.
+- [Releva a quien asuma tareas exigentes a los 6–12 meses](/es/modules/4-resilience/). Se mantienen los plazos más breves de cada función.
 - Limita a dos las funciones simultáneas por persona.
 - En cada Asamblea de la Razón, invita a compartir cómo se siente cada cual. Deja que quien lo prefiera pase el turno.
 - Ofrece una encuesta mensual anónima a quienes ejercen la mentoría. Examina el reparto de trabajo sin intentar identificar a nadie.
@@ -135,7 +126,7 @@ Los plazos son orientativos. Si alguien apenas puede comer o dormir, sufre ataqu
 **Primeras 72 horas**
 
 1. Contacta con los servicios de emergencia y sigue sus indicaciones. Cuando sea seguro, ayuda a conseguir refugio, agua, alimentos y atención sanitaria.
-2. Facilita el contacto con sus seres queridos según lo acordado en el módulo 4.
+2. Ayuda a localizar a los seres queridos. Si falla el medio habitual, usa la [cadena alternativa de avisos](/es/modules/4-resilience/).
 3. Ofrece primeros auxilios psicológicos.
    - Pregunta si puedes quedarte. No pidas detalles de lo sucedido.
    - Habla con calma y ofrece agua, una manta o ayuda para llamar a alguien.
@@ -156,7 +147,7 @@ Los plazos son orientativos. Si alguien apenas puede comer o dormir, sufre ataqu
 
 ### 7.3. La recuperación
 
-Pregunta a los equipos de emergencia dónde hace falta ayuda. Si las familias han tenido que mudarse, acuerda quién volverá a contactar con cada una y cuándo.
+Pregunta a los equipos de emergencia dónde hace falta ayuda. Si las familias se han trasladado, pregunta a cada una cuándo y cómo contactarla. Designa a un responsable. La familia decide con quién compartir la nueva dirección.
 
 ## 8. Volver de la guerra
 
@@ -176,7 +167,7 @@ Para la Espiral, la guerra representa un fracaso de la razón y de la ética. Es
 
 ### 8.3. Responsabilidad del Estado
 
-La Espiral pide a los Estados programas de rehabilitación para veteranos, financiación para investigar el trauma de combate y acceso a terapias de calidad. La comunidad puede colaborar ofreciendo apoyo informal.
+Pedimos al Estado acceso a terapias de calidad para veteranos, programas de rehabilitación y fondos para investigar el trauma de combate. La comunidad puede ayudar en lo cotidiano, por ejemplo, acordando quién recogerá al niño en la escuela los días de consulta.
 
 ## 9. Profesionales que se enfrentan a la violencia
 
@@ -190,7 +181,9 @@ Personal sanitario, de rescate, policial, de bomberos y de servicios sociales, a
 
 ### 9.2. Dilemas éticos
 
-Hacer o presenciar algo contrario a tus valores puede causar un sufrimiento intenso que se conoce como lesión moral. Un mentor o terapeuta puede ayudarte a precisar tu responsabilidad y a pensar cómo reparar el daño. Contacta con la persona afectada solo si da su consentimiento. En casos de violencia sexual, no organices un encuentro entre las partes (sección 2.2 del módulo 5). Si se infringe una de las tres prohibiciones o se intenta hacerlo, protege a las personas y avisa a las autoridades encargadas de hacer cumplir la ley de inmediato conforme a la sección 9 de ese módulo.
+Hacer o presenciar algo contrario a tus valores puede causar un sufrimiento intenso que se conoce como lesión moral.
+
+Un mentor o terapeuta puede ayudarte a precisar tu responsabilidad y a pensar cómo reparar el daño. Contacta con la persona afectada solo si da su consentimiento. En casos de violencia sexual, no organices un encuentro entre las partes (sección 2.2 del módulo 5). Si se infringe una de las tres prohibiciones o se intenta hacerlo, protege a las personas y avisa a las autoridades encargadas de hacer cumplir la ley de inmediato conforme a la sección 9 de ese módulo.
 
 ## 10. Vivir bajo un régimen represivo
 
@@ -219,14 +212,12 @@ Un fin de semana no basta para saberlo. Piensa cómo ha cambiado tu trabajo esto
 
 ### 2. ¿Se puede reparar un trauma que atraviesa generaciones?
 
-Algunas familias guardan silencio durante décadas. Si las personas mayores quieren contar su historia, deja que decidan quién podrá oírla o leerla. Consulta el Libro de la Memoria del apartado 7.
+Nadie puede prometerlo a toda una familia. A veces pasan décadas en silencio. «¿Puedo anotarlo?» y «¿Puedo enseñárselo a los nietos?» son preguntas distintas. Cada una requiere su propia respuesta, como en el Libro de la Memoria de la sección 7.
 
 ### 3. ¿Cómo ayudar a un veterano que infringió las prohibiciones durante la guerra y ahora sufre?
 
-Escucha al veterano y ayúdale a encontrar un profesional con experiencia en la atención a veteranos. No prometas encubrir lo sucedido. Si se infringe una prohibición o se intenta hacerlo, protege a las personas y avisa a las autoridades encargadas de hacer cumplir la ley de inmediato conforme a la sección 9 del módulo 5. No esperes a que se vote. Si el procedimiento de la sección 8 del mismo módulo confirma que un miembro de la comunidad infringió una prohibición, la expulsión es inmediata. La ayuda sigue disponible después de la expulsión.
+Escucha al veterano y ayúdale a buscar un especialista con experiencia en este campo. No prometas encubrir lo ocurrido. [Protege de inmediato a las personas y comunica la infracción o la tentativa a la vez a la policía y al consejo de la comunidad](/es/modules/0-canon/#canon-report), sin esperar una votación. Para un miembro de la comunidad, [la expulsión se hace efectiva al confirmarse la infracción](/es/modules/0-canon/#canon-judgment). Sigue teniendo acceso a la ayuda.
 
 ### 4. ¿Y si no encuentro un terapeuta que comparta los principios de la Espiral?
 
 Un profesional puede tener otras convicciones. Busca a alguien con experiencia en tu problema que respete tus decisiones. En la primera sesión, pregunta por el método, el respeto a tus valores y los límites de la confidencialidad. Si no hay un profesional adecuado cerca, consulta la posibilidad de sesiones a distancia.
-
-*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye un enlace a la colección completa de módulos.*

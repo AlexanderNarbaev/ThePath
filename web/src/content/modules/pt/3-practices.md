@@ -3,28 +3,18 @@ module_number: 3
 title: Práticas e rituais
 subtitle: De três minutos por dia às celebrações anuais
 lang: pt
-version: '1.1'
+version: "3.0"
 ---
 
-Comece com um exercício de um minuto. Se estiver lendo à noite, comece com a reflexão antes de dormir. Deixe a Intenção da Manhã para amanhã.
-
-São três minutos por dia, um por exercício. Experimente sem entrar na comunidade nem assumir compromissos. Você pode parar quando quiser. Quem assume por vontade própria os compromissos de Praticante segue outra rotina (parte 9).
-
-### Módulos relacionados
-- Módulo 0 (Cânone) — axiomas, proibições e princípios.
-- Módulo 4 (Resiliência) — planos de preparação para crises e rodízio de funções.
-- Módulo 5 (Resolução de conflitos) — roteiro detalhado do Círculo de Reconciliação.
-- Módulo 9 (Psicologia) — prevenção do esgotamento e práticas de contato com a terra.
+Se já é noite, comece pelo último minuto do dia. Pela manhã, experimente o primeiro exercício. Você pode parar quando quiser. Não é preciso entrar na comunidade nem fazer promessas. A parte 9 apresenta a rotina específica dos Praticantes.
 
 ## Parte 1. Práticas diárias (para todos, 3 minutos)
 
-Reserve um minuto para cada exercício. Você pode fazê-los em diferentes momentos do dia.
-
 ### 1.1 Intenção da Manhã (1 minuto)
 
-Quando você acordar, antes de pegar seu telefone, respire fundo. Diga essas palavras para si mesmo ou em voz alta.
+De manhã, antes de pegar o celular, respire fundo. Pergunte a si mesmo, em voz alta ou em silêncio.
 
-> *“Hoje escolho a espiral ascendente. Vou respeitar as três proibições e agir uma vez, de modo consciente, para ampliar minha consciência ou a de outra pessoa.”*
+> *O que vou ter tempo de fazer hoje por mim ou por outra pessoa?*
 
 Escolha uma coisa para fazer hoje. Pode ser ler dez páginas, ajudar uma vizinha ou passar uma hora sem o celular.
 
@@ -34,16 +24,16 @@ Tente vincular esse minuto a algo que você já faz. Ao lavar o rosto, lembre-se
 
 Antes de usar seu telefone ou computador pela primeira vez no dia, faça uma pausa por um minuto.
 
-> *“Por que estou abrindo isto? É uma escolha consciente ou uma fuga do silêncio?”*
+> *O que vim fazer aqui? Como vou saber que é hora de parar?*
 
-Se você só quiser preencher o silêncio, deixe o dispositivo de lado por cinco minutos. Lave o rosto, estique-se ou olhe pela janela. Se você está esperando uma mensagem de trabalho, decida se ela pode esperar. Atenda chamadas urgentes imediatamente.
+Se abriu o feed por hábito, deixe o celular de lado por cinco minutos. Lave o rosto, espreguice-se ou olhe pela janela. Uma mensagem de trabalho às vezes pode esperar. Atenda uma ligação urgente na hora.
 
 ### 1.3 Reflexão da Noite (1 minuto)
 
 Antes de dormir, respire fundo e responda a três perguntas.
 
 - *“O que fiz para preservar e ampliar a consciência?”*
-- *“Quando cedi à entropia?”*
+- *Quando percebi que o hábito decidia por mim?*
 - *“O que farei de diferente amanhã?”*
 
 Observe o que correu bem. Se for difícil encontrar as palavras, lembre-se do melhor momento do seu dia e de uma coisa que você gostaria de fazer de forma diferente amanhã.
@@ -55,6 +45,7 @@ Escolha o que couber no tempo que tem. A Reunião da Razão também pode ocorrer
 ### 2.1 Reunião da Razão (1–2 horas)
 
 Este é um plano de uma hora. Se você tiver duas horas, deixe tempo extra para perguntas ou um projeto compartilhado.
+
 1. **Abertura (5 min)** — quem conduz o encontro acende uma vela ou propõe um minuto de silêncio e diz “Estamos aqui para crescer juntos no conhecimento e nas boas ações”.
 2. **Notícias de Ciência (15 min)** — um participante compartilha uma descoberta científica da semana.
 3. **Dilema ético (20 min)** — o grupo discute um caso breve da vida cotidiana. “Um amigo pede dinheiro emprestado para apostar em jogos de azar. Devo emprestar?”
@@ -62,6 +53,7 @@ Este é um plano de uma hora. Se você tiver duas horas, deixe tempo extra para 
 5. **Encerramento (5 min)** — um momento de reflexão e de bons votos. “Crescemos juntos. Até o próximo encontro.”
 
 **Adaptações:**
+
 - On-line (Zoom, Discord) — usem a função “levantar a mão” para definir a ordem das falas.
 - Para pequenos grupos (2-4 pessoas) — uma conversa informal com chá.
 - Em grupos grandes (a partir de 10 pessoas), escolham um moderador e respeitem rigorosamente os tempos de fala.
@@ -75,20 +67,21 @@ Este é um plano de uma hora. Se você tiver duas horas, deixe tempo extra para 
 3. Sente-se em silêncio por um tempo. Pare se o exercício o deixar ansioso.
 
 **Adaptações:**
+
 - Para iniciantes: 5 minutos.
 - Para crianças, 1 minuto de silêncio com a frase “Eu não sou o grito, nem a batida dos pés, nem a briga…”
 - É possível usar uma gravação em que alguém diga as frases de negação uma a uma.
 
 ### 2.3 Prática de Atenção Profunda (1 hora sem telas)
 
-**Objetivo** — exercitar a capacidade de manter a concentração por muito tempo.
+Objetivo — exercitar a capacidade de manter a concentração por muito tempo.
 
-**Como fazer**
 - Escolha uma atividade (ler um livro, desenhar, fazer artesanato, limpar, dar um passeio sem o telefone).
 - Remova todos os dispositivos que distraem. Mantenha por perto o que for necessário para se comunicar, cuidar da saúde ou atender a uma emergência.
 - Dedique 1 hora a essa atividade, sem passar de uma tarefa a outra.
 
 **Adaptações:**
+
 - Comece com 30 minutos.
 - Para crianças, 15 minutos de brincadeira sem aparelhos eletrônicos.
 
@@ -106,15 +99,15 @@ Decida com antecedência o que fazer com o tempo livre. Caminhe, cuide do jardim
 
 ### 3.2 Hora de Admitir que Não Sabemos (30–60 minutos)
 
-**Objetivo** — desenvolver a humildade intelectual e a curiosidade.
+Objetivo — desenvolver a humildade intelectual e a curiosidade.
 
-**Como fazer em grupo**
 1. Sentem-se em círculo.
 2. Cada pessoa, na sua vez, completa a frase *“Uma coisa que eu não sei é…”* Você pode passar a vez.
 3. Ninguém dá conselhos nem tenta resolver problemas. Todos apenas escutam.
 4. Se todos concordarem, premiem a melhor pergunta com um distintivo simbólico. Ele não dá nenhum privilégio.
 
 **Adaptações:**
+
 - Se estiver só, anote no diário “10 coisas que eu não sei”.
 
 ### 3.3 O Ritual Cívico (encontro mensal aberto)
@@ -122,6 +115,7 @@ Decida com antecedência o que fazer com o tempo livre. Caminhe, cuide do jardim
 Convidem todas as pessoas afetadas pela questão. Os convidados podem questionar os axiomas e as proibições da Espiral. Qualquer pessoa pode participar, independentemente de ser membro da comunidade, da cidadania, da profissão ou da religião.
 
 Reservem de 75 a 95 minutos para a reunião.
+
 1. **Abertura (5 min).** Quem conduz o encontro acende uma vela e diz “Nós nos reunimos como pessoas livres para pensar juntos em como tornar nossa sociedade mais justa e consciente. A participação é voluntária. Você pode falar ou apenas ouvir”.
 2. **Testemunho (20 min).** Uma ou duas pessoas, por acordo prévio, contam como aplicaram os princípios da Espiral no trabalho, na participação cívica ou na vida pessoal. Podem ser servidores públicos, professores, médicos, voluntários, mães e pais ou qualquer outra pessoa.
 3. **Diálogo aberto (40–60 min).** Discutam um tema escolhido com antecedência ou proposto na hora. Algumas ideias são “Como preservar a humanidade nas forças de segurança?”, “Ecologia e responsabilidade pessoal”, “Higiene digital para crianças” e “Como dizer a verdade sem destruir relacionamentos”.
@@ -134,34 +128,24 @@ Na Reunião da Razão, os participantes discutem também assuntos internos da co
 
 ### 4.1 A Noite da Espiral (o principal ritual do ano, 3-4 horas)
 
-**Quando:** a noite do solstício de inverno (a noite mais longa).
+Quando: a noite do solstício de inverno (a noite mais longa). Sentido — viver o mito em grupo, descendo à escuridão (símbolo da degradação) e subindo em direção à luz (símbolo da escolha pela consciência).
 
-**Sentido** — viver o mito em grupo, descendo à escuridão (símbolo da degradação) e subindo em direção à luz (símbolo da escolha pela consciência).
+Mostre antes por onde sair e voltar. Mantenha os corredores iluminados.
 
-**Roteiro completo**
+1. **Entrada na Escuridão (15 min)** Diminua a luz. Com uma vela na mão, quem conduz a noite pergunta o que enfraquece nossa capacidade de escolher e cita as quatro forças do mito do módulo 1.
 
-1. **Entrada na Escuridão (15 min)**
-   Na sala escura, quem conduz o ritual segura a única vela e diz “As Forças da Degradação nos cercam. Dopamina curta, economia cega, caixa-preta, desconfiança venenosa. Quem se lembra de como escolher?”
+2. **Leitura Dramatizada do Mito (30-40 min)** Os leitores dividem os papéis. A Voz da Entropia é arrastada e sedutora. A Voz do Nó é baixa e firme. A escolha do Primeiro Nó é o ponto culminante.
 
-2. **Leitura Dramatizada do Mito (30-40 min)**
-   Os leitores dividem os papéis. A Voz da Entropia é arrastada e sedutora. A Voz do Nó é baixa e firme. A escolha do Primeiro Nó é o ponto culminante.
+3. **Acender velas (15 min)** Quem quiser pode acender sua vela na chama comum e dizer “Escolho a espiral ascendente”.
 
-3. **Acender velas (15 min)**
-   Quem quiser pode acender sua vela na chama comum e dizer “Escolho a espiral ascendente”.
+4. **Silêncio Apofático (15 min)** Todos juntos mergulham no silêncio sem imagens. Só velas acesas.
 
-4. **Silêncio Apofático (15 min)**
-   Todos juntos mergulham no silêncio sem imagens. Só velas acesas.
+5. **O Juramento da Renovação (5 min)** Quem quiser pode ler em grupo as Palavras de Escolha (módulo 0). Quem não participou do rito também é bem-vindo à mesa.
 
-5. **O Juramento da Renovação (5 min)**
-   Quem quiser pode ler em grupo as Palavras de Escolha (módulo 0). Quem não participou do rito também é bem-vindo à mesa.
+6. **Hino (5-10 min)** Música instrumental (Arvo Pärt, Ludovico Einaudi) ou canto coral sem palavras.
 
-6. **Hino (5-10 min)**
-   Música instrumental (Arvo Pärt, Ludovico Einaudi) ou canto coral sem palavras.
+7. **Luz e a Refeição Comum (tempo restante)** Acende-se uma luz suave e todos compartilham uma refeição simples, própria de um dia de jejum, sem bebidas alcoólicas. Quem conduz o encontro encerra com as palavras *“A escuridão ficou para trás. À frente está a luz. A espiral ascendente é o nosso caminho.”*
 
-7. **Luz e a Refeição Comum (tempo restante)**
-   Acende-se uma luz suave e todos compartilham uma refeição simples, própria de um dia de jejum, sem bebidas alcoólicas. Quem conduz o encontro encerra com as palavras *“A escuridão ficou para trás. À frente está a luz. A espiral ascendente é o nosso caminho.”*
-
-**Adaptações:**
 - Quem estiver só pode acender uma vela em casa, ler o mito ou ouvir uma gravação, guardar um minuto de silêncio e recitar mentalmente as Palavras de Escolha.
 - Para um grupo online: uma chamada de vídeo, cada pessoa acende sua própria vela, leitura conjunta.
 
@@ -181,9 +165,8 @@ Esses rituais marcam etapas importantes da vida. Podem complementar o registro c
 
 ### 5.1 Nascimento
 
-**Símbolo:** fita branca.
+Símbolo: fita branca.
 
-**Roteiro breve**
 - A comunidade se reúne, acende uma vela.
 - Quem conduz o encontro diz “Damos as boas-vindas a uma nova consciência”. Os pais dizem o nome da criança.
 - Cada pessoa expressa um desejo em uma palavra, como “saúde”, “amor” ou “curiosidade”.
@@ -191,21 +174,18 @@ Esses rituais marcam etapas importantes da vida. Podem complementar o registro c
 
 ### 5.2 Passagem para a vida adulta (16–18 anos)
 
-**Símbolo** — uma espiral de prata ou de madeira, sinal de quem é Seguidor.
-
-É possível celebrar a passagem para a vida adulta sem entrar na comunidade. Se a própria pessoa decidir se tornar Seguidora, reservem duas horas para a cerimônia simples de adesão. Os passos 4 e 5 são apenas para quem vai entrar na comunidade.
+A festa pode terminar na etapa 3. As etapas 4 e 5 fazem parte do [rito simples de adesão](/pt/modules/0-canon/#canon-join). Reserve 2 horas à parte. O adolescente decide se quer entrar. A assembleia geral formaliza a admissão.
 
 1. Quem quiser pode ouvir o mito do Primeiro Nó.
-2. Em silêncio, escreve o que deixa no passado, como a preguiça, a dependência ou o medo.
+2. Em silêncio, o adolescente pode anotar o que quer deixar para trás, como o medo de discordar. O bilhete é pessoal.
 3. Se quiser, rasga o bilhete ou o dissolve em água.
 4. Ao entrar, a pessoa expressa as Palavras de Escolha por vontade própria, em voz alta ou por outro meio que lhe seja acessível.
-5. Recebe a espiral.
+5. Após a admissão na comunidade, o Seguidor recebe uma espiral de prata ou de madeira.
 
 ### 5.3 Casamento / parceria
 
-**Símbolo:** duas espirais entrelaçadas.
+Símbolo: duas espirais entrelaçadas.
 
-**Roteiro breve**
 - O casal acende duas velas.
 - Facilitador: "Dois Nós Conscientes decidiram caminhar pela vida juntos."
 - Cada pessoa faz um voto com suas próprias palavras, mencionando o respeito à autonomia e o apoio ao desenvolvimento da outra.
@@ -216,9 +196,8 @@ Em caso de separação, respeitem a decisão do casal. Ofereçam ajuda com o cui
 
 ### 5.4 Despedida após a morte
 
-**Símbolo** — uma vela branca apagada.
+A despedida dura uma hora. No fim, apaga-se a vela branca.
 
-**Roteiro (1 hora)**
 - A comunidade se reúne. Uma vela é acesa.
 - Quem conduz a despedida pode dizer “(Nome) era um nó consciente. Vamos sentir sua falta. Você deixou marcas em nós, no que fazemos e na nossa memória. Vamos seguir em frente”.
 - As pessoas próximas contam que marcas a pessoa deixou, o que ensinou, o que criou e a quem ajudou.
@@ -232,21 +211,19 @@ Se desejarem, militares, policiais, funcionários dos tribunais e da administra�
 
 ### 6.1 Confirmação do Compromisso Ético (ritual pessoal)
 
-**Quando:** ao assumir o cargo, antes ou depois do juramento oficial (em privado).
+Quando: ao assumir o cargo, antes ou depois do juramento oficial (em privado).
 
-**Como fazer**
 1. Fique sozinho em um lugar tranquilo. Acenda uma vela.
 2. Diga em voz alta ou mentalmente:
+
    > *“Assumo este cargo para servir às pessoas. Não vou torturar nem escravizar ninguém. Não matarei intencionalmente, salvo para proteger a minha vida ou a de outra pessoa de uma ameaça direta, iminente e comprovada. Todo uso de força letal exige uma análise pública posterior. Vou me recusar a cumprir qualquer ordem que viole essas proibições. Esta é a minha escolha.”*
 3. Apague a vela.
 
-**Importante:** Este ritual não é registrado, não é anunciado, e não concede privilégios. É um compromisso pessoal consigo mesmo.
+Importante: Este ritual não é registrado, não é anunciado, e não concede privilégios. É um compromisso pessoal consigo mesmo.
 
 ### 6.2 Consulta Ética (prática em grupo)
 
-**Quem participa** — um grupo de colegas que compartilham os valores da Espiral. O encontro é informal e ocorre fora do local de trabalho.
-
-**Formato** — o da Reunião da Razão, com foco em dilemas profissionais. Algumas sugestões de temas são “Como recusar uma ordem criminosa?”, “Como preservar a empatia ao atender vítimas?” e “Quais são os limites do uso da força?”.
+Quem participa — um grupo de colegas que compartilham os valores da Espiral. O encontro é informal e ocorre fora do local de trabalho. Formato — o da Reunião da Razão, com foco em dilemas profissionais. Algumas sugestões de temas são “Como recusar uma ordem criminosa?”, “Como preservar a empatia ao atender vítimas?” e “Quais são os limites do uso da força?”.
 
 Deixe de fora nomes e detalhes que identificariam as pessoas envolvidas.
 
@@ -280,7 +257,6 @@ Escolha um lugar aonde possa voltar em outra estação. Assim você verá o que 
 - **Outono** — colher e preparar tudo para o inverno.
 - **Inverno** — retirar a neve e alimentar os pássaros.
 
-**Como integrar as atividades à vida comunitária**
 - Depois do trabalho — uma refeição comum, um círculo de reflexão.
 - As crianças participam ao lado dos adultos.
 - A prática é aberta. Vocês podem convidar pessoas de fora da comunidade.
@@ -301,7 +277,7 @@ No rito aprofundado de adesão, o Praticante assume voluntariamente quatro compr
 
 ### 9.1 Compromissos do Praticante
 
-O dia de retiro do ciclo anual comum está ao alcance de todos. Tanto o retiro quanto uma breve pausa sem telas dispensam a adesão à comunidade. A rotina a seguir vale para quem escolheu o rito aprofundado de 48 horas. A pessoa pode abrir mão dos compromissos adicionais e continuar como Seguidora. Ajudar um iniciante não substitui a formação para trabalhar com crianças ou pessoas em crise (módulos 9 e 10).
+Qualquer pessoa pode experimentar um dia de retiro ou uma pausa sem telas. Você pode abrir mão dos compromissos adicionais e continuar como Seguidor. Para trabalhar com crianças ou pessoas em crise, é preciso formação específica (módulos 9 e 10).
 
 | Compromisso | Descrição |
 |-----|-------------|
@@ -310,9 +286,13 @@ O dia de retiro do ciclo anual comum está ao alcance de todos. Tanto o retiro q
 | Retiro anual | Pelo menos 3 dias de recolhimento por ano, a sós ou com outros Praticantes. |
 | Formação de um iniciante | Ao longo do ano, cada Praticante ajuda pelo menos uma pessoa a aprender as práticas básicas. |
 
+<span id="fast-schedule" aria-hidden="true"></span>
+
 ### 9.2 Jejum digital prolongado (72 horas)
 
-Escolha três dias por mês em que possa deixar de lado até as redes sociais do trabalho. Mantenha disponíveis os meios de comunicação de emergência e os recursos necessários à saúde. Se a sua rotina não permitir três dias seguidos, consulte a pergunta 5 no fim deste módulo. Mantenha também os recursos de que precisa para se comunicar ou cuidar de quem depende de você.
+Escolha três dias por mês sem redes sociais, inclusive as de trabalho. Mantenha o que for necessário para se comunicar, atender a urgências, cuidar da saúde e dos familiares.
+
+Se não puder reservar três dias seguidos, converse com o conselho sobre outra rotina. Podem ser duas pausas de 36 horas por mês ou uma de 24 horas por semana. A mudança de horário acordada não tira sua condição de Praticante.
 
 Mantenha um diário. Ao final, resuma suas observações em uma página. Você decide se quer mostrá-la a outras pessoas.
 
@@ -327,6 +307,7 @@ Proponha à comunidade a seguinte rotina.
 5. **Círculo de apoio** — cada mentor tem 2-3 pessoas na comunidade que podem substituí-lo em uma crise. Para assumir uma tarefa especializada, o substituto precisa da mesma formação.
 
 **Sinais de esgotamento (o que procurar):**
+
 - Fadiga constante, mesmo após o sono.
 - Cinismo e irritabilidade.
 - Diminuição da produtividade.
@@ -354,7 +335,7 @@ Conte algo que você mesmo tenha notado. Por exemplo, “Quando passo um tempo e
 
 ### 5. “Sou Praticante e preciso estar on-line por causa do trabalho. Como faço o jejum digital?”
 
-Converse com o conselho sobre outra rotina. Podem ser duas pausas de 36 horas por mês ou uma de 24 horas por semana. A mudança de horário acordada não tira sua condição de Praticante.
+Atenda a um chamado urgente de plantão na hora. Para plantões regulares, [ajuste os horários](#fast-schedule).
 
 ### 6. "Os rituais da Espiral podem ser realizados online?"
 

@@ -9,7 +9,7 @@ const modules = defineCollection({
     module_number: z.number().min(0).max(99),
     title: z.string(),
     subtitle: z.string().optional(),
-    version: z.string().optional(),
+    version: z.string().min(1),
     lang: z.enum(LOCALES),
     audience: z.string().optional(),
     path: z.enum(['quickstart', 'mentor', 'coordinator', 'statesman', 'deep']).optional(),

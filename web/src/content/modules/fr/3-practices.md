@@ -3,28 +3,18 @@ module_number: 3
 title: Pratiques et rituels
 subtitle: De 3 minutes par jour aux fêtes annuelles
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
-Commencez par un seul exercice. Il prendra une minute. Si vous lisez ceci le soir, commencez par la Réflexion du soir avant de vous coucher. Vous reviendrez demain à l’Intention du matin.
-
-Trois minutes par jour, une par exercice. Vous pouvez essayer sans adhérer à la communauté ni prendre d’engagement et vous arrêter à tout moment. Les personnes qui choisissent de prendre les engagements du Pratiquant suivent un autre rythme (partie 9).
-
-### Modules connexes
-- Module 0 (Canon) — axiomes, interdits et principes.
-- Module 4 (Résilience) — pour les plans de préparation aux crises et la rotation des rôles.
-- Module 5 (Résolution des conflits) — pour le scénario détaillé du cercle de réconciliation.
-- Module 9 (Psychologie) — prévention de l’épuisement et pratiques pour renouer avec la terre.
+S’il fait déjà nuit, commencez par la dernière minute de la journée. Au réveil, essayez le premier exercice. Vous n’avez rien à promettre et vous pouvez arrêter à tout moment, sans avoir à adhérer. La partie 9 décrit le rythme propre aux Pratiquants.
 
 ## Partie 1. Pratiques quotidiennes (pour tous, 3 minutes)
 
-Réservez une minute à chaque exercice. Vous pouvez les faire à différents moments de la journée.
-
 ### 1.1 Intention du matin (1 minute)
 
-Au réveil, avant de prendre votre téléphone, prenez une grande inspiration. Dites ces mots en silence ou à voix haute.
+Au réveil, avant de prendre votre téléphone, respirez profondément. Posez-vous cette question, à voix haute ou en silence.
 
-> *« Aujourd’hui, je choisis la spirale ascendante. Je respecterai les trois interdits et j’accomplirai délibérément un geste qui aidera ma conscience ou celle de quelqu’un d’autre à grandir. »*
+> *Quelle chose aurai-je le temps de faire aujourd’hui pour moi ou pour quelqu’un d’autre ?*
 
 Choisissez une chose à faire aujourd’hui. Vous pourriez lire dix pages, aider une voisine ou passer une heure sans téléphone.
 
@@ -34,16 +24,16 @@ Essayez d’associer cette minute à un geste familier. Vous vous lavez le visag
 
 Avant d’utiliser votre téléphone ou votre ordinateur pour la première fois de la journée, faites une pause d’une minute.
 
-> *« Pourquoi est-ce que j’ouvre ça ? Est-ce un choix conscient ou une façon de fuir le silence ? »*
+> *Qu’est-ce que je cherche ici ? À quoi saurai-je qu’il est temps d’arrêter ?*
 
-Si vous voulez simplement combler le silence, mettez l’appareil de côté pendant cinq minutes. Lavez-vous le visage, étirez-vous ou regardez par la fenêtre. Si vous attendez un message professionnel, décidez s’il peut attendre. Prenez les appels urgents tout de suite.
+Si vous avez ouvert le fil par habitude, posez le téléphone cinq minutes. Lavez-vous le visage, étirez-vous ou regardez par la fenêtre. Un message professionnel peut parfois attendre. Répondez tout de suite à un appel urgent.
 
 ### 1.3 Réflexion du soir (1 minute)
 
 Avant de vous coucher, prenez une grande inspiration et répondez à trois questions.
 
 - *« Qu’ai-je fait pour préserver et multiplier la conscience ? »*
-- *« Où ai-je succombé à l’entropie ? »*
+- *Quand ai-je remarqué que l’habitude décidait à ma place ?*
 - *« Que ferai-je différemment demain ? »*
 
 Remarquez ce qui s’est bien passé. Si vous avez du mal à trouver les mots, rappelez-vous le meilleur moment de votre journée et une chose que vous aimeriez faire différemment demain.
@@ -55,6 +45,7 @@ Choisissez ce que votre emploi du temps permet. L’Assemblée de la raison peut
 ### 2.1 Assemblée de la raison (1 à 2 heures)
 
 Voici un déroulé d’une heure. Si vous disposez de deux heures, gardez le temps supplémentaire pour les questions ou le travail en commun.
+
 1. **Ouverture (5 min)** — l’animateur allume une bougie ou propose une minute de silence, puis dit « Nous nous réunissons pour apprendre et faire le bien ensemble, et ainsi grandir. »
 2. **Actualités scientifiques (15 min)** — un participant partage une découverte scientifique de la semaine.
 3. **Dilemme éthique (20 min)** — le groupe discute d’une situation concrète présentée en quelques mots. Par exemple, « Un ami me demande de lui prêter de l’argent pour jouer à des jeux de hasard. Dois-je accepter ? »
@@ -62,6 +53,7 @@ Voici un déroulé d’une heure. Si vous disposez de deux heures, gardez le tem
 5. **Clôture (5 min)** — un temps pour réfléchir, échanger des souhaits et conclure par ces mots. « Grandissons ensemble. À la prochaine rencontre. »
 
 **Variantes**
+
 - En ligne (Zoom, Discord), utilisez la fonction « Lever la main » pour régler les tours de parole.
 - Pour les petits groupes (2 à 4 personnes) — une conversation informelle autour d’un thé.
 - À partir de 10 personnes, désignez un modérateur et respectez strictement les horaires.
@@ -75,20 +67,21 @@ Voici un déroulé d’une heure. Si vous disposez de deux heures, gardez le tem
 3. Restez un moment en silence. Si l’exercice suscite de l’angoisse, arrêtez-vous.
 
 **Variantes**
+
 - Pour débuter, 5 minutes suffisent.
 - Pour les enfants, 1 minute de silence avec cette phrase. « Je ne suis ni les cris, ni les pieds qui tapent, ni la bagarre… »
 - Vous pouvez écouter une voix enregistrée qui égrène les négations.
 
 ### 2.3 Pratique d’attention profonde (1 heure sans écrans)
 
-**Objectif.** Apprendre à rester concentré longtemps.
+Objectif. Apprendre à rester concentré longtemps.
 
-**Déroulement**
 - Choisissez une activité. Lire un livre, dessiner, faire un travail manuel, faire le ménage ou marcher sans téléphone, par exemple.
 - Éloignez les appareils qui pourraient vous distraire. Gardez à portée de main ce qui vous sert à communiquer, à veiller sur votre santé ou à faire face à une urgence.
 - Consacrez 1 heure entière à cette activité sans passer à autre chose.
 
 **Variantes**
+
 - Commencez par 30 minutes.
 - Pour les enfants, prévoyez 15 minutes de jeu sans appareil électronique.
 
@@ -106,15 +99,15 @@ Le soir, écrivez deux lignes. Quand avez-vous le plus eu envie de consulter vot
 
 ### 3.2 L’heure de l’ignorance reconnue (30 à 60 minutes)
 
-**Objectif.** Cultiver l’humilité intellectuelle et la curiosité.
+Objectif. Cultiver l’humilité intellectuelle et la curiosité.
 
-**Déroulement en groupe**
 1. Asseyez-vous en cercle.
 2. Chacun prend la parole à tour de rôle. *« Il y a une chose que je ne sais pas, c’est… »* Vous pouvez passer votre tour.
 3. Personne ne donne de conseils ni ne cherche à résoudre les problèmes. On se contente d’écouter.
 4. Si tout le monde le souhaite, récompensez la meilleure question par un insigne symbolique. Il ne donne aucun privilège.
 
 **Variantes**
+
 - En solo, écrivez dans votre journal « 10 choses que je ne sais pas ».
 
 ### 3.3 Rituel civique (réunion mensuelle ouverte)
@@ -122,6 +115,7 @@ Le soir, écrivez deux lignes. Quand avez-vous le plus eu envie de consulter vot
 Invitez toutes les personnes concernées. Les invités peuvent remettre en question les axiomes et les interdits de la Spirale. La participation est ouverte à tous, quels que soient leur statut dans la communauté, leur nationalité, leur profession ou leurs convictions.
 
 Prévoyez 75 à 95 minutes pour la rencontre.
+
 1. **Ouverture (5 min).** L’animateur allume une bougie et dit « Nous voici réunis en personnes libres pour réfléchir ensemble à la manière de rendre notre société plus juste et plus consciente. La participation est volontaire. Vous pouvez prendre la parole ou simplement écouter. »
 2. **Témoignage (20 min).** Une ou deux personnes, choisies d’un commun accord, racontent comment elles ont mis en pratique les principes de la Spirale au travail, dans leur engagement citoyen ou dans leur vie personnelle. Tout le monde peut témoigner, fonctionnaires, enseignants, médecins, bénévoles, parents…
 3. **Dialogue ouvert (40 à 60 min).** Le groupe discute d’un sujet choisi à l’avance ou proposé sur place. « Comment rester humain dans les forces de l’ordre ? », « Écologie et responsabilité personnelle », « L’hygiène numérique des enfants » ou encore « Comment dire la vérité sans briser une relation ? »
@@ -134,34 +128,24 @@ L’Assemblée de la raison peut aborder, entre autres, les affaires internes de
 
 ### 4.1 La Nuit de la Spirale (principal rituel de l’année, 3 à 4 heures)
 
-**Date.** Le soir du solstice d’hiver, la nuit la plus longue.
+Date. Le soir du solstice d’hiver, la nuit la plus longue. Sens. Vivre ensemble le mythe. La descente dans les ténèbres symbolise la dégradation, la remontée vers la lumière le choix de la conscience.
 
-**Sens.** Vivre ensemble le mythe. La descente dans les ténèbres symbolise la dégradation, la remontée vers la lumière le choix de la conscience.
+Montrez à l’avance par où sortir et revenir. Laissez les allées éclairées.
 
-**Déroulement complet**
+1. **Entrée dans les ténèbres (15 min)** Tamisez la lumière. Une bougie à la main, la personne qui anime la soirée demande ce qui affaiblit notre capacité de choisir et nomme les quatre forces du mythe du module 1.
 
-1. **Entrée dans les ténèbres (15 min)**
-   La salle est plongée dans le noir. L’animateur tient l’unique bougie. « Les forces de dégradation nous entourent. Les bouffées de dopamine, l’économie aveugle, la boîte noire, la méfiance qui empoisonne nos relations. Qui se souvient encore comment choisir ? »
+2. **Lecture dramatisée du mythe (30–40 min)** Les lecteurs se partagent les rôles. La voix de l’Entropie se fait traînante et séduisante, celle du Nœud douce et ferme. Le récit atteint son point culminant à l’instant où le Premier Nœud choisit.
 
-2. **Lecture dramatisée du mythe (30–40 min)**
-   Les lecteurs se partagent les rôles. La voix de l’Entropie se fait traînante et séduisante, celle du Nœud douce et ferme. Le récit atteint son point culminant à l’instant où le Premier Nœud choisit.
+3. **Allumage des bougies (15 min)** Qui le souhaite s’approche de la bougie commune, y allume la sienne et dit « Je choisis la spirale ascendante. »
 
-3. **Allumage des bougies (15 min)**
-   Qui le souhaite s’approche de la bougie commune, y allume la sienne et dit « Je choisis la spirale ascendante. »
+4. **Silence apophatique (15 min)** Tous entrent dans un silence sans images. Seules les bougies brûlent.
 
-4. **Silence apophatique (15 min)**
-   Tous entrent dans un silence sans images. Seules les bougies brûlent.
+5. **Le serment du renouveau (5 min)** Les volontaires lisent ensemble les Paroles du choix (module 0). Le repas est ouvert aussi aux personnes qui n’ont pas participé au rite.
 
-5. **Le serment du renouveau (5 min)**
-   Les volontaires lisent ensemble les Paroles du choix (module 0). Le repas est ouvert aussi aux personnes qui n’ont pas participé au rite.
+6. **Hymne (5 à 10 min)** Musique instrumentale (Arvo Pärt, Ludovico Einaudi) ou chant choral sans paroles.
 
-6. **Hymne (5 à 10 min)**
-   Musique instrumentale (Arvo Pärt, Ludovico Einaudi) ou chant choral sans paroles.
+7. **La lumière et le repas commun (temps restant)** On allume une lumière douce et on partage un repas maigre, sans alcool. L’animateur conclut par ces mots. *« Les ténèbres sont derrière nous. La lumière est devant nous. La spirale ascendante est notre chemin. »*
 
-7. **La lumière et le repas commun (temps restant)**
-   On allume une lumière douce et on partage un repas maigre, sans alcool. L’animateur conclut par ces mots. *« Les ténèbres sont derrière nous. La lumière est devant nous. La spirale ascendante est notre chemin. »*
-
-**Variantes**
 - En solo, allumez une bougie chez vous, lisez le mythe ou écoutez son enregistrement, observez une minute de silence et dites intérieurement les Paroles du choix.
 - En visioconférence, chacun allume sa bougie et le groupe lit le récit ensemble.
 
@@ -181,9 +165,8 @@ Ces rites marquent des étapes importantes de la vie. Ils peuvent compléter les
 
 ### 5.1 Naissance
 
-**Symbole :** ruban blanc.
+Symbole : ruban blanc.
 
-**Déroulement en bref**
 - La communauté se rassemble, allume une bougie.
 - Animateur : « Nous accueillons une nouvelle conscience. » Les parents donnent le nom de l’enfant.
 - Chacun formule à son tour un souhait en un mot. « Santé », « Amour », « Curiosité ».
@@ -191,21 +174,18 @@ Ces rites marquent des étapes importantes de la vie. Ils peuvent compléter les
 
 ### 5.2 Passage à l’âge adulte (16 à 18 ans)
 
-**Symbole.** Une spirale en argent ou en bois, l’insigne de l’Adepte.
-
-On peut célébrer le passage à l’âge adulte sans rejoindre la communauté. Si la jeune personne choisit d’elle-même de devenir Adepte, prévoyez deux heures pour le rite d’adhésion simple. Les étapes 4 et 5 concernent uniquement l’adhésion.
+La fête peut s’arrêter à l’étape 3. Les étapes 4 et 5 relèvent du [rite d’adhésion simple](/fr/modules/0-canon/#canon-join). Prévoyez 2 heures à part. Le jeune décide lui-même d’adhérer ou non. L’assemblée générale officialise l’admission.
 
 1. Ceux qui le souhaitent écoutent le mythe du Premier Nœud.
-2. En silence, l’adolescent écrit ce qu’il laisse derrière lui, par exemple la paresse, une dépendance ou la peur.
+2. Le jeune peut noter en silence ce qu’il veut laisser derrière lui, par exemple la peur de contredire. Ce mot reste privé.
 3. S’il le souhaite, l’auteur du billet le déchire ou le laisse se dissoudre dans l’eau.
 4. À l’adhésion, la personne exprime les Paroles du choix de son plein gré, à voix haute ou par un autre moyen qui lui est accessible.
-5. On lui remet la spirale.
+5. Après son admission dans la communauté, l’Adepte reçoit une spirale en argent ou en bois.
 
 ### 5.3 Mariage / partenariat
 
-**Symbole :** Deux spirales entrelacées.
+Symbole : Deux spirales entrelacées.
 
-**Déroulement en bref**
 - Le couple allume deux bougies.
 - L’animateur dit « Deux nœuds conscients ont décidé de cheminer ensemble dans la vie. »
 - Chacun prononce ses vœux avec ses propres mots en évoquant le respect de l’autonomie de l’autre et le soutien à son développement.
@@ -216,9 +196,8 @@ En cas de séparation, respectez la décision du couple. Proposez de l’aide po
 
 ### 5.4 Les adieux après un décès
 
-**Symbole :** Une bougie blanche, éteinte.
+La cérémonie dure une heure. À la fin, on éteint la bougie blanche.
 
-**Déroulement (1 heure)**
 - La communauté se rassemble. Une bougie est allumée.
 - La personne qui anime la cérémonie peut dire « (Prénom) était un nœud conscient. Tu vas nous manquer. Il reste une trace de toi en nous, dans nos actes, dans nos souvenirs. Nous continuerons. »
 - Les proches évoquent ce que la personne disparue leur a appris, ce qu’elle a créé, les personnes qu’elle a aidées.
@@ -232,22 +211,19 @@ Les militaires et les membres de la police, des tribunaux et de l’administrati
 
 ### 6.1 Confirmation de l’engagement éthique (rituel personnel)
 
-**Moment.** En privé, à la prise de fonctions, avant ou après le serment officiel.
+Moment. En privé, à la prise de fonctions, avant ou après le serment officiel.
 
-**Déroulement**
 1. Restez seul dans un endroit calme. Allumez une bougie.
 2. Dites ces mots à voix haute ou intérieurement.
+
    > *« J’accepte ces fonctions pour servir les gens. Je ne torturerai ni n’asservirai personne. Je ne tuerai pas intentionnellement, sauf pour protéger ma vie ou celle d’autrui face à une menace directe, imminente et avérée. Tout recours à la force létale doit ensuite faire l’objet d’un examen public. Je refuserai d’exécuter tout ordre qui enfreint ces interdits. C’est mon choix. »*
 3. Éteignez la bougie.
 
-**Important.** Ce rituel ne fait l’objet d’aucun enregistrement ni d’aucune annonce publique et ne confère aucun privilège. C’est un engagement envers soi-même.
+Important. Ce rituel ne fait l’objet d’aucun enregistrement ni d’aucune annonce publique et ne confère aucun privilège. C’est un engagement envers soi-même.
 
 ### 6.2 Consultation éthique (pratique de groupe)
 
-**Participants.** Des collègues qui partagent les valeurs de la Spirale et se réunissent de façon informelle, hors du lieu de travail.
-
-**Format.** On reprend le déroulement d’une Assemblée de la raison en se concentrant sur les dilemmes professionnels.
-Exemples de sujets possibles. « Comment refuser un ordre criminel ? », « Comment rester à l’écoute des victimes avec empathie ? », « Les limites du recours à la force ».
+Participants. Des collègues qui partagent les valeurs de la Spirale et se réunissent de façon informelle, hors du lieu de travail. Format. On reprend le déroulement d’une Assemblée de la raison en se concentrant sur les dilemmes professionnels. Exemples de sujets possibles. « Comment refuser un ordre criminel ? », « Comment rester à l’écoute des victimes avec empathie ? », « Les limites du recours à la force ».
 
 Laissez de côté les noms et les détails qui permettraient d’identifier les personnes impliquées.
 
@@ -281,7 +257,6 @@ Choisissez un lieu où vous pourrez revenir à une autre saison. Vous verrez ain
 - **Automne.** Récolter et préparer l’hiver.
 - **Hiver.** Déblayer la neige et nourrir les oiseaux.
 
-**Comment intégrer ces activités à la vie de la communauté**
 - Après le travail — un repas commun, un cercle de réflexion.
 - Les enfants participent aux côtés des adultes.
 - Ces activités sont ouvertes à tous. Vous pouvez inviter des personnes extérieures à la communauté.
@@ -302,7 +277,7 @@ Lors du rite d’adhésion approfondi, le Pratiquant prend librement quatre enga
 
 ### 9.1 Engagements du Pratiquant
 
-La journée de retraite du cycle annuel ordinaire est ouverte à tous. On peut en profiter ou faire une courte pause sans écran sans adhérer à la communauté. Le calendrier suivant concerne les personnes qui ont choisi le rite d’adhésion approfondi de 48 heures. Elles peuvent renoncer aux engagements supplémentaires et rester Adeptes. Aider quelqu’un à débuter ne remplace pas la formation nécessaire pour travailler avec des enfants ou des personnes en crise (modules 9 et 10).
+Tout le monde peut essayer une journée de retraite ou une pause sans écran. Vous pouvez renoncer aux engagements supplémentaires et rester Adepte. Travailler avec des enfants ou des personnes en crise exige une formation spécifique (modules 9 et 10).
 
 | Engagement | Description |
 |-----|-------------|
@@ -311,9 +286,13 @@ La journée de retraite du cycle annuel ordinaire est ouverte à tous. On peut e
 | Retraite annuelle | Au moins 3 jours de retraite par an, seul ou avec d’autres Pratiquants. |
 | Formation d’une personne qui débute | Chaque Pratiquant aide au moins une personne par an à maîtriser les pratiques de base. |
 
+<span id="fast-schedule" aria-hidden="true"></span>
+
 ### 9.2 Jeûne numérique prolongé (72 heures)
 
-Choisissez trois jours par mois où vous pouvez vous passer des réseaux sociaux, y compris pour le travail. Gardez les moyens de communiquer en cas d’urgence et tout ce dont vous avez besoin pour votre santé. Si vous ne pouvez pas vous libérer trois jours de suite, voyez la question 5 à la fin du module. Gardez aussi les outils dont vous avez besoin pour communiquer ou prendre soin de vos proches.
+Choisissez trois jours par mois sans réseaux sociaux, même professionnels. Gardez les moyens nécessaires pour communiquer, faire face aux urgences, veiller à votre santé et prendre soin de vos proches.
+
+Si vous ne pouvez pas vous libérer trois jours de suite, discutez d’un autre rythme avec le conseil. Par exemple, deux pauses de 36 heures par mois ou une de 24 heures par semaine. Un aménagement convenu avec le conseil ne vous fait pas perdre votre statut.
 
 Tenez un journal. À la fin des trois jours, résumez vos observations en une page. Vous êtes libre de la montrer ou de la garder pour vous.
 
@@ -328,6 +307,7 @@ Voici une organisation à proposer à votre communauté.
 5. **Cercle de soutien** — chaque mentor a 2 à 3 personnes dans la communauté qui peuvent le remplacer en cas de crise. Les tâches spécialisées exigent la même formation de la personne qui prend le relais.
 
 **Signes d’épuisement à surveiller**
+
 - Fatigue constante, même après le sommeil.
 - Cynisme et irritabilité.
 - Diminution de la productivité.
@@ -355,7 +335,7 @@ Racontez ce que vous avez remarqué vous-même. Par exemple, « Quand je reste u
 
 ### 5. « Je suis Pratiquant. Comment observer le jeûne numérique si mon travail m’oblige à rester en ligne ? »
 
-Discutez d’un autre rythme avec le conseil. Par exemple, deux pauses de 36 heures par mois ou une de 24 heures par semaine. Un aménagement convenu avec le conseil ne vous fait pas perdre votre statut.
+Répondez sans attendre à un appel urgent de service. Pour les gardes régulières, [adaptez votre calendrier](#fast-schedule).
 
 ### 6. « Peut-on organiser les rituels de la Spirale en ligne ? »
 

@@ -3,23 +3,23 @@ lang: es
 module_number: 2
 title: "Ética y virtudes"
 subtitle: "El código de honor y la ética del poder y del uso de la fuerza"
-version: "1.1"
+version: "3.0"
 ---
 
 ## Sección 1. Prohibiciones y principios
 
 En la comunidad nadie ha infringido ninguna de las tres prohibiciones. Sin embargo, una persona lleva casi tres meses cubriendo los turnos de todos. ¿Quién se ofrecerá a relevarla?
 
-El Canon prohíbe matar de forma intencionada, torturar y esclavizar. La única excepción a la primera prohibición se refiere a la defensa de la vida (apartado 3.1). Para elegir entre las opciones admisibles contamos con los cuatro principios del florecimiento.
+[Las tres prohibiciones](/es/modules/0-canon/#canon-limits) limitan los medios. Solo se admite matar intencionadamente para defender una vida en las condiciones de la sección 3.1. La tortura y la esclavización no admiten excepciones. Los cuatro principios del Florecimiento orientan el reparto de turnos.
 
 | Principio | Antes de decidir |
 |-----------|-------------------|
 | Cultiva tus capacidades | ¿Qué puedo aprender? |
 | Crea y ayuda | ¿A quién le vendría bien mi ayuda? |
-| Piensa a largo plazo | ¿Quién pagará el precio de la ventaja de hoy? |
+| Piensa en el futuro lejano | ¿Quién pagará el precio de la ventaja de hoy? |
 | Preserva y amplía la conciencia | ¿A qué dedico mi atención? |
 
-Estos principios nos orientan. A nadie se le expulsa por saltarse una práctica. Incumplir un deber no siempre implica infringir una de las tres prohibiciones. Una mentira puede destruir la confianza sin equivaler a matar intencionadamente. Ante un robo, averigüemos qué se sustrajo y cómo reparar el daño. Para afirmar que hubo esclavización hay que establecer qué se le hizo a la persona.
+Prometí cubrir el turno de mi vecino y no fui. Contaba conmigo y se perdió una reunión. [Mi deber](/es/modules/0-canon/#canon-duties) es concreto. Puedo disculparme, acordar otro turno y preguntar qué más puedo reparar. La escala de la sección 8 distingue entre faltar a esa promesa e infringir una prohibición.
 
 ## Sección 2. Los cuatro principios del florecimiento en la práctica
 
@@ -31,9 +31,11 @@ Leer un texto difícil, dormir lo suficiente y escuchar a alguien hasta el final
 
 También cuentan el jardín que cultivas, el objeto que reparas o la clase que le das a un vecino. Si tienes fuerzas, reserva dos horas semanales para ayudar a alguien con una tarea. Dile de antemano a qué hora tendrás que terminar.
 
-### 2.3. Piensa a largo plazo
+<span id="23-piensa-a-largo-plazo" aria-hidden="true"></span>
 
-Las generaciones futuras no votan en la asamblea de hoy. Antes de tomar una decisión importante, resume en una frase lo que les costará a tus nietos. El Canon propone mirar al menos cien años hacia delante e invita a imaginar mil, diez mil o incluso un millón de años. Prueba a llevar una «lista de semillas» con las iniciativas que darán fruto cuando ya no estés.
+### 2.3. Piensa en el futuro lejano
+
+¿Cuánto les costará a nuestros nietos el ahorro de hoy? Si los efectos son duraderos, [mira al menos 100 años hacia adelante](/es/modules/0-canon/#canon-future). Anota qué vale la pena empezar aunque no llegues a ver el resultado.
 
 ### 2.4. Preserva y amplía la conciencia
 
@@ -80,8 +82,6 @@ Puede equivocarse al suponer que el detenido conoce la respuesta y que dará la 
 Este apartado aborda la dimensión ética de las decisiones. Para la atención médica, acude a un profesional sanitario. Si tienes dudas jurídicas, consulta a un abogado de tu país.
 
 ### 5.1. La pena de muerte
-
-La Espiral rechaza la pena de muerte.
 
 - Una condena por sí sola no demuestra que exista una amenaza directa e inminente contra la vida. Ejecutar al condenado infringe la primera prohibición.
 - Los tribunales pueden equivocarse. Una vez ejecutada la sentencia de muerte, resulta imposible reparar el error.
@@ -130,14 +130,14 @@ Recuerda una acción que una persona calificó de valiente y otra de imprudente.
 
 - Mantengo los compromisos del Simpatizante. La práctica básica sigue siendo voluntaria.
 - Expresé las Palabras de elección por voluntad propia y de una forma accesible para mí. Comprendo mi responsabilidad ante la comunidad.
-- Practico las virtudes y participo en la Asamblea de la Razón.
-- Evito las promesas vacías y procuro cumplir mi palabra.
+- Aprendo a distinguir el valor de la temeridad. Si quiero, llevo un ejemplo a la Asamblea de la Razón.
+- Solo prometo lo que puedo hacer y me esfuerzo por cumplir mi palabra. Si no puedo cubrir el turno prometido, aviso de inmediato y ayudo a buscar un relevo.
 - No me valgo de mi pertenencia a la Espiral para obtener poder o beneficios personales.
 
 ### Practicante
 
 - Mantengo los compromisos del Seguidor. Solo asumo cuatro compromisos adicionales en el ingreso intensivo de 48 horas. Puedo renunciar a ellos y seguir siendo Seguidor.
-- Practico una hora diaria, hago una pausa digital al mes, participo en un retiro anual y enseño a una persona que empieza.
+- Practico al menos una hora al día y hago una pausa digital al mes. Cada año participo en un retiro y ayudo al menos a una persona nueva a aprender las prácticas.
 - No exijo trato especial ni impongo mi camino a quien aprende conmigo. El distintivo de Practicante no me da poder sobre los demás.
 
 ## Sección 8. Consecuencias y procedimiento de expulsión
@@ -152,11 +152,11 @@ Recuerda una acción que una persona calificó de valiente y otra de imprudente.
 | 3 | Falta grave que no infringe ninguna de las tres prohibiciones del Canon | Sabotear proyectos comunes, calumniar | Separación de los grupos de trabajo y suspensión del voto durante un año. Puede haber un Círculo de reconciliación si todas las partes consienten |
 | 4 | Infracción de una de las tres prohibiciones | Matar intencionadamente fuera de la excepción del apartado 3.1, torturar o esclavizar | Proteger y avisar de inmediato a las autoridades encargadas de hacer cumplir la ley según el apartado 9 del módulo 5. Expulsión inmediata al confirmarse la infracción según el apartado 8.2 |
 
-En los niveles 0 a 3, las medidas se eligen tras examinar cada caso. Nadie puede ser obligado a disculparse ni a reconciliarse. Si se suspende el derecho a voto, la decisión debe indicar el plazo, de uno a tres meses en el nivel 2 y de un año en el nivel 3. La persona conserva el derecho a ser oída, defenderse, presentar quejas y recurrir la suspensión.
+En los niveles 0 a 3, elige la medida tras examinar el caso. Disculparse y reconciliarse son actos voluntarios. En los niveles 2 y 3 se puede suspender el voto. Indica en la decisión el plazo según la tabla. La persona conserva el derecho a ser oída, defenderse, presentar quejas y recurrir la suspensión.
 
 ### 8.2. Cómo se decide una expulsión
 
-Cualquiera puede avisar al consejo. Ante una infracción o un intento de infringir una prohibición, protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley según el apartado 9 del módulo 5, sin esperar una votación. Si todas las vías disponibles suponen un riesgo concreto de tortura o represalias violentas, sigue el apartado 9.3 de ese módulo.
+Cualquiera puede avisar al consejo. Si hay datos fiables de infracción de una prohibición o tentativa, [protege de inmediato a las personas y avisa a la vez a las autoridades encargadas de hacer cumplir la ley y al consejo](/es/modules/0-canon/#canon-report). No esperes la votación. Si todas las vías implican riesgo de tortura o represalias violentas, sigue la sección 9.3 del módulo 5.
 
 Ante una posible infracción de nivel 4, el consejo se reúne en las 24 horas siguientes al aviso. Si persisten dudas o una recusación impide decidir, la asamblea general se reúne en los tres días siguientes a la reunión del consejo. Para confirmar que ese miembro infringió la prohibición se requiere el voto de al menos dos tercios de los miembros del consejo o de dos tercios de los presentes en la asamblea con derecho a voto en el caso. La expulsión surte efecto inmediato al confirmarse la infracción. La queja por sí sola no la prueba. El miembro tiene derecho a defenderse y a recurrir. La [sección 8 del módulo 5](/es/modules/5-conflicts/) detalla los procedimientos para los niveles 3 y 4.
 
@@ -164,11 +164,13 @@ Ante una posible infracción de nivel 4, el consejo se reúne en las 24 horas si
 
 ### Si ejerces la mentoría
 
-No uses tu autoridad en beneficio propio, no entables relaciones íntimas con las personas a las que orientas ni les exijas gratitud. Explica de antemano cuándo es obligatorio informar (módulo 5, apartado 9). En los demás casos, no compartas lo que te confíen sin permiso. Revisa periódicamente los casos difíciles en sesiones de supervisión y cuida tu carga de trabajo (módulo 9).
+No uses tu autoridad en beneficio propio, no entables relaciones íntimas con las personas a las que orientas ni les exijas gratitud. Explica de antemano cuándo es obligatorio informar (módulo 5, apartado 9). En los demás casos, no compartas lo que te confíen sin permiso.
+Revisa periódicamente los casos difíciles en sesiones de supervisión y cuida tu carga de trabajo (módulo 9).
 
 ### Si coordinas la comunidad
 
-Rinde cuentas del dinero, evita el favoritismo y atiende las quejas. Presenta un informe cada trimestre y entrega la función a otra persona al cabo de un año (módulo 4).
+Rinde cuentas del dinero, evita el favoritismo y atiende las quejas.
+Presenta un informe cada trimestre y entrega la función a otra persona al cabo de un año (módulo 4).
 
 ### Si trabajas en el servicio público
 
@@ -180,13 +182,13 @@ Rechaza las órdenes criminales. No uses tu cargo en beneficio propio ni encubra
 
 1. **Prohibiciones.** Descarta toda acción que infrinja alguna de ellas.
 2. **Principios.** ¿Cuál de los cuatro principios respalda la decisión? ¿Cuál te hace dudar?
-3. **Plazo.** Imagina las consecuencias dentro de cien años. ¿Quién asumirá el costo?
+3. **Plazo.** ¿Quién asume hoy los costes? Si los efectos duran, ¿qué quedará dentro de 100 años y después? ¿Cuándo comprobaremos los primeros resultados?
 4. **Poder.** Si alguien depende de ti o piensas usar la fuerza, vuelve a la sección 3.
 5. **Pausa y consulta.** Si hay tiempo, espera un día y habla con un mentor. Anota en una línea la fecha, la decisión y la razón principal. No demores la ayuda urgente.
 
 ### 10.2. Autoevaluación semanal
 
-Una vez por semana, por ejemplo el domingo por la noche, marca las afirmaciones que reflejen lo que hiciste.
+Si quieres, revisa una decisión por semana. ¿Qué hiciste? ¿Qué habría notado la persona afectada? Puedes guardarte las respuestas.
 
 - [ ] Respeté las tres prohibiciones.
 - [ ] Aprendí algo.
@@ -200,17 +202,11 @@ Elige algo que quieras hacer la próxima semana. Si infringiste una prohibición
 
 ## Sección 11. Módulos relacionados
 
-- Módulo 0, Canon. Lectura previa necesaria sobre las prohibiciones y los principios.
-- Módulo 3, Prácticas y rituales. Cómo ejercitar las virtudes.
-- Módulo 5, Resolución de conflictos. Los Círculos de reconciliación.
-- Módulo 7, Economía. La ética en las relaciones económicas.
-- Módulo 9, Psicología y salud. Culpa, conciencia y perdón.
-- Módulo 10, Educación y mentoría. Cómo enseñar ética a niños y adultos.
-- Módulo 11, Síntesis global. Diferencias culturales en la ética, ubuntu y confucianismo.
+Si hay un conflicto por los turnos, pregunta [quién se comprometió](/es/modules/0-canon/#canon-duties). Si las sustituciones son habituales, [revisa la carga](/es/modules/9-psychology/). Si alguien tuvo pérdidas, [habla de cómo repararlas](/es/modules/5-conflicts/). Trata aparte [el pago y la ayuda del fondo común](/es/modules/7-economy/).
 
 ## Sección 12. Cuando hay poco tiempo
 
-Descarta primero las acciones que infrinjan las prohibiciones. Comprueba los límites de tu autoridad, sopesa las consecuencias y actúa. Anota tus razones cuando tengas tiempo. La Asamblea de la Razón puede debatir las posturas de la sección 5. Una votación local no modifica el Canon.
+No llega el relevo y hay gente esperando en la puerta. Comprueba que nadie corre peligro. Descarta las acciones prohibidas. ¿Qué puedes hacer ahora dentro de tus atribuciones y a quién ayudará? No prometas en nombre de quien falta. En cuanto puedas, anota la decisión y los motivos. Los casos de la sección 5 pueden debatirse en la Asamblea de la Razón. [Ninguna mayoría puede anular una prohibición](/es/modules/0-canon/#canon-majority).
 
 ## Preguntas frecuentes
 
@@ -236,6 +232,4 @@ Deja de causar daño, protege a las personas y avisa de inmediato según el apar
 
 ### 6. ¿Debo informar de que otro miembro ha infringido una prohibición?
 
-Sí. Protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley según el apartado 9 del módulo 5. Informa al consejo al mismo tiempo según el apartado 8. No tienes que reunirte con la persona denunciada para dar ese paso.
-
-*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye un enlace a la colección completa de módulos.*
+Sí. Sigue la sección 8.2. No necesitas reunirte con la persona denunciada.

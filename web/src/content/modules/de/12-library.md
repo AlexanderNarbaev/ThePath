@@ -3,14 +3,14 @@ lang: de
 module_number: 12
 title: Bibliothek der Spirale
 subtitle: Kommentiertes Literaturverzeichnis
-version: '1.1'
+version: "3.0"
 ---
 
 ## Wo man anfangen kann
 
-Wer hat in der Werkstatt das Sagen? Lies dazu Elinor Ostroms *Governing the Commons*. Wie weit darf die Mehrheit für alle entscheiden? Dazu lohnt sich ein Blick in Tocquevilles Werk. Beide Bücher stehen in Abschnitt 2.
+In der Werkstatt teilen sich alle eine Maschine. Die Mehrheit beschließt, um sechs zu schließen. Zwei Mitglieder arbeiten bis sieben. Was gehört ihnen jetzt noch zu gleichen Teilen? Lies Ostrom über Gemeingüter und Tocqueville über die Macht der Mehrheit (Abschnitt 2). Vergleiche ihre Argumente mit den [Grenzen der Mehrheit](/de/modules/0-canon/#canon-majority) im Kanon.
 
-Die Autoren sind sich untereinander und mit der Spirale keineswegs einig. Die Modulnummern am Ende der Einträge verweisen auf passende Diskussionsthemen. Abschnitt 20 bietet drei Lesewege.
+Die Autoren sind sich untereinander und mit der Spirale uneins. Die Zahlen hinter den Einträgen verweisen auf Module. Abschnitt 20 schlägt drei Lesewege vor.
 
 **Wie man ein starkes Argument prüft**
 
@@ -50,7 +50,7 @@ Achte in Suworows „Die Wissenschaft vom Siegen“ auf die Forderung, die eigen
 
 - **Jürgen Habermas. Faktizität und Geltung**. Eine Diskurstheorie des Rechts und der Demokratie. Sie hilft, Bürgerversammlungen und deliberative Demokratie zu begründen. *Module 8, 11.*
 
-- **Elinor Ostrom. Governing the Commons: The Evolution of Institutions for Collective Action**. Wie Gemeinschaften ihre gemeinsamen Ressourcen ohne Privatisierung und staatliche Kontrolle verwalten. *Module 7, 8.*
+- **Elinor Ostrom. Governing the Commons: The Evolution of Institutions for Collective Action**. Wie regeln die Nutzer einer gemeinsamen Ressource selbst den Zugang? Wer bekommt den Werkstattschlüssel? *Module 7, 8.*
 
 - **Gabriel Almond, Sidney Verba. The Civic Culture**. Eine Studie über politische Einstellungen und Werte, die zu einer stabilen Demokratie beitragen. *Module 8, 10.*
 
@@ -118,7 +118,7 @@ Achte in Suworows „Die Wissenschaft vom Siegen“ auf die Forderung, die eigen
 
 ## Abschnitt 8. Kooperation, Soziokratie und Selbstverwaltung
 
-- **Robert Axelrod. Die Evolution der Kooperation**. Ein Klassiker der Spieltheorie über die Entstehung von Kooperation im wiederholten Gefangenendilemma. *Modul 8.*
+- **Robert Axelrod. Die Evolution der Kooperation**. Wie entsteht Kooperation im wiederholten Gefangenendilemma? Prüfe das [Gegenbeispiel in Kapitel 4](/de/treatise/#objection-4). Wer leidet, wenn Unterdrücker gut zusammenarbeiten? *Modul 8.*
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. Wie eine Gruppe entscheidet, wenn keine begründeten Einwände vorliegen. *Modul 8.*
 
@@ -250,13 +250,13 @@ Achte in Suworows „Die Wissenschaft vom Siegen“ auf die Forderung, die eigen
 
 ## Abschnitt 20. Drei Lesewege
 
-**Die Grundtexte in einem Monat.** Nimm dir pro Woche ein Buch vor. Beginne mit der „Nikomachischen Ethik“ von Aristoteles und lies dann Frankls „Man’s Search for Meaning“. Widme die dritte und vierte Woche Ostroms „Governing the Commons“ und Axelrods „Die Evolution der Kooperation“.
+**Vier Wochen über Zusammenarbeit.** Ein Buch pro Woche. Lies Aristoteles’ „Nikomachische Ethik“ und Frankls „Man’s Search for Meaning“ mit der Frage, was unter schwierigen Umständen in deiner Hand liegt. Kehre mit Ostroms „Governing the Commons“ und Axelrods „Die Evolution der Kooperation“ zur Werkstatt zurück. Was würde ein Schichttausch lösen, was bliebe offen?
 
-**Für Mentoren.** Lies Rosenberg über Kommunikation, Zehr über wiederherstellende Gerechtigkeit und van der Kolk über Trauma. Schließe mit Freires „Pädagogik der Unterdrückten“ ab. Besprecht nach jedem Buch auf der Versammlung der Vernunft ein für den Unterricht erfundenes Fallbeispiel.
+**Für Mentoren.** Lies Rosenberg über Kommunikation, Zehr über wiederherstellende Gerechtigkeit und van der Kolk über Trauma. Schließe mit Freires „Pädagogik der Unterdrückten“ ab. Besprecht nach jedem Buch auf der Versammlung der Vernunft ein für den Unterricht erfundenes Fallbeispiel. Nehmt [den Fall mit dem privaten Zettel](/de/modules/10-education/). Wer entscheidet, ob das Kind die Lehrkraft trifft?
 
-**Für Menschen in staatlicher Verantwortung.** Beginne mit Walzer über die Grenzen der Gewalt und Rawls über Gerechtigkeit. Vergleiche anschließend Arendts Sicht auf den Machtmissbrauch mit Ostroms Untersuchung zur Selbstverwaltung.
+**Für Menschen in staatlicher Verantwortung.** Beginne mit Walzer über die Grenzen der Gewalt und Rawls über Gerechtigkeit. Vergleiche anschließend Arendts Sicht auf den Machtmissbrauch mit Ostroms Untersuchung zur Selbstverwaltung. Wer kann die Ausführung eines Befehls stoppen? Vergleiche deine Antwort mit [Abschnitt 8 des Kanons](/de/modules/0-canon/#canon-state).
 
-Notiere vor dem Treffen einen Gedanken, dem du widersprichst, und die Seite, auf der er steht.
+Bring eine Seite mit, der du widersprichst. Lass dein Gegenüber die Position des Autors verteidigen. Tauscht die Rollen und schreibt auf, was die Regel für den Schlüssel aus eurer jeweiligen Sicht jetzt leisten muss.
 
 ## Häufig gestellte Fragen (FAQ)
 
@@ -271,5 +271,3 @@ Wähle eine Frage aus deiner Praxis. Für ein Gespräch über die Folgen der Dat
 ### 3. „Sind auch Denker außerhalb der westlichen Tradition vertreten?“
 
 Die Abschnitte 12–16 behandeln indigenes Wissen sowie Autoren aus Afrika, Asien, Russland und Lateinamerika. Lies Sen und Tutu nebeneinander. Was versteht jeder der beiden unter Gerechtigkeit, nachdem jemand einen Schaden erlitten hat?
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

@@ -3,20 +3,12 @@ lang: de
 module_number: 11
 title: Globale Synthese
 subtitle: Dialog der Zivilisationen, Ubuntu und Sobornost
-version: '1.1'
+version: "3.0"
 ---
 
 ## Ein Fluss, zwei Karten
 
 Stell dir vor, Menschen aus zwei Ländern erstellen gemeinsam eine Karte der Laichplätze an ihrem Grenzfluss. Das Forschungsteam will die Daten veröffentlichen, damit Kollegen die Ergebnisse überprüfen können. Die Fischer befürchten, dass genaue Koordinaten Wilderer anlocken. Beide Seiten brauchen die Karte. Der Streit beginnt mit der Frage, wer sie sehen darf.
-
-### Verwandte Module
-
-- Modul 0 (Kanon) legt fest, was den Teilnehmern der Spirale erlaubt ist.
-- Modul 5 (Konflikte) - Versöhnungskreise als Modell des Dialogs.
-- Modul 6 (Technologien und Ethik) – digitaler Kolonialismus, Datensouveränität.
-- Modul 8 (Politik) – Subsidiarität, Bürgerversammlungen, der Ethische Staat.
-- Modul 13 (Zivilisationsplattform) - internationale Beziehungen, der Zukunftsrat.
 
 ## Abschnitt 1. Von Universalismus und Abschottung zum Dialog der Zivilisationen
 
@@ -35,9 +27,7 @@ Eine Seite kann die eigenen Regeln von vornherein für alle verbindlich erkläre
 
 ### 2.1. Ubuntu
 
-Der Zulu-Satz „Umuntu ngumuntu ngabantu“ wird oft mit „Ein Mensch wird durch andere Menschen zum Menschen“ übersetzt. Der Spirale steht ein Gedanke aus der südafrikanischen Ubuntu-Tradition nahe. Wenn ich einen anderen Menschen demütige, mindere ich meine eigene Menschlichkeit.
-
-In Verhandlungen legt das die Frage nahe, wer den Preis für eine Entscheidung zahlt. Im Streit über Sanktionen etwa sollten Menschen zu Wort kommen, deren Versorgung mit Medikamenten ins Stocken geraten könnte.
+Der Zulu-Satz „Umuntu ngumuntu ngabantu“ wird oft mit „Ein Mensch wird durch andere Menschen zum Menschen“ übersetzt. Der Spirale steht ein Gedanke aus der südafrikanischen Ubuntu-Tradition nahe. Wenn ich einen anderen Menschen demütige, mindere ich meine eigene Menschlichkeit. In Verhandlungen legt das die Frage nahe, wer den Preis für eine Entscheidung zahlt. Im Streit über Sanktionen etwa sollten Menschen zu Wort kommen, deren Versorgung mit Medikamenten ins Stocken geraten könnte.
 
 ### 2.2. Sobornost
 
@@ -51,13 +41,11 @@ Der Vertreter der Fischer ist bereit, den Vertrag zu unterzeichnen. Eine Familie
 
 ### 3.1. Two-Eyed Seeing
 
-Albert Marshall, ein Ältester der Mi’kmaq, erklärte das Prinzip *Etuaptmumk* (Two-Eyed Seeing) mit dem Bild zweier Augen. Das eine erkennt die Stärken des Wissens indigener Völker. Das andere stützt sich auf die Stärken westlicher Erkenntnisweisen. Gemeinsam können sie dem Wohl aller dienen.
-
-Am Fluss könnte das so aussehen. Die Forschenden zeigen, wo und wann sie Proben genommen haben. Die Fischer beschreiben, wie sich das Flussbett über die Jahre verlagert hat. Weichen die Angaben voneinander ab, prüft, ob von derselben Jahreszeit und demselben Flussarm die Rede war.
+Albert Marshall, ein Ältester der Mi’kmaq, erklärte das Prinzip *Etuaptmumk* (Two-Eyed Seeing) mit dem Bild zweier Augen. Das eine erkennt die Stärken des Wissens indigener Völker. Das andere stützt sich auf die Stärken westlicher Erkenntnisweisen. Gemeinsam können sie dem Wohl aller dienen. Am Fluss könnte das so aussehen. Die Forschenden zeigen, wo und wann sie Proben genommen haben. Die Fischer beschreiben, wie sich das Flussbett über die Jahre verlagert hat. Weichen die Angaben voneinander ab, prüft, ob von derselben Jahreszeit und demselben Flussarm die Rede war.
 
 ### 3.2. Wissen zwischen Staaten verflechten (Braiding)
 
-Wer Wissen miteinander verflechtet, entscheidet gemeinsam, wie sich verschiedene Quellen vergleichen lassen und welche Schlüsse aus jeder einzelnen gezogen werden können.
+Klärt gemeinsam, welche Schlüsse jede Quelle zulässt. Ein Fischer kann euch sagen, wo sich die nächste Probe lohnt. Das Ergebnis allein berechtigt euch nicht, den Fangplatz öffentlich zu machen.
 
 | Schritt | Vorgehen |
 |-------|---------|
@@ -72,7 +60,7 @@ Wer Wissen miteinander verflechtet, entscheidet gemeinsam, wie sich verschiedene
 ### 3.3. Verbotene Praktiken
 
 - Wissen anderer ohne Einwilligung und faire Bezahlung nutzen.
-- Ergebnisse ohne gemeinsame Urheberschaft veröffentlichen.
+- Gemeinsame Arbeit als eigene ausgeben oder Mitwirkende ohne ihre Einwilligung namentlich nennen.
 - Die Methode einer Seite als die einzig wissenschaftliche durchsetzen.
 
 ## Abschnitt 4. Der Vorschlag der Spirale für einen Rat der Zivilisationen bei den Vereinten Nationen
@@ -81,7 +69,7 @@ In einem Land können Völker mit unterschiedlichen Ansichten über denselben Fl
 
 ### 4.1. Status und Mitgliedschaft
 
-- **Status.** Der Rat berät die UN-Generalversammlung. Er darf Resolutionen des Sicherheitsrats ethisch bewerten und öffentlich darüber berichten. Ein Vetorecht hat er nicht.
+- **Status.** Der Rat könnte die Generalversammlung zu ethischen Fragen beraten und seine Stellungnahme samt Einwänden der Minderheit veröffentlichen.
 - **Zusammensetzung.** Die Teilnehmer legen gemeinsam fest, wie Regionen, kulturelle und religiöse Traditionen und indigene Völker vertreten werden. Niemand kann allein für alle Völker eines Kontinents sprechen.
 - **Auswahl.** Netzwerke aus Universitäten, Kultureinrichtungen und anerkannten geistlichen Persönlichkeiten der Region schlagen Vertreter vor. Diese dürfen keine Staatsbeamten sein.
 
@@ -94,14 +82,16 @@ In einem Land können Völker mit unterschiedlichen Ansichten über denselben Fl
 
 ### 4.3. Grenzen
 
-Der Rat gibt Empfehlungen und veröffentlicht Stellungnahmen. Er darf weder den Einsatz von Gewalt genehmigen noch Beschlüsse des Sicherheitsrats mit einem Veto blockieren oder die Parteien zu einer Einigung zwingen.
+Selbst bei Einstimmigkeit dürfte der Rat weder Gewaltanwendung genehmigen noch ein Veto gegen einen Beschluss des Sicherheitsrats einlegen oder die Parteien zur Einigung zwingen.
 
 ## Abschnitt 5. Verfahren zum Zusammenführen von Wissen zwischen Staaten
 
 Diese Protokolle können beim Abschluss von bilateralen und multilateralen Abkommen in den Bereichen Wissenschaft, Ökologie, Technologie und Kultur verwendet werden.
 
 ### Protokoll 1. Historische Ungerechtigkeit anerkennen
+
 Vor Beginn eines Projekts erkennen die Parteien drei Punkte öffentlich an.
+
 - Was in der Geschichte ihrer Beziehungen an Kolonialismus, Völkermord, Sklaverei und kultureller Unterdrückung geschehen ist.
 - Wie ungleich Mittel und Macht heute verteilt sind.
 - Ihre Verpflichtung, eine gegenwärtige Vormachtstellung nicht zu nutzen, um anderen Entscheidungen aufzuzwingen.
@@ -112,14 +102,17 @@ Vor Beginn eines Projekts erkennen die Parteien drei Punkte öffentlich an.
 - Besprecht, welche Aussagen sich überprüfen lassen und was unbekannt bleibt. Gleiches Mitspracherecht garantiert nicht, dass alle Angaben gleich genau sind.
 
 ### Protokoll 3. Ergebnisse zusammenführen
+
 - Die Ergebnisse werden in den Sprachen aller Parteien veröffentlicht.
 - Die Teilnehmer können ihre Erkenntnisse in Form von Artikeln, mündlichen Berichten, Karten, Zeremonien oder Videotagebüchern teilen.
-- Miturheberschaft und Miteigentum an geistigem Eigentum.
+- Haltet gemeinsame Urheberschaft und Rechte am geistigen Eigentum fest. Fragt, wer namentlich genannt werden möchte und wer nur die Gemeinschaft nennen lassen will.
 
 ### Protokoll 4. Recht auf Ausstieg und Widerruf der Datennutzung
+
 Vereinbart vor der Datenerhebung, wie Beteiligte aus dem Projekt aussteigen und die Erlaubnis zur weiteren Nutzung ihrer Materialien widerrufen können. Legt fest, wer Arbeitskopien löscht und wen diese Person benachrichtigt. Eine bereits veröffentlichte Karte können andere kopieren. Deshalb lässt sich kein vollständiger Rückruf aller Kopien versprechen.
 
 ### Protokoll 5. Machtverhältnisse regelmäßig hinterfragen
+
 Besprecht alle 6–12 Monate offen, ob im Projekt alte Hierarchien wiederkehren oder die Stimmen weniger einflussreicher Menschen übergangen werden.
 
 ## Abschnitt 6. Ein Treffen organisieren
@@ -146,13 +139,15 @@ Vor dem Beginn eines Projekts mit mehreren Kulturen oder Staaten
 
 ## Abschnitt 8. Eine mögliche Einigung über die Flusskarte
 
-Auf der öffentlichen Karte markieren die Teilnehmer schutzbedürftige Flussabschnitte ohne genaue Koordinaten. Die zweite Karte bewahren sie zu den Bedingungen auf, die die Inhaber der Daten vereinbart haben. Wer die Angaben prüfen möchte, kann für eine konkrete Aufgabe Zugang beantragen. Hat jemand der Weitergabe seiner Aufzeichnungen nicht zugestimmt, kommen sie in keine der beiden Fassungen. Stimmt ein Fischer zu, seine Familie aber nicht, lasst den Fangplatz auf beiden Karten weg, bis geklärt ist, wer die Erlaubnis erteilen darf. Vor einer Verschmutzung des Flusses müsst ihr sofort warnen.
+**Öffentliche Karte.** Markiert schutzbedürftige Abschnitte. Entfernt die Koordinaten und prüft, ob eine Bildunterschrift den Fangplatz verrät.
+
+**Karte zur Überprüfung.** Die Rechteinhaber legen die Aufbewahrungsbedingungen fest. Wer die Daten prüft, beantragt Zugang für eine bestimmte Aufgabe. Ohne Zustimmung zur Weitergabe erscheint ein Eintrag auf keiner Karte. Stimmt der Fischer zu, seine Familie aber nicht, lasst den Ort auf beiden Karten aus, bis das Recht zur Freigabe geklärt ist. Warnt sofort vor Verschmutzung, ohne den Fangplatz preiszugeben.
 
 ## Häufig gestellte Fragen (FAQ)
 
 ### 1. „Versucht die Spirale, anderen Kulturen westliche Werte aufzuzwingen?“
 
-Diese Gefahr besteht, wenn die Organisatoren von allen verlangen, die Sprache und die Schlussfolgerungen der Spirale von vornherein zu übernehmen. Die Beteiligten können sich auf den Schutz des Flusses einigen, auch wenn sie unterschiedliche Vorstellungen vom Bewusstsein haben. Für die Anhänger der Spirale bleiben die drei Verbote verbindlich.
+Prüft es an der Karte. Konnte die Fischerfamilie die Bedingungen der Veröffentlichung mitgestalten, oder wurde ihr nur ein fertiger Beschluss übersetzt? Man kann den Fluss schützen, ohne die Auffassung der Spirale vom Bewusstsein zu teilen. Ihre Mitglieder bleiben an die drei Verbote gebunden.
 
 ### 2. „Wie lassen sich Ubuntu und Sobornost mit individueller Freiheit vereinbaren?“
 
@@ -160,10 +155,8 @@ Die Spirale schlägt eine praktische Probe vor. Kann ein Mensch dem Vertreter se
 
 ### 3. „Wie gehen wir mit kulturellen Praktiken um, die den Verboten der Spirale widersprechen?“
 
-Tradition rechtfertigt keinen Verstoß gegen die Verbote. Folter und Versklavung sind ausnahmslos verboten. Eine vorsätzliche Tötung ist nur zulässig, um das eigene Leben oder das eines anderen vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Bedrohung zu schützen. Jeder Einsatz tödlicher Gewalt muss im Nachhinein öffentlich überprüft werden. Schützt gefährdete Menschen, ohne auf allgemeine Zustimmung zu warten. Beteiligt die Betroffenen an der Diskussion über Veränderungen, wenn sie es wünschen und gefahrlos sprechen können.
+[Tradition rechtfertigt keinen Verstoß gegen die Verbote](/de/modules/0-canon/#canon-limits). Folter und Versklavung sind ausnahmslos verboten. Eine vorsätzliche Tötung ist nur zulässig, um das eigene Leben oder das eines anderen vor einer direkten, unmittelbar bevorstehenden und nachgewiesenen Bedrohung zu schützen. Jeder Einsatz tödlicher Gewalt muss im Nachhinein öffentlich überprüft werden. Schützt gefährdete Menschen, ohne auf allgemeine Zustimmung zu warten. Beteiligt die Betroffenen an der Diskussion über Veränderungen, wenn sie es wünschen und gefahrlos sprechen können.
 
 ### 4. „Ist ein Rat der Zivilisationen bei den Vereinten Nationen nicht utopisch?“
 
 Die Vereinten Nationen haben Erfahrung mit beratenden Gremien. Das Ständige Forum für indigene Angelegenheiten etwa berät den Wirtschafts- und Sozialrat der UN. Für den hier vorgeschlagenen Rat bleibt eine Frage offen. Wie lassen sich Vertreter wählen und abberufen, wenn innerhalb einer Tradition keine Einigkeit besteht?
-
-*Dieser Text gehört zur „Spirale des Bewusstseins“. Wenn du ihn weitergibst, verlinke bitte die vollständige Sammlung der Module.*

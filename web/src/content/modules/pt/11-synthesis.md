@@ -3,20 +3,12 @@ lang: pt
 module_number: 11
 title: Síntese global
 subtitle: Diálogo entre civilizações, Ubuntu e sobornost
-version: '1.1'
+version: "3.0"
 ---
 
 ## Um rio, dois mapas
 
 Imagine que os moradores de dois países façam juntos um mapa das áreas de desova em um rio na fronteira. Os pesquisadores querem abrir os dados para que os colegas possam conferir as conclusões. Os pescadores temem que as coordenadas exatas atraiam quem pratica pesca ilegal. Ambos os grupos precisam do mapa. A disputa começa quando se discute quem poderá vê-lo.
-
-### Módulos relacionados
-
-- O Módulo 0 (Cânone) estabelece limites éticos para os participantes da Espiral.
-- Módulo 5 (Conflitos) - Círculos de Reconciliação como modelo de diálogo.
-- Módulo 6 (Tecnologia e Ética) - colonialismo digital, soberania de dados.
-- Módulo 8 (Política) — subsidiariedade, assembleias cidadãs e Estado Ético.
-- Módulo 13 (Plataforma civilizacional) — relações internacionais e Conselho do Futuro.
 
 ## Seção 1. Do universalismo e do isolamento ao diálogo entre civilizações
 
@@ -35,9 +27,7 @@ Uma parte pode decidir de antemão que suas regras valem para todos. Nesse caso,
 
 ### 2.1. Ubuntu
 
-A frase em zulu “Umuntu ngumuntu ngabantu” costuma ser traduzida como “Uma pessoa se torna pessoa por meio de outras pessoas”. Na tradição sul-africana do Ubuntu, a Espiral se reconhece na ideia de que, ao humilhar outra pessoa, diminuo a minha própria humanidade.
-
-Nas negociações, isso nos leva a perguntar quem vai arcar com os custos da decisão. Num debate sobre sanções, por exemplo, vale ouvir quem pode sofrer com a interrupção do fornecimento de medicamentos.
+A frase em zulu “Umuntu ngumuntu ngabantu” costuma ser traduzida como “Uma pessoa se torna pessoa por meio de outras pessoas”. Na tradição sul-africana do Ubuntu, a Espiral se reconhece na ideia de que, ao humilhar outra pessoa, diminuo a minha própria humanidade. Nas negociações, isso nos leva a perguntar quem vai arcar com os custos da decisão. Num debate sobre sanções, por exemplo, vale ouvir quem pode sofrer com a interrupção do fornecimento de medicamentos.
 
 ### 2.2. Sobornost
 
@@ -51,13 +41,11 @@ O representante dos pescadores está pronto para assinar o acordo. Uma família 
 
 ### 3.1. Two-Eyed Seeing
 
-Albert Marshall, ancião do povo Mi’kmaq, explicava o princípio *Etuaptmumk* (Two-Eyed Seeing) pela imagem de dois olhos. Um reconhece os pontos fortes dos saberes indígenas. O outro se apoia nos pontos fortes das formas ocidentais de conhecer. Juntos, podem servir ao bem comum.
-
-No rio, podemos aplicar a ideia assim. Os pesquisadores mostram onde e quando coletaram amostras. Os pescadores contam como o leito mudou ao longo dos anos. Se houver divergências, verifiquem se as informações se referem à mesma estação do ano e ao mesmo braço do rio.
+Albert Marshall, ancião do povo Mi’kmaq, explicava o princípio *Etuaptmumk* (Two-Eyed Seeing) pela imagem de dois olhos. Um reconhece os pontos fortes dos saberes indígenas. O outro se apoia nos pontos fortes das formas ocidentais de conhecer. Juntos, podem servir ao bem comum. No rio, podemos aplicar a ideia assim. Os pesquisadores mostram onde e quando coletaram amostras. Os pescadores contam como o leito mudou ao longo dos anos. Se houver divergências, verifiquem se as informações se referem à mesma estação do ano e ao mesmo braço do rio.
 
 ### 3.2. Entrelaçamento de saberes (Braiding) entre países
 
-Entrelaçar saberes significa decidir em conjunto como comparar fontes diferentes e o que se pode concluir a partir de cada uma delas.
+Decidam juntos o que é possível concluir de cada fonte. O relato de um pescador pode indicar onde colher a próxima amostra. O resultado por si só não dá o direito de divulgar o local de pesca.
 
 | Etapa | Ações |
 |-------|---------|
@@ -72,7 +60,7 @@ Entrelaçar saberes significa decidir em conjunto como comparar fontes diferente
 ### 3.3. Práticas proibidas
 
 - Extração de conhecimento sem consentimento e sem justa compensação.
-- Publicação de resultados sem coautoria.
+- Tomar para si todo o crédito por um trabalho conjunto ou divulgar o nome de um coautor sem consentimento.
 - Imposição da metodologia de um lado como a única "científica".
 
 ## Seção 4. A proposta da Espiral de criar um Conselho de Civilizações junto à ONU
@@ -81,7 +69,7 @@ Num só país podem viver povos com visões diferentes sobre o rio que compartil
 
 ### 4.1. Natureza e composição
 
-- **Natureza.** Órgão consultivo ligado à Assembleia Geral. Pode fazer avaliações éticas e publicar relatórios. Não tem poder de veto sobre as resoluções do Conselho de Segurança.
+- **Caráter consultivo.** O Conselho poderia apresentar à Assembleia Geral um parecer ético sobre os projetos e publicá-lo com as objeções da minoria.
 - **Composição.** Os participantes definem juntos a representação das regiões, das tradições culturais e religiosas e dos povos indígenas. Uma única pessoa não pode falar em nome de todos os povos de um continente.
 - **Critérios de representação.** Redes de universidades, instituições culturais e líderes espirituais reconhecidos na região indicam os representantes. Eles não podem ser funcionários do Estado.
 
@@ -94,14 +82,16 @@ Num só país podem viver povos com visões diferentes sobre o rio que compartil
 
 ### 4.3. Limites
 
-O Conselho faz recomendações e publica pareceres. Não pode autorizar o uso da força, vetar decisões do Conselho de Segurança ou obrigar as partes a chegar a um acordo.
+Nem mesmo um parecer unânime daria ao Conselho o poder de autorizar o uso da força, vetar uma decisão do Conselho de Segurança ou impor um acordo às partes.
 
 ## Seção 5. Protocolos para a síntese de conhecimentos entre países
 
 Estes protocolos podem ser utilizados na conclusão de acordos bilaterais e multilaterais em matéria de ciência, ecologia, tecnologia e cultura.
 
 ### Protocolo 1: Reconhecer a injustiça histórica
+
 Antes de iniciar qualquer projeto, as partes reconhecem publicamente:
+
 - Os fatos do colonialismo, genocídio, escravidão e supressão cultural na história de suas relações.
 - A assimetria de recursos e poder no presente.
 - A obrigação de não usar o domínio atual para impor decisões.
@@ -112,14 +102,17 @@ Antes de iniciar qualquer projeto, as partes reconhecem publicamente:
 - Discutam quais afirmações podem ser verificadas e o que continua desconhecido. O mesmo direito à palavra não garante que todas as informações sejam igualmente precisas.
 
 ### Protocolo 3. Entrelaçamento dos resultados
+
 - Os resultados são publicados nos idiomas de todas as partes.
 - Os participantes podem compartilhar as descobertas através de artigos, relatórios orais, mapas, cerimônias ou diários em vídeo.
-- As partes compartilham a autoria e os direitos de propriedade intelectual.
+- Registrem a coautoria e a titularidade compartilhada da propriedade intelectual. Perguntem quem quer assinar com o próprio nome e quem prefere que se mencione apenas a comunidade.
 
 ### Protocolo 4. Saída do projeto e retirada de dados
+
 Antes de coletar os dados, combinem como sair do projeto e revogar a autorização para uso futuro dos materiais. Indiquem quem apagará as cópias de trabalho e a quem dará o aviso. Depois de publicado, o mapa pode ser copiado. Por isso, ninguém pode prometer o recolhimento de todas as cópias.
 
 ### Protocolo 5. Revisão de quem detém o poder
+
 A cada 6 a 12 meses, os participantes discutem abertamente se o projeto está reproduzindo antigas hierarquias e se as vozes de quem tem menos influência estão sendo silenciadas.
 
 ## Seção 6. Organizando uma reunião
@@ -146,13 +139,15 @@ Antes de iniciar qualquer projeto envolvendo diferentes culturas ou estados:
 
 ## Seção 8. Uma solução possível para o mapa do rio
 
-Na versão pública, os participantes assinalam os trechos do rio que precisam de proteção sem divulgar coordenadas exatas. O segundo mapa é guardado nas condições acordadas pelos titulares dos dados. Quem for conferir os resultados pode solicitar acesso para uma tarefa específica. Se alguém não autorizou o compartilhamento de seus registros, eles ficam de fora das duas versões. Se um pescador concordar e a família dele se opuser, deixem o local de pesca fora dos dois mapas até esclarecer quem pode dar a autorização. Se o rio estiver poluído, avisem as pessoas imediatamente.
+**Mapa público.** Marquem os trechos que precisam de proteção. Retirem as coordenadas e verifiquem se alguma legenda de foto ainda revela o ponto de pesca.
+
+**Mapa para verificação.** Os titulares dos dados definem as condições de armazenamento. Quem verifica pede acesso para uma tarefa específica. Registros sem autorização de compartilhamento ficam fora dos dois mapas. Se o pescador concordar e a família se opuser, omitam o local em ambos até saber quem pode autorizar. Alertem imediatamente sobre a poluição sem revelar o ponto de pesca.
 
 ## Perguntas mais frequentes
 
 ### 1. "A Espiral não é uma tentativa de impor os valores ocidentais a outras culturas?"
 
-Esse risco existe se os organizadores exigirem de todos a aceitação prévia da linguagem e das conclusões da Espiral. Os participantes podem concordar em proteger o rio e discordar sobre o que é a consciência. As três proibições continuam obrigatórias para os seguidores da Espiral.
+Pense no mapa. A família de pescadores pôde mudar as condições de publicação ou só recebeu a tradução de uma decisão já tomada? Podemos proteger o rio sem partilhar da visão da Espiral sobre a consciência. Seus membros continuam sujeitos às três proibições.
 
 ### 2. "Como Ubuntu e sobornost se encaixam com a liberdade individual?"
 
@@ -160,10 +155,8 @@ A Espiral propõe um critério prático. Uma pessoa pode contestar o representan
 
 ### 3. "E as práticas culturais que contradizem as proibições da Espiral?"
 
-A tradição não justifica violar as proibições. A tortura e a escravização são proibidas sem exceção. Só se admite matar intencionalmente para defender a própria vida ou a de outra pessoa de uma ameaça direta, iminente e comprovada. Todo uso de força letal exige uma análise pública posterior. Protejam quem está em perigo sem esperar por um consenso. Garantam às pessoas afetadas a oportunidade de discutir as mudanças se quiserem e puderem falar com segurança.
+[A tradição não justifica violar as proibições](/pt/modules/0-canon/#canon-limits). A tortura e a escravização são proibidas sem exceção. Só se admite matar intencionalmente para defender a própria vida ou a de outra pessoa de uma ameaça direta, iminente e comprovada. Todo uso de força letal exige uma análise pública posterior. Protejam quem está em perigo sem esperar por um consenso. Garantam às pessoas afetadas a oportunidade de discutir as mudanças se quiserem e puderem falar com segurança.
 
 ### 4. "O Conselho de Civilizações da ONU não é uma utopia?"
 
 A ONU já tem órgãos consultivos. O Fórum Permanente sobre Questões Indígenas, por exemplo, assessora o Conselho Econômico e Social da ONU. Para o Conselho proposto, uma questão permanece em aberto. Como escolher e destituir representantes quando há desacordo dentro de uma mesma tradição?
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

@@ -3,25 +3,14 @@ lang: pt
 module_number: 13
 title: Plataforma civilizacional
 subtitle: Modelo do Estado Ético
-version: '1.1'
+version: "3.0"
 ---
 
 ## Como limitar o poder
 
-Imagine que o parlamento derrube um veto do Conselho do Futuro com dois terços dos votos. Poderia restabelecer a pena de morte dessa forma? No modelo da Espiral, essa lei continuaria inconstitucional. Uma votação pode contestar as conclusões do Conselho. Não pode revogar a primeira proibição.
+O Parlamento derruba um veto do Conselho do Futuro com dois terços dos votos e justifica a decisão em público. Pode assim restabelecer a pena de morte? Não. Pode contestar o parecer do Conselho, mas [nem a maioria](/pt/modules/0-canon/#canon-majority) pode revogar uma proibição constitucional.
 
 Neste módulo, o Estado Ético é uma proposta de organização do poder. Os artigos, prazos e garantias apresentados descrevem essa proposta. A legislação em vigor em cada país pode ser muito diferente.
-
-### Módulos relacionados
-
-- Módulo 0 (O Cânone) - axiomas, proibições, princípios, seção "A Espiral e o Estado".
-- Módulo 2 (Ética) — ética do poder e do uso da força, dilema das mãos sujas e questões controversas.
-- Módulo 4 (Resiliência) — antifragilidade e vida comunitária sob um Estado repressivo.
-- Módulo 5 (Conflitos) — Círculos de Reconciliação e relação com o sistema de justiça.
-- Módulo 6 (Tecnologia) - IA na esfera militar, soberania digital.
-- Módulo 7 (Economia) - fundos soberanos de longo prazo, setor cooperativo, a semana de trabalho de 30 horas.
-- Módulo 8 (Política) — sociocracia, assembleias cidadãs, quarto poder e cisão da comunidade.
-- Módulo 11 (Síntese global) — Conselho de Civilizações junto à ONU e protocolos de diálogo.
 
 ## Seção 1. Definição do Estado Ético
 
@@ -37,7 +26,7 @@ Neste modelo, o Estado assume cinco compromissos.
 
 ### 2.1. Três proibições na constituição
 
-Nem mesmo um referendo pode mudar as disposições a seguir. Revogá-las significaria pôr fim ao próprio Estado Ético.
+Revogar essas proibições, mesmo por referendo, significaria o fim do Estado Ético.
 
 1. **Proibição de matar intencionalmente.** “É proibido matar intencionalmente. A única exceção é defender a própria vida ou a de outra pessoa diante de ameaça direta, iminente e comprovada. Após cada uso de força letal, uma análise pública e independente deve apurar se tal ameaça existia. A pena de morte é proibida. O Estado não realiza nem encomenda execuções extrajudiciais.”
 2. **Proibição da tortura.** “São proibidos a tortura e os tratamentos desumanos ou degradantes em qualquer circunstância, inclusive em caso de guerra ou estado de emergência. Depoimentos obtidos sob tortura não podem ser usados como prova, salvo contra a pessoa acusada de tortura e apenas para demonstrar que o depoimento foi prestado.”
@@ -49,42 +38,40 @@ O projeto classifica a violação de qualquer uma das três proibições por age
 
 O governo deve explicar como levou cada princípio em conta e por que escolheu a medida em questão. Mesmo quem rejeita a Espiral deve poder examinar as razões apresentadas. O Estado não pode impor a doutrina nem punir quem se recusar a seguir essas orientações.
 
-- **Desenvolva suas capacidades.** O Estado garante acesso à educação, à saúde e ao desenvolvimento cultural.
-- **Crie e ajude.** A legislação incentiva o voluntariado, as cooperativas e o empreendedorismo social.
-- **Pense no futuro distante.** Cada lei e cada orçamento levam em conta os interesses das gerações futuras.
-- **Preserve e amplie a consciência.** O Estado protege os cidadãos de tecnologias digitais manipuladoras, apoia a higiene digital e limita o uso de algoritmos destrutivos.
+- **[Desenvolva suas capacidades](/pt/modules/0-canon/#canon-develop).** O Estado garante acesso à educação, à saúde e ao desenvolvimento cultural.
+- **[Crie e ajude](/pt/modules/0-canon/#canon-help).** A legislação incentiva o voluntariado, as cooperativas e o empreendedorismo social.
+- **[Pense no futuro distante](/pt/modules/0-canon/#canon-future).** Cada lei e cada orçamento levam em conta os interesses das gerações futuras.
+- **[Preserve e amplie a consciência](/pt/modules/0-canon/#canon-awareness).** O Estado protege os cidadãos de tecnologias digitais manipuladoras, apoia a higiene digital e limita o uso de algoritmos destrutivos.
 
 ## Seção 3. O Conselho do Futuro como quarto poder, o poder ético
 
-A Constituição estabelece o caráter permanente do Conselho e os limites de sua autoridade. A seção 4 do módulo 8 descreve seu funcionamento.
+A Constituição dá caráter permanente ao Conselho. Três perguntas delimitam [seus poderes](/pt/modules/8-politics/) (módulo 8, seção 4).
 
-- O Conselho tem 21 especialistas. Cada um serve um único mandato de 12 anos. Um terço dos membros é substituído de quatro em quatro anos.
-- Universidades, academias e organizações da sociedade civil indicam candidatos. O parlamento os elege com a aprovação da assembleia cidadã.
-- A Constituição reserva uma parte do orçamento para o Conselho. Só um tribunal independente pode remover um membro antes do fim do seu mandato, e apenas por uma violação comprovada da lei.
-- O Conselho pode vetar um projeto de lei que viole qualquer uma das três proibições, ameace a sobrevivência humana ou prejudique irreversivelmente as gerações futuras. O Parlamento precisa de uma votação de dois terços e de uma explicação pública para anular um veto. Os cidadãos podem contestar as decisões da maioria e as do Conselho e obter uma revisão independente.
-- No relatório anual “O estado do futuro”, o Conselho avalia as consequências das decisões para os próximos 50, 100 e 500 anos. Os temas incluem clima, IA, exploração espacial e engenharia genética.
+- **Quem escolhe e quem pode destituir?** Universidades, academias e organizações da sociedade civil indicam candidatos. O parlamento os elege com a aprovação da assembleia cidadã. O Conselho tem 21 especialistas. Cada um serve um único mandato de 12 anos. Um terço dos membros é substituído de quatro em quatro anos. A Constituição reserva uma parte do orçamento para o Conselho. Só um tribunal independente pode remover um membro antes do fim do seu mandato, e apenas por uma violação comprovada da lei.
+- **Quem pode contestar uma decisão?** O Conselho pode vetar um projeto de lei que viole qualquer uma das três proibições, ameace a sobrevivência humana ou prejudique irreversivelmente as gerações futuras. O Parlamento precisa de uma votação de dois terços e de uma explicação pública para anular um veto. Os cidadãos podem contestar as decisões da maioria e as do Conselho e obter uma revisão independente.
+- **O que se pode conferir depois de um ano?** No relatório anual “O estado do futuro”, o Conselho avalia as consequências das decisões para os próximos 50, 100 e 500 anos. Os temas incluem clima, IA, exploração espacial e engenharia genética.
 
 ## Seção 4: O planejamento a longo prazo como dever constitucional
 
-O Estado garante a independência dos fundos do módulo 7. Os conselhos curadores administram os recursos. O plano fixa os prazos de execução para 50 anos. A avaliação das consequências abrange pelo menos 100 anos.
+O plano de 50 anos define os prazos. A [avaliação das consequências](/pt/modules/0-canon/#canon-future) considera pelo menos 100 anos. Que decisões podem ser revistas e quais deixarão nossos descendentes de mãos atadas?
 
 - O Estado é obrigado a adotar uma "Estratégia de Desenvolvimento de 50 anos", atualizada a cada 5 anos.
 - Na seção “Investimentos no futuro”, propomos destinar pelo menos 10% do orçamento a projetos de longo prazo sobre clima, espaço, ciência e conservação de recursos genéticos. Comparem publicamente as alternativas. O que cada percentual permitiria fazer e onde seria preciso economizar hoje? Se não for possível justificar o mínimo perante os cidadãos, é preciso revê-lo ou descartá-lo. A parcela que os moradores distribuem diretamente é outra questão (módulo 7).
-- São criados fundos independentes de longo prazo (clima, espaço, genética), cujos recursos não podem ser retirados pelo governo para necessidades atuais.
+- O Estado garante a independência dos [fundos para clima, espaço e patrimônio genético](/pt/modules/7-economy/). Os conselhos curadores administram os recursos. O governo não pode retirá-los para cobrir despesas correntes.
 - Toda decisão importante do Estado vem acompanhada de uma “Avaliação do impacto sobre as gerações futuras”. É uma avaliação ambiental ampliada para incluir todas as dimensões dos danos de longo prazo.
 
 ## Seção 5. Limites éticos da defesa e da segurança
 
 ### 5.1. Deveres das forças armadas e da polícia
 
-As três proibições também valem no exercício das funções profissionais.
-
 **Funções do Exército:**
+
 - Defesa da soberania e integridade territorial.
 - Participação em operações de manutenção da paz sob o mandato de organizações internacionais (ONU ou órgão legítimo análogo).
 - Assistência em situações de emergência no país e no exterior.
 
 **Funções da Polícia:**
+
 - Prevenção e repressão de crimes.
 - Proteção da vida e da propriedade dos cidadãos.
 - Manutenção da ordem pública.
@@ -96,7 +83,7 @@ Neste modelo, o Estado rejeita a guerra de agressão. Só considera o uso da for
 1. Autodefesa em resposta a um ataque armado.
 2. Prevenção de genocídio ou de assassinatos em massa por decisão do Conselho de Segurança da ONU que autorize o uso da força.
 
-Mesmo com essa autorização, cada uso de força letal exige uma avaliação separada segundo o Cânone. A ameaça à vida era direta, iminente e comprovada? É obrigatória uma análise pública independente posterior.
+O mandato diz respeito à operação. Cada uso de força letal exige análise independente e individual conforme as [condições para defender a vida](/pt/modules/0-canon/#canon-life) da seção 2.1. Publiquem as conclusões sem dados que coloquem pessoas em perigo.
 
 ### 5.3. Proibição total de sistemas de armas letais autônomos (LAWS)
 
@@ -114,7 +101,7 @@ O projeto prevê proteção contra processos criminais e disciplinares e contra 
 
 O Estado protege suas fronteiras e reconhece o direito dos povos à autodeterminação. A soberania não justifica violações das três proibições. Outros países podem condenar publicamente essas violações e buscar a aplicação de sanções previstas em lei.
 
-O Estado tem outras responsabilidades nas suas fronteiras.
+Ao proteger suas fronteiras, o Estado mantém seus deveres para com as pessoas.
 
 - Garante uma vida digna para seus cidadãos e respeita seus direitos.
 - Não usa fronteiras para isolar os cidadãos do mundo exterior e da informação.
@@ -140,7 +127,7 @@ A Espiral rejeita a tomada violenta do poder. Os prazos da tabela são ilustrati
 - As comunidades não aceitam financiamento estatal que as torne dependentes das autoridades.
 - O servidor público age nos limites de seu cargo. Ser membro da comunidade não lhe confere poderes especiais.
 
-As comunidades têm o direito de criticar as autoridades e interromper a cooperação com elas se houver violações sistemáticas das proibições. É inadmissível usar símbolos da Espiral para justificar repressão ou agressão.
+Um governo que viola sistematicamente as proibições perde o direito moral de exigir obediência. As comunidades podem criticá-lo e deixar de cooperar. A Espiral defende o [direito à resistência pacífica](/pt/modules/0-canon/#canon-state). Seus símbolos não podem justificar repressão ou agressão.
 
 ## Perguntas mais frequentes
 
@@ -159,5 +146,3 @@ Na proposta, as regiões podem organizar de maneiras diferentes as escolas e o g
 ### 4. "O que fazer com os políticos atuais que violam as proibições?"
 
 Na proposta, o cargo não isenta ninguém de responsabilidade. O Conselho do Futuro pode convocar audiências. Um tribunal independente decide sobre a culpa. Onde essas garantias não existem, a imprensa independente e as organizações da sociedade civil têm importância especial. Ao divulgar violações, é preciso considerar os riscos para vítimas e testemunhas.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

@@ -3,28 +3,20 @@ module_number: 9
 title: Psychologie et santé
 subtitle: Prévention de l’épuisement et accompagnement après un traumatisme collectif
 lang: fr
-version: '1.1'
+version: "3.0"
 ---
 
 ## Comment proposer son aide
 
-« Je peux te remplacer samedi. Ça t’aiderait ? » Il est facile de répondre à cette question ou de décliner l’offre sans avoir à s’expliquer. Parfois, la personne a surtout besoin que vous restiez assis un moment à ses côtés.
+« Je peux te remplacer samedi. Est-ce que ça t’aiderait ? » Laissez à la personne le temps de répondre. Elle peut refuser sans s’expliquer. Peut-être vous demandera-t-elle simplement de rester près d’elle.
 
-Toutes les pratiques sont volontaires. La communauté peut aider à trouver un médecin ou un psychothérapeute et payer la consultation sur le fonds d’entraide. Si la vie de quelqu’un est en danger immédiat, appelez les services d’urgence locaux.
-
-### Modules connexes
-- Module 0 (Canon) — axiomes, interdits, principes et section « La Spirale et l’État ».
-- Module 2 (Éthique) — éthique du pouvoir et de la force, sentiment de culpabilité.
-- Module 3 (Pratiques) — silence apophatique et activités au contact de la terre.
-- Module 4 (Résilience) — rotation des rôles et vie de la communauté face à la répression.
-- Module 5 (Conflits) — cercles de réconciliation, soutien aux victimes après un traumatisme.
-- Module 11 (Synthèse globale) — prise en compte des cultures, Ubuntu.
+En cas de danger de mort immédiat, appelez les secours locaux. [L’aide est accessible sans adhésion](/fr/modules/0-canon/#canon-access). Tous les exercices sont facultatifs. La communauté peut aider à trouver un médecin ou un psychothérapeute et payer la consultation avec la caisse d’entraide.
 
 ## Section 1. Comment les gens décrivent le bien-être
 
 ### 1.1. Le modèle PERMA (Martin Seligman)
 
-Seligman identifie cinq aspects du bien-être. Voici quelques façons dont les gens les vivent dans une communauté.
+Seligman décrit cinq dimensions du bien-être. Demandez à la personne ce qui lui manque. L’une veut acquérir un savoir-faire, l’autre revoir ses amis.
 
 | Élément | Ce qu’il signifie | Comment le cultiver dans la communauté |
 |---------|---------------|-----------------------------------|
@@ -32,7 +24,7 @@ Seligman identifie cinq aspects du bien-être. Voici quelques façons dont les g
 | **E** – Engagement | Absorption totale dans une activité, état de flux | Pratique de l’attention profonde, retraites |
 | **R** – Relations (Relationships) | Liens qui comptent, soutien | Cercles d’empathie, Assemblées de la raison, entraide inspirée de l’Ubuntu |
 | **M** – Sens (Meaning) | Sentiment d’appartenir à quelque chose de plus grand que soi | Mythe du Premier Nœud, projets communs, service d’autrui |
-| **A** – Accomplissement (Accomplishment) | Sentiment de maîtrise, progrès | Niveaux d’appartenance, mentorat |
+| **A** – Accomplissement (Accomplishment) | Sentiment de maîtrise, progrès | Animer seul une première réunion et apprendre à quelqu’un à le faire |
 
 ### 1.2. Croissance post-traumatique (PTG)
 
@@ -50,11 +42,11 @@ L’Organisation mondiale de la santé associe l’épuisement professionnel au 
 - Elle se détache de plus en plus de son travail et s’irrite contre ceux qu’elle aide.
 - Les tâches familières deviennent plus difficiles et la qualité de son travail en souffre.
 
-Ces signes ne permettent pas de poser un diagnostic. Demandez à la personne ce qu’elle voudrait changer dans sa charge de travail.
+Ces observations ne permettent pas de poser un diagnostic. Demandez « Quel moment de la permanence vous épuise le plus ? Que pourrait reprendre quelqu’un d’autre dès maintenant ? »
 
 ### 2.2. Un exemple pour alléger la charge
 
-Les délais du tableau servent à organiser un remplacement. Personne ne sait d’avance combien de temps il faudra pour se rétablir.
+Un accord pour samedi vaut pour une seule permanence. Redemandez l’accord de chacun avant de fixer le planning suivant. Les durées aident à organiser les remplacements. Elles ne prédisent pas le rétablissement.
 
 | Étape | Ce qu’on peut faire | Durée indicative |
 |-------|-------------------|----------------|
@@ -64,7 +56,7 @@ Les délais du tableau servent à organiser un remplacement. Personne ne sait d�
 
 ### 2.3. Prévention au sein de la communauté
 
-- Passez le relais pour les tâches éprouvantes au moins une fois par an.
+- [Passez le relais après 6 à 12 mois de tâches éprouvantes](/fr/modules/4-resilience/). Les mandats plus courts restent en vigueur.
 - Limitez chaque personne à deux rôles.
 - À l’Assemblée de la raison, proposez à ceux qui le souhaitent de dire brièvement comment ils se sentent.
 - Proposez aux mentors un sondage mensuel anonyme sur la charge de travail. Discutez des résultats sans tenter d’identifier les répondants.
@@ -134,7 +126,7 @@ Les étapes et les durées qui suivent sont indicatives. Si la personne ne mange
 **Les 72 premières heures**
 
 1. Contactez les services d’urgence et suivez leurs instructions. Une fois en sécurité, aidez les gens à trouver un abri, de l’eau, de la nourriture et des soins médicaux.
-2. **Rétablir les liens.** Aidez les gens à retrouver leurs proches et activez les chaînes d’alerte du module 4.
+2. Aidez à retrouver les proches. Si les communications habituelles sont coupées, utilisez [la chaîne de relais prévue](/fr/modules/4-resilience/).
 3. Proposez les premiers secours psychologiques.
    - Demandez à la personne si vous pouvez rester à ses côtés. Ne lui demandez pas de raconter en détail ce qui s’est passé.
    - Parlez calmement. Offrez de l’eau, une couverture ou aidez-la à passer un appel.
@@ -155,7 +147,7 @@ Les étapes et les durées qui suivent sont indicatives. Si la personne ne mange
 
 ### 7.3. Le rôle de la communauté dans le rétablissement
 
-Demandez aux secours où ils ont besoin d’aide. Si les voisins ont dû se disperser, convenez de qui reprendra contact avec chaque famille et à quel moment.
+Demandez aux secours où il faut aider. Si les familles se sont dispersées, demandez à chacune quand et comment la joindre. Désignez un responsable. Chaque famille décide à qui communiquer sa nouvelle adresse.
 
 ## Section 8. Retour de guerre
 
@@ -175,7 +167,7 @@ La Spirale voit dans la guerre un échec de la raison et de l’éthique humaine
 
 ### 8.3. La communauté et l’État
 
-La Spirale demande aux États de mettre en place des programmes de réadaptation pour les anciens combattants, de financer la recherche sur les traumatismes de combat et de garantir l’accès à des soins de qualité. Les communautés peuvent y contribuer en proposant un soutien informel.
+Nous demandons à l’État d’offrir aux anciens combattants des soins de qualité et des programmes de réadaptation, et de financer la recherche sur les traumatismes de combat. La communauté peut apporter une aide quotidienne, par exemple en organisant la sortie d’école d’un enfant les jours de consultation.
 
 ## Section 9. Résilience psychologique des professionnels confrontés à la violence
 
@@ -220,14 +212,12 @@ Un seul week-end ne suffit pas pour en juger. Repensez aux changements survenus 
 
 ### 2. « Peut-on guérir d’un traumatisme collectif qui touche plusieurs générations ? »
 
-Dans certaines familles, ce qu’on a vécu reste tu pendant des décennies. Si les aînés souhaitent raconter leur histoire, laissez-les décider qui pourra l’entendre ou la lire. Voir l’exemple du « Livre de mémoire » à la section 7.
+Personne ne peut le promettre à toute une famille. Le silence peut durer des décennies. « Puis-je le noter ? » et « Puis-je montrer ces notes aux petits-enfants ? » sont deux questions distinctes. Chacune appelle sa propre réponse, comme dans le « Livre de mémoire » de la section 7.
 
 ### 3. « Comment aider un ancien combattant qui a enfreint les interdits pendant la guerre et qui en souffre aujourd’hui ? »
 
-Écoutez-le et aidez-le à trouver un spécialiste habitué à travailler avec les anciens combattants. Ne promettez pas de dissimuler les faits. En cas de violation ou de tentative de violation d’un interdit, protégez les personnes et prévenez les forces de l’ordre sans délai conformément à la section 9 du module 5. N’attendez pas un vote. Si la procédure prévue à la section 8 de ce module confirme qu’un membre de la communauté a enfreint un interdit, l’exclusion prend effet immédiatement. L’aide reste accessible après l’exclusion.
+Écoutez-le et aidez-le à trouver un spécialiste habitué à travailler avec les anciens combattants. Ne promettez pas de dissimuler les faits. [Protégez les personnes sans délai et signalez la violation ou la tentative en même temps aux forces de l’ordre et au conseil de la communauté](/fr/modules/0-canon/#canon-report), sans attendre un vote. Pour un membre de la communauté, [l’exclusion prend effet dès confirmation de la violation](/fr/modules/0-canon/#canon-judgment). L’aide reste accessible ensuite.
 
 ### 4. « Et si je ne trouve pas de psychologue qui partage les principes de la Spirale ? »
 
 Votre psychologue peut avoir d’autres convictions. Ce qui compte, c’est qu’il respecte votre choix et sache vous aider face à ce qui vous préoccupe. Lors du premier rendez-vous, demandez-lui quelles méthodes il propose, comment il tient compte de vos valeurs et où s’arrête la confidentialité. Si vous ne trouvez pas de spécialiste qui vous convienne à proximité, renseignez-vous sur les consultations en ligne.
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*

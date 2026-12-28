@@ -3,14 +3,14 @@ module_number: 2
 title: Ética e virtudes
 subtitle: Código de honra, ética do poder e do uso da força
 lang: pt
-version: '1.1'
+version: "3.0"
 ---
 
 ## Seção 1. Proibições e princípios
 
 Ninguém na comunidade violou nenhuma das três proibições. Mas uma pessoa já está no terceiro mês cobrindo os turnos de todos os outros. Quem vai se oferecer para substituí-la?
 
-O Cânone proíbe matar intencionalmente, torturar e escravizar. A única exceção à primeira proibição diz respeito à defesa da vida (seção 3.1). Os quatro princípios do Florescimento nos ajudam a escolher entre as ações permitidas.
+[As três proibições](/pt/modules/0-canon/#canon-limits) limitam os meios. Matar intencionalmente só é admissível para defender a vida nas condições da seção 3.1. Não há exceção para a tortura nem para a escravização. Os quatro princípios do Florescimento orientam a divisão dos turnos.
 
 | Princípio | Pergunta antes de decidir |
 |-----------|----------------------------------|
@@ -19,7 +19,7 @@ O Cânone proíbe matar intencionalmente, torturar e escravizar. A única exceç
 | Pense no futuro distante | Quem pagará pelos ganhos de hoje? |
 | Preserve e amplie a consciência | A que dedico minha atenção? |
 
-Estes princípios orientam as nossas escolhas. Faltar a uma prática não é motivo para expulsar ninguém. Nem todo descumprimento de um dever viola uma das três proibições. Uma mentira pode destruir a confiança sem equivaler a matar alguém intencionalmente. Em caso de furto, apuramos o que foi levado e como reparar o dano. Para concluir que houve escravização, é preciso demonstrar o que foi feito à pessoa.
+Prometi cobrir o turno do meu vizinho e não apareci. Ele contava comigo e perdeu uma reunião. [Meu dever](/pt/modules/0-canon/#canon-duties) é concreto. Posso pedir desculpas, combinar outro turno e perguntar o que mais posso reparar. A escala da seção 8 distingue as consequências dessa promessa descumprida das de uma violação de uma proibição.
 
 ## Seção 2. Os quatro princípios do Florescimento na prática
 
@@ -31,9 +31,11 @@ Ler um texto complexo, dormir o suficiente e ouvir alguém até o fim podem ser 
 
 Cultivar um jardim, consertar um objeto ou ensinar algo a um vizinho também conta. Se tiver disposição, reserve duas horas por semana para ajudar outra pessoa em uma tarefa. Avise com antecedência a que horas vai precisar parar.
 
+<span id="ethics-future" aria-hidden="true"></span>
+
 ### 2.3. Pense no futuro distante
 
-As próximas gerações não votam na reunião de hoje. Antes de tomar uma decisão importante, escreva uma frase sobre o que ela custará aos seus netos. O Cânone nos convida a olhar pelo menos cem anos à frente e, se possível, mil, dez mil ou até um milhão de anos. Experimente fazer uma “lista de sementes” com iniciativas que vão germinar mesmo sem você por perto.
+Quanto vai custar aos nossos netos o que economizamos hoje? Se as consequências forem duradouras, [pense pelo menos 100 anos à frente](/pt/modules/0-canon/#canon-future). Anote o que vale a pena começar mesmo que você não veja o resultado.
 
 ### 2.4. Preserve e amplie a consciência
 
@@ -64,6 +66,7 @@ A comunidade ajuda a encontrar um advogado, reúne um círculo de apoio e, se a 
 ### 3.3. A ética de quem julga
 
 Um juiz que compartilha dos princípios da Espiral tem três deveres.
+
 - **Ser imparcial.** A justiça independe da posição social, da origem e das convicções do réu.
 - **Respeitar a presunção de inocência.** Ninguém pode ser punido antes que sua culpa seja comprovada em processo transparente.
 - **Assegurar a proporcionalidade da pena.** A pena deve corresponder à gravidade do dano e visar à reparação e à reeducação, sem caráter de vingança.
@@ -79,8 +82,6 @@ Talvez o detido nem saiba a resposta. Mesmo que saiba, talvez indique o lugar er
 Aqui discutimos a ética das decisões. Para obter atendimento médico, procure um médico. Esclareça dúvidas jurídicas com um advogado do seu país.
 
 ### 5.1. A pena de morte
-
-A Espiral rejeita a pena de morte.
 
 - Uma condenação por si só não é prova de uma ameaça direta e iminente à vida. A execução viola a primeira proibição.
 - Os tribunais podem cometer erros. Uma vez que uma pessoa foi executada, uma condenação injusta nunca pode ser corrigida.
@@ -119,21 +120,24 @@ Lembre-se de um ato que uma pessoa considerou corajoso e outra, imprudente. O qu
 ## Seção 7. Código de honra dos três níveis de pertencimento
 
 ### Simpatizante
+
 - Aceito os dois axiomas da Espiral em seu sentido prático. Meus atos têm consequências e minhas escolhas influenciam o futuro. Adoto as três proibições como regra moral pessoal. Ninguém pode exigir uma prova de fé para admitir novos membros.
 - Procuro seguir os quatro princípios do Florescimento na medida das minhas forças.
 - Se quiser, dedico três minutos por dia a exercitar a atenção.
 - Respondo pelos meus atos e não escondo danos para proteger a reputação da Espiral.
 
 ### Seguidor
+
 - Mantenho os compromissos do Simpatizante. A prática básica continua voluntária.
 - Expressei as Palavras de Escolha por vontade própria, de uma forma acessível para mim. Compreendo minha responsabilidade perante a comunidade.
-- Exercito as virtudes e participo das Reuniões da Razão.
-- Não faço promessas vazias e sempre me esforço para cumprir os compromissos que assumi.
+- Aprendo a distinguir coragem de imprudência. Se quiser, levo um exemplo à Reunião da Razão.
+- Só prometo o que posso fazer e me esforço para cumprir minha palavra. Se não puder cobrir o turno combinado, aviso logo e ajudo a achar quem possa.
 - Não uso minha participação na Espiral para obter vantagens pessoais ou poder.
 
 ### Praticante
+
 - Mantenho os compromissos que assumi como Seguidor. Só assumo os quatro compromissos adicionais na adesão aprofundada de 48 horas. Posso abrir mão deles e continuar como Seguidor.
-- Dedico uma hora por dia à prática, faço um jejum digital por mês, participo de um retiro anual e ensino um iniciante.
+- Pratico pelo menos uma hora por dia e faço um jejum digital por mês. A cada ano faço um retiro e ajudo pelo menos um iniciante a aprender as práticas.
 - Não exijo tratamento especial nem imponho meu caminho a quem ensino. O símbolo de Praticante não me dá poder sobre os outros.
 
 ## Seção 8. Escala de consequências e procedimento de exclusão
@@ -148,25 +152,28 @@ Lembre-se de um ato que uma pessoa considerou corajoso e outra, imprudente. O qu
 | **3** | Falta grave que não viola as proibições do Cânone | Sabotagem de projetos coletivos, calúnia | Afastamento dos grupos de trabalho e suspensão do direito a voto por um ano. Pode haver um Círculo de Reconciliação se as partes concordarem |
 | **4** | Violação de uma ou mais das três proibições | Matar intencionalmente fora da exceção da seção 3.1, torturar ou escravizar | Proteger as pessoas e comunicar o ocorrido imediatamente às autoridades responsáveis pela aplicação da lei conforme a seção 9 do módulo 5. Exclusão imediata após a confirmação conforme a seção 8.2 |
 
-Nos níveis 0 a 3, as medidas são escolhidas depois de examinar cada caso. Ninguém pode ser obrigado a pedir desculpas ou a se reconciliar. Em caso de suspensão do direito a voto, a decisão deve indicar o prazo, de um a três meses no nível 2 e de um ano no nível 3. A pessoa mantém o direito de ser ouvida, de se defender, de apresentar queixas e de recorrer da suspensão.
+Nos níveis 0 a 3, escolha a medida após examinar o caso. Pedir desculpas e se reconciliar são atos voluntários. Nos níveis 2 e 3, o voto pode ser suspenso. Indique na decisão o prazo conforme a tabela. A pessoa mantém o direito de ser ouvida, se defender, apresentar queixas e recorrer da suspensão.
 
 ### 8.2. Procedimento de exclusão da comunidade
 
-Qualquer pessoa pode avisar o conselho. Em caso de violação ou tentativa de violação de uma das proibições, proteja as pessoas e comunique o fato imediatamente às autoridades responsáveis pela aplicação da lei, conforme a seção 9 do módulo 5, sem esperar pela votação. Se todos os canais disponíveis oferecerem risco concreto de tortura ou represálias violentas, siga a seção 9.3 desse módulo.
+Qualquer pessoa pode avisar o conselho. Havendo indícios confiáveis de violação ou tentativa de violação de uma proibição, [proteja as pessoas e avise de imediato e ao mesmo tempo as autoridades responsáveis pela aplicação da lei e o conselho](/pt/modules/0-canon/#canon-report). Não espere a votação. Se todos os canais trouxerem risco de tortura ou represália violenta, siga a seção 9.3 do módulo 5.
 
 Em caso de suspeita de violação de nível 4, o conselho se reúne em até 24 horas após receber a comunicação. Se restarem dúvidas ou um impedimento inviabilizar a decisão, a assembleia geral se reúne em até três dias após a reunião do conselho. Pelo menos dois terços dos membros do conselho ou dois terços dos presentes na assembleia com direito a voto no caso devem confirmar que aquele membro violou a proibição. A exclusão tem efeito imediato após a confirmação. A queixa por si só não comprova a violação. O membro tem direito à defesa e a recurso. A [seção 8 do módulo 5](/pt/modules/5-conflicts/) detalha os procedimentos para os níveis 3 e 4.
 
 ## Seção 9. Ética para diferentes funções
 
 ### Para quem atua como mentor
+
 **É proibido** usar a própria autoridade para obter vantagens pessoais, manter relações íntimas com as pessoas que você orienta ou exigir gratidão pessoal. Explique com antecedência em que casos você tem o dever de comunicar o ocorrido (módulo 5, seção 9). Nos demais, mantenha em sigilo o que lhe confiaram até que a pessoa autorize a divulgação.
 Discuta regularmente os casos difíceis durante a supervisão e acompanhe sua carga de trabalho (módulo 9).
 
 ### Para quem coordena a comunidade
+
 **É proibido** administrar as finanças sem transparência, favorecer parentes e amigos ou ignorar reclamações.
 Preste contas à comunidade a cada trimestre. Após um ano, passe a função a outro participante (módulo 4).
 
 ### Para o servidor público
+
 Recuse ordens criminosas. Não use o cargo para fins pessoais nem encubra violações das proibições. Comunique de imediato até mesmo uma única violação ou tentativa de violação, conforme a seção 9 do módulo 5. Se as denúncias internas ficarem sem resposta, converse com um advogado sobre a possibilidade de tornar os fatos públicos e os riscos para as pessoas afetadas.
 
 ## Seção 10. Procedimento para decisões éticas e lista de autoavaliação
@@ -175,13 +182,13 @@ Recuse ordens criminosas. Não use o cargo para fins pessoais nem encubra viola�
 
 1. **Proibições.** Se a ação violar pelo menos uma proibição, descarte-a.
 2. **Princípios.** Que princípio favorece a decisão? Qual desperta dúvidas?
-3. **Horizonte.** Imagine as consequências daqui a cem anos. Quem arcará com os custos?
+3. **Horizonte.** Quem paga o custo hoje? Se os efeitos durarem, o que restará em 100 anos e depois disso? Quando vamos verificar os primeiros resultados?
 4. **Poder.** Se alguém depender de você ou você pretender usar a força, verifique a Seção 3.
 5. **Pausa e consulta.** Se houver tempo, adie a decisão por 24 horas e converse com um mentor. Registre em uma linha a data, a decisão e o principal argumento. Não adie a ajuda urgente.
 
 ### 10.2. Lista de autoavaliação semanal
 
-Uma vez por semana, talvez no domingo à noite, marque as afirmações que foram verdadeiras para você.
+Se quiser, reveja uma decisão por semana. O que você fez? O que a pessoa afetada teria percebido? Pode guardar as respostas para si.
 
 - [ ] Observei todas as três proibições.
 - [ ] Aprendi algo.
@@ -195,17 +202,11 @@ Escolha uma ação para a próxima semana. Se uma proibição foi violada, aja i
 
 ## Seção 11. Referências a outros módulos
 
-- **Módulo 0 (Cânone)** — proibições e princípios básicos (leitura obrigatória antes deste módulo).
-- **Módulo 3 (práticas)** — como treinar virtudes através de rituais.
-- **Módulo 5 (conflitos)** — resolver disputas éticas através de Círculos de Reconciliação.
-- **Módulo 7 (economia)** — ética nas relações econômicas.
-- **Módulo 9 (Psicologia)** — trabalhar com sentimentos de culpa, consciência, perdão.
-- **Módulo 10 (Educação)** — como ensinar ética a crianças e adultos.
-- **Módulo 11 (Síntese global)** — diferenças culturais na ética (Ubuntu, Confucionismo).
+Se há conflito sobre turnos, pergunte [quem se comprometeu](/pt/modules/0-canon/#canon-duties). Se as substituições viraram rotina, [reveja a carga de trabalho](/pt/modules/9-psychology/). Se houve prejuízo, [discuta a reparação](/pt/modules/5-conflicts/). Trate à parte [o pagamento e a ajuda do fundo comum](/pt/modules/7-economy/).
 
 ## Seção 12. Guia rápido para situações controversas
 
-Se o tempo for curto, descarte primeiro as ações que violem as proibições. Confira os limites da sua autoridade, avalie as consequências e aja. Quando tiver tempo, anote os motivos da decisão. Na Reunião da Razão, vocês podem debater as posições controversas da seção 5. Uma votação local não altera o Cânone.
+O substituto não chegou e há gente à porta. Verifique se ninguém corre perigo. Descarte ações proibidas. O que pode fazer agora dentro das suas atribuições? A quem ajudará? Não prometa nada em nome de quem falta. Quando puder, registre a decisão e os motivos. Os casos da seção 5 podem ser discutidos na Reunião da Razão. [A maioria não pode anular uma proibição](/pt/modules/0-canon/#canon-majority).
 
 ## Perguntas frequentes e casos práticos
 
@@ -231,6 +232,4 @@ Pare de causar dano, proteja as pessoas e comunique os fatos imediatamente confo
 
 ### 6. "Tenho que denunciar uma violação das proibições por outro membro da comunidade?"
 
-Sim. Proteja as pessoas e comunique o fato imediatamente às autoridades responsáveis pela aplicação da lei conforme a seção 9 do módulo 5. Avise também o conselho no mesmo momento, conforme a seção 8. Você não precisa se encontrar pessoalmente com quem foi alvo da denúncia.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*
+Sim, conforme a seção 8.2. Não é preciso se reunir com a pessoa denunciada.

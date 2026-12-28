@@ -3,19 +3,12 @@ lang: es
 module_number: 5
 title: "Resolución de conflictos"
 subtitle: "Círculos de reconciliación, mediación y arbitraje"
-version: "1.1"
+version: "3.0"
 ---
 
 Un vecino devuelve rota una herramienta que pidió prestada. La dueña necesita terminar un trabajo el viernes. ¿Quién pagará la reparación? ¿Dónde encontrará otra herramienta para estos tres días? Un círculo de reconciliación podría empezar ahí.
 
-**Si alguien está en peligro, busca un lugar seguro y pide ayuda.** No esperes a que la comunidad se reúna para llamar a emergencias.
-
-### Módulos relacionados
-
-- El módulo 0 (Canon) expone los axiomas, las prohibiciones, los principios y la relación con el Estado.
-- El módulo 2 presenta la escala de consecuencias y el 3 explica cómo organizar una reunión.
-- El módulo 4 aborda los planes de crisis y la presión de las autoridades.
-- El módulo 9 trata el trauma, el agotamiento y las diferencias culturales.
+Si hay peligro inmediato, protege a las personas y llama a emergencias. Si se infringe una prohibición o se intenta hacerlo, sigue la sección 9 enseguida. La reunión puede esperar. [La protección y el aviso](/es/modules/0-canon/#canon-report) no.
 
 ## 1. Justicia restaurativa
 
@@ -38,15 +31,9 @@ Las reglas son públicas. Antes de empezar, las partes acuerdan quién puede asi
 
 ### 2.1. Casos en que puede ayudar
 
-El círculo puede servir en conflictos leves o moderados entre miembros de la comunidad.
+Un Círculo puede abordar daños materiales, pequeños hurtos, ofensas, rumores, promesas incumplidas, diferencias en un grupo de trabajo o faltas a los estatutos que no infrinjan las prohibiciones.
 
-- Ofensas, calumnias y rumores.
-- Pequeños hurtos o daños materiales.
-- Compromisos incumplidos.
-- Infracciones de los estatutos ajenas a las tres prohibiciones.
-- Desacuerdos en equipos de trabajo.
-
-Incluso si solo se discute por un objeto, comprueba que ambas partes puedan negarse libremente.
+[La calumnia corresponde al nivel 3](/es/modules/2-ethics/). El Círculo puede ayudar a reparar el daño, pero no decide sobre la pertenencia. Incluso en una disputa por un objeto comprueba que ambas partes puedan negarse libremente.
 
 ### 2.2. Cuándo evitarlo
 
@@ -65,7 +52,6 @@ Antes de preparar una reunión conjunta, quien facilita ofrece a cada parte una 
 ### 3.1. Apoyo a la persona afectada
 
 - **Participantes.** La persona afectada elige de uno a tres acompañantes de confianza. Participa también un facilitador con formación específica o un mediador externo. Quien causó el daño no está presente.
-
 - **Objetivo.** Poder expresar dolor, rabia, temor y necesidades en un entorno seguro, sin presiones ni juicios.
 - **Resultado.** La persona decide qué necesita. Tal vez busque garantías de seguridad, una disculpa, una compensación, un reconocimiento público del daño o formación para quien lo causó. Decide si desea una reunión conjunta o prefiere otras medidas.
 
@@ -104,12 +90,12 @@ Dedica entre 30 y 60 minutos a cada parte por separado.
 - Pregunta a la persona afectada «¿Qué te ayudaría ahora?».
 - Pregunta a la otra parte «¿Estás dispuesta a reconocer el daño y repararlo?».
 
-Reúne a las partes solo cuando ambas hayan dado su consentimiento expreso.
+Termina cada conversación con la pregunta «¿Qué pasaría si te negaras a asistir?». Celebra el Círculo solo con el consentimiento libre y expreso de ambas partes.
 
 ### 4.3. Espacio
 
 - Busca una sala acogedora con salida accesible. Dispón las sillas en círculo sin mesas que separen a los participantes.
-- En el centro coloca una vela, símbolo de verdad y atención, u otro objeto significativo.
+- Si todos quieren, elijan un símbolo para el encuentro, como una vela o un objeto significativo.
 - Un bastón, una piedra o un peluche indica el turno de palabra. Solo habla quien lo tiene. Se pasa en orden o a quien lo pida.
 
 ## 5. Guion del círculo conjunto
@@ -199,16 +185,16 @@ La expulsión pone fin a la condición de miembro y a los derechos que conlleva.
 
 ### 8.2. Procedimiento urgente por infracción de una prohibición
 
-1. Si tienes información fundada sobre una infracción o un intento de infringir una prohibición, protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley según el apartado 9. Informa a la vez al consejo. No esperes a que se vote.
+1. Con información fiable de infracción o tentativa, actúa de inmediato según la sección 9.1. No esperes a que el consejo se reúna ni a que se vote.
 2. El consejo, de tres a cinco miembros, se reúne en las 24 horas siguientes a la recepción del aviso. Examina las pruebas y escucha a la persona señalada. Incluso si las pruebas son claras o el miembro admite la infracción, deben confirmarla al menos dos tercios de los miembros del consejo.
 3. Si persisten dudas o una recusación impide al consejo decidir, la asamblea general se reúne en los tres días siguientes a la reunión del consejo. Escucha los testimonios y los argumentos de la defensa. Deben confirmar la infracción al menos dos tercios de los miembros presentes con derecho a voto en el caso.
 4. En ambas fases, el miembro puede elegir a otra persona de la comunidad para su defensa. Puede recurrir a la asamblea cívica, si existe, o al arbitraje externo.
 
-Mientras se aclaran los hechos, se pueden separar los turnos o restringir temporalmente el acceso al lugar de riesgo. Fija una fecha de revisión y nombra a quien la hará. Quien denuncie o sea parte del conflicto no puede juzgarlo.
+Mientras se comprueban los hechos, pueden separarse los turnos y restringirse temporalmente el acceso al lugar de riesgo. Anota el plazo y quién revisará la medida. Informa al miembro de qué se le acusa. Ni quien presenta la queja ni las partes deciden el caso.
 
 Se necesitan dos tercios de los votos para dar por probada la infracción. Una vez confirmada, la expulsión es inmediata y no hay otra votación sobre los méritos personales. Si faltan pruebas, indica qué sigue sin demostrarse. Si se revoca una decisión errónea, hay que restituir los derechos y comunicar la rectificación a quienes recibieron el aviso anterior.
 
-En los niveles 3 y 4 se requiere una mayoría de dos tercios. Los estatutos fijan el cuórum. La regla de recusación se aplica en los dos niveles.
+En los niveles 3 y 4 rigen la recusación y el mínimo de dos tercios. En un consejo de cuatro hacen falta tres votos. Si en la asamblea seis asistentes pueden votar sobre el caso, hacen falta cuatro. Los estatutos fijan el cuórum.
 
 ### 8.3. Otros motivos
 
@@ -219,12 +205,11 @@ En los niveles 3 y 4 se requiere una mayoría de dos tercios. Los estatutos fija
 
 ## 9. Relación con la justicia del Estado
 
-El Canon reconoce la facultad del Estado de ejercer coacción legítima dentro de los límites de las tres prohibiciones. La comunidad no determina la culpabilidad penal ni obstaculiza la justicia.
+La responsabilidad penal la determina el tribunal. La comunidad no obstruye la justicia. [Las tres prohibiciones también obligan al Estado](/es/modules/0-canon/#canon-state).
 
 ### 9.1. Aviso a las autoridades
 
-- Ante un peligro inmediato, llama a emergencias. Si alguien infringe o intenta infringir una de las tres prohibiciones, protege a las personas y avisa de inmediato a las autoridades encargadas de hacer cumplir la ley, sin esperar una votación. Si el peligro viene de las propias autoridades, sigue el apartado 9.3.
-
+- Ante un peligro inmediato, llama a emergencias. Si hay datos fiables de infracción de una prohibición o tentativa, protege a las personas de inmediato y avisa a la vez a las autoridades encargadas de hacer cumplir la ley y al consejo. No esperes a que se vote. Si la vía de aviso es peligrosa, aplica la sección 9.3.
 - Si la violencia sexual implica también una infracción o un intento de infringir una prohibición, se aplica el primer punto. En los demás casos, consulta con un profesional del derecho local qué obligaciones existen y a quién corresponden. Si es obligatorio informar, explícaselo a la persona afectada y ayúdala a buscar protección. Si no hay tal obligación, deja que decida.
 - Ofrece ayuda sin exigir que denuncie ni que asista a una reunión.
 
@@ -266,7 +251,7 @@ Si dos comunidades llevan tiempo en conflicto, celebra una reunión conjunta sol
 - [ ] Comprobé las diferencias de poder y recurrí a mediación externa si hacía falta.
 - [ ] Confirmé el consentimiento en privado.
 - [ ] Ofrecí círculos de apoyo por separado.
-- [ ] Preparé la sala, la vela, el objeto de turno y el acta.
+- [ ] Preparé las sillas en círculo, el objeto de turno y el formulario de acuerdo. La vela es opcional.
 - [ ] Sé qué haré si alguien decide retirarse.
 - [ ] Tengo a mano contactos de asesoramiento jurídico y psicológico.
 - [ ] Me comprometo a respetar el código del apartado 6.
@@ -286,7 +271,7 @@ Si dos comunidades llevan tiempo en conflicto, celebra una reunión conjunta sol
 
 Para presentarte necesitas llevar al menos un año en la comunidad y contar con la recomendación de un mentor. No debes haber recibido sanciones de nivel superior a 1 en los dos últimos años.
 
-El curso dura al menos ocho horas e incluye teoría y práctica.
+El curso dura al menos 8 horas e incluye ejercicios. Después se hacen prácticas en tres Círculos.
 
 - Qué puede resolver la justicia restaurativa y cuáles son sus límites.
 - Cómo aplicar el código de conducta a casos concretos y examinar reclamaciones.
@@ -295,7 +280,11 @@ El curso dura al menos ocho horas e incluye teoría y práctica.
 - Cómo actuar si aumenta la tensión y cuándo hacer una pausa o poner fin a la sesión.
 - Cómo redactar el acta y comprobar el cumplimiento de los acuerdos.
 
-Observa dos círculos y comparte la facilitación de un tercero con alguien experimentado. Revisa casos con un facilitador experimentado o un mediador externo cada trimestre y tras cada caso difícil. El consejo certifica a propuesta de un mentor y revisa la certificación cada dos años.
+Observa dos círculos y comparte la facilitación de un tercero con alguien experimentado.
+
+Revisa casos con un facilitador experimentado o un mediador externo cada trimestre y tras cada caso difícil.
+
+El consejo certifica a propuesta de un mentor y revisa la certificación cada dos años.
 
 ## 16. Modelos y ejemplos
 
@@ -324,13 +313,15 @@ Comunidad __________________
 
 ### 16.2. Sin reunión conjunta
 
-Una vecina sufría presiones reiteradas de otro miembro y temía verlo. El consejo trató el caso como nivel 3. Ella acudió a la policía y se reunió dos veces con su círculo de apoyo. Quería que cesara el contacto y que le pagaran los objetos dañados. Tras la resolución de las autoridades, el vecino aceptó hablar por separado, pagó los daños y abandonó voluntariamente la comunidad.
+Una vecina sufría presiones reiteradas de otro miembro y temía verlo. El consejo trató el caso como nivel 3. Ella acudió a la policía y se reunió dos veces con su círculo de apoyo. Quería que cesara el contacto y que le pagaran los objetos dañados.
+
+Tras la resolución de las autoridades, el vecino aceptó hablar por separado, pagó los daños y abandonó voluntariamente la comunidad.
 
 ## Preguntas frecuentes
 
 ### 1. ¿Qué pasa si quien causó el daño se niega a participar?
 
-Respeta su decisión y pregunta a la persona afectada qué necesita. Examina aparte las infracciones de los estatutos. Si hay amenazas o delitos, consulta el apartado 9.
+Respeta la negativa. Pregunta a la dueña de la herramienta «¿Te ayudaría que hoy te trajéramos otra?». Trata aparte las disputas sobre los estatutos. Ante amenazas o delitos, sigue la sección 9.
 
 ### 2. ¿Puede el círculo sustituir a un tribunal?
 
@@ -342,10 +333,8 @@ Cancela la reunión y ofrece apoyo por separado (apartado 3). Hasta para enviar 
 
 ### 4. ¿Qué hago si el acuerdo me parece injusto?
 
-Describe la presión, la información omitida o los nuevos hechos. Puedes reclamar hasta 14 días después de la reunión. El consejo dispone de 7 días para revisar el caso (apartado 7).
+En los 14 días siguientes a la reunión describe por escrito las presiones, los datos ocultos o los nuevos hechos. Hay 7 días para revisar el caso. Si el consejo depende del mentor, la sección 7 exige un examen independiente.
 
 ### 5. ¿Y si una persona es jefa de la otra?
 
 Pide a un mediador externo que hable con cada una en privado. Si negarse puede poner en peligro el empleo o hay temor a represalias, no organices el círculo. Si hay consentimiento libre, ofrece el primer turno al empleado y registra compromisos verificables de quien lo dirige.
-
-*Este texto forma parte de la Espiral de la Conciencia. Si lo compartes, incluye un enlace a la colección completa de módulos.*

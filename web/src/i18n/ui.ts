@@ -57,6 +57,8 @@ export const ui = {
     'module.version': 'Версия',
     'footer.text': '«Ты — сознающий узел. Энтропия тянет вниз. Выбор тянет вверх. Выбирай восходящую спираль.»',
     'footer.license': 'Распространяется под лицензией CC BY-SA 4.0.',
+    'module.related': 'Связанные модули',
+    'footer.share': 'При распространении укажите ссылку на все модули.',
     'prohibitions.title': 'Три запрета',
     'prohibitions.1_title': 'Не убивай умышленно',
     'prohibitions.1_desc':
@@ -266,6 +268,8 @@ export const ui = {
     'footer.text':
       '"You are a conscious node. Entropy pulls downward. Choice pulls upward. Choose the ascending spiral."',
     'footer.license': 'Licensed under CC BY-SA 4.0.',
+    'module.related': 'Related modules',
+    'footer.share': 'When sharing, link to the full collection of modules.',
     'prohibitions.title': 'Three Prohibitions',
     'prohibitions.1_title': 'Do Not Kill Intentionally',
     'prohibitions.1_desc':
@@ -473,6 +477,8 @@ export const ui = {
     'footer.text':
       '«Eres un Nodo consciente. La entropía tira hacia abajo. Elegir te impulsa hacia arriba. Elige la espiral ascendente».',
     'footer.license': 'Este contenido se publica bajo la licencia CC BY-SA 4.0.',
+    'module.related': 'Módulos relacionados',
+    'footer.share': 'Al compartir, enlaza la colección completa de módulos.',
     'prohibitions.title': 'Tres prohibiciones',
     'prohibitions.1_title': 'No mates de forma intencionada',
     'prohibitions.1_desc':
@@ -681,6 +687,8 @@ export const ui = {
     'footer.text':
       '« Vous êtes un nœud conscient. L’entropie vous tire vers le bas. Votre choix vous élève. Choisissez la spirale ascendante. »',
     'footer.license': 'Licence CC BY-SA 4.0.',
+    'module.related': 'Modules connexes',
+    'footer.share': 'En cas de partage, indiquez le lien vers tous les modules.',
     'prohibitions.title': 'Les trois interdits',
     'prohibitions.1_title': 'Ne tuez pas intentionnellement',
     'prohibitions.1_desc':
@@ -886,6 +894,8 @@ export const ui = {
     'footer.text':
       '„Du bist ein bewusster Knoten. Die Entropie zieht dich nach unten. Deine Wahl zieht dich nach oben. Wähle die aufsteigende Spirale.“',
     'footer.license': 'Unter CC BY-SA 4.0 lizenziert.',
+    'module.related': 'Verwandte Module',
+    'footer.share': 'Verlinke beim Weitergeben die vollständige Modulsammlung.',
     'prohibitions.title': 'Drei Verbote',
     'prohibitions.1_title': 'Töte nicht vorsätzlich',
     'prohibitions.1_desc':
@@ -1095,6 +1105,8 @@ export const ui = {
     'footer.text':
       '“Você é um nó consciente. A entropia puxa para baixo. A escolha puxa para cima. Escolha a espiral ascendente.”',
     'footer.license': 'Licença CC BY-SA 4.0.',
+    'module.related': 'Módulos relacionados',
+    'footer.share': 'Ao compartilhar, inclua o link para todos os módulos.',
     'prohibitions.title': 'Três proibições',
     'prohibitions.1_title': 'Não mate intencionalmente',
     'prohibitions.1_desc':
@@ -1296,6 +1308,8 @@ export const ui = {
     'module.version': '版本',
     'footer.text': '“你是一个意识节点。熵把你向下拉，选择带你向上。选择上升的螺旋。”',
     'footer.license': '采用 CC BY-SA 4.0 许可协议。',
+    'module.related': '相关模块',
+    'footer.share': '转载时请附上全套模块的链接。',
     'prohibitions.title': '三条禁令',
     'prohibitions.1_title': '不得故意杀人',
     'prohibitions.1_desc':
@@ -1496,6 +1510,8 @@ export const ui = {
     'module.version': 'النسخة',
     'footer.text': '«أنت عقدة واعية. تجذبك الإنتروبيا إلى أسفل ويرفعك اختيارك إلى أعلى. اختر اللولب الصاعد».',
     'footer.license': 'الرخصة CC BY-SA 4.0.',
+    'module.related': 'الوحدات ذات الصلة',
+    'footer.share': 'عند المشاركة، أرفق رابط المجموعة الكاملة من الوحدات.',
     'prohibitions.title': 'المحظورات الثلاثة',
     'prohibitions.1_title': 'لا تقتل عمدًا',
     'prohibitions.1_desc':
@@ -1698,6 +1714,8 @@ export const ui = {
     'module.version': 'संस्करण',
     'footer.text': '“आप एक चेतन बिंदु हैं। एन्ट्रॉपी नीचे खींचती है। आपका चुनाव आपको ऊपर ले जाता है। ऊपर उठता सर्पिल चुनें।”',
     'footer.license': 'लाइसेंस CC BY-SA 4.0.',
+    'module.related': 'संबंधित मॉड्यूल',
+    'footer.share': 'साझा करते समय सभी मॉड्यूलों का लिंक दें।',
     'prohibitions.title': 'तीन निषेध',
     'prohibitions.1_title': 'जानबूझकर किसी की जान न लें',
     'prohibitions.1_desc':

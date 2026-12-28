@@ -3,20 +3,12 @@ lang: fr
 module_number: 10
 title: Éducation et mentorat
 subtitle: Pédagogie du dialogue et formation des mentors
-version: '1.1'
+version: "3.0"
 ---
 
 ## Lorsqu’un élève est en désaccord
 
 Un adolescent conteste l’exemple donné par son mentor et y repère une erreur. S’il perd des points pour cela, il gardera sans doute sa prochaine question pour lui. Dans la Spirale, un mentor doit savoir s’arrêter, vérifier l’exemple avec le groupe et, si nécessaire, changer d’avis.
-
-### Modules connexes
-
-- Module 0 (Canon) — axiomes, interdits, principes et section « La Spirale et l’État ».
-- Module 2 (Éthique) — l’éthique du pouvoir, le code d’honneur, le dilemme des mains sales.
-- Module 3 (Pratiques) — rite du passage à l’âge adulte.
-- Module 5 (Conflits) — cercles de réconciliation, apprentissage de la résolution non violente des conflits par les enfants.
-- Module 9 (Psychologie) — particularités liées à l’âge, prévention de l’épuisement et blessure morale.
 
 ## Section 1. La pédagogie de la libération de Paulo Freire dans la Spirale
 
@@ -37,27 +29,35 @@ Observez si l’élève distingue les faits des suppositions, envisage les cons�
 Deux séances de 2 à 3 heures par semaine représentent au total 16 à 24 heures. Les participants passent le plus clair de ce temps à jouer des situations et à s’exercer à animer des séances. La numérotation du cours est distincte de celle des modules de la Spirale.
 
 ### Module 1. Philosophie et éthique de la Spirale (semaine 1)
+
 Étude approfondie des axiomes, des interdits, des principes et du rapport à l’État dans le module 0. Analyse de cas. Un élève croit à la prédestination et décide pourtant du moment où il sème. Que changerait une semaine de retard dans les semis ? On peut évaluer sa capacité à envisager les conséquences de son choix sans lui demander de renier ses convictions.
 
 ### Module 2. Guider le dialogue et écouter activement (semaine 1)
-Principes de la communication non violente (Rosenberg). Jeu de rôle « Une conversation difficile ».
+
+Jouez une conversation difficile en vous inspirant de la communication non violente de Rosenberg. Au lieu de « Vous m’humiliez », essayez « Quand vous lisez mon mot à voix haute, j’ai peur. J’ai besoin que cela reste entre nous. Rendez-le-moi, s’il vous plaît. » L’élève pourrait-il le demander en privé ?
 
 ### Module 3. Sociocratie et prise de décision (semaine 2)
-Animez une réunion de cercle. Répartissez le temps, écoutez les objections et consignez la décision.
+
+Décidez en cercle du sort des mots privés. Répartissez le temps de parole. Sollicitez une objection et notez ce qu’elle a changé dans la décision.
 
 ### Module 4. Résolution des conflits et cercles de réconciliation (semaine 2)
-Déroulement complet d’un cercle de réconciliation (module 5). Jeu de rôle. Code de conduite de l’animateur.
+
+Déroulement complet d’un cercle de réconciliation (module 5). Jeu de rôle. Code de conduite de l’animateur. Rejouez le début. L’élève refuse de rencontrer le professeur. Arrêtez la rencontre. Comment rendre le mot à l’élève et l’aider sans réunir les deux parties ?
 
 ### Module 5. Soutien psychologique et prévention de l’épuisement (semaine 3)
-Signes d’épuisement, écoute active en situation de crise et cercle d’empathie (module 9).
+
+Simulez un cercle d’empathie (module 9) pour vous exercer à l’écoute active d’une personne en crise. À quels signes reconnaîtriez-vous l’épuisement ?
 
 ### Module 6. Enseignement aux enfants et aux adolescents (semaine 3)
+
 Particularités de chaque âge. Faire découvrir les principes de la Spirale par des contes, des jeux et des dialogues. Préparer des séances.
 
 ### Module 7. La pédagogie du dialogue en pratique (semaine 4)
-Concevoir un cours où les participants formulent eux-mêmes les questions. Évaluer sans notes. Chaque participant anime un court séminaire.
+
+Concevez un cours où le groupe formule ses propres questions. Chaque participant anime un court séminaire et s’exerce à faire des retours sans notes.
 
 ### Module 8. Évaluation pratique et certification (semaine 4)
+
 Pendant l’entretien, chaque participant explique comment il conduirait une séance, puis anime un cercle d’apprentissage ou un séminaire. La réussite de cette épreuve donne droit au certificat de base.
 
 ## Section 3. Spécialisation en mentorat dans les institutions publiques (armée, police et services de secours)
@@ -91,9 +91,11 @@ Même si la hiérarchie propose la rencontre, chacun peut la refuser. Le mentor 
 ## Section 4. Programmes pour les enfants et les adolescents
 
 ### 4.1. De 5 à 8 ans (contes, coloriages et règles simples)
+
 Racontez l’histoire du Premier Nœud. Un hérisson bien au chaud dans son terrier entend le sommeil l’appeler. « Endors-toi, fonds-toi dans le sommeil, tu n’auras plus mal. » Il choisit de sortir, petit, tout hérissé de piquants, mais toujours lui-même. Demandez aux enfants quand le hérisson a eu peur et ce qui l’a aidé à se décider. Proposez-leur de dessiner leur propre spirale et de choisir une règle pour la semaine, par exemple « Je demande avant de prendre ce qui appartient à quelqu’un d’autre ». Limitez la rencontre à 30 minutes. Si les enfants pensent que le hérisson a besoin d’une bonne nuit de sommeil, laissez l’histoire se terminer ainsi.
 
 ### 4.2. De 9 à 12 ans (bandes dessinées, histoires de héros et premiers dilemmes éthiques)
+
 Les enfants dessinent une bande dessinée sur le Premier Nœud et les forces de dégradation ou racontent des histoires de médiateurs scolaires. Pour jouer, proposez un dilemme. Vous trouvez un portefeuille. Il n’y a personne autour. Que faites-vous et pourquoi ? Écoutez les différentes réponses. Vous pouvez ensuite simuler un bref cercle à partir d’une dispute inventée. L’adulte veille au respect des règles et arrête le jeu si quelqu’un se sent mal à l’aise.
 
 ### 4.3. De 13 à 17 ans (sujets difficiles, dilemmes éthiques et cours facultatif)
@@ -102,13 +104,7 @@ Proposez aux adolescents des débats et des projets ponctuels ou un cycle de ren
 
 #### « Les fondements de la Spirale », cours facultatif pour les établissements scolaires et les universités
 
-La participation est volontaire. Un club ou une classe d’études sociales, d’éthique ou de philosophie peut accueillir ce cours laïc.
-
-**Objectifs du cours**
-
-- Faire découvrir des principes éthiques universels (les trois interdits et les quatre principes de l’Épanouissement).
-- Développer l’esprit critique, la capacité à argumenter et l’art du dialogue.
-- Apprendre à comprendre les conséquences à long terme des décisions individuelles et collectives.
+La participation est volontaire. Un club ou une classe d’études sociales, d’éthique ou de philosophie peut accueillir ce cours laïc. À la fin du cours, l’élève saura contester une décision, expliquer son objection, reformuler la réponse adverse et dire qui en ressentira les effets à terme. Les trois interdits et les quatre principes de la Spirale sont eux aussi ouverts à la discussion.
 
 **Programme de 12 séances d’une heure**
 
@@ -127,12 +123,7 @@ La participation est volontaire. Un club ou une classe d’études sociales, d�
 | 11 | L’avenir lointain. Espace, écologie et générations. | Essai « Lettre à mon arrière-petit-fils en 2126 » |
 | 12 | Séance finale. Mon code d’éthique personnel. | Présentation et discussion |
 
-**Principes pédagogiques**
-
-- Aucune propagande. Le cours n’incite personne à rejoindre les communautés de la Spirale.
-- Respect des convictions. Les élèves sont libres d’approuver ou de contester les idées présentées.
-- Participation volontaire aux discussions. Personne n’est obligé de prendre la parole.
-- L’évaluation se limite à l’autoévaluation et aux retours des autres, sans contrainte.
+Le cours ne sert pas à recruter. L’élève a le droit de se taire. Proposez une autoévaluation et des retours sans notes.
 
 ### 4.4. Le rite du passage à l’âge adulte, un acte citoyen volontaire
 
@@ -209,7 +200,7 @@ Quelle que soit la taille de votre communauté, vérifiez ces points.
 
 ### 1. « Comment faire découvrir la Spirale aux enfants sans la leur imposer ? »
 
-Invitez l’enfant à inventer une autre fin pour l’histoire du hérisson. Si le hérisson reste dans le terrier, demandez-lui de quoi le terrier le protège. Laissez l’enfant garder cette fin.
+Inversez les rôles. Laissez l’enfant expliquer de quoi le terrier protège le hérisson. Racontez sa version et demandez-lui ce que vous avez oublié. Qui a eu le dernier mot sur le récit ?
 
 ### 2. « Et si l’école interdit de mentionner la Spirale ? »
 
@@ -221,6 +212,8 @@ Regardez ce qui se passe après un refus. Si l’élève n’est plus invité au
 
 ### 4. « Les mentors devraient-ils être certifiés, et cela ne créera-t-il pas une hiérarchie ? »
 
-Le cercle des mentors répond du travail de ses membres. Indiquez aux élèves une personne indépendante à qui ils peuvent s’adresser directement, surtout si tout le cercle dépend du mentor. Nul ne traite une plainte qui vise sa propre conduite. On ne peut priver un élève de cours ou d’aide parce qu’il a déposé une plainte. Les plaintes sur l’animation d’un cercle de réconciliation suivent les règles du module 5.
+Il faut vérifier la capacité à enseigner (§ 5.3). Le professeur a un certificat, l’élève n’en a pas. Elle remarque au tableau un nom tiré d’une note confidentielle. Quelle parole a le plus de poids ? Effacez le nom tout de suite. Même une personne qui vient pour la première fois peut signaler une erreur.
 
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*
+### 5. Et si la plainte vise le mentor lui-même ?
+
+Le cercle des mentors répond du travail de ses membres. [Indiquez aux élèves une personne indépendante à qui ils peuvent s’adresser directement, surtout si tout le cercle dépend du mentor](/fr/modules/0-canon/#canon-voice). Nul ne traite une plainte qui vise sa propre conduite. On ne peut priver un élève de cours ou d’aide parce qu’il a déposé une plainte. Les plaintes sur l’animation d’un cercle de réconciliation suivent les règles du module 5.

@@ -5,6 +5,7 @@ subtitle: Guia prático do primeiro encontro a uma rede estável
 lang: pt
 audience: Mentores, coordenadores, todos
 path: mentor
+version: "3.0"
 ---
 
 ## Por onde começar
@@ -35,9 +36,9 @@ Para uma experiência breve, escolham uma tarefa e combinem de antemão como cad
 
 ## Uma primeira reunião de duas horas
 
-O encontro de apresentação e a cerimônia simples de adesão como Seguidor duram duas horas cada. São encontros diferentes. Quem vem como convidado pode ouvir a todos, recusar as práticas e sair. Para se tornar Seguidor, a pessoa conhece em separado seus direitos e deveres, faz perguntas e expressa as Palavras de Escolha por vontade própria, por um meio que lhe seja acessível. Se houver dúvidas, deem tempo a ela. Nem o silêncio, nem a participação no trabalho, nem o recebimento de ajuda tornam alguém membro da comunidade.
+Ao final, perguntem se querem se ver outra vez. Quem vem como convidado pode só ouvir e ir embora. Ficar em silêncio, ajudar a preparar o chá ou aceitar uma xícara não significa concordar em entrar na comunidade.
 
-Antes de ir embora, decidam se querem se encontrar de novo. Ninguém tem obrigação de entrar na comunidade. O Simpatizante aceita os dois axiomas em seu sentido prático e as três proibições. Os três minutos de prática diária são opcionais. Tornar-se Praticante é outra escolha voluntária. Envolve um rito aprofundado de 48 horas e os quatro compromissos da seção 5 do Cânone (módulo 0).
+A apresentação e a adesão simples como Seguidor são dois encontros distintos de duas horas cada. Antes da adesão, conversem sobre [direitos e compromissos](/pt/modules/0-canon/#canon-join). Deem tempo para perguntas e liberdade para recusar. Cada pessoa expressa as Palavras de Escolha por vontade própria e da maneira que puder. Só o Praticante opta pela iniciação aprofundada de 48 horas e pelos quatro compromissos adicionais.
 
 ### Modelo de pauta
 
@@ -68,7 +69,7 @@ Se faltar tempo para responder, registrem a questão em aberto para o próximo e
 
 Quem quiser pode experimentar em grupo três exercícios do módulo 3.
 - Intenção da Manhã (“Que intenção trago para esta comunidade?”)
-- Escudo Digital (um minuto de silêncio sem celulares)
+- Escudo Digital. Se puder, deixe o celular de lado por um minuto. Mantenha um canal para contatos urgentes.
 - Reflexão da Noite (“O que levo deste encontro?”)
 
 Reservem os sete minutos restantes para ouvir as impressões de quem quiser falar.
@@ -105,11 +106,15 @@ Esses prazos valem para o trabalho nos encontros. Qualquer pessoa pode experimen
 
 ### Chegar a um acordo
 
-Anotem a proposta, deem espaço para as perguntas de todos e escutem as objeções. Digamos que vocês queiram se reunir às quartas-feiras, mas quem abre o salão trabalhe até tarde nesse dia. Discutam outra data ou encontrem uma segunda pessoa com a chave. Perguntem de novo que obstáculos ainda existem. Se não houver objeções fundamentadas, a decisão está tomada.
+Em assuntos cotidianos que vocês podem decidir, experimentem o [procedimento do módulo 8](/pt/modules/8-politics/). A sala está livre às quartas, mas quem tem a chave trabalha até tarde. Encontrem outra pessoa com chave ou mudem o dia. Perguntem se ainda há objeções fundamentadas. Se não houver, registrem o acordo. O silêncio de quem faltou não obriga a pessoa a abrir a sala.
 
 ### Quando você precisa de uma assembleia e um conselho
 
-Em uma comunidade já constituída, a assembleia geral formaliza a admissão de novos membros. Se ainda não houver assembleia, as primeiras pessoas a ingressar realizam elas mesmas uma assembleia de fundação. A assembleia geral aprova o orçamento, elege o conselho e pode destituir seus integrantes. Costuma se reunir uma vez por mês. Um terço dos membros pode exigir uma reunião extraordinária. Para alterar o estatuto, é preciso um quórum de dois terços dos membros. Cada Seguidor e cada Praticante tem um voto, salvo se seu direito de votar estiver suspenso segundo as regras do módulo 2. Todos mantêm o direito de contestar, ser ouvidos, se defender e recorrer da decisão. Num encontro aberto, mesmo quem não tem distintivo pode discutir as regras. Os mentores não têm poder de veto.
+Em uma comunidade já constituída, a assembleia geral formaliza a admissão de novos membros. Se ainda não houver assembleia, as primeiras pessoas a ingressar realizam elas mesmas uma assembleia de fundação.
+
+A assembleia geral aprova o orçamento, elege o conselho e pode destituir seus integrantes. Costuma se reunir uma vez por mês. Um terço dos membros pode exigir uma reunião extraordinária. Para alterar o estatuto, é preciso um quórum de dois terços dos membros.
+
+[Cada Seguidor e cada Praticante tem um voto, salvo se seu direito de votar estiver suspenso segundo as regras do módulo 2.](/pt/modules/0-canon/#canon-voice) Todos mantêm o direito de contestar, ser ouvidos, se defender e recorrer da decisão. Num encontro aberto, mesmo quem não tem distintivo pode discutir as regras. Os mentores não têm poder de veto.
 
 O conselho tem de 3 a 5 pessoas. Os mandatos duram de 1 a 2 anos e não é permitido cumprir dois mandatos seguidos. Entre as assembleias, o conselho cuida dos assuntos da comunidade dentro dos limites do orçamento aprovado (módulo 8, seção 9). Exclusões e recursos seguem o procedimento específico da seção 8 do módulo 5.
 
@@ -163,7 +168,7 @@ Cada comunidade toma suas próprias decisões. Se as comunidades discordarem, co
 | **Coworking / café** | 5–15 | Conveniente, café, projetor | Ruído, espaço de outra pessoa |
 | **On-line (Zoom, Jitsi)** | Qualquer grupo | Sem limitação geográfica, possibilidade de gravação | Cansaço diante da tela, conexão instável |
 
-Comecem com reuniões em casa. Custam pouco, têm um clima de proximidade e dispensam burocracia. Quando faltar espaço, aluguem um salão e dividam o custo.
+Antes do convite, façam o caminho do ponto de ônibus até a mesa. Quem não consegue subir a escada ou pagar sua parte do aluguel? Mudem de local ou ofereçam participação de casa. Quem recebe também pode dizer que hoje não dá para abrir a casa.
 
 ### Recursos compartilhados
 
@@ -192,7 +197,7 @@ Nos primeiros seis meses, um chat, calendário e notas podem ser tudo o que voc�
 | **Esgotamento dos mais ativos** | “Faço tudo sozinho”, ressentimento, saída do grupo | Façam rodízio de funções e planejem o descanso e as substituições sem culpar quem precisa de uma pausa |
 | **Divergências de rumo** | Discussões sobre “para onde vamos” | Reunião da Razão com facilitador e decisão por consentimento |
 | Conflito pessoal | Duas pessoas não conseguem ficar na mesma sala | Conversar com cada uma em separado e verificar a segurança do encontro (módulo 5) |
-| **“O eterno convidado”** | A pessoa comparece, mas não se envolve | Aceitar a pessoa como ela é, sem pressionar. A participação é voluntária. |
+| Participação sem tarefas | Alguém vem para ouvir | Respeitem essa escolha. Ofereçam uma tarefa se a pessoa pedir |
 | **Queda na frequência** | Antes vinham 10 pessoas, agora vêm 3 | É normal. Sem alarme, perguntar a quem saiu o motivo, sem cobranças. |
 | **Domínio da conversa** | Uma voz sempre se impõe | Deixem cada pessoa concluir sua fala. Garantam uma análise independente de queixas contra quem conduz o encontro e protejam de pressões quem apresentou a queixa |
 | Decepção | “Pensei que seria diferente” | Conversar abertamente sobre a diferença entre a realidade e as expectativas |
@@ -233,7 +238,7 @@ Pergunte aos vizinhos o que poderia ajudar. Escolha um projeto e marque uma data
 | **Mutirão de limpeza** | Limpar um parque, um pátio ou a margem de um rio | Luvas, sacos, 2 horas |
 | **Repair Café** | Consertar de graça os objetos dos vizinhos | Ferramentas, habilidades |
 | **Troca de habilidades** | Miniaulas gratuitas de idiomas, programação ou artesanato | Conhecimentos dos participantes |
-| **Cooperação no cuidado das crianças** | Compartilhar os cuidados e se revezar na hora de tomar conta das crianças | Confiança e escala de horários |
+| Cuidado compartilhado | As famílias combinam quem assume o cuidado da criança e quando | [Formação específica](/pt/modules/10-education/), consentimento e horários |
 | **Apoio a idosos** | Levar mantimentos e remédios e conversar com vizinhos que vivem sós | Coordenação, transporte |
 
 ### O que perguntar a um advogado local
@@ -265,4 +270,4 @@ Retomem as anotações da primeira reunião. Que planos ainda têm vontade de re
 
 ## Orientações para quem está chegando
 
-Em uma reunião aberta, você pode ouvir, fazer perguntas incômodas e sair sem dar explicações. A comunidade não exige fé, obediência a mentores nem apoio político. A Espiral não lança candidatos. A seção 5 do Cânone explica as condições de adesão e os direitos dos participantes.
+Você pode dizer “Hoje só quero ouvir” ou “Vou sair”. Não precisa dar explicações. Mesmo depois de sair, pode pedir ajuda ou apresentar uma queixa. Ninguém pode exigir fé, obediência a um mentor ou apoio político. A Espiral não lança candidatos.

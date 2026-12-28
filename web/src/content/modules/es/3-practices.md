@@ -3,29 +3,18 @@ lang: es
 module_number: 3
 title: "Prácticas y rituales"
 subtitle: "Desde los tres minutos diarios hasta las celebraciones anuales"
-version: "1.1"
+version: "3.0"
 ---
 
-Elige una práctica que puedas probar hoy en un minuto. Si estás leyendo esto por la noche, empieza con la reflexión antes de dormir. Mañana tendrás ocasión de probar la intención de la mañana.
-
-Son tres minutos al día, uno por ejercicio. Puedes probarlos sin ingresar en la comunidad ni comprometerte a seguir. Puedes parar cuando quieras. Quien asume voluntariamente los compromisos de Practicante sigue otro horario (parte 9).
-
-### Módulos relacionados
-
-- Módulo 0, Canon. Los axiomas, las prohibiciones y los principios.
-- Módulo 4, Resiliencia y antifragilidad. Los planes de emergencia y la rotación de funciones.
-- Módulo 5, Resolución de conflictos. Cómo dirigir un Círculo de reconciliación paso a paso.
-- Módulo 9, Psicología y salud. Cómo prevenir el agotamiento y qué actividades puedes hacer en contacto con la tierra.
+Si ya es de noche, empieza por el último minuto del día. Por la mañana prueba el primer ejercicio. No hace falta ingresar ni hacer promesas. Puedes parar cuando quieras. La parte 9 detalla la rutina de los Practicantes.
 
 ## Parte 1. Tres minutos al día para todos
 
-Dedica un minuto a cada ejercicio en distintos momentos del día.
-
 ### 1.1. Intención de la mañana (un minuto)
 
-Al despertar, antes de tomar el teléfono, respira hondo. Puedes decir estas palabras en voz alta o para ti.
+Por la mañana, antes de tomar el teléfono, respira hondo. Pregúntate en voz alta o en silencio.
 
-> *«Hoy elijo la espiral ascendente. Respetaré las tres prohibiciones y haré algo deliberadamente para que crezca mi conciencia o la de otra persona».*
+> *¿Qué puedo hacer hoy por mí o por otra persona con el tiempo que tengo?*
 
 Elige una cosa que harás hoy. Podrías leer diez páginas, ayudar a una vecina o pasar una hora sin teléfono.
 
@@ -35,16 +24,16 @@ Prueba a vincular este minuto con algo que ya haces a diario. Al lavarte la cara
 
 Antes de usar por primera vez en el día el teléfono o el ordenador, haz una pausa de un minuto.
 
-> *«¿Para qué lo abro? ¿Lo he elegido o intento escapar del silencio?»*
+> *¿Qué busco aquí? ¿Cómo sabré cuándo parar?*
 
-Si solo quieres llenar el silencio, deja el dispositivo a un lado durante cinco minutos. Lávate la cara, estírate o mira por la ventana. Si esperas un mensaje de trabajo, decide si puede esperar. Atiende de inmediato las llamadas urgentes.
+Si abriste las redes por costumbre, deja el teléfono cinco minutos. Lávate la cara, estírate o mira por la ventana. A veces un mensaje de trabajo puede esperar. Atiende enseguida las llamadas urgentes.
 
 ### 1.3. Reflexión de la noche (un minuto)
 
 Antes de dormir, respira hondo y dedica un momento a estas tres preguntas.
 
 - *«¿Qué hice para preservar y ampliar la conciencia?»*
-- *«¿En qué momento cedí a la entropía?»*
+- *¿Cuándo noté que la costumbre decidía por mí?*
 - *«¿Qué haré mañana de otra manera?»*
 
 Reconoce lo que te salió bien. Si te cuesta encontrar las palabras, recuerda el mejor momento del día y algo que quieras hacer mañana de otra manera.
@@ -141,7 +130,9 @@ La Asamblea de la Razón también trata asuntos internos de la comunidad. El Rit
 
 En la noche del solsticio de invierno, la más larga del año, la comunidad representa el descenso a la oscuridad y la vuelta a la luz. En el mito, ese recorrido expresa el deterioro y la decisión de preservar la conciencia.
 
-1. **Entrada en la oscuridad (15 min).** La sala está a oscuras, salvo por una vela en manos de quien dirige el rito. «Nos rodean las fuerzas del deterioro. La recompensa inmediata, la economía ciega, la caja negra y la desconfianza que envenena. ¿Quién recuerda cómo elegir?»
+Antes de empezar, indiquen por dónde salir y volver a entrar. Dejen los pasillos iluminados.
+
+1. **Entrada en la oscuridad (15 min).** Atenúen las luces. Con una vela en la mano, quien dirige pregunta qué debilita nuestra capacidad de elegir y nombra las cuatro fuerzas del mito del módulo 1.
 
 2. **Lectura dramatizada del mito (30 a 40 min).** Dos lectores se reparten las voces. La de la Entropía es lenta y seductora. La del Nodo, suave y firme. La escena culmina con la elección del Primer Nodo.
 
@@ -183,15 +174,13 @@ El símbolo es una cinta blanca.
 
 ### 5.2. Paso a la edad adulta (16 a 18 años)
 
-El distintivo del Seguidor es una espiral de plata o madera.
-
-Se puede celebrar el paso a la edad adulta sin ingresar en la comunidad. Si la persona joven ha decidido por sí misma convertirse en Seguidor, el ingreso sencillo dura dos horas. Los pasos 4 y 5 son solo para quienes ingresan.
+La celebración puede terminar tras el paso 3. Los pasos 4 y 5 pertenecen al [ingreso sencillo](/es/modules/0-canon/#canon-join). Reserven 2 horas aparte. El adolescente decide si se incorpora. La asamblea general formaliza la admisión.
 
 1. Si quieres, escucha el mito del Primer Nodo.
-2. En silencio, escribe lo que quieres dejar atrás, por ejemplo la pereza, la dependencia o el miedo.
+2. En silencio, el adolescente puede anotar qué quiere dejar atrás, como el miedo a discrepar. La nota es privada.
 3. Si quieres, rompe la nota o disuélvela en agua.
 4. Al ingresar, expresa las Palabras de elección por tu propia voluntad, en voz alta o por otro medio que te resulte accesible.
-5. Recibe la espiral.
+5. Una vez admitido en la comunidad, el Seguidor recibe una espiral de plata o de madera.
 
 ### 5.3. Matrimonio o unión de pareja
 
@@ -207,7 +196,7 @@ Si se separan, respeta la decisión de la pareja y ofrece ayuda para cuidar a lo
 
 ### 5.4. Despedida tras una muerte (una hora)
 
-El símbolo es una vela blanca que se apaga al final.
+La despedida dura una hora. Al terminar, se apaga la vela blanca.
 
 - La comunidad se reúne y enciende la vela.
 - Quien dirige la despedida puede decir «[Nombre] fue un Nodo consciente. Te vamos a extrañar. Has dejado huella en nosotros, en nuestras obras y en nuestra memoria. Seguiremos adelante».
@@ -228,7 +217,6 @@ Al tomar posesión del cargo, antes o después del juramento oficial, busca un l
 2. Di en voz alta o para ti estas palabras.
 
    > *«Acepto este cargo para servir a las personas. No torturaré ni esclavizaré. No mataré intencionadamente salvo para proteger mi vida o la de otra persona ante una amenaza directa, inminente y demostrada. Todo uso de fuerza letal exige una revisión pública posterior. Rechazaré toda orden que infrinja cualquiera de estas prohibiciones. Esta es mi elección».*
-
 3. Apaga la vela.
 
 El compromiso es personal. No se registra, no se anuncia ni confiere privilegios.
@@ -289,7 +277,7 @@ Al ingresar como Practicante se asumen voluntariamente cuatro compromisos. Ningu
 
 ### 9.1. Los compromisos del Practicante
 
-Cualquiera puede dedicar un día al retiro anual ordinario o probar una pausa breve de las pantallas sin ingresar. El horario siguiente corresponde a quien elige el ingreso de 48 horas. Puede dejar los compromisos adicionales y seguir como Seguidor. Orientar a alguien nuevo no sustituye la formación para trabajar con menores o personas en crisis (módulos 9 y 10).
+Cualquiera puede probar un día de retiro o un descanso sin pantallas. Puedes dejar los compromisos adicionales y seguir como Seguidor. Para trabajar con menores o personas en crisis hace falta formación específica (módulos 9 y 10).
 
 | Compromiso | En qué consiste |
 |------------|-----------------|
@@ -298,9 +286,13 @@ Cualquiera puede dedicar un día al retiro anual ordinario o probar una pausa br
 | Retiro anual | Al menos tres días al año en retiro, a solas o con otros Practicantes |
 | Acompañar a alguien que empieza | Ayudar cada año a una persona como mínimo a aprender las prácticas básicas |
 
+<span id="fast-schedule" aria-hidden="true"></span>
+
 ### 9.2. Pausa digital de 72 horas
 
-Elige tres días al mes en los que puedas prescindir incluso de las redes sociales que usas para trabajar. Conserva el acceso a las comunicaciones de emergencia y a los servicios necesarios para tu salud. Si te resulta imposible reservar tres días seguidos, consulta la pregunta 5 al final del módulo. Conserva también las herramientas que necesitas para comunicarte o cuidar a tus seres queridos.
+Elige tres días al mes sin redes sociales, ni siquiera las de trabajo. Conserva los medios de comunicación necesarios para el día a día, las urgencias, la salud y el cuidado de tus seres queridos.
+
+Si no puedes reservar tres días seguidos, habla con el consejo para acordar otro horario. Podrías hacer dos pausas de 36 horas al mes o una de 24 horas cada semana. Un cambio acordado de horario no te hace perder tu condición de Practicante.
 
 Lleva un diario y, al terminar, resume tus observaciones en una página. Tú decides si quieres compartirla.
 
@@ -343,7 +335,7 @@ Cuenta algo que tú hayas notado. Por ejemplo, «Cuando paso un rato en silencio
 
 ### 5. Soy Practicante y mi trabajo exige conexión a internet. ¿Cómo hago la pausa digital?
 
-Habla con el consejo para acordar otro horario. Podrías hacer dos pausas de 36 horas al mes o una de 24 horas cada semana. Un cambio acordado de horario no te hace perder tu condición de Practicante.
+Atiende cualquier llamada urgente de inmediato. Si trabajas por turnos, [busca otro horario](#fast-schedule).
 
 ### 6. ¿Se pueden celebrar los ritos de la Espiral en línea?
 

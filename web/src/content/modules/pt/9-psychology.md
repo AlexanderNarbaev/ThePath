@@ -3,28 +3,20 @@ module_number: 9
 title: Psicologia e saúde
 subtitle: Prevenção do esgotamento e cuidado diante do trauma coletivo
 lang: pt
-version: '1.1'
+version: "3.0"
 ---
 
 ## Como oferecer ajuda
 
-“Posso cobrir seu turno no sábado. Isso ajudaria?” É uma pergunta fácil de responder e dá para recusar sem precisar se explicar. Às vezes o que a pessoa mais precisa é que você se sente ao lado dela por um tempo.
+“Posso cobrir seu turno no sábado. Isso ajudaria?” Dê tempo para a pessoa responder. Ela pode recusar sem se explicar. Talvez só peça que você se sente ao lado dela.
 
-Todas as práticas são voluntárias. A comunidade pode ajudar a encontrar um médico ou psicoterapeuta e pagar a consulta com recursos do fundo de ajuda mútua. Se a vida de alguém estiver em perigo imediato, acione os serviços de emergência locais.
-
-### Módulos relacionados
-- Módulo 0 (Cânone) – axiomas, proibições, princípios, a seção "Espiral e o Estado".
-- Módulo 2 (Ética) — ética do poder e do uso da força, como lidar com a culpa.
-- Módulo 3 (Práticas) — silêncio apofático e atividades de contato com a terra.
-- Módulo 4 (Resiliência) — rodízio de funções e a comunidade em situações de repressão.
-- Módulo 5 (Conflitos) — Círculos de Reconciliação e apoio às vítimas de trauma.
-- Módulo 11 (Síntese Global) – abordagens culturalmente sensíveis, Ubuntu.
+Em caso de risco imediato de vida, acione a emergência local. [Quem não faz parte da comunidade também recebe ajuda](/pt/modules/0-canon/#canon-access). Os exercícios são voluntários. A comunidade pode ajudar a encontrar um médico ou psicoterapeuta e pagar a consulta com o fundo de ajuda mútua.
 
 ## Seção 1: Como as pessoas descrevem o bem-estar
 
 ### 1.1. O Modelo PERMA (Martin Seligman)
 
-Seligman identifica cinco aspectos do bem-estar. A tabela traz exemplos para a comunidade.
+Seligman descreve cinco dimensões do bem-estar. Pergunte do que a pessoa sente falta. Uma quer aprender algo, outra quer rever os amigos.
 
 | Elemento | O que significa | Como cultivar na comunidade |
 |---------|---------------|-----------------------------------|
@@ -32,7 +24,7 @@ Seligman identifica cinco aspectos do bem-estar. A tabela traz exemplos para a c
 | **E** (Engagement) — Engajamento | Concentração completa, estado de fluxo | Prática de atenção profunda, retiros |
 | **R** (Relationships) — Relações | Vínculos significativos, apoio | Círculos de Empatia, Reuniões da Razão, cuidado inspirado no Ubuntu |
 | **M** (Meaning) — Sentido | Sentir-se parte de algo maior | Mito do Primeiro Nó, projetos comuns, serviço aos outros |
-| **A** (Accomplishment) — Realização | Sensação de domínio de uma habilidade, progresso | Níveis de pertencimento, mentoria |
+| **A** (Accomplishment) — Realização | Sensação de domínio de uma habilidade, progresso | Conduzir a primeira reunião por conta própria e ensinar outra pessoa a fazê-lo |
 
 ### 1.2. Crescimento Pós-Traumático (PTG)
 
@@ -50,11 +42,11 @@ A Organização Mundial da Saúde associa o esgotamento profissional (burnout) a
 - Ela se distancia cada vez mais do trabalho e se irrita com quem ajuda.
 - As tarefas habituais ficam mais difíceis e a qualidade do trabalho cai.
 
-Esses sinais não bastam para fazer um diagnóstico. Pergunte à pessoa o que gostaria de mudar na sua carga de trabalho.
+Esses sinais não bastam para um diagnóstico. Pergunte “Qual parte do turno mais cansa você? O que outra pessoa já poderia assumir?”
 
 ### 2.2. Um exemplo de como compartilhar a carga
 
-Os prazos na tabela servem para combinar substituições. Não dá para saber de antemão de quanto tempo a pessoa precisará para se recuperar.
+O compromisso de sábado vale para um turno. Pergunte de novo antes de incluir alguém na próxima escala. Os prazos ajudam a planejar substituições. Não preveem o tempo de recuperação.
 
 | Etapa | O que se pode fazer | Prazo aproximado |
 |-------|-------------------|----------------|
@@ -64,7 +56,7 @@ Os prazos na tabela servem para combinar substituições. Não dá para saber de
 
 ### 2.3. Medidas preventivas na Comunidade
 
-- Passe as funções mais desgastantes a outra pessoa pelo menos uma vez por ano.
+- [Passe as funções mais desgastantes a outra pessoa após 6 a 12 meses](/pt/modules/4-resilience/). Prazos menores de funções específicas continuam valendo.
 - Limite a duas as funções de cada pessoa.
 - Na Reunião da Razão, convide quem quiser a contar brevemente como está se sentindo.
 - Ofereça aos mentores uma pesquisa mensal anônima sobre a carga de trabalho. Discuta as descobertas sem tentar identificar os entrevistados.
@@ -134,7 +126,7 @@ O cronograma abaixo é um guia. Se alguém mal consegue comer ou dormir, tem ata
 **As primeiras 72 horas**
 
 1. Entre em contato com os serviços de emergência e siga as instruções. Quando estiver seguro, ajude as pessoas a encontrar abrigo, água, comida e cuidados médicos.
-2. **Restabeleça o contato.** Ajude a localizar pessoas próximas e acione as redes de aviso do módulo 4.
+2. Ajudem a localizar familiares. Se a comunicação habitual falhar, usem a [rede alternativa de avisos](/pt/modules/4-resilience/).
 3. Ofereça primeiros socorros psicológicos.
    - Pergunte se pode ficar por perto. Não peça um relato detalhado do que aconteceu.
    - Fale com calma. Ofereça água, um cobertor ou ajude a fazer uma ligação.
@@ -155,7 +147,7 @@ O cronograma abaixo é um guia. Se alguém mal consegue comer ou dormir, tem ata
 
 ### 7.3. O papel da comunidade na recuperação
 
-Perguntem às equipes de resgate onde a ajuda é necessária. Se os vizinhos tiveram de se dispersar, combinem quem vai retomar o contato com cada família e quando.
+Perguntem às equipes de resgate onde é preciso ajudar. Se as famílias saíram de casa, perguntem a cada uma quando e como retomar o contato. Definam quem vai fazer isso. A família decide quem pode saber o novo endereço.
 
 ## Seção 8. A volta da guerra
 
@@ -175,7 +167,7 @@ A Espiral vê a guerra como um fracasso da razão humana e da ética. Dê espaç
 
 ### 8.3. A Comunidade e o Estado
 
-A Espiral exige dos Estados programas de reabilitação para veteranos, financiamento de pesquisas sobre trauma de combate e acesso a terapias de qualidade. As comunidades da Espiral podem colaborar oferecendo práticas informais de apoio.
+Pedimos ao Estado acesso a terapia de qualidade para veteranos, programas de reabilitação e financiamento para pesquisas sobre trauma de combate. A comunidade pode ajudar no cotidiano, por exemplo, combinando quem buscará a criança na escola nos dias de consulta.
 
 ## Seção 9. Resiliência psicológica para profissionais que enfrentam violência
 
@@ -220,14 +212,12 @@ Um fim de semana não basta para saber. Pense em como o trabalho mudou nos últi
 
 ### 2. "Pode o trauma coletivo entre gerações ser curado?"
 
-As famílias às vezes passam décadas sem falar sobre o que aconteceu. Se parentes mais velhos quiserem contar suas histórias, deixe-os decidir quem as ouvirá ou lerá. Veja o exemplo do Livro da Memória na Seção 7.
+Ninguém pode prometer isso a uma família inteira. O silêncio pode durar décadas. “Posso anotar?” e “Posso mostrar o relato aos netos?” são perguntas diferentes. Cada uma exige uma resposta própria, como no Livro da Memória da seção 7.
 
 ### 3. "Como posso ajudar um veterano que violou as proibições na guerra e agora sofre?"
 
-Escute o veterano e ajude-o a encontrar um profissional com experiência no atendimento a veteranos. Não prometa encobrir o ocorrido. Em caso de violação ou tentativa de violação de uma proibição, proteja as pessoas e avise as autoridades responsáveis pela aplicação da lei imediatamente, conforme a seção 9 do módulo 5. Não espere por uma votação. Se o procedimento da seção 8 do mesmo módulo confirmar que um membro da comunidade violou uma proibição, a exclusão tem efeito imediato. A ajuda continua disponível depois da exclusão.
+Escute o veterano e ajude-o a encontrar um profissional experiente no atendimento a veteranos. Não prometa encobrir os fatos. [Proteja as pessoas de imediato e comunique a violação ou tentativa ao mesmo tempo às autoridades policiais e ao conselho da comunidade](/pt/modules/0-canon/#canon-report), sem esperar a votação. Para um membro da comunidade, [a exclusão tem efeito ao se confirmar a violação](/pt/modules/0-canon/#canon-judgment). A ajuda continua disponível depois disso.
 
 ### 4. “E se eu não encontrar um psicólogo que compartilhe os princípios da Espiral?”
 
 O psicólogo pode ter convicções diferentes das suas. O importante é que respeite suas escolhas e saiba trabalhar com o que preocupa você. Na primeira consulta, pergunte que métodos propõe, como leva em conta seus valores e quais são os limites do sigilo. Se não encontrar um profissional adequado por perto, informe-se sobre consultas on-line.
-
-*Este documento faz parte da Espiral da Consciência. Ao compartilhá-lo, inclua o link para a coleção completa de módulos.*

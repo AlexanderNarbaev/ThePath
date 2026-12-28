@@ -3,14 +3,14 @@ lang: fr
 module_number: 12
 title: Bibliothèque de la Spirale
 subtitle: Bibliographie commentée
-version: '1.1'
+version: "3.0"
 ---
 
 ## Par où commencer
 
-Qui doit diriger l’atelier ? Lisez *Gouvernance des biens communs* d’Elinor Ostrom. Jusqu’où la majorité peut-elle décider pour tous ? Ouvrez Tocqueville. Vous trouverez les deux ouvrages à la section 2.
+L’atelier n’a qu’une machine pour tout le monde. La majorité vote la fermeture à six heures. Deux membres travaillent jusqu’à sept heures. De quoi sont-ils encore propriétaires à égalité avec les autres ? Lisez en parallèle Ostrom sur les biens communs et Tocqueville sur le pouvoir de la majorité (section 2). Comparez leurs arguments aux [limites du pouvoir de la majorité](/fr/modules/0-canon/#canon-majority) dans le Canon.
 
-Ces auteurs se contredisent parfois et certains points de vue divergent de ceux de la Spirale. À la fin de chaque notice, les numéros renvoient aux modules à discuter. La section 20 propose trois parcours de lecture.
+Les auteurs sont en désaccord entre eux et avec la Spirale. Les numéros en fin de notice renvoient aux modules. La section 20 propose trois parcours.
 
 **Comment mettre à l’épreuve un argument solide**
 
@@ -50,7 +50,7 @@ En lisant La Science de la victoire de Souvorov, observez l’importance de comp
 
 - **Jürgen Habermas. Droit et démocratie. Entre faits et normes**. Une théorie du droit et de la démocratie fondée sur la discussion, à l’appui des assemblées et de la démocratie délibérative. *Modules 8, 11.*
 
-- **Elinor Ostrom. Gouvernance des biens communs. Pour une nouvelle approche des ressources naturelles (Governing the Commons: The Evolution of Institutions for Collective Action)**. Comment les communautés gèrent les ressources communes sans privatisation ni contrôle de l’État. *Modules 7, 8.*
+- **Elinor Ostrom. Gouvernance des biens communs. Pour une nouvelle approche des ressources naturelles (Governing the Commons: The Evolution of Institutions for Collective Action)**. Comment les usagers d’une ressource commune en règlent-ils eux-mêmes l’accès ? Qui gardera la clé de l’atelier ? *Modules 7, 8.*
 
 - **Gabriel Almond et Sidney Verba. The Civic Culture**. Une étude des attitudes et des valeurs politiques qui contribuent à la stabilité d’une démocratie. *Modules 8, 10.*
 
@@ -118,7 +118,7 @@ En lisant La Science de la victoire de Souvorov, observez l’importance de comp
 
 ## Section 8. Coopération, sociocratie et autogestion
 
-- **Robert Axelrod. The Evolution of Cooperation**. Un classique de la théorie des jeux sur l’émergence de la coopération dans le dilemme du prisonnier répété. *Module 8.*
+- **Robert Axelrod. The Evolution of Cooperation**. Comment la coopération naît-elle dans le dilemme du prisonnier répété ? Examinez le [contre-exemple du chapitre 4](/fr/treatise/#objection-4). Qui pâtit de la bonne entente entre oppresseurs ? *Module 8.*
 
 - **Gerard Endenburg. Sociocracy: The Organization of Decision-Making**. Comment un groupe prend une décision en l’absence d’objection fondée. *Module 8.*
 
@@ -250,13 +250,13 @@ En lisant La Science de la victoire de Souvorov, observez l’importance de comp
 
 ## Section 20. Trois chemins de lecture
 
-**L’essentiel en un mois.** Prévoyez un livre par semaine. Commencez par l’*Éthique à Nicomaque* d’Aristote, puis lisez *Découvrir un sens à sa vie* de Frankl. Consacrez les troisième et quatrième semaines à *Gouvernance des biens communs* d’Ostrom et à *The Evolution of Cooperation* d’Axelrod.
+**Quatre semaines sur la coopération.** Un livre par semaine. Lisez l’*Éthique à Nicomaque* d’Aristote et *Découvrir un sens à sa vie* de Frankl en vous demandant ce qui dépend encore de vous dans l’adversité. Revenez à l’atelier avec *Gouvernance des biens communs* d’Ostrom et *The Evolution of Cooperation* d’Axelrod. Que résoudrait un échange de tours de garde ? Que laisserait-il en suspens ?
 
-**Pour les mentors.** Lisez Rosenberg sur la communication, Zehr sur la justice réparatrice et van der Kolk sur le traumatisme. Terminez par la *Pédagogie des opprimés* de Freire. Après chaque livre, discutez à l’Assemblée de la raison d’un exemple inventé pour la séance.
+**Pour les mentors.** Lisez Rosenberg sur la communication, Zehr sur la justice réparatrice et van der Kolk sur le traumatisme. Terminez par la *Pédagogie des opprimés* de Freire. Après chaque livre, discutez à l’Assemblée de la raison d’un exemple inventé pour la séance. Prenez [le cas du mot privé](/fr/modules/10-education/). Qui décide si l’élève rencontre le professeur ?
 
-**Pour les responsables politiques.** Commencez par Walzer sur les limites du recours à la force et Rawls sur la justice. Comparez ensuite le regard d’Arendt sur les abus de pouvoir à l’étude d’Ostrom sur l’autogestion.
+**Pour les responsables politiques.** Commencez par Walzer sur les limites du recours à la force et Rawls sur la justice. Comparez ensuite le regard d’Arendt sur les abus de pouvoir à l’étude d’Ostrom sur l’autogestion. Qui peut arrêter l’exécution d’un ordre ? Comparez votre réponse à [la section 8 du Canon](/fr/modules/0-canon/#canon-state).
 
-Avant la rencontre, notez une idée que vous contestez et la page où on peut la retrouver.
+Apportez une page que vous contestez. Demandez à votre interlocuteur de défendre l’argument de l’auteur. Échangez les rôles, puis notez chacun ce que vous attendez désormais de la règle sur la clé.
 
 ## Questions fréquemment posées (FAQ)
 
@@ -271,5 +271,3 @@ Choisissez une question tirée de votre pratique. Pour discuter des conséquence
 ### 3. « Les penseurs non occidentaux sont-ils représentés ? »
 
 Les sections 12 à 16 sont consacrées aux savoirs autochtones et à des auteurs d’Afrique, d’Asie, de Russie et d’Amérique latine. Pour une lecture en commun, choisissez par exemple Sen et Tutu. Comment chacun comprend-il la justice après un tort causé ?
-
-*Ce document fait partie de la Spirale de la conscience. Si vous le diffusez, indiquez le lien vers l’ensemble des modules.*
